@@ -1,0 +1,1797 @@
+DIR|25-26|1791|5|8a9a0fe0
+D|000218c2|spring|spring-lions|Spring|bg
+D|00038126|pasadena|first-baptist-christian-warriors|First Baptist Christian|bg
+D|001aabf6|austin|westlake-chaparrals|Westlake|bg
+D|0040b9eb|bryan|rudder-rangers|Rudder|bg
+D|00675b34|poteet|poteet-aggies|Poteet|bg
+D|0069ca67|prairie-lea|prairie-lea-indians|Prairie Lea|bg
+D|007aacc8|frankston|frankston-indians|Frankston|bg
+D|016461cc|sulphur-springs|sulphur-springs-wildcats|Sulphur Springs|bg
+D|01eedba4|daingerfield|daingerfield-tigers|Daingerfield|bg
+D|021ae453|wolfforth|frenship-tigers|Frenship|bg
+D|025f38f7|edcouch|edcouch-elsa-yellowjackets|Edcouch-Elsa|bg
+D|0266834d|hitchcock|hitchcock-bulldogs|Hitchcock|bg
+D|027e58dc|spurger|spurger-pirates|Spurger|bg
+D|02a9b9d9|fritch|sanford-fritch-eagles|Sanford-Fritch|bg
+D|02d7934e|houston|st-thomas-episcopal-saints|St. Thomas Episcopal|b
+D|032ffe24|san-antonio|davenport-wolves|Davenport|bg
+D|0361f969|throckmorton|throckmorton-greyhounds|Throckmorton|bg
+D|042a4242|victoria|victoria-east-titans|Victoria East|bg
+D|044a057b|frost|frost-polar-bears|Frost|bg
+D|04857524|bluff-dale|bluff-dale-bobcats|Bluff Dale|bg
+D|04bf0891|killeen|chaparral-bobcats|Chaparral|bg
+D|04e30319|dell-city|dell-city-cougars|Dell City|bg
+D|0523c679|mertzon|irion-county-hornets|Irion County|bg
+D|05364ca0|houston|westside-wolves|Westside|bg
+D|058f7826|slaton|west-texas-tornadoes-tornadoes|West Texas Tornadoes|bg
+D|05c4103a|arlington|burton-adventist-academy-angels|Burton Adventist Academy|bg
+D|06029cb1|the-woodlands|college-park-cavaliers|College Park|bg
+D|060d403a|san-antonio|san-antonio-patriots-homeschool|San Antonio Patriots HomeSchool|b
+D|0640407f|the-woodlands|the-woodlands-christian-academy-warriors|The Woodlands Christian Academy|bg
+D|0664c05c|crowell|crowell-wildcats|Crowell|bg
+D|06829c18|kountze|kountze-lions|Kountze|bg
+D|06848df4|san-antonio|town-east-christian-eagles|Town East Christian|b
+D|068507fc|hawley|hawley-bearcats|Hawley|bg
+D|068d65cb|gail|borden-county-coyotes|Borden County|bg
+D|06cee289|fort-worth|fort-worth-country-day-falcons|Fort Worth Country Day|bg
+D|06fde935|austin|idea-bluff-springs-bats|IDEA Bluff Springs|b
+D|0728c660|weslaco|idea-weslaco-pike-mavericks|IDEA Weslaco Pike|bg
+D|073547c6|sabine-pass|sabine-pass-sharks|Sabine Pass|bg
+D|0797bfcd|san-antonio|brandeis-broncos|Brandeis|bg
+D|07bc2eff|chester|chester-yellowjackets|Chester|bg
+D|07d6dbed|houston|st-francis-episcopal-wolves|St. Francis Episcopal|bg
+D|08079403|midland|midland-christian-mustangs|Midland Christian|bg
+D|08a79b1f|ralls|ralls-jackrabbits|Ralls|bg
+D|08b14d91|san-marcos|san-marcos-rattlers|San Marcos|bg
+D|08c3914f|houston|emery-weiner|Emery/Weiner|b
+D|08ffebb8|goldthwaite|goldthwaite-eagles|Goldthwaite|bg
+D|094645c9|kennedale|kennedale-wildcats|Kennedale|bg
+D|09816b0e|clifton|clifton-cubs|Clifton|bg
+D|09ade61e|leakey|leakey-eagles|Leakey|bg
+D|09f1753f|garden-city|garden-city-bearkats|Garden City|bg
+D|09f60ef6|thorndale|thorndale-bulldogs|Thorndale|bg
+D|0a108304|spring|klein-oak-panthers|Klein Oak|bg
+D|0a6694e9|bellevue|bellevue-eagles|Bellevue|bg
+D|0a718d53|evant|evant-elks|Evant|b
+D|0b122a86|groveton|groveton-indians|Groveton|bg
+D|0b1597e7|temple|lake-belton-broncos|Lake Belton|bg
+D|0b560fad|sunray|sunray-bobcats|Sunray|bg
+D|0bad373d|allen|allen-eagles|Allen|bg
+D|0bcb98b4|houston|north-shore-mustangs|North Shore|bg
+D|0be14d71|llano|llano-yellowjackets|Llano|bg
+D|0be43533|fort-worth|southwest-raiders|Southwest|bg
+D|0c22c784|waco|vanguard-college-prep-vikings|Vanguard College Prep|bg
+D|0c2c1fc4|quinlan|boles-hornets|Boles|bg
+D|0c3837a7|tyler|kings-academy-knights|King's Academy|bg
+D|0c39691f|pharr|pharr-san-juan-alamo-southwest-javelinas|Pharr-San Juan-Alamo Southwest|bg
+D|0c39e7b7|gilmer|gilmer-buckeyes|Gilmer|bg
+D|0c3b3afe|san-antonio|kipp-university-prep-state-of-texas|KIPP University Prep|b
+D|0c62fe3a|odessa|odessa-bronchos|Odessa|bg
+D|0c82b6cb|laredo|alexander-bulldogs|Alexander|bg
+D|0c9b88a5|nevada|community-braves|Community|bg
+D|0cc2efc8|westlake|westlake-academy-blacksmiths|Westlake Academy|bg
+D|0ce5b8dc|converse|judson-rockets|Judson|bg
+D|0d10bc31|troup|troup-tigers|Troup|bg
+D|0d3b9eee|ore-city|ore-city-rebels|Ore City|bg
+D|0d4009d3|houston|klein-cain-hurricanes|Klein Cain|bg
+D|0d4488fa|san-antonio|cornerstone-christian-warriors|Cornerstone Christian|bg
+D|0d6217d4|danbury|danbury-panthers|Danbury|bg
+D|0d9e3131|leander|founders-classical-academy-archers|Founders Classical Academy|bg
+D|0dc2a17b|spring-branch|spring-branch-wolf-pack|Spring Branch|b
+D|0e0bd005|avinger|avinger-indians|Avinger|b
+D|0e1ad0e3|brock|brock-eagles|Brock|bg
+D|0e55ebfd|lovelady|lovelady-lions|Lovelady|bg
+D|0e64931a|houston|incarnate-word-academy-falcons|Incarnate Word Academy|g
+D|0e7f914c|pittsburg|pittsburg-pirates|Pittsburg|bg
+D|0e9106ab|prosper|walnut-grove-wildcats|Walnut Grove|bg
+D|0ec1fe63|timpson|timpson-bears|Timpson|bg
+D|0f51b0ba|san-antonio|churchill-chargers|Churchill|bg
+D|0f679352|carthage|northside-christian-academy|Northside Christian Academy|b
+D|0fa7eda8|weslaco|weslaco-east-wildcats|Weslaco East|bg
+D|0fc8c45f|anderson|anderson-shiro-fighting-owls|Anderson-Shiro|bg
+D|0fde41c8|nordheim|nordheim-pirates|Nordheim|bg
+D|0fe067e2|kingsville|king-brahmas|King|bg
+D|102c25ee|san-marcos|san-marcos-homeschool-panthers|San Marcos HomeSchool|b
+D|1039c12c|kennedale|fellowship-academy-mustangs|Fellowship Academy|bg
+D|104c5dd8|lazbuddie|lazbuddie-longhorns|Lazbuddie|bg
+D|10db1b87|anthony|anthony-wildcats|Anthony|bg
+D|10dfc2f0|austin|st-andrews-highlanders|St. Andrew's|bg
+D|110b97ab|arlington|bowie-volunteers|Bowie|bg
+D|112bce90|merkel|merkel-badgers|Merkel|bg
+D|112e8e93|new-boston|new-boston-lions|New Boston|bg
+D|1139dfe0|roby|roby-lions|Roby|bg
+D|113f4e42|powderly|excel-christian-academy-eagles|Excel Christian Academy|b
+D|11973648|wylie|wylie-pirates|Wylie|bg
+D|11c3dde9|brownsville|rivera-raiders|Rivera|bg
+D|11f9673d|tyler|chapel-hill-bulldogs|Chapel Hill|bg
+D|1241f4dd|amarillo|panhandle-christian-home-educators-warriors|Panhandle Christian Home Educators|b
+D|125bdbe3|lenorah|grady-wildcats|Grady|bg
+D|1285c699|plano|einstein|Einstein|b
+D|12a49711|morgan|morgan-eagles|Morgan|bg
+D|12b8c8e1|simms|bowie-pirates|Bowie|bg
+D|12c37b93|houston|cypress-creek-cougars|Cypress Creek|bg
+D|12da6da1|pleasanton|pleasanton-eagles|Pleasanton|bg
+D|13098acc|stockdale|stockdale-brahmas|Stockdale|bg
+D|131cdbf1|keller|keller-central-chargers|Keller Central|bg
+D|1378d680|hawkins|hawkins-hawks|Hawkins|bg
+D|139a82b3|san-angelo|san-angelo-texas-leadership-charter-academy-eagles|San Angelo Texas Leadership Charter Academy|bg
+D|13a06156|arlington|pantego-christian-panthers|Pantego Christian|bg
+D|13fff1e8|the-woodlands|true-north-knights|True North|b
+D|141136e3|bryan|still-creek-christian-colts|Still Creek Christian|b
+D|1449efc9|houston|cristo-rey-jesuit-lions|Cristo Rey Jesuit|b
+D|144b3d5f|whitewright|whitewright-tigers|Whitewright|bg
+D|146a3269|alto|alto-yellowjackets|Alto|bg
+D|14bd02cf|mission|juan-diego-academy|Juan Diego Academy|bg
+D|14cde25c|conroe|salt-and-light-homeschool-eagles|Salt and Light Homeschool|b
+D|14f65c67|katy|freeman-golden-eagles|Freeman|bg
+D|15543921|sherman|grayson-christian|Grayson Christian|bg
+D|156381f1|wheeler|kelton-lions|Kelton|bg
+D|1577c291|victoria|victoria-cobra-homeschool-cobra|Victoria Cobra HomeSchool|bg
+D|15a3300a|texarkana|pleasant-grove-hawks|Pleasant Grove|bg
+D|15b99622|newton|newton-eagles|Newton|bg
+D|15e9f526|slidell|slidell-greyhounds|Slidell|bg
+D|15f74e18|the-colony|the-colony-cougars|The Colony|bg
+D|160157e8|troy|troy-trojans|Troy|bg
+D|1641c44e|austin|hyde-park-panthers|Hyde Park|bg
+D|16892cf3|crosbyton|crosbyton-chiefs|Crosbyton|bg
+D|17439ec8|mckinney|mckinney-christian-academy-mustangs|McKinney Christian Academy|bg
+D|174a0ac8|new-braunfels|canyon-cougars|Canyon|bg
+D|178ee878|palacios|palacios-sharks|Palacios|bg
+D|179a82b6|fayetteville|fayetteville-lions|Fayetteville|bg
+D|17a3ef93|mcallen|mcallen-bulldogs|McAllen|bg
+D|17b9da73|schulenburg|schulenburg-shorthorns|Schulenburg|bg
+D|1855ceb8|newcastle|newcastle-bobcats|Newcastle|bg
+D|185b1317|helotes|oconnor-panthers|O'Connor|bg
+D|1884e1c3|spring|christian-homeschool-sports-ministries-crimson-knights|Christian Homeschool Sports Ministries|g
+D|18c40063|brownsville|idea-robindale-aviators|IDEA Robindale|b
+D|18d95aa7|farmersville|farmersville-farmers|Farmersville|bg
+D|19103445|conroe|caney-creek-panthers|Caney Creek|bg
+D|192d9b46|arlington|iltexas-arlington-eagles|ILTexas Arlington|b
+D|195e7693|san-antonio|marshall-rams|Marshall|bg
+D|1970c8f2|hemphill|hemphill-hornets|Hemphill|bg
+D|197f14c5|san-antonio|the-christian-school-at-castle-hills-eagles|The Christian School at Castle Hills|bg
+D|19a14813|katy|cinco-ranch-cougars|Cinco Ranch|bg
+D|19b316ea|azle|azle-christian-crusaders|Azle Christian|bg
+D|19f27531|cedar-hill|newman-international-academy-warriors|Newman International Academy|bg
+D|19f276da|saint-jo|saint-jo-panthers|Saint Jo|bg
+D|1a1233a9|houston|kinkaid-falcons|Kinkaid|bg
+D|1a1fcbb1|el-paso|young-womens-steam-research-and-preparatory-academy-warriors|Young Women's STEAM Research & Preparatory Academy|g
+D|1a2f22a3|mineola|mineola-yellowjackets|Mineola|bg
+D|1a6caeca|lancaster|lancaster-tigers|Lancaster|bg
+D|1a7f185b|dallas|winston-school-of-dallas-eagles|Winston School of Dallas|b
+D|1a8eeba1|plano|faith-lutheran-lions|Faith Lutheran|bg
+D|1a9c8239|willow-park|trinity-christian-eagles|Trinity Christian|bg
+D|1a9fd993|sweetwater|sweetwater-mustangs|Sweetwater|bg
+D|1aa55529|wolfe-city|wolfe-city-wolves|Wolfe City|bg
+D|1aa7d810|lampasas|lampasas-badgers|Lampasas|bg
+D|1ac86f83|coolidge|coolidge-yellowjackets|Coolidge|bg
+D|1acb5a0e|new-braunfels|new-braunfels-unicorns|New Braunfels|bg
+D|1ad6ac8a|mineral-wells|mineral-wells-rams|Mineral Wells|bg
+D|1b0365b9|brownsville|idea-riverview-rockets|IDEA Riverview|bg
+D|1b2384a5|elkhart|elkhart-elks|Elkhart|bg
+D|1b2c0b15|austin|kipp-austin-collegiate-cardinals|KIPP Austin Collegiate|bg
+D|1b439bbd|lumberton|lumberton-raiders|Lumberton|bg
+D|1b6a867e|gustine|gustine-tigers|Gustine|bg
+D|1b88ec6d|diboll|diboll-lumberjacks|Diboll|bg
+D|1bacfc47|san-angelo|lake-view-chiefs-and-maidens|Lake View|bg
+D|1beebb73|pampa|pampa-harvesters|Pampa|bg
+D|1bf59c8f|san-antonio|harlan-hawks|Harlan|bg
+D|1c4264cd|lyford|lyford-bulldogs|Lyford|bg
+D|1c7174d3|latexo|latexo-tigers|Latexo|bg
+D|1c7be987|hedley|hedley-owls|Hedley|b
+D|1cc2d6e0|brady|brady-bulldogs|Brady|bg
+D|1cc5cc49|forney|north-forney-falcons|North Forney|bg
+D|1cc726a9|beaumont|harmony-science-academy-tigers|Harmony Science Academy|b
+D|1cc8bdfd|stamford|stamford-bulldogs|Stamford|bg
+D|1cdb7c94|san-antonio|southside-cardinals|Southside|bg
+D|1ce2d72b|mesquite|dallas-christian-chargers|Dallas Christian|bg
+D|1d79d3f6|katy|harmony-school-of-innovation-wildcats|Harmony School of Innovation|bg
+D|1d8ce25d|magnolia|magnolia-bulldogs|Magnolia|bg
+D|1e166fb4|midland|trinity-chargers|Trinity|bg
+D|1e54cc6b|dallas|samuell-spartans|Samuell|bg
+D|1e606bbf|new-deal|new-deal-lions|New Deal|bg
+D|1e60baaa|stephenville|stephenville-yellowjackets|Stephenville|bg
+D|1e63bfb4|lone-oak|lone-oak-buffaloes|Lone Oak|bg
+D|1e65eb7f|sherman|texoma-christian-eagles|Texoma Christian|bg
+D|1e746272|blum|blum-bobcats|Blum|bg
+D|1eb7e579|holland|holland-hornets|Holland|bg
+D|1f0ac32e|daisetta|hull-daisetta-bobcats|Hull-Daisetta|bg
+D|1f1564ab|pilot-point|pilot-point-bearcats|Pilot Point|bg
+D|1fa8e929|bronte|bronte-longhorns|Bronte|bg
+D|1fb7ad95|fulshear|jordan-warriors|Jordan|bg
+D|1fb9606e|temple|central-texas-christian-lions|Central Texas Christian|bg
+D|1fbaea09|poolville|poolville-monarchs|Poolville|bg
+D|1fca1ef4|houston|cypress-ridge-rams|Cypress Ridge|bg
+D|1ff12aea|pattonville|prairiland-patriots|Prairiland|bg
+D|201fc6a6|fort-worth|fort-worth-thesa-riders|Fort Worth THESA|bg
+D|2025e9f9|houston|wheatley-wildcats|Wheatley|bg
+D|203fb2b4|mclean|mclean-tigers|McLean|bg
+D|20441c1b|cooper|cooper-bulldogs|Cooper|bg
+D|2080a19f|el-paso|job-corps-titans|Job Corps|b
+D|20bd10d9|big-lake|reagan-county-owls|Reagan County|bg
+D|20bda3c3|brownsville|pace-vikings|Pace|bg
+D|20c6c691|melissa|melissa-cardinals|Melissa|bg
+D|20cbbfd7|lufkin|lead-academy-lions|LEAD Academy|b
+D|20ec10ab|bryan|allen-academy-rams|Allen Academy|b
+D|21763f59|floydada|floydada-whirlwinds|Floydada|bg
+D|21cf4b25|santa-anna|santa-anna-mountaineers|Santa Anna|bg
+D|220976e9|sterling-city|sterling-city-eagles|Sterling City|bg
+D|227a6f6e|pharr|idea-pharr|IDEA Pharr|bg
+D|229668b6|dallas|williams-prep-falcons|Williams Prep|b
+D|22b31822|houston|westbury-christian-wildcats|Westbury Christian|bg
+D|22cebb58|quanah|quanah-indians|Quanah|bg
+D|22e4ea77|irving|macarthur-cardinals|MacArthur|bg
+D|232db70e|el-paso|eastlake-falcons|Eastlake|bg
+D|23df4593|alice|alice-coyotes|Alice|bg
+D|240688d4|corpus-christi|annapolis-christian-academy-warriors|Annapolis Christian Academy|bg
+D|243362e7|san-antonio|young-womens-leadership-academy-cardinals|Young Women's Leadership Academy|g
+D|244a0ff0|lasara|lasara-lions|Lasara|bg
+D|24538cc9|comstock|comstock-panthers|Comstock|bg
+D|247833f1|pettus|pettus-eagles|Pettus|bg
+D|2487eec4|muenster|muenster-hornets|Muenster|bg
+D|24c5d4d2|sanger|sanger-indians|Sanger|bg
+D|24c7e91a|belton|belton-tigers|Belton|bg
+D|24fe53ee|universal-city|randolph-ro-hawks|Randolph|bg
+D|2501c4c5|fort-worth|cristo-rey-fort-worth-lions|Cristo Rey Fort Worth|bg
+D|250773e0|gladewater|gladewater-bears|Gladewater|bg
+D|251bc135|pflugerville|hendrickson-hawks|Hendrickson|bg
+D|25291a3b|jourdanton|jourdanton-indians-squaws|Jourdanton|bg
+D|25344d3c|san-antonio|pieper-warriors|Pieper|bg
+D|2556953b|humble|atascocita-eagles|Atascocita|bg
+D|256b8260|houston|yates-lions|Yates|bg
+D|257d34de|bridgeport|bridgeport-bulls|Bridgeport|bg
+D|25d7c03e|plano|plano-west-wolves|Plano West|bg
+D|25f464bb|atlanta|atlanta-rabbits|Atlanta|bg
+D|2616be81|briscoe|fort-elliott-cougars|Fort Elliott|bg
+D|2660bce4|houston|westfield-mustangs|Westfield|bg
+D|2665e7e9|houston|briarwood-mustangs|Briarwood|b
+D|2693b06c|dalhart|dalhart-golden-wolves|Dalhart|bg
+D|26eac6d5|kennard|kennard-tigers|Kennard|bg
+D|26f87451|elkhart|slocum-mustangs|Slocum|bg
+D|2702ded0|kerrville|tivy-antlers|Tivy|bg
+D|27499ee4|san-antonio|warren-warriors|Warren|bg
+D|279401a0|lexington|lexington-eagles|Lexington|bg
+D|27a69e2f|san-antonio|st-anthony-yellowjackets|St. Anthony|bg
+D|27b6155e|banquete|banquete-bulldogs|Banquete|bg
+D|27d249f0|college-station|aandm-consolidated-tigers|A&M Consolidated|bg
+D|27fd61e9|amarillo|caprock-longhorns|Caprock|bg
+D|2811d268|pasadena|pasadena-memorial-mavericks|Pasadena Memorial|bg
+D|28225880|brackettville|brackett-tigers|Brackett|bg
+D|28399bff|kyle|valor-kyle-kingfishers|Valor Kyle|bg
+D|288d4cda|rockport|rockport-fulton-pirates|Rockport-Fulton|bg
+D|289a6016|royse-city|royse-city-bulldogs|Royse City|bg
+D|28a16c58|cedar-hill|dasche-spartans|DasCHE|g
+D|28a2a5f3|west|west-trojans|West|bg
+D|28b42f49|austin|northeast-early-college-raiders|Northeast Early College|bg
+D|28ca721b|bangs|bangs-dragons|Bangs|bg
+D|28dd0a07|lipan|lipan-indians|Lipan|bg
+D|28f5568c|houston|jersey-village-falcons|Jersey Village|bg
+D|2905abce|gladewater|sabine-cardinals|Sabine|bg
+D|29232257|new-braunfels|long-creek-dragons|Long Creek|bg
+D|292e191e|boys-ranch|boys-ranch-roughriders|Boys Ranch|bg
+D|293e3cd1|port-isabel|port-isabel-tarpons|Port Isabel|bg
+D|29547014|tolar|tolar-rattlers|Tolar|bg
+D|296537bb|pineland|west-sabine-tigers|West Sabine|bg
+D|2a0563b4|irving|dynamic-prep|Dynamic Prep|b
+D|2a4e4517|jarrell|jarrell-cougars|Jarrell|bg
+D|2a6f5805|winnsboro|winnsboro-red-raiders|Winnsboro|bg
+D|2a7a01ca|iraan|iraan-braves|Iraan|bg
+D|2a824672|portland|gregory-portland-wildcats|Gregory-Portland|bg
+D|2a8fbc98|mesquite|horn-jaguars|Horn|bg
+D|2aaba579|mount-pleasant|chapel-hill-red-devils|Chapel Hill|bg
+D|2ac01e9f|fischer|canyon-lake-hawks|Canyon Lake|bg
+D|2acc7bf3|carmine|round-top-carmine-cubs|Round Top-Carmine|bg
+D|2af99086|austin|mcneil-mavericks|McNeil|bg
+D|2afeed59|bulverde|gloria-deo-academy-lions|Gloria Deo Academy|bg
+D|2b014738|austin|idea-parmer-park-panthers|IDEA Parmer Park|b
+D|2b6ee0d1|seguin|lifegate-christian-falcons|Lifegate Christian|bg
+D|2bcf80ae|houston|worthing-colts|Worthing|bg
+D|2be2184b|lefors|lefors-pirates|Lefors|bg
+D|2c0c2624|waller|waller-bulldogs|Waller|bg
+D|2c32385f|burkburnett|burkburnett-bulldogs|Burkburnett|bg
+D|2c505ced|grapevine|grapevine-faith-christian-lions|Grapevine Faith Christian|bg
+D|2c5edbe3|austin|mccallum-knights|McCallum|bg
+D|2c6be654|sugar-land|fort-bend-christian-academy-eagles|Fort Bend Christian Academy|bg
+D|2c86ab29|longview|longview-lobos|Longview|bg
+D|2c92069e|fort-worth|boswell-pioneers|Boswell|bg
+D|2ca3712c|dallas|pinkston-vikings|Pinkston|bg
+D|2cbe7421|snook|snook-bluejays|Snook|bg
+D|2cef3090|huntington|huntington-red-devils|Huntington|bg
+D|2d09ed32|hebbronville|hebbronville-longhorns|Hebbronville|bg
+D|2d1780d7|pharr|vanguard-academy-rembrandt-spartans|Vanguard Academy Rembrandt|bg
+D|2d3f85ce|el-paso|coronado-thunderbirds|Coronado|bg
+D|2d51e95d|katy|seven-lakes-spartans|Seven Lakes|bg
+D|2d70cb56|henderson|full-armor-christian-academy-warriors|Full Armor Christian Academy|b
+D|2de603e7|milford|milford-bulldogs|Milford|bg
+D|2e2af98d|mansfield|mansfield-tigers|Mansfield|bg
+D|2e6d7bd4|sulphur-bluff|sulphur-bluff-bears|Sulphur Bluff|bg
+D|2e775c25|dallas|spruce-timberwolves|Spruce|bg
+D|2eca2ffb|houston|summer-creek-bulldogs|Summer Creek|bg
+D|2ed1fb6f|fred|good-samaritan-homeschool-hornets|Good Samaritan HomeSchool|bg
+D|2f14d19e|san-juan|pharr-san-juan-alamo-bears|Pharr-San Juan-Alamo|bg
+D|2f161f84|palestine|westwood-panthers|Westwood|bg
+D|2f197e09|trophy-club|byron-nelson-bobcats|Byron Nelson|bg
+D|2f343f54|spur|spur-bulldogs|Spur|bg
+D|2f443aaf|conroe|conroe-tigers|Conroe|bg
+D|2f469700|frisco|centennial-titans|Centennial|bg
+D|2f9d779a|rockwall|rockwall-yellowjackets|Rockwall|bg
+D|2fbcd826|oglesby|oglesby-tigers|Oglesby|bg
+D|2fe24182|rockdale|rockdale-tigers|Rockdale|bg
+D|304c9f0c|el-paso|el-paso-tigers|El Paso|bg
+D|30ad5797|el-maton|tidehaven-tigers|Tidehaven|bg
+D|30b4fd76|rice|rice-bulldogs|Rice|bg
+D|31013dd3|fort-worth|eagle-mountain-knights|Eagle Mountain|bg
+D|3107a77e|de-kalb|de-kalb-bears|De Kalb|bg
+D|31353776|san-antonio|john-f-kennedy-rockets|John F. Kennedy|bg
+D|313fe4b2|cedar-hill|galilean-baptist-academy-minutemen|Galilean Baptist Academy|b
+D|314733b0|clint|clint-lions|Clint|bg
+D|314a23ff|boerne|boerne-greyhounds|Boerne|bg
+D|315394e9|houston|dekaney-wildcats|Dekaney|bg
+D|316a1cd0|grand-prairie|south-grand-prairie-warriors|South Grand Prairie|bg
+D|31c3502e|fulshear|fulshear-chargers|Fulshear|bg
+D|31d78fa7|houston|the-awty-international-rams|The Awty International|bg
+D|31d9790a|kenedy|kenedy-lions|Kenedy|bg
+D|320de46f|round-rock|idea-round-rock-tech-thunderbirds|IDEA Round Rock Tech|b
+D|3230ae01|dallas|texas-institute|Texas Institute|b
+D|3275e086|trenton|trenton-tigers|Trenton|bg
+D|328556e0|hallettsville|hallettsville-brahmas|Hallettsville|bg
+D|32870375|houston|alief-taylor-lions|Alief Taylor|bg
+D|32c5ee89|dallas|legion-preparatory-academy-bulldawgs|Legion Preparatory Academy|bg
+D|332f99b6|lubbock|liberty-patriots|Liberty|bg
+D|334f2bb7|quitman|quitman-bulldogs|Quitman|bg
+D|3365a4cd|dallas|dallas-jesuit-rangers|Dallas Jesuit|b
+D|33698666|corpus-christi|calallen-wildcats|Calallen|bg
+D|3373e104|nacogdoches|st-boniface-catholic-classical|St. Boniface Catholic Classical|b
+D|33ab004d|san-antonio|saint-marys-hall-barons|Saint Mary's Hall|bg
+D|33b9aee3|killeen|ellison-eagles|Ellison|bg
+D|33cebbc7|hallsville|hallsville-bobcats|Hallsville|bg
+D|33e62773|wylie|wylie-east-raiders|Wylie East|bg
+D|33e7d954|houston|village-vikings|Village|bg
+D|343c815e|addison|greenhill-hornets|Greenhill|bg
+D|3461bb7c|el-paso|jefferson-silver-foxes|Jefferson|bg
+D|348cf5eb|el-paso|riverside-rangers|Riverside|bg
+D|349a0ad0|boerne|geneva-eagles|Geneva|bg
+D|34adeb88|houston|alief-elsik-rams|Alief Elsik|bg
+D|34cc3bac|pearland|dawson-eagles|Dawson|bg
+D|34ee72f2|lubbock|kingdom-prep-academy-warriors|Kingdom Prep Academy|b
+D|351e2427|odonnell|odonnell-eagles|O'Donnell|bg
+D|353d6d32|mission|mission-eagles|Mission|bg
+D|35448419|winters|winters-blizzards|Winters|bg
+D|358dec34|everman|everman-bulldogs|Everman|bg
+D|35ad9fb9|new-braunfels|john-paul-ii-guardians|John Paul II|bg
+D|35af8211|league-city|clear-falls-knights|Clear Falls|bg
+D|35d647be|cypress|cypress-springs-panthers|Cypress Springs|bg
+D|362898a4|carrollton|turner-lions|Turner|bg
+D|3642dac0|keller|fossil-ridge-panthers|Fossil Ridge|bg
+D|36804062|richmond|tomas-gators|Tomas|bg
+D|36acc361|plainview|plainview-bulldogs|Plainview|bg
+D|36c0cace|dallas|wilson-wildcats|Wilson|bg
+D|36ce375e|irving|north-hills-prep|North Hills Prep|bg
+D|36d002d1|fort-worth|southwest-christian-school-eagles|Southwest Christian School|bg
+D|36eed482|liberty|liberty-christian-academy-lions|Liberty Christian Academy|b
+D|36f1ca8a|irving|highlands-blazers|Highlands|bg
+D|3704f627|pasadena|sam-rayburn-texans|Sam Rayburn|bg
+D|3720bd45|graford|graford-jack-rabbits|Graford|bg
+D|372aa92e|milano|milano-eagles|Milano|bg
+D|3732ac29|marshall|marshall-mavericks|Marshall|bg
+D|374962f8|houston|duchesne-academy-of-the-sacred-heart-chargers|Duchesne Academy of the Sacred Heart|g
+D|3760fb7b|el-paso|mountain-view-lobos|Mountain View|bg
+D|3770e40c|refugio|refugio-bobcats|Refugio|bg
+D|381e0e37|goliad|goliad-tigers|Goliad|bg
+D|38302490|blanco|blanco-panthers|Blanco|bg
+D|387fc107|pflugerville|weiss|Weiss|bg
+D|389a2397|plano|john-paul-ii-cardinals|John Paul II|bg
+D|38f364bc|burleson|centennial-spartans|Centennial|bg
+D|39364f8f|leander|rouse-raiders|Rouse|bg
+D|3948d4f8|iredell|iredell-dragons|Iredell|b
+D|39b6aaf3|houston|xavier-academy-falcons|Xavier Academy|b
+D|39bf1b9a|yoakum|yoakum-bulldogs|Yoakum|bg
+D|3a0687f6|rio-hondo|rio-hondo-bobcats|Rio Hondo|bg
+D|3a07b229|dumas|dumas-demons|Dumas|bg
+D|3a0d0145|katy|st-john-xxiii-lions|St. John XXIII|bg
+D|3a121083|leveretts-chapel|leveretts-chapel-lions|Leverett's Chapel|b
+D|3a3722bf|angleton|angleton-christian-warriors|Angleton Christian|b
+D|3a38912a|abilene|abilene-eagles|Abilene|bg
+D|3a89cc21|de-leon|de-leon-bearcats|De Leon|bg
+D|3a8c448e|dallas|westwood-wildcats|Westwood|b
+D|3aabfe7c|dallas|covenant-knights|Covenant|bg
+D|3abc63e6|fort-worth|chisholm-trail-rangers|Chisholm Trail|bg
+D|3acd7115|baytown|baytown-christian-bulldogs|Baytown Christian|bg
+D|3ad5fd96|hearne|hearne-eagles|Hearne|bg
+D|3ad71b3a|poth|poth-pirates|Poth|bg
+C|0|400|50608364
+D|3adca98f|houston|austin-mustangs|Austin|bg
+D|3b071670|loop|loop-longhorns|Loop|b
+D|3b201cd7|waco|connally-cadets|Connally|bg
+D|3b2b09f5|midland|midland-classical-academy-knights|Midland Classical Academy|bg
+D|3b2f6b6c|hamlin|hamlin-pipers|Hamlin|bg
+D|3ba24937|castroville|medina-valley-panthers|Medina Valley|bg
+D|3bb9ad06|san-antonio|harlandale-indians|Harlandale|bg
+D|3be6a418|riesel|riesel-indians|Riesel|bg
+D|3c01ff57|mt-pleasant|mt-pleasant-tigers|Mt. Pleasant|bg
+D|3c297b83|paint-rock|paint-rock-indians|Paint Rock|bg
+D|3c787125|canadian|canadian-wildcats|Canadian|bg
+D|3c8d3bbe|san-antonio|southwest-dragons|Southwest|bg
+D|3d02f783|corsicana|corsicana-tigers|Corsicana|bg
+D|3d69ea74|midlothian|midlothian-heritage-jaguars|Midlothian Heritage|bg
+D|3dc8a89d|irving|faustina-academy-falcons|Faustina Academy|bg
+D|3de0639a|san-antonio|sam-houston-hurricanes|Sam Houston|bg
+D|3ded6b9e|livingston|livingston-lions|Livingston|bg
+D|3e1efaed|navasota|navasota-rattlers|Navasota|bg
+D|3e4f3d68|wills-point|wills-point-tigers|Wills Point|bg
+D|3ebbd1b2|santa-maria|santa-maria-cougars|Santa Maria|bg
+D|3ecc271b|brownsville|porter-cowboys|Porter|bg
+D|3eccfd09|beeville|jones-trojans|Jones|bg
+D|3ef1ef4e|george-west|george-west-longhorns|George West|bg
+D|3f5f5faf|katy|cypress-lakes-spartans|Cypress Lakes|bg
+D|3f7ced87|palestine|palestine-wildcats|Palestine|bg
+D|3f856a70|amarillo|randall-raiders|Randall|bg
+D|3fe3d3d0|wylie|wylie-prep-academy-patriots|Wylie Prep Academy|bg
+D|402bccac|gorman|gorman-panthers|Gorman|bg
+D|405e39bb|henrietta|midway-falcons|Midway|bg
+D|40bbee4e|arlington|lamar-vikings|Lamar|bg
+D|40ca89fe|wink|wink-wildcats|Wink|bg
+D|41061aea|corpus-christi|flour-bluff-hornets|Flour Bluff|bg
+D|417ee936|stephenville|three-way|Three Way|bg
+D|41a01d6a|sundown|sundown-roughnecks|Sundown|bg
+D|41a88e02|el-paso|jesus-chapel-chargers|Jesus Chapel|bg
+D|41acd295|dallas|molina-jaguars|Molina|bg
+D|41e931ec|corpus-christi|london-pirates|London|bg
+D|428595e4|waco|texas-wind|Texas Wind|bg
+D|4308c707|corinth|lake-dallas-falcons|Lake Dallas|bg
+D|430b5b93|wortham|wortham-bulldogs|Wortham|bg
+D|435246ce|missouri-city|fort-bend-hightower-hurricanes|Fort Bend Hightower|bg
+D|4364da37|eldorado|eldorado-eagles|Eldorado|bg
+D|437befd3|early|early-longhorns|Early|bg
+D|43b369c4|el-paso|horizon-scorpions|Horizon|bg
+D|43b9ecdd|mart|mart-panthers|Mart|bg
+D|43c8d17a|lindsay|lindsay-knights|Lindsay|bg
+D|43e360ae|houston|spring-woods-tigers|Spring Woods|bg
+D|440124c0|paris|paris-wildcats|Paris|bg
+D|440703e6|spring|klein-collins-tigers|Klein Collins|bg
+D|441c8f24|los-fresnos|los-fresnos-falcons|Los Fresnos|bg
+D|445c3420|yorktown|yorktown-wildcats|Yorktown|bg
+D|447ed459|waco|waco-lions|Waco|bg
+D|44a227c9|muleshoe|muleshoe-mules|Muleshoe|bg
+D|44acfa90|houston|st-agnes-academy-tigers|St. Agnes Academy|g
+D|44c297f9|san-antonio|somerset-academy-collegiate-bears|Somerset Academy Collegiate|bg
+D|44c5ec75|olney|olney-cubs|Olney|bg
+D|451d5a5b|jewett|leon-cougars|Leon|bg
+D|4522bb97|houston|dobie-longhorns|Dobie|bg
+D|453ef2ca|price|carlisle-indians|Carlisle|bg
+D|456d3eeb|paris|chisum-mustangs|Chisum|bg
+D|45718c90|waxahachie|life-waxahachie-warriors|Life Waxahachie|bg
+D|4583e3df|richmond|international-leadership-of-texas-katy-westpark-eagles|International Leadership of Texas Katy Westpark|b
+D|45893e0e|grand-saline|grand-saline-indians|Grand Saline|bg
+D|465d5384|maypearl|maypearl-panthers|Maypearl|bg
+D|4677beb9|broaddus|broaddus-bulldogs|Broaddus|bg
+D|46c93fbd|pharr|pharr-san-juan-alamo-north-raiders|Pharr-San Juan-Alamo North|bg
+D|46fbf069|crane|crane-golden-cranes|Crane|bg
+D|471f1af1|waco|bosqueville-bulldogs|Bosqueville|bg
+D|472e5d50|crowley|nazarene-christian-academy-lions|Nazarene Christian Academy|bg
+D|473ca6df|lindale|lindale-eagles|Lindale|bg
+D|4757941c|eagle-pass|winn-mavericks|Winn|bg
+D|47648dd4|pflugerville|pflugerville-panthers|Pflugerville|bg
+D|478063cd|laneville|laneville-yellowjackets|Laneville|b
+D|4792a8e7|mckinney|mckinney-lions|McKinney|bg
+D|47b461b3|houston|scarborough-spartans|Scarborough|bg
+D|47c45351|mckinney|pace-academy-panthers|Pace Academy|b
+D|47f1cbdd|jasper|jasper-bulldogs|Jasper|bg
+D|480a3ca5|dallas|wilmer-hutchins-eagles|Wilmer-Hutchins|bg
+D|480b2118|new-waverly|new-waverly-bulldogs|New Waverly|bg
+D|48542933|houston|aldine-mustangs|Aldine|bg
+D|4857189a|bay-city|bay-city-blackcats|Bay City|bg
+D|4908fe37|manor|manor-new-tech-titans|Manor New Tech|bg
+D|4927e3a1|texarkana|liberty-eylau-leopards|Liberty-Eylau|bg
+D|49287265|sugar-land|fort-bend-kempner-cougars|Fort Bend Kempner|bg
+D|49748ca3|mesquite|mesquite-skeeters|Mesquite|bg
+D|4977f5a1|bastrop|tribe-warriors-warriors|Tribe Warriors|b
+D|497f2f87|austin|austin-classical-mustangs|Austin Classical|bg
+D|49a06215|el-paso|pebble-hills-spartans|Pebble Hills|bg
+D|49cc3751|montgomery|lake-creek-lions|Lake Creek|bg
+D|49ea89c0|huffman|hargrave-falcons|Hargrave|bg
+D|4a1308a1|laredo|martin-tigers|Martin|bg
+D|4a1e4cd2|lubbock|coronado-mustangs|Coronado|bg
+D|4a2ccf17|cuero|cuero-gobblers|Cuero|bg
+D|4a31a92c|nederland|nederland-bulldogs|Nederland|bg
+D|4a5796c8|pearland|shadow-creek-sharks|Shadow Creek|bg
+D|4a654ac5|laredo|united-longhorns|United|bg
+D|4a8d1ca4|evadale|evadale-rebels|Evadale|bg
+D|4ab4b02b|lewisville|lakeland-christian-academy-lions|Lakeland Christian Academy|b
+D|4ac83942|crockett|crockett-bulldogs|Crockett|bg
+D|4adb148f|maud|maud-cardinals|Maud|bg
+D|4af0a632|corpus-christi|coastal-christian-homeschool-badgers|Coastal Christian HomeSchool|b
+D|4af25aad|blooming-grove|blooming-grove-lions|Blooming Grove|bg
+D|4b26f504|cotulla|cotulla-cowboys|Cotulla|bg
+D|4b379f1c|gunter|gunter-tigers|Gunter|bg
+D|4b37a09f|san-antonio|great-hearts-northern-oaks-griffins|Great Hearts Northern Oaks|bg
+D|4b3ff685|baird|baird-bears|Baird|bg
+D|4b415aa7|memphis|memphis-cyclones|Memphis|bg
+D|4b454b07|san-antonio|incarnate-word-shamrocks|Incarnate Word|g
+D|4b55c9d4|bowie|gold-burg-bears|Gold-Burg|bg
+D|4b731f39|dallas|lake-highlands-wildcats|Lake Highlands|bg
+D|4b846568|north-richland-hills|fort-worth-christian-cardinals|Fort Worth Christian|bg
+D|4b9fcf10|ingleside|ingleside-mustangs|Ingleside|bg
+D|4bdf577a|san-saba|san-saba-armadillos|San Saba|bg
+D|4be0fbea|coppell|coppell-cowboys|Coppell|bg
+D|4bf1a13b|rising-star|rising-star-wildcats|Rising Star|bg
+D|4c3acd9e|plano|plano-wildcats|Plano|bg
+D|4c43f932|north-richland-hills|birdville-hawks|Birdville|bg
+D|4c4cc036|richmond|foster-falcons|Foster|bg
+D|4c6f1c10|buna|buna-cougars|Buna|bg
+D|4cabb235|fort-worth|wyatt-chaparrals|Wyatt|bg
+D|4ccbc2a2|wimberley|wimberley-texans|Wimberley|bg
+D|4cdba2a9|smithville|smithville-tigers|Smithville|bg
+D|4ce9cd12|winona|winona-wildcats|Winona|bg
+D|4d1cfbc7|el-paso|patterson-institute-lions|Patterson Institute|bg
+D|4d4ff908|moulton|moulton-bobkatz|Moulton|bg
+D|4d5f8498|laredo|nixon-mustangs|Nixon|bg
+D|4d737300|little-elm|braswell-bengals|Braswell|bg
+D|4d7f84d4|brownsville|st-joseph-academy-bloodhounds|St. Joseph Academy|bg
+D|4da31f19|brenham|brenham-cubs|Brenham|bg
+D|4dc9e75d|pharr|valley-view-tigers|Valley View|bg
+D|4e05ea4f|mansfield|lake-ridge-eagles|Lake Ridge|bg
+D|4e0f41d4|kingwood|kingwood-park-panthers|Kingwood Park|bg
+D|4e1fe669|denton|denton-broncos|Denton|bg
+D|4e277736|fort-worth|uplift-elevate-prep-blue-jays|Uplift Elevate Prep|b
+D|4e4786ce|desoto|kingdom-collegiate-academy|Kingdom Collegiate Academy|bg
+D|4e548a7b|galveston|ball-golden-tornadoes|Ball|bg
+D|4e7d0c66|dallas|dallas-christian-academy|Dallas Christian Academy|b
+D|4e94a620|georgetown|gateway-college-preparatory-gators|Gateway College Preparatory|b
+D|4ea52a5d|fort-worth|harmony-school-of-innovation-fort-worth-tigers|Harmony School of Innovation Fort Worth|b
+D|4eab3e1b|rowena|olfen-mustangs|Olfen|b
+D|4eb51011|fort-worth|uplift-ascend-prep-eagles|Uplift Ascend Prep|b
+D|4ee61939|odessa|midessa-warriors|Midessa|b
+D|4eedaac9|welch|dawson-eagles|Dawson|bg
+D|4f1b40ba|san-antonio|san-antonio-christian-lions|San Antonio Christian|bg
+D|4f26276c|waco|methodist-childrens-home-bulldogs|Methodist Children's Home|bg
+D|4f5f5bf0|la-joya|la-joya-coyotes|La Joya|bg
+D|4f67c703|center|center-roughriders|Center|bg
+D|4f991d3e|terlingua|big-bend-paisanos|Big Bend|bg
+D|4fe7d2d4|edinburg|edinburg-bobcats|Edinburg|bg
+D|4ff33aa0|bellaire|bellaire-cardinals|Bellaire|bg
+D|502e62c9|tahoka|tahoka-bulldogs|Tahoka|bg
+D|50339793|roscoe|roscoe-plowboys-and-plowgirls|Roscoe|bg
+D|50694b54|ropesville|ropes-eagles|Ropes|bg
+D|5096bfd1|san-antonio|lutheran-mustangs|Lutheran|bg
+D|50c71f5d|colorado-city|colorado-wolves|Colorado|bg
+D|511ac99f|rockwall|bigtyme-prep-academy-bears|BigTyme Prep Academy|bg
+D|511d8363|houston|westbury-huskies|Westbury|bg
+D|511f19ae|boerne|boerne-area-christian-homeschoolers-red-hawks|Boerne Area Christian HomeSchoolers|b
+D|5139deb1|katy|paetow-panthers|Paetow|bg
+D|51a52eb7|san-antonio|brennan-bears|Brennan|bg
+D|51bf7cea|wellman|wellman-union-wildcats|Wellman-Union|bg
+D|51c69dbf|avalon|avalon-eagles|Avalon|bg
+D|51dfbd8a|sierra-blanca|sierra-blanca-vaqueros|Sierra Blanca|bg
+D|51e1d104|frisco|lone-star-rangers|Lone Star|bg
+D|51e46c1d|high-island|high-island-cardinals|High Island|bg
+D|52047b67|eagle-pass|eagle-pass-eagles|Eagle Pass|bg
+D|52172acd|freeport|brazosport-exporters|Brazosport|bg
+D|5224518e|rio-grande-city|rio-grande-city-rattlers|Rio Grande City|bg
+D|523ae181|la-porte|la-porte-bulldogs|La Porte|bg
+D|52c6c512|round-rock|round-rock-christian-academy-crusaders|Round Rock Christian Academy|bg
+D|52eeeaf7|ozona|ozona-lions|Ozona|bg
+D|531ba8c8|boling|boling-bulldogs|Boling|bg
+D|534331f8|san-antonio|kipp-somos-collegiate-tigers|KIPP Somos Collegiate|g
+D|5351023e|raymondville|raymondville-bearkats|Raymondville|bg
+D|536af9fc|houston|clear-lake-falcons|Clear Lake|bg
+D|53835be8|kingwood|west-fork-gators|West Fork|bg
+D|53a797b5|mount-calm|mount-calm|Mount Calm|bg
+D|53a8e933|san-antonio|stacey-eagles|Stacey|bg
+D|53db58cd|kingsville|santa-gertrudis-academy-lions|Santa Gertrudis Academy|bg
+D|53e9b6fe|lufkin|hudson-hornets|Hudson|bg
+D|53ead7c1|zapata|zapata-hawks|Zapata|bg
+D|540aeaad|san-antonio|jubilee-lake-view-university-prep-rams|Jubilee Lake View University Prep|b
+D|540b1cdb|el-paso|burges-mustangs|Burges|bg
+D|540c26f9|pecos|pecos-eagles|Pecos|bg
+D|5416e04d|leander|glenn-grizzlies|Glenn|bg
+D|5428ff75|sudan|sudan-hornets|Sudan|bg
+D|5437577b|merkel|xdot-academy-bison|XDOT Academy|b
+D|54799b3d|oakwood|oakwood-panthers|Oakwood|bg
+D|548d3823|valley-mills|valley-mills-eagles|Valley Mills|bg
+D|54b389da|joaquin|joaquin-rams|Joaquin|bg
+D|54b8cd69|fort-worth|castleberry-lions|Castleberry|bg
+D|54d402cb|farwell|farwell-steers|Farwell|bg
+D|54d423c9|humble|humble-wildcats|Humble|bg
+D|554db2c5|pearland|pearland-oilers|Pearland|bg
+D|5553b25f|barksdale|nueces-canyon-panthers|Nueces Canyon|bg
+D|5555501f|groom|groom-tigers|Groom|bg
+D|556cde7f|duncanville|duncanville-panthers-and-pantherettes|Duncanville|bg
+D|5577caed|schertz|clemens-buffaloes|Clemens|bg
+D|55902d16|el-paso|transmountain-early-college-high-school-mavericks|Transmountain Early College High School|b
+D|55a8e3f6|caddo-mills|caddo-mills-foxes|Caddo Mills|bg
+D|55e71a00|san-diego|san-diego-vaqueros|San Diego|bg
+D|55e7ef00|abilene|cooper-cougars|Cooper|bg
+D|561833e5|bloomburg|bloomburg-wildcats|Bloomburg|bg
+D|561df485|mexia|mexia-black-cats|Mexia|bg
+D|562da961|el-paso|father-yermo-spartans|Father Yermo|b
+D|562eeaea|dallas|bishop-dunne-falcons|Bishop Dunne|b
+D|5656a487|cypress|houston-adventist-academy|Houston Adventist Academy|b
+D|565a907e|edinburg|edinburg-north-cougars|Edinburg North|bg
+D|56730c3b|taylor|st-marys-rams|St. Mary's|b
+D|56bb1a96|grand-prairie|grand-prairie-gophers|Grand Prairie|bg
+D|57033f1b|houston|chsa-homeschool-maroon-wolverines|CHSA HomeSchool Maroon|bg
+D|574323d2|cedar-park|vista-ridge-rangers|Vista Ridge|bg
+D|5763edbd|axtell|axtell-longhorns|Axtell|bg
+D|576ba5ab|houston|st-thomas-catholic-eagles|St. Thomas Catholic|b
+D|57767bc9|jacksonville|jacksonville-fightin-indians|Jacksonville|bg
+D|5777d7b8|tyler|all-saints-episcopal-trojans|All Saints Episcopal|bg
+D|577f6b3c|midland|midland-bulldogs|Midland|bg
+D|57adbc5a|fort-worth|south-hills-scorpions|South Hills|bg
+D|57cd156b|taft|taft-greyhounds|Taft|bg
+D|58064169|frisco|leadership-prep-lions|Leadership Prep|b
+D|581b20ea|dallas|north-dallas-bulldogs|North Dallas|bg
+D|5840d99e|san-antonio|providence-catholic-provets|Providence Catholic|g
+D|584221c5|austin|idea-rundberg-rattlers|IDEA Rundberg|b
+D|5848b61f|fort-worth|lake-country-christian-eagles|Lake Country Christian|bg
+D|584d6af3|gainesville|red-river-rattlers|Red River|b
+D|58a0f2cb|westbrook|westbrook-wildcats|Westbrook|bg
+D|58adcc7e|mumford|mumford-mustangs|Mumford|bg
+D|58c1d4da|fort-worth|mercy-culture-prep-royals|Mercy Culture Prep|bg
+D|58d848ea|conroe|lifestyle-christian-victors|Lifestyle Christian|b
+D|59289b15|san-antonio|fox-tech-buffaloes|Fox Tech|bg
+D|59378fc2|fort-worth|trimble-tech-bulldogs|Trimble Tech|bg
+D|596dc8e2|freer|freer-buckaroos|Freer|bg
+D|5987f6d0|san-antonio|veterans-memorial-patriots|Veterans Memorial|bg
+D|59afadf6|channelview|channelview-falcons|Channelview|bg
+D|59df5827|mineral-wells|community-christian-warriors|Community Christian|b
+D|59e8abc8|austin|austin-prep-academy-avengers|Austin Prep Academy|b
+D|5a24d50b|san-antonio|idea-ewing-halsell-pioneers|Idea Ewing Halsell|b
+D|5a7d7b93|venus|venus-bulldogs|Venus|bg
+D|5a8481e8|clyde|clyde-bulldogs|Clyde|bg
+D|5a956896|paducah|paducah-dragons|Paducah|bg
+D|5a9ab198|china-spring|china-spring-cougars|China Spring|bg
+D|5aa06945|hardin|hardin-hornets|Hardin|bg
+D|5aa1649f|bellville|faith-academy-knights|Faith Academy|bg
+D|5accade2|white-deer|white-deer-bucks|White Deer|bg
+D|5b5c9c50|kaufman|kaufman-lions|Kaufman|bg
+D|5b5dd47f|blue-ridge|blue-ridge-tigers|Blue Ridge|bg
+D|5b6e216b|austin|veritas-academy-defenders|Veritas Academy|bg
+D|5b73808d|bellaire|episcopal-knights|Episcopal|bg
+D|5b95ec09|frisco|reedy-lions|Reedy|bg
+D|5ba338bf|brownsville|idea-sports-park-stingrays|IDEA Sports Park|bg
+D|5ba66491|linden|linden-kildare-tigers|Linden-Kildare|bg
+D|5bc17844|ganado|ganado-indians|Ganado|bg
+D|5bc33aef|henderson|henderson-lions|Henderson|bg
+D|5bd84368|katy|katy-taylor-mustangs|Katy Taylor|bg
+D|5bf81819|ranger|ranger-bulldogs|Ranger|b
+D|5c18d170|rocksprings|rocksprings-angoras|Rocksprings|bg
+D|5c916530|houston|washington-golden-eagles|Washington|bg
+D|5ca991db|brownsville|veterans-memorial-chargers|Veterans Memorial|bg
+D|5cba51b5|andrews|andrews-mustangs|Andrews|bg
+D|5ce3c70f|van-horn|van-horn-eagles|Van Horn|bg
+D|5d10452b|richmond|george-ranch-longhorns|George Ranch|bg
+D|5d2ce3f8|jayton|jayton-jaybirds|Jayton|bg
+D|5da6dd1c|hidalgo|hidalgo-early-college-pirates|Hidalgo Early College|bg
+D|5dd60dfc|mesquite|poteet-pirates|Poteet|bg
+D|5e20feac|austin|bowie-bulldawgs|Bowie|bg
+D|5e2b1f44|magnolia|magnolia-west-mustangs|Magnolia West|bg
+D|5e4df5fb|lockhart|lockhart-lockhart|Lockhart|bg
+D|5e4edbf6|san-benito|san-benito-greyhounds|San Benito|bg
+D|5e71fcd3|corpus-christi|john-paul-ii-centurions|John Paul II|bg
+D|5e99d711|houston|houston-christian-mustangs|Houston Christian|bg
+D|5e9a169e|frisco|wakeland-wolverines|Wakeland|bg
+D|5ee9b8b8|martinsville|martinsville-pirates|Martinsville|bg
+D|5eed7c82|edinburg|vanguard-academy-beethoven-gladiators|Vanguard Academy Beethoven|bg
+D|5fabc01f|houston|klein-forest-eagles|Klein Forest|bg
+D|6038f8ce|corpus-christi|arlington-heights-christian-lions|Arlington Heights Christian|bg
+D|603b7bcc|altair|rice-consolidated-raiders|Rice Consolidated|bg
+D|603db62b|mcallen|stx-saints|STX|b
+D|60438c1b|el-paso|hanks-knights|Hanks|bg
+D|60473937|campbell|campbell-indians|Campbell|bg
+D|60bd5c53|zavalla|zavalla-eagles|Zavalla|bg
+D|60f6eb5b|archer-city|archer-city-wildcats|Archer City|bg
+D|60f817c9|austin|travis-rebels|Travis|bg
+D|6103edb9|lubbock|talkington-school-for-young-women-leaders-warriors|Talkington School for Young Women Leaders|g
+D|6128279b|vidor|vidor-pirates|Vidor|bg
+D|61345212|la-joya|palmview-lobos|Palmview|bg
+D|6162d4cc|houston|fort-bend-willowridge-eagles|Fort Bend Willowridge|bg
+D|61b89839|dallas|dallas-thunder|Dallas Thunder|bg
+D|61d78e67|dallas|jefferson-patriots|Jefferson|bg
+D|61e648c1|knippa|knippa-crushers|Knippa|bg
+D|62485e59|harleton|harleton-wildcats|Harleton|bg
+D|626b31ef|conroe|covenant-christian-cougars|Covenant Christian|bg
+D|629fea1d|crystal-city|crystal-city-javelinas|Crystal City|bg
+D|62a58ab0|new-home|new-home-leopards|New Home|bg
+D|62c81f00|bartlett|bartlett-bulldogs|Bartlett|bg
+D|62d60a0e|hallettsville|sacred-heart-indians|Sacred Heart|bg
+D|630c7f7d|nixon|nixon-smiley-mustangs|Nixon-Smiley|bg
+D|63111a5a|houston|sterling-raiders|Sterling|bg
+D|6313d3c3|rio-grande-city|grulla-gators|Grulla|bg
+D|63481374|keller|keller-indians|Keller|bg
+D|637a439c|zephyr|zephyr-bulldogs|Zephyr|bg
+D|638a88ef|forney|forney-jackrabbits|Forney|bg
+D|63a2bbb8|irving|irving-tigers|Irving|bg
+D|63a70735|benavides|benavides-eagles|Benavides|bg
+D|63c0c7fd|baytown|sterling-rangers|Sterling|bg
+D|63db2671|stinnett|west-texas-comanches|West Texas|bg
+D|63dd93c9|emory|rains-wildcats|Rains|bg
+D|64108f0e|canton|canton-eagles|Canton|bg
+D|6432597b|houston|banff-bears|Banff|b
+D|646ebfaf|san-antonio|gateway-christian-eagles|Gateway Christian|b
+D|6474a9d3|houston|furr-brahmans|Furr|bg
+D|64b145cb|georgetown|georgetown-eagles|Georgetown|bg
+D|6531e480|bryan|cornerstone-christian-academy|Cornerstone Christian Academy|bg
+D|653aff15|stephenville|huckabay-indians|Huckabay|bg
+D|65454546|austin|anderson-trojans|Anderson|bg
+D|655660f8|wilson|wilson-mustangs|Wilson|bg
+D|65589a3d|mccamey|mccamey-badgers|McCamey|bg
+D|658dab8d|el-paso|montwood-rams|Montwood|bg
+D|65b2b405|gonzales|gonzales-apaches|Gonzales|bg
+D|65eef000|lubbock|christ-the-king-cathedral-golden-lions|Christ the King Cathedral|bg
+D|6606a160|cotton-center|cotton-center-elks|Cotton Center|bg
+D|66154ffe|fort-worth|young-mens-leadership-academy|Young Men's Leadership Academy|b
+D|66185f95|shepherd|shepherd-pirates|Shepherd|bg
+D|663fb6fa|odem|odem-owls|Odem|bg
+D|664cad5c|san-antonio|macarthur-brahmas|MacArthur|bg
+D|6666d86f|greenville|greenville-lions|Greenville|bg
+D|667fec53|bullard|brook-hill-guard|Brook Hill|bg
+D|66a836d5|woodsboro|woodsboro-eagles|Woodsboro|bg
+D|66af101a|granger|granger-lions|Granger|bg
+D|66dd92f0|smyer|smyer-bobcats|Smyer|bg
+D|670c480b|whitney|whitney-wildcats|Whitney|bg
+D|6712f4de|mt-pleasant|chaamp-homeschool-hawks|CHAAMP HomeSchool|bg
+D|672d137c|fort-worth|western-hills-cougars|Western Hills|bg
+D|6747ad4a|marion|marion-bulldogs|Marion|bg
+D|674e9e61|houston|benjamin-davis-panthers|Benjamin Davis|bg
+D|675bd2c2|forestburg|forestburg-longhorns|Forestburg|bg
+D|675c8145|perrin|grace-christian-academy-colts|Grace Christian Academy|bg
+D|67a5c354|rockwall|rockwall-heath-hawks|Rockwall-Heath|bg
+D|67a99499|denison|denison-yellow-jackets|Denison|bg
+D|67c4d01d|el-campo|el-campo-ricebirds|El Campo|bg
+D|67de1d3e|new-caney|new-caney-eagles|New Caney|bg
+D|67e3cacb|tyler|tyler-legacy-red-raiders|Tyler Legacy|bg
+D|68359232|victoria|faith-academy-cougars|Faith Academy|bg
+D|686fabb3|garland|garland-christian-academy-swords|Garland Christian Academy|bg
+D|688f290c|orangefield|orangefield-bobcats|Orangefield|bg
+D|68a80fa7|waco|midway-panthers|Midway|bg
+D|68bf4b0f|santa-rosa|santa-rosa-warriors|Santa Rosa|bg
+D|6906837b|haskell|paint-creek-pirates|Paint Creek|bg
+D|6907e825|huntsville|alpha-omega-academy-lions|Alpha Omega Academy|bg
+D|69247331|era|era-hornets|Era|bg
+D|69866610|kyle|lehman-lobos|Lehman|bg
+D|69a9020f|iola|iola-bulldogs|Iola|bg
+D|69ef0bea|crockett|torchlight-prep-academy-warriors|Torchlight Prep Academy|b
+D|6a07e112|brownfield|brownfield-cubs|Brownfield|bg
+D|6a3aac06|santa-fe|santa-fe-indians|Santa Fe|bg
+D|6a47b584|victoria|victoria-gators-homeschool-gators|Victoria Gators HomeSchool|b
+D|6af25790|avery|avery-bulldogs|Avery|bg
+D|6b5a2228|brownsville|first-baptist|First Baptist|b
+D|6b86c6f0|killeen|shoemaker-grey-wolves|Shoemaker|bg
+D|6b8bbbce|nocona|nocona-indians|Nocona|bg
+D|6bb655cf|whitehouse|whitehouse-wildcats|Whitehouse|bg
+D|6bc87bec|lubbock|estacado-matadors|Estacado|bg
+D|6c2c0829|houston|yes-prep-southwest-mavericks|Yes Prep Southwest|b
+D|6c332af2|decatur|victory-christian-academy-patriots|Victory Christian Academy|bg
+D|6c382b2d|league-city|clear-creek-wildcats|Clear Creek|bg
+D|6c3f2ea6|chillicothe|chillicothe-eagles|Chillicothe|bg
+D|6c52102d|missouri-city|ridge-point-panthers|Ridge Point|bg
+D|6c973f1f|hubbard|hubbard-jaguars|Hubbard|bg
+D|6caf1d5c|dawson|dawson-bulldogs|Dawson|bg
+D|6d023138|houston|heights-bulldogs|Heights|bg
+D|6d07ee0f|houston|northside-panthers|Northside|bg
+D|6d1a9a0a|elysian-fields|elysian-fields-yellowjackets|Elysian Fields|bg
+D|6d22be78|san-angelo|grape-creek-eagles|Grape Creek|bg
+D|6d2d144e|plano|plano-east-panthers|Plano East|bg
+D|6d3e7c5c|ladonia|fannindel-falcons|Fannindel|bg
+D|6d8b1965|port-aransas|port-aransas-marlins|Port Aransas|bg
+D|6dd0445b|celeste|celeste-blue-devils|Celeste|bg
+D|6ddb6c01|el-paso|rose-of-sharon|Rose of Sharon|b
+D|6e486efd|hempstead|hempstead-bobcats|Hempstead|bg
+D|6e4cd0e9|plains|plains-cowboys|Plains|bg
+D|6e4d8c1c|frisco|legacy-christian-academy-eagles|Legacy Christian Academy|bg
+D|6e957d3d|dublin|dublin-lions|Dublin|bg
+D|6ec7ad4d|dallas|hockaday-daisies|Hockaday|g
+D|6edfa2e8|red-oak|red-oak-hawks|Red Oak|bg
+D|6ee1d140|nacogdoches|regents-academy-eagles|Regents Academy|bg
+D|6ee713b7|houston|beren-academy|Beren Academy|b
+D|6eec6813|la-joya|juarez-lincoln-huskies|Juarez-Lincoln|bg
+D|6ef99d4d|tulia|tulia-hornets|Tulia|bg
+D|6f544e3b|gilmer|union-hill-bulldogs|Union Hill|bg
+D|6f5880cb|houston|mayde-creek-rams|Mayde Creek|bg
+D|6fd0fee0|big-sandy|big-sandy-wildcats|Big Sandy|bg
+D|70639939|snyder|snyder-tigers|Snyder|bg
+D|70bbb28d|amarillo|amarillo-homeschool-flames-flames|Amarillo HomeSchool Flames|b
+D|70ea3b7a|dallas|atlas-prep|Atlas Prep|b
+D|70eeef3f|buda|johnson-jaguars|Johnson|bg
+D|71370ca8|paris|north-lamar-panthers|North Lamar|bg
+D|7146534a|honey-grove|honey-grove-warriors|Honey Grove|bg
+D|715d688c|devine|devine-warhorses-arabians|Devine|bg
+D|7188d0d0|balmorhea|balmorhea-bears|Balmorhea|bg
+D|719ad308|boyd|boyd-yellowjackets|Boyd|bg
+D|71aec2fb|waxahachie|mercy-prep-academy-royals|Mercy Prep Academy|bg
+C|1|400|64ca74e7
+D|71d68328|fort-hancock|fort-hancock-mustangs|Fort Hancock|bg
+D|71de10da|walnut-springs|walnut-springs-hornets|Walnut Springs|bg
+D|721a35c2|eastland|eastland-mavericks|Eastland|bg
+D|722f85a0|bonham|bonham-warriors|Bonham|bg
+D|72474c5c|san-antonio|san-antonio-memorial-minutemen|San Antonio Memorial|bg
+D|7277b740|edinburg|idea-quest-college-prep-trailblazers|IDEA Quest College Prep|bg
+D|731ae8c9|la-vernia|la-vernia-bears|La Vernia|bg
+D|733d9552|dallas|lakewood-presbyterian-knights|Lakewood Presbyterian|bg
+D|7380fad2|fate|pioneer-tech-and-arts-academy|Pioneer Tech & Arts Academy|b
+D|73a478d3|waelder|waelder-wildcats|Waelder|bg
+D|73cb276b|wheeler|wheeler-mustangs|Wheeler|bg
+D|740dd607|san-antonio|cole-cougars|Cole|bg
+D|742f5069|san-perlita|san-perlita-trojans|San Perlita|bg
+D|746dda3f|houston|sharpstown-apollos|Sharpstown|bg
+D|74d0674a|rosebud|rosebud-lott-cougars|Rosebud-Lott|bg
+D|74f40ac5|el-paso|el-dorado-aztecs|El Dorado|bg
+D|753b4cdb|el-paso|bowie-bears|Bowie|bg
+D|75b83cd6|diana|new-diana-eagles|New Diana|bg
+D|75c20a69|dallas|inspired-vision-eagles|Inspired Vision|bg
+D|75d39acf|tioga|tioga-bulldogs|Tioga|bg
+D|75f0b30d|rochelle|rochelle-hornets|Rochelle|bg
+D|761d7b72|houston|yes-prep-southeast-wizards|Yes Prep Southeast|b
+D|761e1afd|lucas|lovejoy-leopards|Lovejoy|bg
+D|763e4bed|garland|garland-owls|Garland|bg
+D|764ab384|euless|trinity-trojans|Trinity|bg
+D|76679987|austin|round-rock-westwood-warriors|Round Rock Westwood|bg
+D|768197dc|deer-park|deer-park-deer|Deer Park|bg
+D|76a5f286|dallas|first-baptist-saints|First Baptist|bg
+D|76bd6c4d|lingleville|lingleville-cardinals|Lingleville|bg
+D|76d4ae1a|moody|moody-bearcats|Moody|bg
+D|76f9f256|dallas|oak-cliff-faith-family-academy-eagles|Oak Cliff Faith Family Academy|bg
+D|77188e18|mesquite|west-mesquite-wranglers|West Mesquite|bg
+D|775f0480|cypress|cypress-woods-wildcats|Cypress Woods|bg
+D|776e1b74|fort-worth|all-saints-saints|All Saints|bg
+D|7773eb69|plano|dallas-hsaa-angels|Dallas HSAA|bg
+D|77bbf87a|wichita-falls|memorial-mavericks|Memorial|bg
+D|77dbddc0|cleburne|cleburne-yellowjackets|Cleburne|bg
+D|782a44f1|lamesa|klondike-cougars|Klondike|bg
+D|786208bd|hurst|bell-blue-raiders|Bell|bg
+D|78661454|houston|yes-prep-southside-giants|Yes Prep Southside|b
+D|787a2cb1|guthrie|guthrie-jaguars|Guthrie|bg
+D|789565ee|austin|texas-empowerment-academy-panthers|Texas Empowerment Academy|bg
+D|78a8c70e|rio-vista|rio-vista-eagles|Rio Vista|bg
+D|78b3b0c6|hutto|hutto-hippos|Hutto|bg
+D|78ecb221|cumby|cumby-trojans|Cumby|bg
+D|78ff4ca4|houston|memorial-lutheran|Memorial Lutheran|b
+D|791701cc|seminole|seminole-indians|Seminole|bg
+D|79449fe6|roma|roma-gladiators|Roma|bg
+D|7949104d|detroit|detroit-eagles|Detroit|bg
+D|7949201a|wells|wells-pirates|Wells|bg
+D|794b6dca|midland|holy-cross-crusaders|Holy Cross|bg
+D|7957218b|tivoli|austwell-tivoli-redfish|Austwell-Tivoli|bg
+D|7964636a|vega|vega-longhorns|Vega|bg
+D|7995b72f|monahans|monahans-loboes|Monahans|bg
+D|7a0e9a8d|hartley|hartley-tigers|Hartley|bg
+D|7a5b2cce|houston|second-baptist-eagles|Second Baptist|bg
+D|7a5dff60|missouri-city|divine-savior-academy-sienna-rays|Divine Savior Academy - Sienna|bg
+D|7a6c6f1b|mcgregor|mcgregor-bulldogs|McGregor|bg
+D|7a9a36ae|stanton|stanton-buffaloes|Stanton|bg
+D|7ae4cfc2|grapeland|grapeland-sandies|Grapeland|bg
+D|7aef9350|silsbee|silsbee-tigers|Silsbee|bg
+D|7b29342d|georgetown|grace-academy|Grace Academy|bg
+D|7b408b05|odessa|new-way-christian-academy-eagles|New Way Christian Academy|bg
+D|7b42da43|el-paso|andress-eagles|Andress|bg
+D|7b9e2fe1|abilene|abilene-hawks-hawks|Abilene Hawks|b
+D|7bac5338|luling|luling-eagles|Luling|bg
+D|7bb85f5a|san-augustine|san-augustine-wolves|San Augustine|bg
+D|7c0e57a9|flower-mound|marcus-marauders|Marcus|bg
+D|7c2e1ed2|mckinney|mckinney-boyd-broncos|McKinney Boyd|bg
+D|7c2fb454|junction|junction-eagles|Junction|bg
+D|7c4c5c93|amarillo|palo-duro-dons|Palo Duro|bg
+D|7ca50f74|lake-worth|lake-worth-bullfrogs|Lake Worth|bg
+D|7cb7e6a9|dallas|south-oak-cliff-golden-bears|South Oak Cliff|bg
+D|7cc2d2e1|laredo|cigarroa-toros|Cigarroa|bg
+D|7cd211cd|richards|richards-panthers|Richards|bg
+D|7cdbf1a0|krum|krum-bobcats|Krum|bg
+D|7ce78471|houston|cesar-e-chavez-lobos|Cesar E. Chavez|bg
+D|7cf03708|kress|kress-kangaroos|Kress|bg
+D|7d335337|sadler|s-and-s-consolidated-rams|S & S Consolidated|bg
+D|7d3955b7|waco|gholson|Gholson|b
+D|7d5af367|tuscola|jim-ned-indians|Jim Ned|bg
+D|7d617fa3|aquilla|aquilla-cougars|Aquilla|bg
+D|7d7af44a|del-rio|del-rio-rams|Del Rio|bg
+D|7d929116|wall|wall-hawks|Wall|bg
+D|7d9493fa|presidio|presidio-blue-devils|Presidio|bg
+D|7ddaa698|grapevine|grapevine-mustangs|Grapevine|bg
+D|7deffa9d|sunnyvale|sunnyvale-raiders|Sunnyvale|bg
+D|7dfe1006|austin|valor-south-austin-falcons|Valor South Austin|bg
+D|7e8a1e39|belton|providence-prep-rams|Providence Prep|bg
+D|7e9cfeac|san-antonio|mccauley-christian-academy-warriors|McCauley Christian Academy|bg
+D|7ed36113|dallas|ume-preparatory-academy-eagles|UME Preparatory Academy|b
+D|7f2b9540|fort-worth|parker-tarrant-homeschool-warriors|Parker-Tarrant HomeSchool|bg
+D|7fd74242|denton|calvary-academy-lions|Calvary Academy|bg
+D|80384819|decatur|decatur-eagles|Decatur|bg
+D|807577df|pollok|pollok-central-bulldogs|Pollok Central|bg
+D|80980c3e|orange|west-orange-stark-mustangs|West Orange-Stark|bg
+D|80e96d57|crawford|crawford-pirates|Crawford|bg
+D|8109dbc0|dallas|lakehill-prep-warriors|Lakehill Prep|bg
+D|818cb585|cypress|second-baptist-university-model-eagles|Second Baptist University-Model|g
+D|81915803|bells|bells-panthers|Bells|bg
+D|82079ff8|dallas|episcopal-school-of-dallas-eagles|Episcopal School of Dallas|bg
+D|823c9b40|mason|mason-punchers|Mason|bg
+D|8245e5ef|crowley|crowley-eagles|Crowley|bg
+D|82c030b7|houston|milby-buffaloes|Milby|bg
+D|83059ad9|ferris|ferris-yellowjackets|Ferris|bg
+D|83332060|temple|temple-wildcats|Temple|bg
+D|83473951|houston|strake-jesuit-fighting-crusaders|Strake Jesuit|b
+D|8348d3ea|clarksville|clarksville-tigers|Clarksville|bg
+D|836a0cd1|austin|brentwood-christian-bears|Brentwood Christian|bg
+D|8375d0e7|tornillo|tornillo-coyotes|Tornillo|bg
+D|838c10d3|turkey|valley-patriots|Valley|bg
+D|83d5b723|leggett|leggett-pirates|Leggett|bg
+D|841642a7|sugar-land|fort-bend-clements-rangers|Fort Bend Clements|bg
+D|841dd2cd|cleveland|cleveland-indians|Cleveland|bg
+D|841e00cf|marfa|marfa-shorthorns|Marfa|bg
+D|846552d8|coleman|coleman-bluecats|Coleman|bg
+D|846ed0cb|stephenville|stephenville-faith-knights|Stephenville FAITH|b
+D|8493540b|richardson|richardson-eagles|Richardson|bg
+D|849b94e0|alba|alba-golden-panthers|Alba-Golden|bg
+D|84a25c1f|windthorst|windthorst-trojans|Windthorst|bg
+D|84c0a8bb|klein|klein-bearkats|Klein|bg
+D|84eecf69|el-paso|immanuel-christian-warriors|Immanuel Christian|bg
+D|84fb8d52|burkeville|burkeville-mustangs|Burkeville|bg
+D|850020a1|texas-city|texas-city-stingarees|Texas City|bg
+D|8530c815|garland|south-garland-titans|South Garland|bg
+D|853f8027|edinburg|idea-edinburg-college-prep|IDEA Edinburg College Prep|bg
+D|855950c6|mesquite|north-mesquite-stallions|North Mesquite|bg
+D|8563cd02|childress|childress-bobcats|Childress|bg
+D|85895d85|quinlan|ford-panthers|Ford|bg
+D|85b15933|kopperl|kopperl-eagles|Kopperl|bg
+D|85e9f244|franklin|franklin-lions|Franklin|bg
+D|85ffe074|san-antonio|edison-golden-bears|Edison|bg
+D|8608a39c|corpus-christi|incarnate-word-academy-angels|Incarnate Word Academy|bg
+D|86255d97|round-rock|cedar-ridge-raiders|Cedar Ridge|bg
+D|8681869e|lohn|lohn-eagles|Lohn|bg
+D|86877c0e|blackwell|blackwell-hornets|Blackwell|bg
+D|86d83ae5|elgin|elgin-wildcats|Elgin|bg
+D|86e9f7c8|waco|live-oak-classical-falcons|Live Oak Classical|bg
+D|86f48ce3|trinidad|trinidad-trojans|Trinidad|bg
+D|874602c4|cedar-park|cedar-park-timberwolves|Cedar Park|bg
+D|87734fb1|weatherford|weatherford-kangaroos|Weatherford|bg
+D|877bb13a|cranfills-gap|cranfills-gap-lions|Cranfills Gap|bg
+D|87811f31|bovina|bovina-mustangs|Bovina|bg
+D|87e755bf|weimar|weimar-wildcats|Weimar|bg
+D|87fe7765|haskell|haskell-indians|Haskell|bg
+D|88045c1b|meadow|meadow-broncos|Meadow|bg
+D|8835e5a5|imperial|buena-vista-longhorns|Buena Vista|bg
+D|887d4d78|needville|needville-bluejays|Needville|bg
+D|88a8307a|lockney|lockney-longhorns|Lockney|bg
+D|88c74f36|fort-davis|fort-davis-indians|Fort Davis|bg
+D|88e9152e|waco|meyer-ravens|Meyer|bg
+D|892b2a06|killeen|killeen-kangaroos|Killeen|bg
+D|8948d7ec|hermleigh|hermleigh-cardinals|Hermleigh|bg
+D|894a6b47|universal-city|calvary-chapel-christian-academy-archangels|Calvary Chapel Christian Academy|b
+D|8954684f|el-paso|franklin-cougars|Franklin|bg
+D|89883aab|booker|booker-kiowas|Booker|bg
+D|899e1a48|clarendon|clarendon-broncos|Clarendon|bg
+D|89db03bc|warren|warren-warriors|Warren|bg
+D|89ef55c1|san-antonio|jefferson-mustangs|Jefferson|bg
+D|8a35dd4f|holliday|holliday-eagles|Holliday|bg
+D|8a4b5d8d|brownwood|brownwood-lions|Brownwood|bg
+D|8a8898e5|sour-lake|hardin-jefferson-hawks|Hardin-Jefferson|bg
+D|8a8f0b57|keene|keene-chargers|Keene|bg
+D|8a95a9a1|el-paso|el-paso-homeschool-panthers|El Paso HomeSchool|b
+D|8a9d6afe|white-oak|white-oak-roughnecks|White Oak|bg
+D|8ab1bed3|spring|legacy-school-of-sport-sciences-titans|Legacy School of Sport Sciences|bg
+D|8abfc59f|corpus-christi|miller-buccaneers|Miller|bg
+D|8ad78532|liberty-hill|liberty-hill-panthers|Liberty Hill|bg
+D|8b044db9|loraine|loraine-bulldogs|Loraine|bg
+D|8b20ab8e|lubbock|lubbock-westerners|Lubbock|bg
+D|8b308d92|deweyville|deweyville-pirates|Deweyville|bg
+D|8b5b23e8|cumby|miller-grove-hornets|Miller Grove|bg
+D|8b5e5d6e|arlington|arlington-colts|Arlington|bg
+D|8b7a99b2|denver-city|denver-city-mustangs|Denver City|bg
+D|8b7ec824|big-sandy|harmony-eagles|Harmony|bg
+D|8ba636bc|el-paso|eastwood-troopers|Eastwood|bg
+D|8c096e8f|laredo|st-augustine-knights|St. Augustine|bg
+D|8c113220|texarkana|texas-tigers|Texas|bg
+D|8c6b258e|bullard|bullard-panthers|Bullard|bg
+D|8c78f1c3|columbus|columbus-cardinals|Columbus|bg
+D|8cea4695|lubbock|trinity-christian-lions|Trinity Christian|bg
+D|8d12a56a|frisco|frisco-raccoons|Frisco|bg
+D|8d1b6371|irving|ranchview-wolves|Ranchview|bg
+D|8d22d4e0|fairfield|fairfield-eagles|Fairfield|bg
+D|8d721187|granbury|granbury-pirates|Granbury|bg
+D|8d9b43fa|joshua|joshua-christian-knights|Joshua Christian|bg
+D|8dd9d584|amarillo|amarillo-sandies|Amarillo|bg
+D|8dee9b95|rogers|rogers-eagles|Rogers|bg
+D|8e43bc11|la-villa|la-villa-cardinals|La Villa|bg
+D|8e64dd04|san-antonio|mccollum-cowboys|McCollum|bg
+D|8e9ef470|fort-worth|diamond-hill-jarvis-eagles|Diamond Hill-Jarvis|bg
+D|8ea3d6a4|conroe|calvary-baptist-eagles|Calvary Baptist|b
+D|8ede5cf2|kirbyville|kirbyville-wildcats|Kirbyville|bg
+D|8edeaac4|richmond|randle-lions|Randle|bg
+D|8f1398e3|san-antonio|idea-monterrey-park-college-prep-bears|IDEA Monterrey Park College Prep|b
+D|8f3c03df|houston|cypress-christian-warriors|Cypress Christian|bg
+D|8f5677e1|pottsboro|pottsboro-cardinals|Pottsboro|bg
+D|8f65ab03|prosper|prestonwood-christian-north|Prestonwood Christian North|bg
+D|8f96a6c0|angleton|angleton-wildcats|Angleton|bg
+D|8fa1635f|fort-worth|international-leadership-of-texas-keller-eagles|International Leadership of Texas Keller|b
+D|90352165|bushland|bushland-falcons|Bushland|bg
+D|90501aa5|spring|founders-christian-falcons|Founders Christian|bg
+D|90b59be3|mission|pioneer-pioneers|Pioneer|bg
+D|90bd5e11|waxahachie|waxahachie-prep-warriors|Waxahachie Prep|bg
+D|90c11ac1|dallas|cristo-rey-dallas-college-prep|Cristo Rey Dallas College Prep|bg
+D|90d1ed2a|stratford|stratford-elks|Stratford|bg
+D|91032548|sabinal|sabinal-yellowjackets|Sabinal|bg
+D|9109ca8a|dallas|alcuin-hawks|Alcuin|b
+D|910c8454|hale-center|hale-center-owls|Hale Center|bg
+D|911b66e7|tilden|mcmullen-county-cowboys|McMullen County|bg
+D|912dd3ea|san-antonio|south-san-antonio-bobcats|South San Antonio|bg
+D|913eecca|valera|panther-creek-panthers|Panther Creek|bg
+D|916905e5|whitharral|whitharral-panthers|Whitharral|bg
+D|916f5473|ennis|ennis-lions|Ennis|bg
+D|91af814f|olton|olton-mustangs|Olton|bg
+D|9201e0b1|follett|follett-panthers|Follett|bg
+D|9214cc36|fredericksburg|fredericksburg-billies|Fredericksburg|bg
+D|921999b5|queen-city|queen-city-bulldogs|Queen City|bg
+D|92202ed7|east-bernard|east-bernard-brahmas|East Bernard|bg
+D|92239831|von-ormy|southwest-legacy-titans|Southwest Legacy|bg
+D|92377b02|van-alstyne|van-alstyne-panthers|Van Alstyne|bg
+D|924adaf4|omaha|pewitt-brahmas|Pewitt|bg
+D|924bd0f7|west-columbia|columbia-roughnecks|Columbia|bg
+D|925bbc22|lucas|lucas-christian-academy-warriors|Lucas Christian Academy|bg
+D|925fa8e8|la-pryor|la-pryor-bulldogs|La Pryor|bg
+D|926c1b16|houston|cypress-ranch-mustangs|Cypress Ranch|bg
+D|926cbc9b|spearman|spearman-lynx|Spearman|bg
+D|928a2de7|burton|burton-panthers|Burton|bg
+D|929d283d|arp|arp-tigers|Arp|bg
+D|929dcb6e|lewisville|lewisville-fighting-farmers|Lewisville|bg
+D|92abb0cd|dilley|dilley-wolves|Dilley|bg
+D|92bcfa86|italy|italy-gladiators|Italy|bg
+D|930fc3eb|houston|kipp-east-end|KIPP East End|b
+D|93166556|grandfalls|grandfalls-royalty-cowboys-girls|Grandfalls-Royalty|bg
+D|933013df|bruni|bruni-badgers|Bruni|bg
+D|934fa0e4|san-antonio|stevens-falcons|Stevens|bg
+D|935bd1e1|petersburg|petersburg-buffaloes|Petersburg|bg
+D|9366f169|floresville|floresville-tigers-jaguars|Floresville|bg
+D|93aaa88f|kingwood|kingwood-mustangs|Kingwood|bg
+D|93ba4964|jefferson|jefferson-bulldogs|Jefferson|bg
+D|93c98800|gladewater|union-grove-lions|Union Grove|bg
+D|93e448a3|league-city|clear-springs-chargers|Clear Springs|bg
+D|94056501|san-antonio|keystone-cobras|Keystone|bg
+D|9426bc41|houston|cypress-falls-golden-eagles|Cypress Falls|bg
+D|94d4d871|seymour|seymour-panthers|Seymour|bg
+D|9512ac6f|richmond|fort-bend-bush-broncos|Fort Bend Bush|bg
+D|95c592de|wichita-falls|legacy-leopards|Legacy|bg
+D|95cf8dfa|rule|rule-bobcats|Rule|bg
+D|96083d72|port-arthur|port-arthur-memorial-titans|Port Arthur Memorial|bg
+D|965a2449|kilgore|kilgore-bulldogs|Kilgore|bg
+D|9684836a|mcallen|rowe-warriors|Rowe|bg
+D|96a7ae1b|galena-park|galena-park-yellowjackets|Galena Park|bg
+D|96e31ae8|alamo|pharr-san-juan-alamo-memorial-wolverines|Pharr-San Juan-Alamo Memorial|bg
+D|96e860c0|college-station|kor-education-school-knight|KOR Education School|b
+D|96eda166|fredericksburg|heritage-christian-eagles|Heritage Christian|b
+D|96fd1b05|fort-worth|paschal-panthers|Paschal|bg
+D|9702c225|bryan|st-joseph-catholic-eagles|St. Joseph Catholic|bg
+D|9749f10d|harlingen|harlingen-south-hawks|Harlingen South|bg
+D|9784664b|bynum|bynum-bulldogs|Bynum|b
+D|9785559a|longview|christian-heritage-sentinels|Christian Heritage|bg
+D|97b0045f|buda|hays-hawks|Hays|bg
+D|97bf7f69|friendswood|friendswood-mustangs|Friendswood|bg
+D|97f20acf|baytown|lee-ganders|Lee|bg
+D|9820a607|san-antonio|davinci-academy-lions|DaVinci Academy|b
+D|984de078|beaumont|veritas-classical-academy-lions|Veritas Classical Academy|b
+D|987a8773|giddings|giddings-buffaloes|Giddings|bg
+D|98cd3931|carrollton|prince-of-peace-eagles|Prince of Peace|bg
+D|98e34ba4|dimmitt|dimmitt-bobcats|Dimmitt|bg
+D|991e7a51|van|van-vandals|Van|bg
+D|99559398|abilene|abilene-christian-panthers|Abilene Christian|bg
+D|998e6edc|fort-worth|vr-eaton-eagles|V.R. Eaton|bg
+D|99c8416b|beaumont|west-brook-bruins|West Brook|bg
+D|99ecac44|chilton|chilton-pirates|Chilton|bg
+D|9a075e03|desoto|desoto-fighting-eagles|DeSoto|bg
+D|9a1e401e|marble-falls|faith-academy-flames|Faith Academy|bg
+D|9a96c998|harrold|harrold-hornets|Harrold|bg
+D|9ab1ec54|houston|school-of-the-woods-wildcats|School of the Woods|bg
+D|9b0575d8|mckinney|cornerstone-christian-academy-warriors|Cornerstone Christian Academy|bg
+D|9b3f9d35|san-elizario|san-elizario-eagles|San Elizario|bg
+D|9b471dd2|dallas|sunset-bison|Sunset|bg
+D|9b4e9869|dallas|adams-cougars|Adams|bg
+D|9b751eeb|dallas|hampton-prep|Hampton Prep|bg
+D|9bef1695|sidney|sidney-eagles|Sidney|bg
+D|9c043771|bogata|rivercrest-rebels|Rivercrest|bg
+D|9c4be553|spring-branch|smithson-valley-rangers|Smithson Valley|bg
+D|9c648b8b|arlington|oakridge-owls|Oakridge|b
+D|9c7e823e|henrietta|henrietta-bearcats|Henrietta|bg
+D|9c86a720|coahoma|coahoma-bulldogs|Coahoma|bg
+D|9c96e151|teague|teague-lions|Teague|bg
+D|9caa33e5|louise|louise-hornets|Louise|bg
+D|9ceca5c9|beaumont|kelly-catholic-bulldogs|Kelly Catholic|bg
+D|9d141ebb|dallardsville|big-sandy-wildcats|Big Sandy|bg
+D|9d2d300e|little-river-academy|little-river-academy-bumblebees|Little River Academy|bg
+D|9d3e5490|kingwood|the-covenant-preparatory-school-knights|The Covenant Preparatory School|bg
+D|9d42916b|north-zulch|north-zulch-bulldogs|North Zulch|bg
+D|9d522901|el-paso|parkland-matadors|Parkland|bg
+D|9d704db1|abbott|abbott-panthers|Abbott|bg
+D|9d756e68|port-arthur|bob-hope-eagles|Bob Hope|bg
+D|9db01e64|conroe|houston-homeschool-athletics-mavericks|Houston Homeschool Athletics|b
+D|9e128bdc|austin|regents-knights|Regents|bg
+D|9e324432|electra|electra-tigers|Electra|bg
+D|9e440b81|waco|la-vega-pirates|La Vega|bg
+D|9e49511f|san-antonio|madison-mavericks|Madison|bg
+D|9e5b42bb|grandview|grandview-zebras|Grandview|bg
+D|9e64917a|carrollton|texas-alliance-of-christian-athletes-gold-storm|Texas Alliance of Christian Athletes Gold|b
+D|9e9672fd|midland|greenwood-rangers|Greenwood|bg
+D|9ea2b8bd|tyler|bishop-gorman-crusaders|Bishop Gorman|bg
+D|9ef6ddba|bulverde|bracken-christian-warriors|Bracken Christian|bg
+D|9efb114d|hooks|hooks-hornets|Hooks|bg
+D|9f0439a3|san-antonio|jay-mustangs|Jay|bg
+D|9f141ff5|lytle|lytle-pirates|Lytle|bg
+D|9f28ca8b|kingsville|presbyterian-pan-american|Presbyterian Pan American|b
+D|9f3a5219|redwater|redwater-dragons|Redwater|bg
+D|9f4777ec|irving|nimitz-vikings|Nimitz|bg
+D|9f4807d3|arlington|st-pauls-prep-lions|St. Paul's Prep|bg
+D|9f4e6bb4|corpus-christi|king-mustangs|King|bg
+D|9f85316d|strawn|strawn-greyhounds|Strawn|bg
+D|9f989c39|arlington|grace-prep-lions|Grace Prep|bg
+D|9fba232b|boerne|crestmont-christian-prep-warriors|Crestmont Christian Prep|b
+D|9fe98972|lubbock|roosevelt-eagles|Roosevelt|bg
+D|9feebc51|mckinney|emerson-mavericks|Emerson|bg
+D|a03335a4|bastrop|bastrop-bears|Bastrop|bg
+D|a0623466|victoria|st-joseph-flyers|St. Joseph|bg
+D|a0a0f450|ben-wheeler|martins-mill-mustangs|Martins Mill|bg
+D|a0a54dca|beaumont|the-ehrhart-school-eagles|The Ehrhart School|bg
+D|a0ac44ab|tyler|john-tyler-lions|Tyler|bg
+D|a0bcecca|paradise|paradise-panthers|Paradise|bg
+D|a106980c|ackerly|sands-mustangs|Sands|bg
+D|a1140fe0|manor|manor-mustangs|Manor|bg
+D|a124a966|cross-plains|cross-plains-buffaloes|Cross Plains|bg
+D|a15a8e1f|porter|porter-spartans|Porter|bg
+D|a1c9db21|cedar-hill|cedar-hill-longhorns|Cedar Hill|bg
+D|a1dd48c4|baytown|goose-creek-memorial-patriots|Goose Creek Memorial|bg
+D|a1f3294a|shallowater|shallowater-mustangs|Shallowater|bg
+D|a1f60043|wallis|brazos-cougars|Brazos|bg
+D|a1fbfa28|vernon|vernon-lions|Vernon|bg
+D|a200d015|dallas|shelton-chargers|Shelton|bg
+D|a21cddc5|sulphur-springs|north-hopkins-panthers|North Hopkins|bg
+D|a221d051|houston|waltrip-rams|Waltrip|bg
+D|a2302efc|slaton|slaton-tigers|Slaton|bg
+D|a25356b9|madisonville|madisonville-mustangs|Madisonville|bg
+D|a2c0ab1d|penelope|penelope-wolverines|Penelope|bg
+D|a2ce0b71|joshua|joshua-owls|Joshua|bg
+D|a2e46972|dime-box|dime-box-longhorns|Dime Box|bg
+D|a32ceff1|fort-worth|nolan-catholic-vikings|Nolan Catholic|bg
+D|a374176c|schertz|founders-classical-academy-hoplites|Founders Classical Academy|b
+D|a3bd01c9|dallas|hillcrest-panthers|Hillcrest|bg
+D|a3d972a2|cayuga|cayuga-wildcats|Cayuga|bg
+D|a4007d35|aubrey|aubrey-chaparrals|Aubrey|bg
+D|a47a1ced|katy|faith-west-academy-eagles|Faith West Academy|bg
+D|a4820d85|cushing|cushing-bearkats|Cushing|bg
+D|a48a5647|may|may-tigers|May|bg
+D|a4a20760|gordon|gordon-longhorns|Gordon|bg
+D|a4bd3575|friona|friona-chieftains|Friona|bg
+D|a5e5d546|marathon|marathon-mustangs|Marathon|b
+D|a61b2bf5|laredo|laredo-lbj-wolves|Laredo LBJ|bg
+D|a6ca6b6c|lubbock|lubbock-titans-titans|Lubbock Titans|bg
+D|a71a33e1|premont|premont-cowboys|Premont|bg
+D|a7479109|granbury|cornerstone-christian-academy-crusaders|Cornerstone Christian Academy|bg
+D|a76f232f|cypress|covenant-academy-patriots|Covenant Academy|b
+D|a779a2c9|celina|celina-bobcats|Celina|bg
+D|a7adf9ea|gainesville|lone-star-north|Lone Star North|b
+D|a7e4ffd1|orange-grove|orange-grove-bulldogs|Orange Grove|bg
+D|a8084293|fort-worth|polytechnic-parrots|Polytechnic|bg
+D|a80b778b|san-isidro|san-isidro-tigers|San Isidro|bg
+D|a83cf91a|houston|macarthur-generals|MacArthur|bg
+D|a87504cc|seguin|seguin-matadors|Seguin|bg
+D|a8a883aa|round-rock|stony-point-tigers|Stony Point|bg
+D|a8bfb2a0|priddy|priddy-pirates|Priddy|bg
+D|a8c30be6|houston|kipp-generations-collegiate-jaguars|KIPP Generations Collegiate|b
+D|a8c93b05|sugar-land|logos-prep-academy-lions|Logos Prep Academy|bg
+D|a8d510cb|frisco|liberty-redhawks|Liberty|bg
+D|a93077e8|red-oak|ovilla-christian-eagles|Ovilla Christian|bg
+D|a9332364|league-city|bay-area-christian-broncos|Bay Area Christian|bg
+D|a950501a|munday|munday-moguls|Munday|bg
+D|a96a2141|new-braunfels|new-braunfels-christian-academy-wildcats|New Braunfels Christian Academy|bg
+D|a9887370|the-woodlands|the-woodlands-highlanders|The Woodlands|bg
+D|a991f7b5|edinburg|vela-sabercats|Vela|bg
+D|a9db6148|lufkin|pineywoods-community-academy-timberwolves|Pineywoods Community Academy|bg
+D|a9ea4d9b|carrollton|hebron-hawks|Hebron|bg
+D|aa070480|fruitvale|fruitvale-bobcats|Fruitvale|bg
+D|aa387743|falfurrias|falfurrias-fightin-jerseys|Falfurrias|bg
+D|aa58bfdf|el-paso|northeast-christian-academy-crusaders|Northeast Christian Academy|b
+D|aa72e10f|goodrich|goodrich-hornets|Goodrich|bg
+D|aa7866d1|sherman|sherman-bearcats|Sherman|bg
+D|aa80daaa|sachse|sachse-mustangs|Sachse|bg
+D|aab923b5|mission|sharyland-rattlers|Sharyland|bg
+D|aadc12d0|ingram|ingram-moore-warriors|Ingram Moore|bg
+D|aadeac68|charlotte|charlotte-trojans|Charlotte|bg
+D|aaf46c53|florence|florence-buffaloes|Florence|bg
+D|aaf47641|arlington|sam-houston-texans|Sam Houston|bg
+D|ab237fa1|sugar-land|harmony-school-of-innovation-mustangs|Harmony School of Innovation|b
+D|ab5c531b|dallas|roosevelt-mustangs|Roosevelt|bg
+D|abc76ec6|burnet|burnet-bulldogs|Burnet|bg
+D|abf217f7|houston|northbrook-ragin-raiders|Northbrook|bg
+D|ac06785e|big-spring|big-spring-steers|Big Spring|bg
+D|ac4846ed|frisco|rock-hill-blue-hawks|Rock Hill|bg
+D|ac4d6a68|houston|second-baptist-university-model-eagles|Second Baptist University-Model|bg
+D|ac624610|fort-worth|carter-riverside-eagles|Carter-Riverside|bg
+D|ac8b5b94|san-antonio|holy-cross-knights|Holy Cross|bg
+C|2|400|3c7ace32
+D|aca6e0de|commerce|commerce-tigers|Commerce|bg
+D|acbbe0e1|austin|hill-country-christian-school-of-austin-knights|Hill Country Christian School of Austin|bg
+D|acf88208|amarillo|tascosa-rebels|Tascosa|bg
+D|ad2bc15b|el-paso|irvin-rockets|Irvin|bg
+D|ad501f5e|el-paso|da-vinci-dragons|Da Vinci|bg
+D|ad88b6bc|tomball|concordia-lutheran-crusaders|Concordia Lutheran|bg
+D|ad8a237b|tyler|cumberland-academy-knights|Cumberland Academy|bg
+D|ae36250c|dallas|coram-deo-academy-rhetoric-lions|Coram Deo Academy Rhetoric|b
+D|aea0faaf|the-woodlands|cooper-dragons|Cooper|bg
+D|aea8925c|sulphur-springs|christian-home-educators-knights|Christian Home Educators|bg
+D|aebc1941|el-paso|austin-panthers|Austin|bg
+D|aed29181|saltillo|saltillo-lions|Saltillo|bg
+D|aee6f8ca|college-station|texas-truth-homeschool-truth|Texas Truth HomeSchool|bg
+D|aeebd8fa|apple-springs|apple-springs-eagles|Apple Springs|bg
+D|aeed0f27|silverton|silverton-owls|Silverton|bg
+D|aefa113f|somerset|somerset-bulldogs|Somerset|bg
+D|af192c07|san-antonio|tmi-episcopal-panthers|TMI-Episcopal|bg
+D|af2e9277|robinson|robinson-rockets|Robinson|bg
+D|af3babf8|denton|guyer-wildcats|Guyer|bg
+D|af482b21|bulverde|living-rock-academy-bobcat|Living Rock Academy|b
+D|af4e4bc6|houston|marian-eagles|Marian|b
+D|afa276f8|rosharon|almeta-crawford-chargers|Almeta Crawford|bg
+D|afd064a9|santo|santo-wildcats|Santo|bg
+D|afe91e8d|hamshire|hamshire-fannett-longhorns|Hamshire-Fannett|bg
+D|affb3d4b|three-rivers|three-rivers-bulldogs|Three Rivers|bg
+D|b03b0e8c|nacogdoches|central-heights-blue-devils|Central Heights|bg
+D|b03dfd3a|amarillo|amarillo-collegiate-academy-eagles|Amarillo Collegiate Academy|bg
+D|b08cf051|austin|harmony-school-of-excellence-austin-tigers|Harmony School Of Excellence-Austin|b
+D|b0a62eec|dallas|dallas-lutheran-lions|Dallas Lutheran|bg
+D|b0ace9f8|sealy|sealy-tigers|Sealy|bg
+D|b0b76c4e|edinburg|harvest-christian|Harvest Christian|bg
+D|b118f000|houston|lutheran-south-academy-pioneers|Lutheran South Academy|bg
+D|b1209c81|cypress|empowering-others-prep-kings|Empowering Others Prep|b
+D|b12af79d|chico|chico-dragons|Chico|bg
+D|b14f27b8|eden|eden-bulldogs|Eden|bg
+D|b1569b94|anton|anton-bulldogs|Anton|bg
+D|b157e873|north-richland-hills|richland-royals|Richland|bg
+D|b1656961|bremond|bremond-tigers|Bremond|bg
+D|b1970802|terrell|terrell-tigers|Terrell|bg
+D|b1d0d71b|dripping-springs|dripping-springs-tigers|Dripping Springs|bg
+D|b23080a2|lake-jackson|brazosport-christian-eagles|Brazosport Christian|bg
+D|b24e950f|sanderson|sanderson-eagles|Sanderson|bg
+D|b2725a12|marble-falls|marble-falls-mustangs|Marble Falls|bg
+D|b27ae76c|falls-city|falls-city-beavers|Falls City|bg
+D|b2b38e37|san-antonio|sa-roosevelt-rough-riders|SA Roosevelt|bg
+D|b2cec86d|greenville|greenville-christian-eagles|Greenville Christian|bg
+D|b2fbb269|weatherford|victory-baptist-academy-patriots|Victory Baptist Academy|bg
+D|b3a9e303|tyler|tyler-classical-academy-eagles|Tyler Classical Academy|b
+D|b3b4da71|amarillo|ascension-academy-cardinals|Ascension Academy|b
+D|b3d530ff|onalaska|onalaska-wildcats|Onalaska|bg
+D|b3e1b1c5|miami|miami-warriors|Miami|bg
+D|b4221f3b|college-station|college-station-cougars|College Station|bg
+D|b42b9786|poetry|poetry-community-christian-pioneer|Poetry Community Christian|bg
+D|b4489af2|van-vleck|van-vleck-leopards|Van Vleck|bg
+D|b4713352|canutillo|canutillo-eagles|Canutillo|bg
+D|b4965d0e|katy|tompkins-falcons|Tompkins|bg
+D|b498d8e3|greenville|pioneer-technology-and-arts-academy|Pioneer Technology & Arts Academy|bg
+D|b4c45643|breckenridge|breckenridge-buckaroos|Breckenridge|bg
+D|b510c55b|dickinson|dickinson-gators|Dickinson|bg
+D|b5368a33|millsap|millsap-bulldogs|Millsap|bg
+D|b53ed77b|el-paso|chapin-huskies|Chapin|bg
+D|b57622bb|groesbeck|groesbeck-goats|Groesbeck|bg
+D|b5cabfce|greenville|greenville-homeschool-athletics-archers|Greenville HomeSchool Athletics|b
+D|b5e657b1|morton|morton-indians|Morton|bg
+D|b5e8b58b|sinton|sinton-pirates|Sinton|bg
+D|b5edbd10|spring|grand-oaks-grizzlies|Grand Oaks|bg
+D|b5ff9109|mcleod|mcleod-longhorns|McLeod|bg
+D|b6091301|bryson|bryson-cowboys|Bryson|bg
+D|b6109570|san-angelo|san-angelo-central-bobcats|San Angelo Central|bg
+D|b676e5b5|riviera|kaufer-seahawks|Kaufer|bg
+D|b681a560|brownsboro|brownsboro-bears|Brownsboro|bg
+D|b69e884a|spring|legacy-school-of-sport-sciences-maroon-titans|Legacy School of Sport Sciences Maroon|b
+D|b6c18ae1|prosper|prosper-eagles|Prosper|bg
+D|b6d83e40|cypress|bridgeland-bears|Bridgeland|bg
+D|b76a816e|san-antonio|great-hearts-monte-vista|Great Hearts Monte Vista|b
+D|b77331da|alvin|alvin-yellowjackets|Alvin|bg
+D|b7b35422|san-antonio|johnson-jaguars|Johnson|bg
+D|b7b7af93|harker-heights|harker-heights-knights|Harker Heights|bg
+D|b7fc40a8|lorena|lorena-leopards|Lorena|bg
+D|b83fcfeb|plano|coram-deo-academy-lions|Coram Deo Academy|bg
+D|b88319a9|marlin|marlin-bulldogs|Marlin|bg
+D|b8973f6f|tyler|tyler-heat-heat|Tyler HEAT|bg
+D|b8a0e51c|midland|midland-texas-leadership-charter-academy-eagles|Midland Texas Leadership Charter Academy|bg
+D|b8d7c027|lago-vista|lago-vista-vikings|Lago Vista|bg
+D|b8f03fd1|thrall|thrall-tigers|Thrall|bg
+D|b8f94f70|azle|azle-hornets|Azle|bg
+D|b967a52c|menard|menard-yellowjackets|Menard|bg
+D|b96ae312|mullin|mullin-bulldogs|Mullin|b
+D|b99aa039|texline|texline-tornadoes|Texline|bg
+D|b9a858f5|fort-worth|christian-life-preparatory-knights|Christian Life Preparatory|b
+D|ba0cf114|amarillo|river-road-wildcats|River Road|bg
+D|ba356691|coldspring|coldspring-oakhurst-trojans|Coldspring-Oakhurst|bg
+D|ba4ec0a4|frisco|panther-creek-panthers|Panther Creek|bg
+D|ba7a97b9|round-rock|round-rock-dragons|Round Rock|bg
+D|ba9beba1|natalia|natalia-mustangs|Natalia|bg
+D|babcad38|karnes-city|karnes-city-badgers|Karnes City|bg
+D|bb3bf39c|lorenzo|lorenzo-hornets|Lorenzo|bg
+D|bb57cf0a|austin|savio-eagles|Savio|bg
+D|bb5d34b9|weatherford|garner-longhorns|Garner|bg
+D|bb5eb106|levelland|levelland-lobos|Levelland|bg
+D|bb85ebc9|san-antonio|east-central-hornets|East Central|bg
+D|bb900916|austin|austin-waldorf-roadrunners|Austin Waldorf|bg
+D|bba377ed|kingwood|kingwood-christian-life-center-academy-cougars|Kingwood Christian Life Center Academy|b
+D|bba7da7b|flower-mound|flower-mound-jaguars|Flower Mound|bg
+D|bbb8b0d3|bloomington|bloomington-bobcats-lady-cats|Bloomington|bg
+D|bbf663fa|shiner|st-paul-cardinals|St. Paul|bg
+D|bc408fba|taylor|taylor-ducks|Taylor|bg
+D|bc9dedb6|fort-worth|eastern-hills-highlanders|Eastern Hills|bg
+D|bd271d7b|lubbock|lubbock-christian-eagles|Lubbock Christian|bg
+D|bd32cf42|brownsville|jubilee-brownsville-titans|Jubilee Brownsville|bg
+D|bd4dd10c|salado|salado-eagles|Salado|bg
+D|bd8a8def|mansfield|mansfield-legacy-broncos|Mansfield Legacy|bg
+D|bdc7d4ae|marshall|prosper-prep|Prosper Prep|b
+D|be1195cb|houston|texas-christian-tigers|Texas Christian|b
+D|be2176cc|houston|nimitz-cougars|Nimitz|bg
+D|be305967|lometa|lometa-hornets|Lometa|bg
+D|be354c14|flatonia|flatonia-bulldogs-and-lady-dogs|Flatonia|bg
+D|be4e404c|nazareth|nazareth-swifts|Nazareth|bg
+D|be4ffcee|austin|eastside-early-college-panthers|Eastside Early College|bg
+D|be659aa5|willis|willis-wildkats|Willis|bg
+D|be81d4a8|sugar-land|fort-bend-dulles-vikings|Fort Bend Dulles|bg
+D|bee2fa8b|donna|idea-academy-titans|Idea Academy|bg
+D|bf2ee8d1|san-angelo|cornerstone-christian-lions|Cornerstone Christian|b
+D|bf3dcf75|eddy|bruceville-eddy-eagles|Bruceville-Eddy|bg
+D|bf457af0|colleyville|covenant-christian-cougars|Covenant Christian|bg
+D|bf555ae0|spring|spring-baptist-academy-royals|Spring Baptist Academy|bg
+D|bf77e3be|richmond|fort-bend-travis-tigers|Fort Bend Travis|bg
+D|bf989c19|san-antonio|clark-cougars|Clark|bg
+D|bfc4a6a7|littlefield|littlefield-wildcats|Littlefield|bg
+D|bfcdb0f3|fort-worth|bethesda-christian-lions|Bethesda Christian|b
+D|bfd4ea38|san-antonio|taft-raiders|Taft|bg
+D|bfd82b89|iowa-colony|iowa-colony-pioneers|Iowa Colony|bg
+D|bfe64fc4|austin|vandegrift-vipers|Vandegrift|bg
+D|bfec43b0|scurry|scurry-rosser-wildcats|Scurry-Rosser|bg
+D|c00b5b3d|spring|frassati-catholic-falcons|Frassati Catholic|bg
+D|c05e70f8|houston|family-christian-warriors|Family Christian|b
+D|c0c8a2b2|trent|trent-gorillas|Trent|bg
+D|c0d7a212|pasadena|pasadena-eagles|Pasadena|bg
+D|c12d56d0|shelbyville|shelbyville-dragons|Shelbyville|bg
+D|c13df5f7|bandera|bandera-bulldogs|Bandera|bg
+D|c149e3e8|yantis|yantis-owls|Yantis|bg
+D|c1746454|petrolia|petrolia-pirates|Petrolia|bg
+D|c1965da4|rusk|rusk-eagles|Rusk|bg
+D|c1c0147d|weatherford|weatherford-express-homeschool-express|Weatherford Express HomeSchool|b
+D|c1d54fa8|frisco|independence-knights|Independence|bg
+D|c1d56df6|richmond|fbcha-eagles|FBCHA|bg
+D|c1fbfb8d|bridge-city|bridge-city-cardinals|Bridge City|bg
+D|c2500760|victoria|victoria-west-warriors|Victoria West|bg
+D|c280124c|frisco|memorial-warriors|Memorial|bg
+D|c291f9e5|richardson|berkner-rams|Berkner|bg
+D|c2a86890|austin|texas-lions-academy-lions|Texas Lions Academy|b
+D|c2f0d976|clyde|eula-pirates|Eula|bg
+D|c3222e4d|garland|brighter-horizons-academy-stars|Brighter Horizons Academy|bg
+D|c33f108a|port-lavaca|calhoun-sandcrabs|Calhoun|bg
+D|c342f063|el-paso|socorro-bulldogs|Socorro|bg
+D|c34c4978|arlington|flint-academy-falcons|Flint Academy|b
+D|c37f2374|howe|howe-bulldogs|Howe|bg
+D|c3a36505|woodville|woodville-eagles|Woodville|bg
+D|c3c29859|knox-city|knox-city-greyhounds|Knox City|bg
+D|c3fa9385|conroe|founders-classical-academy-voyagers|Founders Classical Academy|b
+D|c45343b8|argyle|argyle-eagles|Argyle|bg
+D|c45a8e96|woden|woden-eagles|Woden|bg
+D|c45dad56|wildorado|wildorado-mustangs|Wildorado|bg
+D|c45e2811|wichita-falls|wichita-christian-stars|Wichita Christian|bg
+D|c4703c75|san-antonio|wagner-thunderbirds|Wagner|bg
+D|c4980880|dayton|dayton-broncos|Dayton|bg
+D|c49a0b98|jonesboro|jonesboro-eagles|Jonesboro|bg
+D|c49e5671|tomball|rosehill-christian-eagles|Rosehill Christian|bg
+D|c4a25a19|christoval|christoval-cougars|Christoval|bg
+D|c4e02e35|perrin|perrin-whitt-pirates|Perrin-Whitt|bg
+D|c4f245fc|san-antonio|lanier-voks|Lanier|bg
+D|c5502889|rockwall|providence-academy-lions|Providence Academy|bg
+D|c56f03d1|weslaco|weslaco-panthers|Weslaco|bg
+D|c5798446|tom-bean|tom-bean-tomcats|Tom Bean|bg
+D|c5bfd0a5|centerville|centerville-tigers|Centerville|bg
+D|c60e5acd|donna|donna-redskins|Donna|bg
+D|c632b322|austin|richards-school-for-young-women-leaders|Richards School for Young Women Leaders|g
+D|c65d657c|somerville|somerville-yeguas|Somerville|bg
+D|c6730e50|cypress|the-connection-school-of-houston-bears|The Connection School of Houston|b
+D|c683ffae|la-grange|la-grange-leopards|La Grange|bg
+D|c697f5b4|merit|bland-tigers|Bland|bg
+D|c6ccda89|midland|midland-legacy-rebels|Midland Lee|bg
+D|c708e4cf|tenaha|tenaha-tigers|Tenaha|bg
+D|c783d585|bryan|brazos-christian-eagles|Brazos Christian|bg
+D|c7bd91eb|san-marcos|hill-country-christian-rams|Hill Country Christian|bg
+D|c8215255|dallas|cambridge-lions|Cambridge|b
+D|c828280b|san-antonio|holmes-huskies|Holmes|bg
+D|c8494ffc|gainesville|callisburg-wildcats|Callisburg|bg
+D|c8567519|mission|mission-veterans-memorial-patriots|Mission Veterans Memorial|bg
+D|c8e0c678|austin|pflugerville-connally-cougars|Pflugerville Connally|bg
+D|c90b9ec1|odessa|compass-academy-cougars|Compass Academy|bg
+D|c961bf15|corsicana|mildred-eagles|Mildred|bg
+D|c9ab2215|prosper|richland-raiders|Richland|bg
+D|c9cc3acb|douglass|douglass-indians|Douglass|bg
+D|ca052c42|round-rock|concordia-cardinals|Concordia|b
+D|ca1c2e5b|stafford|stafford-spartans|Stafford|bg
+D|ca5d2b51|seagraves|seagraves-eagles|Seagraves|bg
+D|ca943d19|humble|humble-christian-cougars|Humble Christian|bg
+D|caa25f3b|austin|austin-royals-homeschool-royals|Austin Royals HomeSchool|bg
+D|caaa42e0|copperas-cove|copperas-cove-bulldawgs|Copperas Cove|bg
+D|cad40472|dallas|conrad-chargers|Conrad|bg
+D|cb1602f1|idalou|idalou-wildcats|Idalou|bg
+D|cb5cf02e|houston|kashmere-ftng-rams|Kashmere|bg
+D|cb96270d|abernathy|abernathy-antelopes|Abernathy|bg
+D|cba50d7c|post|post-antelopes|Post|bg
+D|cbd3fab8|medina|medina-bobcats|Medina|bg
+D|cbd6726f|lubbock|frenship-memorial-panthers|Frenship Memorial|bg
+D|cc04b6ea|collinsville|collinsville-pirates|Collinsville|bg
+D|cc34bf04|morse|pringle-morse-cougars|Pringle-Morse|bg
+D|cc3f7c5d|bartonville|harvest-christian-academy-saints|Harvest Christian Academy|b
+D|cc4e57f7|austin|lbj-austin-jaguars|LBJ Austin|bg
+D|cc57c665|fort-worth|temple-christian-eagles|Temple Christian|bg
+D|cc5c01f6|austin|austin-maroons|Austin|bg
+D|cc700fa7|dallas|skyline-raiders|Skyline|bg
+D|cc925715|new-braunfels|new-braunfels-thunder-homeschool|New Braunfels Thunder|b
+D|cc926ee0|pflugerville|harmony-science-academy-tigers|Harmony Science Academy|bg
+D|cc9663bb|hondo|hondo-owls|Hondo|bg
+D|ccab0eca|dallas|white-longhorns|White|bg
+D|ccc417f2|paris|trinity-christian-academy-warriors|Trinity Christian Academy|bg
+D|ccc79ced|glen-rose|glen-rose-tigers|Glen Rose|bg
+D|ccccec17|ivanhoe|sam-rayburn-rebels|Sam Rayburn|bg
+D|ccd24da9|mercedes|mercedes-tigers|Mercedes|bg
+D|cd50b7d5|hillsboro|hillsboro-eagles|Hillsboro|bg
+D|cd55b9aa|colleyville|colleyville-heritage-panthers|Colleyville Heritage|bg
+D|cd796baa|san-angelo|san-angelo-homeschool-saints|San Angelo HomeSchool|bg
+D|cd9c0147|aspermont|aspermont-hornets|Aspermont|bg
+D|cdb40745|arlington|summit-international-prep-skyhawks|Summit International Prep|bg
+D|cdb86ff0|albany|albany-lions|Albany|bg
+D|cdc456d9|wellington|wellington-skyrockets|Wellington|bg
+D|ce1be5f2|austin|crockett-cougars|Crockett|bg
+D|ce271035|rowlett|rowlett-eagles|Rowlett|bg
+D|ce3928dc|cherokee|cherokee-indians|Cherokee|bg
+D|ce788490|monte-alto|monte-alto-blue-devil|Monte Alto|bg
+D|ce78b157|dallas|highland-park-scots|Highland Park|bg
+D|ce7eb6a1|darrouzett|darrouzett|Darrouzett|b
+D|ce849043|blanket|blanket-tigers|Blanket|bg
+D|cec12460|universal-city|first-baptist-academy-eagles|First Baptist Academy|bg
+D|cecec3d4|san-antonio|lee-volunteers|LEE|bg
+D|cef48044|mcallen|south-texas-christian-academy-panthers|South Texas Christian Academy|b
+D|cf0692b2|dallas|dallas-academy-bulldogs|Dallas Academy|b
+D|cf2a3a28|austin|idea-montopolis|IDEA Montopolis|b
+D|cf302cba|como|como-pickton-eagles|Como-Pickton|bg
+D|cf398af9|hughes-springs|hughes-springs-mustangs|Hughes Springs|bg
+D|cf3d4d2d|justin|northwest-texans|Northwest|bg
+D|cf95a7b7|el-paso|bel-air-highlanders|Bel Air|bg
+D|cf9cf3c3|fort-stockton|fort-stockton-panthers-and-prowlers|Fort Stockton|bg
+D|cfdc0021|weatherford|weatherford-christian-lions|Weatherford Christian|b
+D|d001f84c|dallas|adamson-leopards|Adamson|bg
+D|d023433f|del-valle|del-valle-cardinals|Del Valle|bg
+D|d0268f8e|argyle|liberty-christian-warriors|Liberty Christian|bg
+D|d03e1aaf|dallas|madison-trojans|Madison|bg
+D|d09f92df|itasca|itasca-wampus-cats|Itasca|bg
+D|d0b50e14|el-paso|ysleta-indians|Ysleta|bg
+D|d0cb5d07|brookshire|royal-falcons|Royal|bg
+D|d0d412a5|bowie|bowie-jackrabbits|Bowie|bg
+D|d1097da5|fort-worth|young-womens-leadership-academy-owls|Young Women's Leadership Academy|g
+D|d111888b|houston|eisenhower-eagles|Eisenhower|bg
+D|d1382e41|dallas|fairhill-falcons|Fairhill|b
+D|d15c6397|san-antonio|highlands-owls|Highlands|bg
+D|d167fa5c|richardson|north-dallas-adventist-academy-sentinals|North Dallas Adventist Academy|bg
+D|d19d4a63|fort-worth|timber-creek-falcons|Timber Creek|bg
+D|d1ad237b|southlake|clariden-cougars|Clariden|b
+D|d1cadbbc|rankin|rankin-red-devils|Rankin|bg
+D|d1dbaa6b|winnie|east-chambers-buccaneers|East Chambers|bg
+D|d1f093a3|irving|cistercian-hawks|Cistercian|b
+D|d1f9fd2d|carrizo-springs|carrizo-springs-wildcats|Carrizo Springs|bg
+D|d26f4d5b|el-paso|cathedral-irish|Cathedral|b
+D|d297e2af|hart|hart-longhorns|Hart|bg
+D|d3069892|houston|victory-prep|Victory Prep|b
+D|d311ad59|whitesboro|whitesboro-whitesboro|Whitesboro|bg
+D|d314e2d4|spring|providence-classical-paladins|Providence Classical|bg
+D|d330a4be|conroe|oak-ridge-war-eagles|Oak Ridge|bg
+D|d39669d9|eustace|eustace-bulldogs|Eustace|bg
+D|d39fe5fa|liberty|liberty-panthers|Liberty|bg
+D|d3d9d1de|boerne|vanguard-christian-knights|Vanguard Christian|b
+D|d3ebefce|alamo|macedonian-christian|Macedonian Christian|bg
+D|d3f38edd|corpus-christi|carroll-tigers|Carroll|bg
+D|d41c2bf4|longview|east-texas-homeschool-sports-chargers|East Texas Homeschool Sports|bg
+D|d458481b|fabens|fabens-wildcats|Fabens|bg
+D|d45fe67b|port-neches|port-neches-groves-indians|Port Neches-Groves|bg
+D|d46425fe|longview|longview-christian|Longview Christian|bg
+D|d470a1c8|fort-worth|dunbar-wildcats|Dunbar|bg
+D|d47f11ef|calvert|calvert-trojans|Calvert|bg
+D|d4915b03|midlothian|midlothian-panthers|Midlothian|bg
+D|d4bb483e|fort-worth|brewer-bears|Brewer|bg
+D|d4c6bc64|missouri-city|fort-bend-marshall-buffalos|Fort Bend Marshall|bg
+D|d4d55598|brownsville|hanna-golden-eagles|Hanna|bg
+D|d4d706f4|alamo|idea-college-prep-griffins|IDEA College Prep|bg
+D|d4f668a7|waco|university-trojans|University|bg
+D|d559e12d|nocona|prairie-valley-bulldogs|Prairie Valley|b
+D|d566da84|belton|bell-county-homeschool-association-guardians|Bell County Homeschool Association|b
+D|d5777627|abilene|texas-leadership-of-abilene-eagles|Texas Leadership of Abilene|bg
+D|d59d5e4a|dhanis|dhanis-cowboys|D'Hanis|bg
+D|d5f522b2|pearsall|pearsall-mavericks|Pearsall|bg
+D|d60196bd|miles|miles-bulldogs|Miles|bg
+D|d60711a7|montgomery|montgomery-bears|Montgomery|bg
+D|d6400093|longview|st-marys|St. Mary's|bg
+D|d674984e|cypress|cypress-park-tigers|Cypress Park|bg
+D|d67b0711|johnson-city|johnson-city-eagles|Johnson City|bg
+D|d6986ef1|arlington|mansfield-summit-jaguars|Mansfield Summit|bg
+D|d6c085b5|dallas|seagoville-dragons|Seagoville|bg
+D|d6fb5a7a|tomball|tomball-memorial-wildcats|Tomball Memorial|bg
+D|d77ce962|iowa-park|iowa-park-hawks|Iowa Park|bg
+D|d78b8334|austin|akins-eagles|Akins|bg
+D|d815ea88|dallas|life-oak-cliff-lions|Life Oak Cliff|bg
+D|d81fbe77|richardson|pearce-mustangs|Pearce|bg
+D|d8224a98|mission|idea-north-mission|IDEA North Mission|bg
+D|d8716d93|forsan|forsan-buffaloes|Forsan|bg
+D|d874e33f|mt-belvieu|barbers-hill-eagles|Barbers Hill|bg
+D|d880a262|wichita-falls|christ-academy-warriors|Christ Academy|bg
+D|d88cc713|nacogdoches|nacogdoches-dragons|Nacogdoches|bg
+D|d88fdea4|dodd-city|dodd-city-hornets|Dodd City|bg
+D|d8909397|austin|st-michaels-warriors|St. Michael's|bg
+D|d89980d7|mathis|mathis-pirates|Mathis|bg
+D|d8acd09b|pawnee|pawnee|Pawnee|bg
+D|d8af3744|houston|langham-creek-lobos|Langham Creek|bg
+D|d919ca8f|dallas|lincoln-tigers|Lincoln|bg
+D|d935e76f|tatum|tatum-eagles|Tatum|bg
+D|d9384eb9|mount-vernon|mount-vernon-tigers|Mount Vernon|bg
+D|d94c0f1d|keene|chisholm-trail-academy-blazers|Chisholm Trail Academy|bg
+D|d978f4b8|plano|prestonwood-christian-lions|Prestonwood Christian|bg
+D|d99539b4|flint|harvest-time-christian-academy-warriors|Harvest Time Christian Academy|b
+D|d9aa8bcb|magnolia|legacy-prep-christian-academy-lions|Legacy Prep Christian Academy|bg
+D|d9b92df6|beckville|beckville-bearcats|Beckville|bg
+D|d9bf8331|graham|graham-steers|Graham|bg
+D|d9dc526b|marshall|marshall-christian-academy-guardians|Marshall Christian Academy|bg
+D|d9f9983d|southland|southland-eagles|Southland|bg
+D|da02fadb|brownsville|lopez-lobos|Lopez|bg
+D|da124586|avoca|lueders-avoca-raiders|Lueders-Avoca|bg
+D|da522797|matador|motley-county-matadors|Motley County|bg
+D|da738fc5|valley-view|valley-view-eagles|Valley View|bg
+D|dabc955c|cameron|ch-yoe-yoemen|C.H. Yoe|bg
+D|dacf9ced|donna|donna-north-chiefs|Donna North|bg
+D|dae28d52|fort-worth|arlington-heights-yellowjackets|Arlington Heights|bg
+D|dafda91e|perryton|perryton-rangers|Perryton|bg
+D|db2da669|san-antonio|brackenridge-eagles|Brackenridge|bg
+D|db3bf5da|fort-worth|trinity-valley-trojans|Trinity Valley|b
+D|db6f8205|austin|idea-health-professions-centaurs|IDEA Health Professions|b
+D|db89a8ac|san-marcos|san-marcos-academy-bears|San Marcos Academy|b
+D|db922f92|houston|stratford-spartans|Stratford|bg
+D|db96ef3f|huntsville|huntsville-hornets|Huntsville|bg
+D|dba99dab|austin|austin-achieve-polar-bears|Austin Achieve|bg
+D|dbd78f6f|houston|madison-marlins|Madison|bg
+D|dbe44b91|tomball|tomball-cougars|Tomball|bg
+D|dc0d95b1|veribest|veribest-falcons|Veribest|bg
+D|dc283e90|comfort|comfort-bobcats-deer|Comfort|bg
+D|dc426f89|el-paso|harmony-science-academy|Harmony Science Academy|bg
+D|dc99a26c|corpus-christi|wings-homeschool-athletics-war-eagles|WINGS Homeschool Athletics|bg
+D|dd190b7b|new-london|west-rusk-raiders|West Rusk|bg
+D|dd7f6cd3|cibolo|steele-knights|Steele|bg
+D|de239b8c|san-antonio|antonian-prep-apaches|Antonian Prep|bg
+D|de413dd4|duncanville|village-tech-viper-squid|Village Tech|bg
+D|de591d37|boerne|boerne-champion-chargers|Boerne-Champion|bg
+D|de7c2e5c|covington|covington-owls|Covington|b
+D|de80ccc0|normangee|normangee-panthers|Normangee|bg
+D|de8433ff|cleburne|heritage-christian-athletics-falcons|Heritage Christian Athletics|bg
+D|de9f918a|groveton|centerville-bulldogs|Centerville|bg
+D|df0f175f|houston|houston-math-science-and-tech-tigers|Houston Math Science & Tech|bg
+D|df290f56|edgewood|edgewood-bulldogs|Edgewood|bg
+D|df400462|chireno|chireno-owls|Chireno|bg
+D|df51212e|ponder|ponder-lions|Ponder|bg
+D|df56bcdc|neches|neches-tigers|Neches|bg
+D|df6a18a1|carrollton|newman-smith-trojans|Newman Smith|bg
+D|dfc29e3e|austin|san-juan-diego-catholic-saints|San Juan Diego Catholic|bg
+D|e006a77a|lubbock|all-saints-episcopal-school-patriots|All Saints Episcopal School|bg
+D|e0102cce|beaumont|ozen-panthers|Ozen|b
+D|e04d8903|san-antonio|central-catholic-buttons|Central Catholic|b
+D|e0857736|carrollton|creekview-mustangs|Creekview|bg
+D|e095cff2|austin|lake-travis-cavaliers|Lake Travis|bg
+D|e0cef0c4|roscoe|highland-hornets|Highland|bg
+D|e10a63f4|highlands|chinquapin-prep-burrs|Chinquapin Prep|b
+D|e10f1a67|dallas|parish-episcopal-panthers|Parish Episcopal|bg
+D|e117ce43|houston|north-forest-bulldogs|North Forest|bg
+D|e13b160e|cleburne|johnson-county-sports-association-lions|Johnson County Sports Association|bg
+D|e13b4f56|progreso|progreso-red-ants|Progreso|bg
+D|e13f521f|houston|central-christian-academy-cougars|Central Christian Academy|b
+D|e148873a|arlington|martin-warriors|Martin|bg
+D|e16c086a|benbrook|benbrook-bobcats|Benbrook|bg
+D|e179cae5|shiner|shiner-comanches|Shiner|bg
+D|e1ac5d72|lubbock|lubbock-cooper-pirates|Lubbock-Cooper|bg
+D|e1b5747f|el-paso|loretto-angels|Loretto|g
+D|e1cb56bf|mt-pleasant|harts-bluff-bulldogs|Harts Bluff|bg
+D|e1e03b1c|houston|lake-houston-homeschool-conquerors|Lake Houston HomeSchool|bg
+D|e1eac7fb|shamrock|shamrock-irish|Shamrock|bg
+D|e1fecb4d|tyler|grace-community-cougars|Grace Community|bg
+D|e21254c5|buckholts|buckholts-badgers|Buckholts|bg
+D|e21848cf|brookesmith|brookesmith-mustangs|Brookesmith|bg
+D|e21a2b35|burleson|burleson-elks|Burleson|bg
+D|e2352974|sonora|sonora-broncos|Sonora|bg
+D|e2461031|gainesville|gainesville-leopards|Gainesville|bg
+D|e25ef575|san-antonio|great-hearts-western-hills-spartans|Great Hearts Western Hills|b
+D|e268a588|princeton|princeton-panthers|Princeton|bg
+D|e2722ccc|ector|ector-eagles|Ector|bg
+D|e29106f7|houston|northland-christian-cougars|Northland Christian|b
+D|e30db99e|frisco|heritage-coyotes|Heritage|bg
+D|e35373c7|frisco|lebanon-trail-trail-blazers|Lebanon Trail|bg
+D|e37fd22c|cedar-hill|trinity-leadership-tigers|Trinity Leadership|bg
+D|e3a797fa|edna|edna-cowboys|Edna|bg
+D|e3a96e72|benjamin|benjamin-mustangs|Benjamin|bg
+D|e3d5d500|kyle|idea-kyle-knights|IDEA Kyle|b
+C|3|400|40d3b959
+D|e3eeb2ac|springtown|springtown-porcupines|Springtown|bg
+D|e41933ef|san-antonio|alamo-heights-mules|Alamo Heights|bg
+D|e45e582f|cedar-creek|cedar-creek-eagles|Cedar Creek|bg
+D|e45f8e5b|harlingen|harlingen-cardinals|Harlingen|bg
+D|e472970f|vernon|northside-indians|Northside|bg
+D|e4827d31|abilene|wylie-bulldogs|Wylie|bg
+D|e4b144de|cypress|cy-fair-bobcats|Cy-Fair|bg
+D|e5197ebd|orange|community-christian-lions|Community Christian|bg
+D|e538c3a4|claude|claude-mustangs|Claude|bg
+D|e53e917c|uvalde|uvalde-coyotes-lobos-for-girls-|Uvalde|bg
+D|e54c2e64|robstown|robstown-cottonpickers|Robstown|bg
+D|e5680c9d|alamo|vanguard-academy-mozart|Vanguard Academy Mozart|bg
+D|e57648f2|bishop|bishop-badgers|Bishop|bg
+D|e59c57a1|carthage|carthage-bulldogs|Carthage|bg
+D|e5cb974b|mabank|mabank-panthers|Mabank|bg
+D|e60c8651|whiteface|whiteface-antelopes|Whiteface|bg
+D|e62f86e8|gary|gary-bobcats|Gary|bg
+D|e64babc8|amarillo|highland-park-hornets|Highland Park|bg
+D|e66503ab|sweeny|sweeny-bulldogs|Sweeny|bg
+D|e66c26a2|keller|harvest-christian-academy-saints|Harvest Christian Academy|bg
+D|e67288c5|adrian|adrian-matadors|Adrian|bg
+D|e67a87db|jacksboro|jacksboro-tigers|Jacksboro|bg
+D|e69ee923|new-summerfield|new-summerfield-hornets|New Summerfield|bg
+D|e6cb1374|orange|little-cypress-mauriceville-bears|Little Cypress-Mauriceville|bg
+D|e70911ac|sugar-land|fort-bend-austin-bulldogs|Fort Bend Austin|bg
+D|e7143c77|odessa|permian-panthers|Permian|bg
+D|e73f31cb|muenster|sacred-heart-tigers|Sacred Heart|bg
+D|e74bd9fa|corpus-christi|ray-fighting-texans|Ray|bg
+D|e76c32b9|round-rock|meridian-lions|Meridian|b
+D|e78a3153|runge|runge-yellowjackets|Runge|bg
+D|e78f7230|houston|memorial-mustangs|Memorial|bg
+D|e7ad4d9c|peaster|peaster-greyhounds|Peaster|bg
+D|e7ec1db7|brookeland|brookeland-wildcats|Brookeland|bg
+D|e83682d5|water-valley|water-valley-wildcats|Water Valley|bg
+D|e8601a8f|lufkin|lufkin-panthers|Lufkin|bg
+D|e88f853d|splendora|splendora-wildcats|Splendora|bg
+D|e89ae7df|trinity|trinity-tigers|Trinity|bg
+D|e8aaefe8|la-feria|la-feria-lions|La Feria|bg
+D|e8b3797e|center-point|center-point-pirates|Center Point|bg
+D|e8c4a24a|leonard|leonard-tigers|Leonard|bg
+D|e8d3cf93|beaumont|legacy-christian-academy-warriors|Legacy Christian Academy|bg
+D|e8e31b3e|rosenberg|terry-rangers|Terry|bg
+D|e9043805|lamesa|lamesa-golden-tornadoes|Lamesa|bg
+D|e90c17da|denton|ryan-raiders|Ryan|bg
+D|e91e9c95|kemp|kemp-yellowjackets|Kemp|bg
+D|e9327a8f|longview|pine-tree-pirates|Pine Tree|bg
+D|e9f25f2a|laredo|harmony-school-of-excellence-hawks|Harmony School of Excellence|bg
+D|ea5d461e|arlington|mansfield-timberview-wolves|Mansfield Timberview|bg
+D|ea63b398|ira|ira-bulldogs|Ira|bg
+D|eacbda92|austin|texas-school-for-the-deaf-rangers|Texas School for the Deaf|bg
+D|ead963ab|woodson|woodson-cowboys|Woodson|bg
+D|eadbdf2f|san-antonio|burbank-bulldogs|Burbank|bg
+D|eae74343|edinburg|economedes-jaguars|Economedes|bg
+D|eafce683|malakoff|malakoff-tigers|Malakoff|bg
+D|eb0a7251|lubbock|monterey-plainsmen|Monterey|bg
+D|eb2ac5c9|dallas|yavneh-academy-bulldogs|Yavneh Academy|bg
+D|eb6bb436|anna|anna-coyotes|Anna|bg
+D|eb6ff654|san-antonio|young-mens-leadership-academy|Young Men's Leadership Academy|b
+D|eb88bc23|ballinger|ballinger-bearcats|Ballinger|bg
+D|eb9891a7|katy|katy-tigers|Katy|bg
+D|ec178cdb|arlington|seguin-cougars|Seguin|bg
+D|ecccd38a|gatesville|gatesville-hornets|Gatesville|bg
+D|ecec0419|wharton|wharton-tigers|Wharton|bg
+D|ed60837c|dallas|st-marks-lions|St. Mark's|b
+D|ed6ae34a|aransas-pass|aransas-pass-panthers|Aransas Pass|bg
+D|ed84ffea|meridian|meridian-yellowjackets|Meridian|bg
+D|eda0805e|dallas|carter-cowboys|Carter|bg
+D|eda24f7a|crosby|crosby-cougars|Crosby|bg
+D|eda87dad|clute|brazoswood-buccaneers|Brazoswood|bg
+D|edfaac0b|el-paso|del-valle-conquistadores|Del Valle|bg
+D|edfcb165|lubbock|southcrest-christian|Southcrest Christian|b
+D|edfe3e07|wichita-falls|city-view-mustangs|City View|bg
+D|ee068281|garland|north-garland-raiders|North Garland|bg
+D|ee4981b9|waxahachie|waxahachie-indians|Waxahachie|bg
+D|eec31149|cleveland|tarkington-longhorns|Tarkington|bg
+D|eed13c83|dallas|ursuline-academy-bears|Ursuline Academy|g
+D|eee2fbed|leander|leander-lions|Leander|bg
+D|eef9aacc|earth|springlake-earth-wolverines|Springlake-Earth|bg
+D|ef2e3181|savoy|savoy-cardinals|Savoy|bg
+D|eff525bb|mcdade|mcdade-bulldogs|McDade|bg
+D|f03dda1f|longview|trinity-school-of-texas-titans|Trinity School of Texas|bg
+D|f0d9668a|harper|harper-longhorns|Harper|bg
+D|f0f64269|houston|st-johns-mavericks|St. John's|bg
+D|f0fde8bd|corpus-christi|corpus-christi-veterans-memorial-eagles|Corpus Christi Veterans Memorial|bg
+D|f122ded9|flower-mound|coram-deo-academy-lions|Coram Deo Academy|bg
+D|f169e2e1|liberty-hill|legacy-ranch-wranglers|Legacy Ranch|bg
+D|f1d2cc0b|garland|naaman-forest-rangers|Naaman Forest|bg
+D|f1d55a57|colmesneil|colmesneil-bulldogs|Colmesneil|bg
+D|f1ff28b5|missouri-city|fort-bend-elkins-knights|Fort Bend Elkins|bg
+D|f2220563|saratoga|west-hardin-oilers|West Hardin|bg
+D|f245a6bc|canyon|canyon-eagles|Canyon|bg
+D|f2491c7b|houston|mickey-leland-college-preparatory-academy-for-young-men-knights|Mickey Leland College Preparatory Academy for Young Men|b
+D|f24e9c8c|dallas|bishop-lynch-friars|Bishop Lynch|bg
+D|f2548e90|fort-worth|north-crowley-panthers|North Crowley|bg
+D|f26565c0|aledo|aledo-bearcats|Aledo|bg
+D|f29f18b8|mt-enterprise|mt-enterprise-wildcats|Mt. Enterprise|bg
+D|f2b27cb9|garrison|garrison-bulldogs|Garrison|bg
+D|f2e55ea5|athens|athens-christian-preparatory-academy-storm|Athens Christian Preparatory Academy|bg
+D|f2f76b6d|comanche|comanche-indians|Comanche|bg
+D|f3d1287a|anson|anson-tigers|Anson|bg
+D|f423dd09|corpus-christi|corpus-christi-moody-trojans|Corpus Christi Moody|bg
+D|f4408aa0|gruver|gruver-greyhounds|Gruver|bg
+D|f499e413|manvel|manvel-mavericks|Manvel|bg
+D|f4b8f7a6|amarillo|holy-cross-catholic-academy-mustangs|Holy Cross Catholic Academy|bg
+D|f4cac4ab|malakoff|cross-roads-bobcats|Cross Roads|bg
+D|f4cb84a3|garland|lakeview-centennial-patriots|Lakeview Centennial|bg
+D|f4d5b89b|corpus-christi|tuloso-midway-warriors-and-cherokees|Tuloso-Midway|bg
+D|f4ff66fb|kerens|kerens-bobcats|Kerens|bg
+D|f51ac64e|brownsville|idea-frontier-college-prep|IDEA Frontier College Prep|bg
+D|f52d232a|austin|liberal-arts-and-science-academy-austin-raptors|Liberal Arts & Science Academy - Austin|bg
+D|f5396522|galveston|oconnell-buccaneers|O'Connell|b
+D|f547fd9b|robert-lee|robert-lee-steers|Robert Lee|bg
+D|f574c035|houston|king-panthers|King|bg
+D|f57549e0|beaumont|beaumont-united-timberwolves|Beaumont United|bg
+D|f58cd087|cisco|cisco-loboes|Cisco|bg
+D|f58d45d7|anahuac|anahuac-panthers|Anahuac|bg
+D|f5a92668|san-antonio|sotomayor-wildcats|Sotomayor|bg
+D|f5e6ad07|college-station|aggieland-homeschool-panthers|Aggieland HomeSchool|b
+D|f5ee8b61|arlington|newman-international-academy-warriors|Newman International Academy|b
+D|f61da986|pflugerville|idea-pflugerville-wizards|Idea Pflugerville|bg
+D|f6285e09|agua-dulce|agua-dulce-longhorns|Agua Dulce|bg
+D|f634eab6|mckinney|mckinney-north-bulldogs|McKinney North|bg
+D|f69339b5|mcallen|mcallen-memorial-mustangs|McAllen Memorial|bg
+D|f6b7b43f|houston|wisdom-generals|Wisdom|bg
+D|f6ec707a|san-antonio|reagan-rattlers|Reagan|bg
+D|f72a2b21|amarillo|san-jacinto-christian-academy-patriots|San Jacinto Christian Academy|bg
+D|f73107bd|austin|st-stephens-episcopal-spartans|St. Stephen's Episcopal|bg
+D|f74ad552|overton|overton-mustangs|Overton|bg
+D|f759caf6|alvord|alvord-bulldogs|Alvord|bg
+D|f76f6b08|corpus-christi|west-oso-bears|West Oso|bg
+D|f7a32595|austin|valor-north-austin-lions|Valor North Austin|bg
+D|f7cc388c|happy|happy-cowboys|Happy|bg
+D|f8101bdc|austin|nyos-charter-jaguars|NYOS Charter|b
+D|f83d73a2|amarillo|accelerate-christian-warriors|Accelerate Christian|bg
+D|f88147c7|la-marque|la-marque-cougars|La Marque|bg
+D|f88dd2c5|utopia|utopia-buffaloes|Utopia|bg
+D|f8979a1a|larue|lapoynor-flyers|LaPoynor|bg
+D|f92b6758|hico|hico-tigers|Hico|bg
+D|f93e2223|palmer|palmer-bulldogs|Palmer|bg
+D|f956b89b|houston|alief-hastings-fighting-bears|Alief Hastings|bg
+D|f981ea7c|caldwell|caldwell-hornets|Caldwell|bg
+D|f9a886ea|waco|bishop-reicher-catholic-cougars|Bishop Reicher Catholic|bg
+D|f9d092ee|buffalo|buffalo-bison|Buffalo|bg
+D|f9ff48d2|south-houston|south-houston-trojans|South Houston|bg
+D|fa03ec47|friendswood|clear-brook-wolverines|Clear Brook|bg
+D|fa11b3de|amarillo|west-plains-wolves|West Plains|bg
+D|fa3c2f49|alvarado|alvarado-indians|Alvarado|bg
+D|fa488e7a|geronimo|navarro-panthers|Navarro|bg
+D|fa7a6c61|longview|spring-hill-panthers|Spring Hill|bg
+D|fa8fbda2|houston|st-pius-x-panthers|St. Pius X|bg
+D|faa7802b|houston|lamar-texans|Lamar|bg
+D|fafabf5a|corrigan|corrigan-camden-bulldogs|Corrigan-Camden|bg
+D|fb1011a8|bellville|bellville-brahmas|Bellville|bg
+D|fb103f2b|el-paso|americas-trail-blazers|Americas|bg
+D|fb17b652|panhandle|panhandle-panthers|Panhandle|bg
+D|fb32d076|dallas|kimball-knights|Kimball|bg
+D|fb4113c9|austin|navarro-vikings|Navarro|bg
+D|fb4af2f0|bryan|bryan-vikings|Bryan|bg
+D|fba131c9|hamilton|hamilton-bulldogs|Hamilton|bg
+D|fbce2bd4|southlake|southlake-carroll-dragons|Southlake Carroll|bg
+D|fc403b0b|hereford|hereford-whitefaces|Hereford|bg
+D|fc4f1466|fort-worth|north-side-steers|North Side|bg
+D|fc546d62|georgetown|east-view-patriots|East View|bg
+D|fcaf3aa2|crandall|crandall-pirates|Crandall|bg
+D|fcbcbc54|rotan|rotan-yellowhammers|Rotan|bg
+D|fcd95d37|katy|morton-ranch-mavericks|Morton Ranch|bg
+D|fcdad7db|dallas|a-plus-academy-knights|A Plus Academy|bg
+D|fce7a00a|little-elm|little-elm-lobos|Little Elm|bg
+D|fd2e7b3d|san-antonio|winston-eagles|Winston|b
+D|fd5515a5|rockwall|heritage-christian-eagles|Heritage Christian|bg
+D|fd5a25bc|vanderbilt|industrial-cobras|Industrial|bg
+D|fde8af61|waco|valor-preparatory-academy-knights|Valor Preparatory Academy|bg
+D|fdebedfd|addison|trinity-christian-trojans|Trinity Christian|bg
+D|fdf9f6b0|godley|godley-wildcats|Godley|bg
+D|fe728cb4|kermit|kermit-yellow-jackets|Kermit|bg
+D|fe75cabf|haslet|heritage-christian-academy-lions|Heritage Christian Academy|bg
+D|fe87bfbf|alpine|alpine-bucks|Alpine|bg
+D|fea8d21f|saginaw|saginaw-rough-riders|Saginaw|bg
+D|feb49ca4|waskom|waskom-wildcats|Waskom|bg
+D|fecd5716|laredo|united-south-panthers|United South|bg
+D|fedf831b|adkins|salem-sayers-baptist-academy|Salem Sayers Baptist Academy|b
+D|fedfb430|borger|borger-bulldogs|Borger|bg
+D|ff1dc48d|fort-worth|covenant-classical-cavaliers|Covenant Classical|bg
+D|ff4a0d6c|rosenberg|lamar-consolidated-mustangs|Lamar Consolidated|bg
+D|ff7b2f8f|amherst|amherst-bulldogs|Amherst|bg
+D|ff819d7d|pasadena|faith-christian-saints|Faith Christian|bg
+D|ffa488aa|haltom-city|haltom-buffalos|Haltom|bg
+D|ffc537e8|ben-bolt|ben-bolt-badgers|Ben Bolt|bg
+D|ffe8f067|athens|athens-hornets|Athens|bg
+D|ffeb082a|plano|elevate-academy-eagles|Elevate Academy|b
+D|fffe1bd3|skidmore|skidmore-tynan-bobcats|Skidmore-Tynan|bg
+C|4|191|ff4706d2
