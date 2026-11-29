@@ -1,0 +1,8 @@
+H|b11222026-mx2dvnvr|11/22/2026|boys|4|4|4|1|1|delta|e5d9e0eb
+T|70b73dc7|Riviera Prep
+G|f9b7582b3f3a|cf95a7b7|51|d26f4d5b|44|F
+G|11128902acef|2a0563b4|72|70b73dc7|65|F
+G|0b6c9a40d675|23bae8a4|54|f2548e90|92|F
+G|1f88e2cb60cb|u:RCHSA|40|u:FFANG|37|F
+U|1f88e2cb60cb|902016bb,8b381658
+C|0|6|9a0555f4

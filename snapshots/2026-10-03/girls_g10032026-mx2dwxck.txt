@@ -1,0 +1,4 @@
+H|g10032026-mx2dwxck|10/03/2026|girls|1|1|1|0|1|delta|b65bdaa5
+G|50dd5ba7fe4e|u:TBA||u:Kingdom Collegiate Academy||M
+U|50dd5ba7fe4e|4e4786ce,00000000
+C|0|2|443f3731

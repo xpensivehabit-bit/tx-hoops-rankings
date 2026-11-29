@@ -1,0 +1,17 @@
+H|b10162026-mx2e0a0s|10/16/2026|boys|8|8|8|7|1|delta|c697035d
+T|bdc7d4ae|Prosper Prep
+T|113f4e42|Excel Christian Academy
+T|7b7cf448|Legacy Academy
+T|33daa7f0|Southwest Louisiana HomeSchool
+T|d41c2bf4|East Texas Homeschool Sports
+T|c5956658|Little Rock HomeSchool
+T|f4389603|Shreveport HomeSchool Sports
+G|8da7e6bb49b6|b8973f6f|57|6712f4de|30|F
+G|472ab64aaefc|bdc7d4ae|74|58064169|55|F
+G|6dd6c9ce77a6|113f4e42|42|7b7cf448|72|F
+G|cfde5d73ea4c|6712f4de|33|33daa7f0|56|F
+G|737eec15b79e|d41c2bf4|59|c5956658|57|F
+G|8af8fd24f036|d41c2bf4|55|f4389603|47|F
+G|7ef64d23d229|b8973f6f|37|33daa7f0|48|F
+G|9eb23ca39be4|b8973f6f||b6e1f3f8||M
+C|0|15|9d4211f2

@@ -1,0 +1,4 @@
+H|b11262026-mx2dndgr|11/26/2026|boys|1|1|1|1|1|delta|8c2cc2ea
+T|4f886cee|St. Francis
+G|2e35978ac187|d8909397|49|4f886cee|53|F
+C|0|2|e98682d2

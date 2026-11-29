@@ -1,0 +1,62 @@
+H|b11252026-mx2dnr0e|11/25/2026|boys|41|41|41|19|1|delta|bb79c4f0
+T|998e6edc|V.R. Eaton
+T|33e62773|Wylie East
+T|d111888b|Eisenhower
+T|7cc2d2e1|Cigarroa
+T|247833f1|Pettus
+T|850020a1|Texas City
+T|ca1c2e5b|Stafford
+T|e9f25f2a|Harmony School of Excellence
+T|776a5f57|Zachary
+T|bd8a8def|Mansfield Legacy
+T|94435866|Romeoville
+T|2f443aaf|Conroe
+T|1acb5a0e|New Braunfels
+T|2ac01e9f|Canyon Lake
+T|c2500760|Victoria West
+T|2d51e95d|Seven Lakes
+T|d874e33f|Barbers Hill
+T|536af9fc|Clear Lake
+T|8f1c2304|St. Laurence
+G|af602d1b52be|a9ea4d9b|61|e90c17da|48|F
+G|94114e4fefa2|998e6edc||33e62773||M
+G|e4bec91d9e6c|ccab0eca|56|3a07b229|43|F
+G|8551e7f91d1c|a2ce0b71|51|55e7ef00|33|F
+G|cb22c9f43da0|acf88208|69|8b20ab8e|42|F
+G|7ce57dfd4de3|89ef55c1|36|740dd607|72|F
+G|d9de46ac3b16|e21a2b35|54|d111888b|37|F
+G|b2167e864d23|565a907e|71|7cc2d2e1|43|F
+G|ac739ca1bd4f|3bb9ad06|51|3de0639a|55|F
+G|d62522bb2ae7|247833f1|28|fd5a25bc|78|F
+G|2f9447ed499c|7c4c5c93|48|8dd9d584|50|F
+G|282aeb3ef9e7|5c24c9b5|42|eda0805e|70|F
+G|e3a28bbbf478|aefa113f|49|5987f6d0|63|F
+G|89cb25defdb9|c4703c75|45|afa276f8|61|F
+G|e786c4d1e9f9|0266834d|26|850020a1|58|F
+G|86b488d19f5b|2556953b|72|556cde7f|55|F
+G|50c0a5b21d68|ca1c2e5b|31|d4f668a7|29|F
+G|9b61bea67629|8c096e8f|65|e9f25f2a|56|F
+G|b78a46a9abbe|776a5f57|66|7a5b2cce|75|F
+G|9b1f30e6c55d|54d423c9|65|5b73808d|64|F
+G|00c7279729a3|315394e9|53|2eca2ffb|62|F
+G|2a1c36d41ea2|4a5796c8|65|0bcb98b4|69|F
+G|383ceea9dc11|a5d2f400|67|e37fd22c|52|F
+G|af38563fb048|256b8260|60|f574c035|80|F
+G|21ff87dd03fc|bd8a8def|35|56bb1a96|47|F
+G|a622c3b12980|77bbf87a||27fd61e9||M
+G|c1d0eaeecf79|94435866|60|d8909397|63|F
+G|8065cebc762b|dbd78f6f|80|9d3e5490|49|F
+G|8dab675b02f5|f0f64269|55|2f443aaf|69|F
+G|a105c2fdb8b3|d4c6bc64|54|926c1b16|60|F
+G|91131db83405|3f856a70|57|f4b8f7a6|49|F
+G|d12c46b5048f|2ca3712c|48|f245a6bc|62|F
+G|cfe1e86639d6|1acb5a0e|63|2ac01e9f|41|F
+G|e8e4a277906e|a87504cc|58|c2500760|72|F
+G|655cb29104ba|9a075e03|41|2d51e95d|90|F
+G|0f4ca9dea925|41e931ec|79|d3f38edd|58|F
+G|ab109176704b|d874e33f|58|f499e413|63|F
+G|aacc959e0377|bfd82b89|93|9f4777ec|53|F
+G|ff6506a73808|19a14813|81|536af9fc|85|F
+G|c3fec221ca45|2025e9f9|85|eda24f7a|72|F
+G|23134d64a930|8f1c2304|85|6d023138|47|F
+C|0|60|1f185d88

@@ -1,0 +1,7 @@
+H|g10302026-mx2e3vlg|10/30/2026|girls|4|4|4|0|1|delta|486ae3b8
+G|f54ba0cb70e3|u:Atlas Prep|14|u:Cristo Rey Dallas College Prep|41|F
+U|f54ba0cb70e3|90c11ac1,70ea3b7a
+G|f64ebe75319f|b1209c81|52|aee6f8ca|73|F
+G|b3521c4ffdf4|aee6f8ca|38|57033f1b|59|F
+G|9b0779d30799|c1d56df6|33|57033f1b|57|F
+C|0|5|0144224c

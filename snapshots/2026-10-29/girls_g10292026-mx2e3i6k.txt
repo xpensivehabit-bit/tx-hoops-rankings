@@ -1,0 +1,6 @@
+H|g10292026-mx2e3i6k|10/29/2026|girls|2|2|2|2|1|delta|f9b42562
+T|bfcdb0f3|Bethesda Christian
+T|05c4103a|Burton Adventist Academy
+G|1fa83f29b28c|bfcdb0f3|43|05c4103a|29|F
+G|fd9cb10e5ecc|5848b61f||4b846568||M
+C|0|4|f2bb3b0f

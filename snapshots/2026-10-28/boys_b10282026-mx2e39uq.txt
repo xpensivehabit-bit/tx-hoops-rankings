@@ -1,0 +1,5 @@
+H|b10282026-mx2e39uq|10/28/2026|boys|2|2|2|1|1|delta|6ab35aa6
+T|a8c30be6|KIPP Generations Collegiate
+G|5b15faa59bd6|00000000||a8c30be6||M
+G|1277b85ef32b|f522b4cb|69|65a6e9d7|35|F
+C|0|3|e6780509

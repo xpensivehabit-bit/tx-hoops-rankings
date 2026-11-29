@@ -1,0 +1,8 @@
+H|b10292026-mx2e3dvi|10/29/2026|boys|3|3|3|2|1|delta|cf4c1a6f
+T|8d9b43fa|Joshua Christian
+T|a7479109|Cornerstone Christian Academy
+G|fbf9644819c5|u:Spring Branch|24|u:BACHS|58|F
+U|fbf9644819c5|511f19ae,0dc2a17b
+G|07b1fa0e6438|8d9b43fa|38|a7479109|68|F
+G|d4267ee34152|23bae8a4|72|59e8abc8|74|F
+C|0|6|28f5261e

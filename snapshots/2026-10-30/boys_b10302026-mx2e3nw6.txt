@@ -1,0 +1,38 @@
+H|b10302026-mx2e3nw6|10/30/2026|boys|21|21|21|12|1|delta|27681276
+T|603db62b|STX
+T|cc925715|New Braunfels Thunder
+T|a374176c|Founders Classical Academy
+T|96e860c0|KOR Education School
+T|13fff1e8|True North
+T|f5e6ad07|Aggieland HomeSchool
+T|c8215255|Cambridge
+T|1a7f185b|Winston School of Dallas
+T|1449efc9|Cristo Rey Jesuit
+T|6432597b|Banff
+T|01af463a|PSAT Academy White
+T|c1d56df6|FBCHA
+G|f3a54eb1c206|u:East Texas Storm|69|u:Calvary Way Academy|83|F
+U|f3a54eb1c206|73515a42,6bd152cd
+G|7ec3ff48e762|060d403a|34|603db62b|65|F
+G|0cd4619b7803|u:Calvary Way Academy|72|u:Varsity Opponent|40|F
+U|0cd4619b7803|23bae8a4,73515a42
+G|586fc25deea8|060d403a|54|bdc7d4ae|75|F
+G|f3b7b8d57928|cc925715|61|a374176c|44|F
+G|0e0d272686e8|96e860c0|40|1577c291|71|F
+G|ae906a1f3ffa|13fff1e8|59|4977f5a1|37|F
+G|f7448bd7263d|102c25ee|62|f5e6ad07|76|F
+G|ccce3e519b6a|c8215255|20|1a7f185b|32|F
+G|e14678225487|23bae8a4|18|4977f5a1|57|F
+G|0d4d6efdf5da|23bae8a4|61|13fff1e8|52|F
+G|ac7d279c25b2|1449efc9|39|6432597b|85|F
+G|b48776c50946|59e8abc8|52|603db62b|32|F
+G|1ad377f2004b|u:Atlas Prep|19|u:Cristo Rey Dallas College Prep|60|F
+U|1ad377f2004b|90c11ac1,70ea3b7a
+G|a95e2dffcc0d|01af463a|74|f5e6ad07|48|F
+G|2e96cbdb29cb|389f2d39|60|1577c291|38|F
+G|0955db27d38c|aee6f8ca|37|57033f1b|73|F
+G|3d08b9b715d8|c1d56df6|74|c2a86890|71|F
+G|cd605cc2d4c6|57033f1b|54|b1209c81|52|F
+G|2e86e5dbc7ea|c1d56df6|63|b6e1f3f8|84|F
+G|2035a0b667fc|bdc7d4ae|61|59e8abc8|55|F
+C|0|36|e7bdcb3b

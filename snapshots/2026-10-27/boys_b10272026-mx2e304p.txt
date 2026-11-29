@@ -1,0 +1,9 @@
+H|b10272026-mx2e304p|10/27/2026|boys|4|4|4|2|1|delta|1ebfa1ba
+T|141136e3|Still Creek Christian
+T|102c25ee|San Marcos HomeSchool
+G|48c0e131c90b|u:BACHS|33|u:Great Hearts Western Hills|65|F
+U|48c0e131c90b|e25ef575,511f19ae
+G|6e0a43c93358|141136e3|54|23bae8a4|27|F
+G|9839b2c8e4d2|102c25ee|91|44c297f9|36|F
+G|37b42714f784|23bae8a4|58|59e8abc8|75|F
+C|0|7|c9fb8109
