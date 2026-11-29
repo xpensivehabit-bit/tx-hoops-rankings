@@ -154,10 +154,22 @@ def main():
         for r in csv.DictReader(open(p, encoding='utf-8')):
             ov[r['team_key']] = r
 
+    # private-league divisions (TAPPS 1A-6A, SPC, TCAL, ...) read from MaxPreps' division scoreboards.
+    # Accepted per gender only when one division holds all of the team's games and there were 3+ of them;
+    # with fewer games a team can look like a member of its opponents' division.
+    priv = collections.defaultdict(dict)
+    pfile = ROOT / 'snapshots/directory/private_divisions_2026-27.txt'
+    if pfile.exists():
+        for l in open(pfile, encoding='utf-8'):
+            p = l.rstrip('\n').split('|')
+            if p[0] == 'P' and '+' not in p[3] and int(p[4]) >= 3:
+                d = p[3].replace('Southwest Prep', 'SPC')
+                priv[p[1]][p[2]] = re.sub(r'^TAIAO \d$', 'TAIAO', d)
     out, clash = [], []
     for k, s in sorted(mp.items(), key=lambda x: x[1]['name']):
         row = {'team_key': k, 'name': s['name'], 'city': s['city_slug'].replace('-', ' ').title(), 'county': s['county'].title(),
-               'metro': s['metro'], 'genders': s['genders'], 'uil_name': '', 'class': '', 'district': '', 'region': '',
+               'metro': s['metro'], 'genders': s['genders'], 'uil_name': '', 'class': '', 'class_boys': '', 'class_girls': '',
+               'district': '', 'region': '',
                'enrollment': '', 'match': '', 'source': s['source']}
         if k in match:
             u = uil[match[k][0]]
@@ -192,8 +204,15 @@ def main():
             if o.get('county') and not o.get('metro'):
                 row['metro'] = metro_of(o['county'])
             row['match'] = 'manual'
-        if not row['class']:
-            row['class'] = 'Private/Other' if row['source'] != 'scoreboard-only' or row['county'] else ''
+        if row['class']:
+            row['class_boys'] = row['class_girls'] = row['class']
+        else:
+            pb, pg = priv.get(k, {}).get('boys', ''), priv.get(k, {}).get('girls', '')
+            unknown = 'Private (unverified)' if (row['source'] != 'scoreboard-only' or row['county']) else ''
+            row['class_boys'], row['class_girls'] = pb or unknown, pg or unknown
+            row['class'] = pb or pg or unknown
+            if pb or pg:
+                row['match'] = 'private-division'
         out.append(row)
 
     with open(ROOT / 'data/schools.csv', 'w', newline='', encoding='utf-8') as f:

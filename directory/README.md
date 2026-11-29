@@ -25,3 +25,11 @@
   county or metro directly. Rerun the build after editing.
 - Match types in `schools.csv`: `auto` (name and county agree), `auto-name` (exact unique name),
   `auto-suffix` (UIL short name, e.g. "Pasadena Rayburn" → Sam Rayburn), `manual` (overrides.csv), `none`.
+
+## Private schools
+`capture/private_divisions.js` (run in the built-in browser) reads MaxPreps' division-filtered scoreboards for
+TAPPS 1A–6A, SPC, TCAL, TCSAAL, TAIAO and TCAF on several dates. A school is placed in a division, per gender,
+when every one of its games on those dates appears on that division's page and there were at least 3 games.
+Result: `snapshots/directory/private_divisions_2026-27.txt`. Schools not yet placed show as
+"Private (unverified)". Rerun the scan with more dates later in the season (more games = more placements),
+and pin known schools in `overrides.csv` (class column).

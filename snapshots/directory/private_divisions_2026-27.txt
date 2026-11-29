@@ -1,0 +1,152 @@
+PRIV|11/10/2026,11/13/2026,11/17/2026,11/20/2026,11/24/2026|150|1
+P|05364ca0|boys|TAPPS 6A|2
+P|0640407f|girls|TAPPS 5A|2
+P|06cee289|boys|Southwest Prep|3
+P|06cee289|girls|Southwest Prep|2
+P|07ec957d|boys|TCAF|2
+P|08079403|boys|TAPPS 5A|5
+P|08c3914f|boys|TAPPS 5A|4
+P|0cc2efc8|boys|TAIAO 1|2
+P|0d4488fa|girls|TCAL|5
+P|1039c12c|boys|TAPPS 2A|2
+P|141136e3|boys|TCAL|2
+P|192d9b46|boys|TCSAAL|4
+P|1a1233a9|boys|Southwest Prep|3
+P|1a7f185b|boys|TAPPS 1A|2
+P|1cc726a9|boys|TCAL|2
+P|1ce2d72b|boys|TAPPS 4A|4
+P|1e166fb4|boys|TAPPS 4A|2
+P|1e166fb4|girls|TAPPS 4A|2
+P|1e65eb7f|boys|TAPPS 1A|2
+P|22b31822|boys|TAPPS 3A|2
+P|22b31822|girls|TAPPS 4A|2
+P|240688d4|boys|TAPPS 1A+TCAL|4
+P|2a0563b4|boys|TCAL|2
+P|2b6ee0d1|girls|TCAL|3
+P|2c6be654|boys|TAPPS 5A|4
+P|32c5ee89|girls|TCAL|4
+P|33e7d954|boys|TAPPS 6A|4
+P|343c815e|boys|TCSAAL|3
+P|34ee72f2|boys|TAPPS 2A|3
+P|3a0d0145|girls|Southwest Prep|2
+P|3e845c8d|boys|TAPPS 2A|2
+P|41a88e02|boys|TAPPS 1A|3
+P|4ab4b02b|boys|TCAF|3
+P|4af0a632|boys|TAIAO 1|2
+P|4b846568|boys|TAPPS 5A|6
+P|4e277736|boys|TCSAAL|2
+P|5096bfd1|boys|TAPPS 3A|2
+P|52c6c512|boys|TAPPS 4A|5
+P|534331f8|girls|TCSAAL|2
+P|562eeaea|boys|TAPPS 5A|4
+P|576ba5ab|boys|TAPPS 6A|3
+P|5777d7b8|boys|TAPPS 4A|4
+P|58064169|boys|Southwest Prep|2
+P|5848b61f|boys|TAPPS 4A|3
+P|5b6e216b|boys|TAPPS 4A|3
+P|5e71fcd3|boys|TAPPS 4A|3
+P|5e99d711|boys|Southwest Prep|5
+P|6531e480|girls|TCAL|3
+P|667fec53|boys|TAPPS 5A|4
+P|667fec53|girls|TAPPS 5A|6
+P|733d9552|boys|TCAF|2
+P|733d9552|girls|TCAF|2
+P|76a5f286|boys|TAPPS 3A+TAPPS 4A|2
+P|776e1b74|boys|TAPPS 5A|2
+P|7a5b2cce|boys|TAPPS 5A|3
+P|7b29342d|girls|TCAF|4
+P|7dfe1006|boys|TAPPS 6A|2
+P|7e8a1e39|girls|TCAF|2
+P|7ed36113|girls|TCSAAL|2
+P|7fd74242|boys|TAPPS 3A|3
+P|8109dbc0|boys|TAPPS 3A|4
+P|82079ff8|boys|Southwest Prep|4
+P|846ed0cb|boys|TAIAO 1|3
+P|84eecf69|boys|TAPPS 3A+TCAF|2
+P|86e9f7c8|boys|TAPPS 4A|5
+P|894a6b47|boys|TAIAO 2+TCAL|2
+P|89ef55c1|girls|TAPPS 5A|2
+P|8cea4695|boys|TAPPS 4A|5
+P|8d9b43fa|girls|TCAF|2
+P|8f3c03df|boys|TAPPS 5A|4
+P|90bd5e11|boys|TAPPS 1A|3
+P|9785559a|boys|TAPPS 2A|2
+P|98cd3931|boys|TAPPS 4A|4
+P|99559398|girls|TAPPS 3A|2
+P|9a1e401e|boys|TAPPS 3A|4
+P|9ab1ec54|boys|TAPPS 2A+TCAL|2
+P|9b0575d8|boys|TAPPS 3A|5
+P|9c648b8b|boys|Southwest Prep|4
+P|9ceca5c9|girls|TAPPS 5A|4
+P|9d3e5490|boys|TAPPS 1A|4
+P|9e128bdc|boys|TAPPS 5A|4
+P|9f4807d3|girls|TCAF|2
+P|9f989c39|boys|TAPPS 5A|6
+P|a32ceff1|boys|TAPPS 6A|5
+P|a7479109|boys|TAPPS 1A|3
+P|a8c93b05|boys|TAPPS 5A|4
+P|a9332364|boys|TAPPS 4A|4
+P|ac8b5b94|boys|TAPPS 4A|3
+P|acbbe0e1|boys|TAPPS 5A|2
+P|acbbe0e1|girls|TAPPS 4A|3
+P|ad88b6bc|girls|TAPPS 6A|4
+P|aea0faaf|boys|Southwest Prep|6
+P|aea8925c|boys|TAIAO 1|4
+P|b0a62eec|boys|TAPPS 1A|3
+P|b2cec86d|girls|TAPPS 4A|2
+P|b2fbb269|boys|TAPPS 1A|3
+P|b8a0e51c|boys|TAIAO 1|3
+P|b8a0e51c|girls|TAIAO|2
+P|b8ba8e6a|boys|TCSAAL|2
+P|bb57cf0a|boys|TAPPS 6A|4
+P|bbf663fa|boys|TAPPS 2A|3
+P|bd271d7b|girls|TAPPS 4A|3
+P|bf555ae0|boys|TCAL|2
+P|bfcdb0f3|boys|TAPPS 2A|2
+P|c45e2811|boys|TAPPS 1A|3
+P|c45e2811|girls|TAPPS 2A|2
+P|c49e5671|boys|TAPPS 3A+TAPPS 5A|2
+P|c783d585|boys|TAPPS 4A|2
+P|c8215255|boys|TAPPS 2A|2
+P|ca052c42|boys|TAPPS 2A|4
+P|cc57c665|girls|TAPPS 4A|2
+P|cc926ee0|boys|TCSAAL|2
+P|ccc417f2|boys|TCAF|4
+P|ccc417f2|girls|TCAF|3
+P|d0268f8e|boys|TAPPS 6A|4
+P|d0268f8e|girls|TAPPS 4A|2
+P|d26f4d5b|boys|TAPPS 6A|3
+P|d314e2d4|boys|TAPPS 1A|2
+P|d3ebefce|boys|TAPPS 1A|4
+P|d46425fe|boys|TAPPS 2A|3
+P|d8909397|girls|TAPPS 6A|3
+P|d9aa8bcb|boys|TAPPS 5A|5
+P|d9dc526b|boys|TCAL|3
+P|db2da669|girls|TAPPS 5A|2
+P|db89a8ac|boys|TAPPS 4A|2
+P|de239b8c|boys|TAPPS 6A|3
+P|dfc29e3e|boys|TAPPS 3A|5
+P|e006a77a|boys|TAPPS 2A|3
+P|e04d8903|boys|TAPPS 6A|4
+P|e1fecb4d|girls|TAPPS 5A|3
+P|e29106f7|boys|TAPPS 3A|4
+P|e73f31cb|girls|TAPPS 2A|2
+P|e76c32b9|girls|TCSAAL|2
+P|ed60837c|boys|Southwest Prep|3
+P|edfcb165|boys|TAPPS 2A|3
+P|f03dda1f|girls|TAPPS 1A|3
+P|f0f64269|boys|Southwest Prep|2
+P|f0f64269|girls|Southwest Prep|2
+P|f122ded9|boys|TAPPS 4A|3
+P|f24e9c8c|boys|TAPPS 6A|4
+P|f24e9c8c|girls|TAPPS 6A|5
+P|f4b8f7a6|boys|TAPPS 1A|5
+P|f4b8f7a6|girls|TAPPS 2A|3
+P|f5396522|boys|TAPPS 2A|4
+P|f72a2b21|boys|TAPPS 1A|4
+P|f72a2b21|girls|TAPPS 2A|3
+P|f73107bd|boys|Southwest Prep|5
+P|fd2e7b3d|boys|TAIAO 2|3
+P|fdebedfd|boys|TAPPS 6A|6
+P|ff1dc48d|boys|TAPPS 5A|2
+C|0|150|a5a43183
