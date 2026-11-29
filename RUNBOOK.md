@@ -47,9 +47,12 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
       A header with 0 rows costs nothing toward the budget.
 5. **Export and save.** `python3 capture/export.py data/master_games.sqlite data`, then commit
    `data/` and `snapshots/` with a message like `Capture 11/28: +612 games, 14 late scores` and push:
-   `git -c push.negotiate=true push origin main`. If the push is rejected because `main` moved (another
-   run pushed first), do not merge the database: report it, and the next run will see `SYNC|reset` and
-   re-send. Any other push failure: say so in the report, same recovery.
+   `git -c push.negotiate=true push origin main`. If the push is rejected because `main` moved, run
+   `git fetch --depth=50 origin main` and `git diff --name-only HEAD...origin/main`: if none of the new
+   commits touch `data/` or `snapshots/` (for example, ratings code was added), `git rebase origin/main` and push
+   again. If they do touch `data/` or `snapshots/` (another capture run pushed first), do not merge the
+   database: report it, and the next run will see `SYNC|reset` and re-send. Any other push failure: say so
+   in the report, same recovery.
 
 Before step 2, run `git log -1 --format=%cI origin/main`. If the last commit is under 20 minutes old and
 says `Capture in progress`, another run is working: stop and report. Right after planning, push an empty
