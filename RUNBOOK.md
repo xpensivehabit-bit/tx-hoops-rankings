@@ -47,8 +47,13 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
       A header with 0 rows costs nothing toward the budget.
 5. **Export and save.** `python3 capture/export.py data/master_games.sqlite data`, then commit
    `data/` and `snapshots/` with a message like `Capture 11/28: +612 games, 14 late scores` and push:
-   `git -c push.negotiate=true push origin main`. If the push fails, say so in the report: the next run
-   will detect it (`SYNC|reset`) and re-send.
+   `git -c push.negotiate=true push origin main`. If the push is rejected because `main` moved (another
+   run pushed first), do not merge the database: report it, and the next run will see `SYNC|reset` and
+   re-send. Any other push failure: say so in the report, same recovery.
+
+Before step 2, run `git log -1 --format=%cI origin/main`. If the last commit is under 20 minutes old and
+says `Capture in progress`, another run is working: stop and report. Right after planning, push an empty
+commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
 6. **Report** in 3–5 lines: dates captured per gender, games added and scores changed, games still missing
    a score, how many new dates are still waiting (the planner's last line), and anything that stopped the run.
 
