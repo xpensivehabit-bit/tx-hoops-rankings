@@ -1,0 +1,270 @@
+H|b11272026-mx2gac7e|11/27/2026|boys|98|98|98|170|1|full|56afad5a
+T|fb32d076|Kimball
+T|b8e903b5|Coral Glades
+T|315394e9|Dekaney
+T|6edfa2e8|Red Oak
+T|e117ce43|North Forest
+T|fa8fbda2|St. Pius X
+T|5351023e|Raymondville
+T|293e3cd1|Port Isabel
+T|897e2baa|Bishop O'Connell
+T|9f989c39|Grace Prep
+T|ea5d461e|Mansfield Timberview
+T|82079ff8|Episcopal School of Dallas
+T|d03e1aaf|Madison
+T|20c6c691|Melissa
+T|5da6dd1c|Hidalgo Early College
+T|96e31ae8|Pharr-San Juan-Alamo Memorial
+T|02d7934e|St. Thomas Episcopal
+T|f2491c7b|MLCPAYM
+T|33e7d954|Village
+T|8f96a6c0|Angleton
+T|e8aaefe8|La Feria
+T|5e4edbf6|San Benito
+T|be2176cc|Nimitz
+T|63111a5a|Sterling
+T|af3babf8|Guyer
+T|cc700fa7|Skyline
+T|ae288ba6|Tennessee Collegiate Academy
+T|51a52eb7|Brennan
+T|52047b67|Eagle Pass
+T|3ba24937|Medina Valley
+T|1bf59c8f|Harlan
+T|18978de4|Boca Ciega
+T|3ebbd1b2|Santa Maria
+T|4dc9e75d|Valley View
+T|6c83c3aa|Singer
+T|06829c18|Kountze
+T|d6fb5a7a|Tomball Memorial
+T|34adeb88|Alief Elsik
+T|8ab1bed3|LSSS
+T|af192c07|TMI-Episcopal
+T|3796b07e|Calvary Christian Academy
+T|1a6caeca|Lancaster
+T|e095cff2|Lake Travis
+T|ee4981b9|Waxahachie
+T|51e1d104|Lone Star
+T|e751dde7|Douglass
+T|f57549e0|Beaumont United
+T|b510c55b|Dickinson
+T|e74bd9fa|Ray
+T|33698666|Calallen
+T|d89980d7|Mathis
+T|0fe067e2|King
+T|763e4bed|Garland
+T|e148873a|Martin
+T|2e2af98d|Mansfield
+T|8b5e5d6e|Arlington
+T|2623073a|Eagle Academy II
+T|2556953b|Atascocita
+T|dacf9ced|Donna North
+T|9749f10d|Harlingen South
+T|dabc955c|C.H. Yoe
+T|b88319a9|Marlin
+T|05364ca0|Westside
+T|6162d4cc|Fort Bend Willowridge
+T|46c93fbd|Pharr-San Juan-Alamo North
+T|53ead7c1|Zapata
+T|eee2fbed|Leander
+T|0ce5b8dc|Judson
+T|025f38f7|Edcouch-Elsa
+T|1b393966|Hillgrove
+T|0bad373d|Allen
+T|5e20feac|Bowie
+T|a8a883aa|Stony Point
+T|61345212|Palmview
+T|441c8f24|Los Fresnos
+T|da1fe23f|Hathaway
+T|c1fbfb8d|Bridge City
+T|4a654ac5|United
+T|4d5f8498|Nixon
+T|f956b89b|Alief Hastings
+T|a9887370|The Woodlands
+T|a61b2bf5|Laredo LBJ
+T|4a1308a1|Martin
+T|581b20ea|North Dallas
+T|41acd295|Molina
+T|0e7f914c|Pittsburg
+T|3c01ff57|Mt. Pleasant
+T|256b8260|Yates
+T|96083d72|Port Arthur Memorial
+T|22324fb8|LaGrange
+T|e7ec1db7|Brookeland
+T|5fabc01f|Klein Forest
+T|fcd95d37|Morton Ranch
+T|35d647be|Cypress Springs
+T|3de0639a|Sam Houston
+T|dce8b05e|Eagle Academy
+T|6d2d144e|Plano East
+T|ebb81bec|East St. Louis
+T|790979ae|Bartlett
+T|556cde7f|Duncanville
+T|00000000|TBA
+T|c4703c75|Wagner
+T|9512ac6f|Fort Bend Bush
+T|d03cbfe3|SCAN
+T|5e99d711|Houston Christian
+T|4ff33aa0|Bellaire
+T|8f3c03df|Cypress Christian
+T|07d6dbed|St. Francis Episcopal
+T|4a5796c8|Shadow Creek
+T|ebfda25c|Reeves
+T|4c6f1c10|Buna
+T|0be43533|Southwest
+T|9f4777ec|Nimitz
+T|b0b76c4e|Harvest Christian
+T|d8c00537|Hicks
+T|47f1cbdd|Jasper
+T|d9a7256e|Richwoods
+T|d8909397|St. Michael's
+T|b1209c81|Empowering Others Prep
+T|2c6be654|Fort Bend Christian Academy
+T|be659aa5|Willis
+T|1a1233a9|Kinkaid
+T|9a075e03|DeSoto
+T|a5d2f400|Clovis
+T|2f14d19e|Pharr-San Juan-Alamo
+T|565a907e|Edinburg North
+T|faa7802b|Lamar
+T|a1dd48c4|Goose Creek Memorial
+T|f73107bd|St. Stephen's Episcopal
+T|59afadf6|Channelview
+T|eda87dad|Brazoswood
+T|a1140fe0|Manor
+T|2660bce4|Westfield
+T|c280124c|Memorial
+T|57033f1b|CHSA HomeSchool Maroon
+T|33b9aee3|Ellison
+T|dbd78f6f|Madison
+T|d4c6bc64|Fort Bend Marshall
+T|c26b14da|Istrouma
+T|d0cb5d07|Royal
+T|f0f64269|St. John's
+T|001aabf6|Westlake
+T|83473951|Strake Jesuit
+T|1f24305a|DeRidder
+T|b3d530ff|Onalaska
+T|b118f000|Lutheran South Academy
+T|59e8abc8|Austin Prep Academy
+T|e90c17da|Ryan
+T|5c916530|Washington
+T|5f1c0e07|Rancho Christian
+T|e10f1a67|Parish Episcopal
+T|a6c3e255|Bethel Academy
+T|4b731f39|Lake Highlands
+T|a0a99ce1|St. Louis Catholic
+T|6128279b|Vidor
+T|23bae8a4|Varsity Opponent
+T|ccab0eca|White
+T|d0268f8e|Liberty Christian
+T|23df4593|Alice
+T|663fb6fa|Odem
+T|b69e884a|LSSSM
+T|a147f368|SPAN
+T|76f9f256|Oak Cliff Faith Family Academy
+T|c4980880|Dayton
+T|c657f441|Lake Charles College Prep
+T|bd911b0b|Moore
+T|a1c9db21|Cedar Hill
+T|237921b6|PSAT Academy National
+T|6d023138|Heights
+T|ead184de|Bartow
+G|7b79428776ae|fb32d076|42|b8e903b5|57|F
+G|4c94affe79ea|315394e9|39|6edfa2e8|76|F
+G|afa5ec6f7c7b|e117ce43|44|fa8fbda2|39|F
+G|69197b345ace|5351023e|32|293e3cd1|62|F
+G|906810adcb06|897e2baa|54|9f989c39|47|F
+G|d7a17579a034|ea5d461e|63|82079ff8|55|F
+G|7939c509d7f2|d03e1aaf|24|20c6c691|77|F
+G|40008a2f1220|5da6dd1c|36|96e31ae8|50|F
+G|4303ba3b0be4|02d7934e|57|f2491c7b|25|F
+G|897063da39da|33e7d954|55|8f96a6c0|41|F
+G|976164561510|e8aaefe8|67|5e4edbf6|56|F
+G|41bf5314592c|be2176cc|73|63111a5a|42|F
+G|638af934a759|af3babf8|77|cc700fa7|61|F
+G|57a6e560234b|ae288ba6|55|51a52eb7|45|F
+G|ffca8f98f8a9|52047b67|43|3ba24937|73|F
+G|8393ce1ad212|1bf59c8f|49|18978de4|81|F
+G|ca320072860d|3ebbd1b2|70|4dc9e75d|48|F
+G|9cf6591db7a4|6c83c3aa|61|06829c18|60|F
+G|d2ff2007eb94|d6fb5a7a||34adeb88||M
+G|e9ee9279102a|8ab1bed3|39|af192c07|60|F
+G|fef654047bf5|3796b07e|81|1a6caeca|77|F
+G|7fd26849322d|e095cff2|51|ee4981b9|53|F
+G|54f58c6cace1|51e1d104|58|e751dde7|40|F
+G|f93d5103600b|f57549e0|57|b510c55b|59|F
+G|8176dc9b9353|293e3cd1|73|96e31ae8|37|F
+G|307fe91e21b2|e74bd9fa|73|33698666|37|F
+G|fade38a1cecb|d89980d7|40|0fe067e2|49|F
+G|e07757bc513d|763e4bed|50|e148873a|56|F
+G|2ac33fd6e014|2e2af98d|58|8b5e5d6e|33|F
+G|540a36a24b2c|2623073a|71|2556953b|73|F
+G|5d294ad9bc05|dacf9ced|21|9749f10d|63|F
+G|b8f004f4ebb1|dabc955c|39|b88319a9|62|F
+G|7adb19e85820|05364ca0|76|6162d4cc|70|F
+G|884edf24a945|46c93fbd|49|53ead7c1|30|F
+G|eae1f4ece6ee|eee2fbed|40|0ce5b8dc|44|F
+G|7e2ad4b022e0|025f38f7||5351023e||M
+G|78f9f69e5a5d|1b393966|67|0bad373d|41|F
+G|b949d738260d|5e20feac|99|a8a883aa|61|F
+G|1b689e7f8426|61345212|46|441c8f24|79|F
+G|d4d4884ad218|da1fe23f|51|c1fbfb8d|41|F
+G|ed0a237c196e|4a654ac5|59|4d5f8498|86|F
+G|08f3ee9504ca|f956b89b|31|a9887370|76|F
+G|4eb6e1c5b3c8|a61b2bf5||4a1308a1||M
+G|c9c5df6dfd7e|581b20ea|50|41acd295|34|F
+G|321d0a989477|0e7f914c|31|3c01ff57|82|F
+G|21ddbdce2085|256b8260|67|96083d72|59|F
+G|a4802fb8f52e|22324fb8|76|e7ec1db7|77|F
+G|11d47ffecb29|5fabc01f|60|fcd95d37|65|F
+G|804ec4867525|35d647be|53|3de0639a|46|F
+G|389db0315700|dce8b05e|70|2556953b|73|F
+G|e3ad952b4b1f|6d2d144e|71|ebb81bec|64|F
+G|0ca44b75b4bf|6162d4cc|66|34adeb88|49|F
+G|c3d05ce5dcc7|790979ae|70|556cde7f|50|F
+G|688171e4e2e1|00000000||ea5d461e||M
+G|413d6e1e98fb|c4703c75|53|9512ac6f|47|F
+G|0d9f44973a40|5fabc01f||f956b89b||M
+G|744f6f7f9ec4|d03cbfe3|71|5e99d711|89|F
+G|e8091b66edd4|4ff33aa0|85|8f3c03df|46|F
+G|c5e14f581b90|07d6dbed|49|4a5796c8|56|F
+G|bbb318ad328a|d6fb5a7a||00000000||M
+G|833ddd3bc445|ebfda25c|50|4c6f1c10|41|F
+G|8bf016e8e728|00000000||51e1d104||M
+G|a8b12a5fd689|0be43533|62|9f4777ec|51|F
+G|695079016682|025f38f7||b0b76c4e||M
+G|45a52cf98775|d8c00537||47f1cbdd||M
+G|e8de887858eb|d9a7256e|78|d8909397|88|F
+G|d4054e8bb438|b1209c81|41|2c6be654|43|F
+G|7fe740c58706|be659aa5|54|1a1233a9|58|F
+G|c23fb73a7878|9a075e03|45|a5d2f400|71|F
+G|0847fa373d87|2f14d19e|34|565a907e|83|F
+G|f6e98478be2b|faa7802b|30|a1dd48c4|58|F
+G|b7a96260726c|2c6be654|58|f73107bd|57|F
+G|4e7ed2983d26|59afadf6|42|eda87dad|66|F
+G|fdd588318536|a1140fe0|35|2660bce4|64|F
+G|ab302edae90b|dce8b05e|77|c280124c|76|F
+G|84664440c13b|af192c07|59|57033f1b|43|F
+G|64e90fb93cf0|33b9aee3|61|dbd78f6f|57|F
+G|e434b3043d73|b0b76c4e|42|5da6dd1c|52|F
+G|5104bb97d4fd|d4c6bc64|57|c26b14da|45|F
+G|506b7b152b53|d0cb5d07|43|f0f64269|79|F
+G|6f7c5026e73b|001aabf6|58|83473951|67|F
+G|ab9f61444b9e|b1209c81|60|f73107bd|56|F
+G|0dfe83d29d7b|1f24305a|80|b3d530ff|92|F
+G|2800cfb40bd5|b118f000|80|59e8abc8|89|F
+G|2e105ef30366|e90c17da|57|5c916530|69|F
+G|201b9e5f290d|5f1c0e07|67|e10f1a67|40|F
+G|72577a84e136|a6c3e255|49|4b731f39|41|F
+G|2a31bb0ae08b|a0a99ce1|61|6128279b|41|F
+G|cafb8fa75d91|23bae8a4|53|f0f64269|56|F
+G|2f9f085657d4|ccab0eca|48|d0268f8e|55|F
+G|2c66c245676b|23df4593|47|663fb6fa|10|F
+G|0cca163cfb49|be659aa5||00000000||M
+G|ace535a5eaae|b69e884a|45|57033f1b|57|F
+G|30aa5913ce43|a147f368|65|76f9f256|62|F
+G|d5f6a535a6fd|c4980880|36|c657f441|49|F
+G|83b629792760|bd911b0b|34|a1c9db21|48|F
+G|1a5faa99345e|237921b6||59e8abc8||M
+G|2778a471fdbd|6d023138|63|ead184de|84|F
+C|0|268|dbdee644

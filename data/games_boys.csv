@@ -106,7 +106,7 @@ game_date,game_key,team1_key,team1,team1_score,team2_key,team2,team2_score,statu
 2026-11-23,182b18d33b42,8ede5cf2,Kirbyville,57,1970c8f2,Hemphill,66,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,187b93e62086,44c5ec75,Olney,61,b12af79d,Chico,45,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,191f15dc876f,b6e1f3f8,Tournament Opponent,70,98cd3931,Prince of Peace,60,F,0,2026-11-29T22:00:58+00:00
-2026-11-23,193677b6fc11,8a35dd4f,Holliday,59,81915803,Bells,29,F,0,2026-11-29T22:00:58+00:00
+2026-11-23,193677b6fc11,8a35dd4f,Holliday,59,81915803,Bells,29,F,1,2026-11-29T23:16:45+00:00
 2026-11-23,1aa6934bfb77,47648dd4,Pflugerville,43,24c7e91a,Belton,74,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,1b1c85b5e0ec,7964636a,Vega,63,5accade2,White Deer,44,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,1cde21c7f4b6,916905e5,Whitharral,34,9fe98972,Roosevelt,49,F,0,2026-11-29T22:00:58+00:00
@@ -143,7 +143,7 @@ game_date,game_key,team1_key,team1,team1_score,team2_key,team2,team2_score,statu
 2026-11-23,33752fd236bc,5e71fcd3,John Paul II,15,4b9fcf10,Ingleside,70,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,345aab7c3fc0,0069ca67,Prairie Lea,,be354c14,Flatonia,,M,0,2026-11-29T22:00:58+00:00
 2026-11-23,35ae981b2e59,e29106f7,Northland Christian,54,eb2ac5c9,Yavneh Academy,53,F,0,2026-11-29T22:00:58+00:00
-2026-11-23,372dd8a05254,8a35dd4f,Holliday,,4fc9dcd1,Non Varsity Opponent,,M,0,2026-11-29T22:00:58+00:00
+2026-11-23,372dd8a05254,8a35dd4f,Holliday,58,4fc9dcd1,Non Varsity Opponent,33,F,0,2026-11-29T23:13:35+00:00
 2026-11-23,38ccad2a08e1,201fc6a6,Fort Worth THESA,41,98cd3931,Prince of Peace,64,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,38fb27178b97,f93e2223,Palmer,42,561df485,Mexia,45,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,39277a95a06b,0b560fad,Sunray,60,faf79315,Goodwell,57,F,0,2026-11-29T22:00:58+00:00
@@ -487,7 +487,7 @@ game_date,game_key,team1_key,team1,team1_score,team2_key,team2,team2_score,statu
 2026-11-23,f6e5c924c084,2702ded0,Tivy,25,8ad78532,Liberty Hill,62,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,f7ccb2ee327a,20bda3c3,Pace,30,441c8f24,Los Fresnos,71,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,f7f9e4ca7ab0,561833e5,Bloomburg,61,75b83cd6,New Diana,65,F,0,2026-11-29T22:00:58+00:00
-2026-11-23,f86ed706f64e,be2176cc,Nimitz,35,e88f853d,Splendora,54,F,0,2026-11-29T22:00:58+00:00
+2026-11-23,f86ed706f64e,be2176cc,Nimitz,68,e88f853d,Splendora,53,F,0,2026-11-29T23:13:35+00:00
 2026-11-23,f9f2db49df50,33b9aee3,Ellison,42,6bc87bec,Estacado,58,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,fa44266763ca,9e128bdc,Regents,47,10dfc2f0,St. Andrew's,52,F,0,2026-11-29T22:00:58+00:00
 2026-11-23,fc0e0db6fec3,d458481b,Fabens,34,753b4cdb,Bowie,89,F,0,2026-11-29T22:00:58+00:00
@@ -1099,7 +1099,7 @@ game_date,game_key,team1_key,team1,team1_score,team2_key,team2,team2_score,statu
 2026-11-27,c9c5df6dfd7e,581b20ea,North Dallas,50,41acd295,Molina,34,F,0,2026-11-29T21:54:32+00:00
 2026-11-27,ca320072860d,3ebbd1b2,Santa Maria,70,4dc9e75d,Valley View,48,F,0,2026-11-29T21:54:32+00:00
 2026-11-27,cafb8fa75d91,23bae8a4,Varsity Opponent,53,f0f64269,St. John's,56,F,0,2026-11-29T21:54:32+00:00
-2026-11-27,cccf285e3a2e,25d7c03e,Plano West,52,ec178cdb,Seguin,56,F,0,2026-11-29T21:54:32+00:00
+2026-11-27,cccf285e3a2e,25d7c03e,Plano West,52,ec178cdb,Seguin,56,F,1,2026-11-29T23:09:15+00:00
 2026-11-27,d2ff2007eb94,d6fb5a7a,Tomball Memorial,,34adeb88,Alief Elsik,,M,0,2026-11-29T21:54:32+00:00
 2026-11-27,d4054e8bb438,b1209c81,Empowering Others Prep,41,2c6be654,Fort Bend Christian Academy,43,F,0,2026-11-29T21:54:32+00:00
 2026-11-27,d4d4884ad218,da1fe23f,Hathaway,51,c1fbfb8d,Bridge City,41,F,0,2026-11-29T21:54:32+00:00
@@ -1181,7 +1181,7 @@ game_date,game_key,team1_key,team1,team1_score,team2_key,team2,team2_score,statu
 2026-11-28,70bf93952945,12c37b93,Cypress Creek,45,a1dd48c4,Goose Creek Memorial,62,F,0,2026-11-29T21:53:46+00:00
 2026-11-28,7284f53b2799,358cb3c5,Mayfield,72,edfaac0b,Del Valle,57,F,0,2026-11-29T21:53:46+00:00
 2026-11-28,745e57bbdc84,5eed7c82,Vanguard Academy Beethoven,,eae74343,Economedes,,M,0,2026-11-29T21:53:46+00:00
-2026-11-28,776c9da63154,131cdbf1,Keller Central,,4c43f932,Birdville,,M,0,2026-11-29T21:53:46+00:00
+2026-11-28,776c9da63154,131cdbf1,Keller Central,34,4c43f932,Birdville,59,F,0,2026-11-29T23:08:18+00:00
 2026-11-28,78b7856ce531,05364ca0,Westside,39,a9887370,The Woodlands,55,F,0,2026-11-29T21:53:46+00:00
 2026-11-28,792177ea86b2,00000000,TBA,,0e9106ab,Walnut Grove,,M,0,2026-11-29T21:53:46+00:00
 2026-11-28,7c98a48adc3a,43e360ae,Spring Woods,56,48542933,Aldine,59,F,0,2026-11-29T21:53:46+00:00
@@ -1246,7 +1246,7 @@ game_date,game_key,team1_key,team1,team1_score,team2_key,team2,team2_score,statu
 2026-11-28,e921690e5ed8,cd55b9aa,Colleyville Heritage,48,2e2af98d,Mansfield,56,F,0,2026-11-29T21:53:46+00:00
 2026-11-28,ec0bf876f905,ce788490,Monte Alto,36,a80b778b,San Isidro,65,F,0,2026-11-29T21:53:46+00:00
 2026-11-28,f13f5720e632,b0b76c4e,Harvest Christian,40,293e3cd1,Port Isabel,77,F,0,2026-11-29T21:53:46+00:00
-2026-11-28,f7bff60988ce,7ddaa698,Grapevine,,8d1b6371,Ranchview,,M,0,2026-11-29T21:53:46+00:00
+2026-11-28,f7bff60988ce,7ddaa698,Grapevine,55,8d1b6371,Ranchview,40,F,0,2026-11-29T23:08:18+00:00
 2026-11-28,f9ea93b291f5,57767bc9,Jacksonville,94,aca6e0de,Commerce,60,F,0,2026-11-29T21:53:46+00:00
 2026-11-28,fa42b69af468,e5cb974b,Mabank,35,3f7ced87,Palestine,77,F,0,2026-11-29T21:53:46+00:00
 2026-11-28,fa53e400ba9c,0c22c784,Vanguard College Prep,52,88e9152e,Meyer,62,F,0,2026-11-29T21:53:46+00:00
