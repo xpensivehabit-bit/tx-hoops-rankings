@@ -1,0 +1,25 @@
+H|g11162026-mx2hv9bm|11/16/2026|girls|21|21|21|1|1|delta|e524a047
+T|2c17b4d2|Paris HomeSchool
+G|acdb8a6bf9fa|5dd60dfc|45|8d721187|44|F
+G|716c0f7e698e|5ee9b8b8|29|c45a8e96|46|F
+G|982b19e1813e|e7ec1db7|56|f8979a1a|57|F
+G|ac7fd46cd96c|c1fbfb8d|66|a1dd48c4|26|F
+G|732f4ac4a5d2|e095cff2|54|874602c4|34|F
+G|88c35a6a02bc|69866610|33|a03335a4|43|F
+G|21f456525cc8|fe87bfbf|65|540c26f9|11|F
+G|0847963aa9cf|314a23ff|46|f6ec707a|25|F
+G|c113cb5cf795|4ab4b02b|20|15543921|63|F
+G|472adfefb356|u:Headwaters||u:Texas Empowerment Academy||M
+U|472adfefb356|789565ee,a259e4ba
+G|63c7c93744e2|f522b4cb|46|3adca98f|67|F
+G|350a8fcab3eb|a0a54dca|12|ca943d19|59|F
+G|6b409bcae345|0cc2efc8|55|8fa1635f|29|F
+G|9afc3e2fe5a6|9f28ca8b||d3ebefce||M
+G|02a35ea10580|2c17b4d2|20|c5502889|58|F
+G|f6bb53fd8029|36f1ca8a|30|b42b9786|24|F
+G|c050e6793afe|818cb585|26|ac4d6a68|51|F
+G|f407052fcde9|e30db99e|27|2f9d779a|44|F
+G|b5c128cfb55e|060d403a|42|197f14c5|38|F
+G|b8140a68621b|4fc9dcd1|66|3a0687f6|74|F
+G|abe4cf50e2e6|05c4103a|40|eb2ac5c9|47|F
+C|0|23|9b1f8402

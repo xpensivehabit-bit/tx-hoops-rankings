@@ -1,0 +1,6 @@
+H|b11152026-mx2hui0f|11/15/2026|boys|2|2|2|2|1|delta|5b2be0ef
+T|a2e8d683|St. Christopher Academy
+T|e8f774f9|Calusa Prep
+G|bf05dd57abba|32c5ee89|95|a2e8d683|91|F
+G|5e85c48b6de0|32c5ee89|84|e8f774f9|92|F
+C|0|4|f99fcbbc
