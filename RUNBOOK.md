@@ -1,0 +1,65 @@
+# Daily game capture: runbook
+
+This runbook is for the scheduled run that keeps `data/master_games.sqlite` up to date with every
+Texas varsity boys and girls basketball game on the MaxPreps scoreboard. Follow it step by step.
+The person who owns this is not watching. Never ask questions mid-run: finish what you can, then report.
+
+## Ground rules
+- **Browser:** use the built-in browser on the VYPE computer (tools `mcp__remote-devices__Claude_Browser__*`;
+  load them all with one ToolSearch for `mcp__remote-devices__Claude_Browser__`, and read the
+  `built-in-browser` skill first). If the browser can't be reached, the computer is asleep or the Claude app
+  is closed: stop, change nothing, and report that.
+- **Be gentle with MaxPreps:** one scoreboard page per date and gender, one at a time. MaxPreps blocks
+  automated requests from the cloud (403), so never fetch it from the shell. If a page comes back blocked,
+  shows a CAPTCHA or a sign-in wall, or `extract` returns `ERR|...`, **stop the run**. Do not retry it
+  another way and do not work around it. Commit what is already done and report.
+- **Never retype a row from memory.** Rows go from the browser's output into the snapshot file exactly as
+  received. The chunk fingerprints prove the copy is exact; a mismatch means re-pull that chunk.
+- Times are Central (CT). Dates on MaxPreps are `MM/DD/YYYY`.
+
+## Steps
+1. **Clone and read.** The repo is `xpensivehabit-bit/tx-hoops-rankings`. Work in its clone.
+2. **Open the scoreboard and install the extractor.** Open
+   `https://www.maxpreps.com/tx/basketball/scores/` in a new built-in browser tab (`preview_start`).
+   Run the full text of `capture/extract.js` with `javascript_tool` in that tab, exactly as written
+   (it installs `window.__vype`). It returns `ready|STATE|<last_ack>|...`.
+3. **Plan.** `python3 capture/plan.py data/master_games.sqlite <last_ack>`
+   - First line `SYNC|reset`: run `__vype.reset()` in the tab before anything else (the browser remembers
+     a batch the database never received, so everything is sent again).
+   - Each following line is a job: `<date> <gender> <delta|full> <reason>`, in the order to do them.
+4. **For each job, in order:**
+   1. `await __vype.extract({date: '<date>', gender: '<gender>', full: <true if full>})` → a header line
+      `H|batch|date|gender|pageGames|summaryCount|gameRows|teamRows|chunks|mode|keysFnv`.
+      - `ERR|...` → stop the run (see ground rules).
+   2. Write the header as the first line of `snapshots/<YYYY-MM-DD>/<gender>_<batch>.txt`.
+   3. For `i` = 0 … chunks−1: run `__vype.chunk(i)` and append its text, unchanged, to that file
+      (a quoted heredoc such as `cat >> FILE <<'EOF_CHUNK'` keeps every character). Then run
+      `python3 capture/verify_chunks.py FILE`. On a mismatch, rewrite the file from the header and the
+      chunks that verified, pull that chunk again, and re-verify. Two mismatches on the same chunk:
+      skip this job (no ack) and note it.
+   4. `python3 capture/ingest.py data/master_games.sqlite FILE`
+      - Prints JSON with `added`, `changed`, `complete`. An `error` means nothing was written: don't ack.
+      - `complete: false` means the database and the page disagree about which games exist that day.
+        Do the same job once more with `full: true` right away.
+   5. Only after a clean ingest: `__vype.ack('<batch>')` → `ACK|<batch>`.
+   6. **Budget:** keep a running total of `gameRows + teamRows` captured this run. Once it passes
+      **2,500**, stop taking jobs whose reason is `new date` (rechecks are small; finish those).
+      A header with 0 rows costs nothing toward the budget.
+5. **Export and save.** `python3 capture/export.py data/master_games.sqlite data`, then commit
+   `data/` and `snapshots/` with a message like `Capture 11/28: +612 games, 14 late scores` and push:
+   `git -c push.negotiate=true push origin main`. If the push fails, say so in the report: the next run
+   will detect it (`SYNC|reset`) and re-send.
+6. **Report** in 3–5 lines: dates captured per gender, games added and scores changed, games still missing
+   a score, how many new dates are still waiting (the planner's last line), and anything that stopped the run.
+
+## What's in the database
+- `games`: one row per MaxPreps game (`game_key` = first 12 hex of the MaxPreps contest id), gender, date,
+  team1 (listed first on the scoreboard) and team2 (listed second), scores, status
+  (`F` final, `M` missing score, `P` placeholder, `L` live), and `removed` if MaxPreps later dropped it.
+- `teams`: `team_key` = first 8 hex of the MaxPreps school id, with the scoreboard name. Names are not
+  unique ("Madison", "Memorial"): always join on `team_key`. `00000000` is MaxPreps' "TBA" opponent.
+  Labels starting `x:` are opponents with no school id (non-varsity, out-of-state tournament teams).
+- `game_unresolved`: games where neither side had a logo id; the two team keys are known but not which
+  side is which. Match them by name against `teams`.
+- `game_changes`: every score or status change after first capture (late scores, corrections), with when.
+- `captures`: every run's batch, with the page's game count and whether the database matched it exactly.

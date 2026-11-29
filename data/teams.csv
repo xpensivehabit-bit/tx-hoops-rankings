@@ -1,0 +1,884 @@
+team_key,name,genders,first_seen
+27d249f0,A&M Consolidated,boys,2026-11-29T15:52:32+00:00
+cb96270d,Abernathy,boys,2026-11-29T15:52:32+00:00
+3a38912a,Abilene,boys,2026-11-29T15:52:32+00:00
+99559398,Abilene Christian,boys,2026-11-29T15:52:32+00:00
+9b4e9869,Adams,boys,2026-11-29T15:52:32+00:00
+d001f84c,Adamson,boys,2026-11-29T15:52:32+00:00
+f6285e09,Agua Dulce,boys,2026-11-29T15:52:32+00:00
+d78b8334,Akins,boys,2026-11-29T15:52:32+00:00
+e41933ef,Alamo Heights,boys,2026-11-29T15:52:32+00:00
+849b94e0,Alba-Golden,boys,2026-11-29T15:52:32+00:00
+48542933,Aldine,boys,2026-11-29T15:52:32+00:00
+f26565c0,Aledo,boys,2026-11-29T15:52:32+00:00
+0c82b6cb,Alexander,boys,2026-11-29T15:52:32+00:00
+34adeb88,Alief Elsik,boys,2026-11-29T15:52:32+00:00
+32870375,Alief Taylor,boys,2026-11-29T15:52:32+00:00
+5777d7b8,All Saints Episcopal,boys,2026-11-29T15:52:32+00:00
+0bad373d,Allen,boys,2026-11-29T15:52:32+00:00
+afa276f8,Almeta Crawford,boys,2026-11-29T15:52:32+00:00
+fa3c2f49,Alvarado,boys,2026-11-29T15:52:32+00:00
+8dd9d584,Amarillo,boys,2026-11-29T15:52:32+00:00
+ff7b2f8f,Amherst,boys,2026-11-29T15:52:32+00:00
+f58d45d7,Anahuac,boys,2026-11-29T15:52:32+00:00
+65454546,Anderson,boys,2026-11-29T15:52:32+00:00
+5cba51b5,Andrews,boys,2026-11-29T15:52:32+00:00
+eb6bb436,Anna,boys,2026-11-29T15:52:32+00:00
+240688d4,Annapolis Christian Academy,boys,2026-11-29T15:52:32+00:00
+f3d1287a,Anson,boys,2026-11-29T15:52:32+00:00
+ed6ae34a,Aransas Pass,boys,2026-11-29T15:52:32+00:00
+60f6eb5b,Archer City,boys,2026-11-29T15:52:32+00:00
+8b5e5d6e,Arlington,boys,2026-11-29T15:52:32+00:00
+dae28d52,Arlington Heights,boys,2026-11-29T15:52:32+00:00
+cd9c0147,Aspermont,boys,2026-11-29T15:52:32+00:00
+ffe8f067,Athens,boys,2026-11-29T15:52:32+00:00
+25f464bb,Atlanta,boys,2026-11-29T15:52:32+00:00
+a4007d35,Aubrey,boys,2026-11-29T15:52:32+00:00
+cc5c01f6,Austin,boys,2026-11-29T15:52:32+00:00
+dba99dab,Austin Achieve,boys,2026-11-29T15:52:32+00:00
+497f2f87,Austin Classical,boys,2026-11-29T15:52:32+00:00
+59e8abc8,Austin Prep Academy,boys,2026-11-29T15:52:32+00:00
+caa25f3b,Austin Royals HomeSchool,boys,2026-11-29T15:52:32+00:00
+51c69dbf,Avalon,boys,2026-11-29T15:52:32+00:00
+6af25790,Avery,boys,2026-11-29T15:52:32+00:00
+19b316ea,Azle Christian,boys,2026-11-29T15:52:32+00:00
+4b3ff685,Baird,boys,2026-11-29T15:52:32+00:00
+4e548a7b,Ball,boys,2026-11-29T15:52:32+00:00
+28ca721b,Bangs,boys,2026-11-29T15:52:32+00:00
+62c81f00,Bartlett,boys,2026-11-29T15:52:32+00:00
+a03335a4,Bastrop,boys,2026-11-29T15:52:32+00:00
+a9332364,Bay Area Christian,boys,2026-11-29T15:52:32+00:00
+4857189a,Bay City,boys,2026-11-29T15:52:32+00:00
+f57549e0,Beaumont United,boys,2026-11-29T15:52:32+00:00
+786208bd,Bell,boys,2026-11-29T15:52:32+00:00
+4ff33aa0,Bellaire,boys,2026-11-29T15:52:32+00:00
+0a6694e9,Bellevue,boys,2026-11-29T15:52:32+00:00
+81915803,Bells,boys,2026-11-29T15:52:32+00:00
+24c7e91a,Belton,boys,2026-11-29T15:52:32+00:00
+367d39e9,Belton,boys,2026-11-29T15:52:32+00:00
+ffc537e8,Ben Bolt,boys,2026-11-29T15:52:32+00:00
+63a70735,Benavides,boys,2026-11-29T15:52:32+00:00
+c291f9e5,Berkner,boys,2026-11-29T15:52:32+00:00
+6fd0fee0,Big Sandy,boys,2026-11-29T15:52:32+00:00
+ac06785e,Big Spring,boys,2026-11-29T15:52:32+00:00
+4c43f932,Birdville,boys,2026-11-29T15:52:32+00:00
+e57648f2,Bishop,boys,2026-11-29T15:52:32+00:00
+562eeaea,Bishop Dunne,boys,2026-11-29T15:52:32+00:00
+9ea2b8bd,Bishop Gorman,boys,2026-11-29T15:52:32+00:00
+f24e9c8c,Bishop Lynch,boys,2026-11-29T15:52:32+00:00
+c697f5b4,Bland,boys,2026-11-29T15:52:32+00:00
+561833e5,Bloomburg,boys,2026-11-29T15:52:32+00:00
+5b5dd47f,Blue Ridge,boys,2026-11-29T15:52:32+00:00
+04857524,Bluff Dale,boys,2026-11-29T15:52:32+00:00
+314a23ff,Boerne,boys,2026-11-29T15:52:32+00:00
+de591d37,Boerne-Champion,boys,2026-11-29T15:52:32+00:00
+fedfb430,Borger,boys,2026-11-29T15:52:32+00:00
+471f1af1,Bosqueville,boys,2026-11-29T15:52:32+00:00
+2c92069e,Boswell,boys,2026-11-29T15:52:32+00:00
+12b8c8e1,Bowie,boys,2026-11-29T15:52:32+00:00
+d0d412a5,Bowie,boys,2026-11-29T15:52:32+00:00
+719ad308,Boyd,boys,2026-11-29T15:52:32+00:00
+db2da669,Brackenridge,boys,2026-11-29T15:52:32+00:00
+0797bfcd,Brandeis,boys,2026-11-29T15:52:32+00:00
+c783d585,Brazos Christian,boys,2026-11-29T15:52:32+00:00
+52172acd,Brazosport,boys,2026-11-29T15:52:32+00:00
+eda87dad,Brazoswood,boys,2026-11-29T15:52:32+00:00
+b4c45643,Breckenridge,boys,2026-11-29T15:52:32+00:00
+836a0cd1,Brentwood Christian,boys,2026-11-29T15:52:32+00:00
+d4bb483e,Brewer,boys,2026-11-29T15:52:32+00:00
+c1fbfb8d,Bridge City,boys,2026-11-29T15:52:32+00:00
+b6d83e40,Bridgeland,boys,2026-11-29T15:52:32+00:00
+257d34de,Bridgeport,boys,2026-11-29T15:52:32+00:00
+4677beb9,Broaddus,boys,2026-11-29T15:52:32+00:00
+0e1ad0e3,Brock,boys,2026-11-29T15:52:32+00:00
+667fec53,Brook Hill,boys,2026-11-29T15:52:32+00:00
+6a07e112,Brownfield,boys,2026-11-29T15:52:32+00:00
+b681a560,Brownsboro,boys,2026-11-29T15:52:32+00:00
+8a4b5d8d,Brownwood,boys,2026-11-29T15:52:32+00:00
+bf3dcf75,Bruceville-Eddy,boys,2026-11-29T15:52:32+00:00
+8835e5a5,Buena Vista,boys,2026-11-29T15:52:32+00:00
+8c6b258e,Bullard,boys,2026-11-29T15:52:32+00:00
+4c6f1c10,Buna,boys,2026-11-29T15:52:32+00:00
+eadbdf2f,Burbank,boys,2026-11-29T15:52:32+00:00
+e21a2b35,Burleson,boys,2026-11-29T15:52:32+00:00
+928a2de7,Burton,boys,2026-11-29T15:52:32+00:00
+9784664b,Bynum,boys,2026-11-29T15:52:32+00:00
+2f197e09,Byron Nelson,boys,2026-11-29T15:52:32+00:00
+f0fde8bd,CCVM,boys,2026-11-29T15:52:32+00:00
+55a8e3f6,Caddo Mills,boys,2026-11-29T15:52:32+00:00
+33698666,Calallen,boys,2026-11-29T15:52:32+00:00
+c33f108a,Calhoun,boys,2026-11-29T15:52:32+00:00
+c8494ffc,Callisburg,boys,2026-11-29T15:52:32+00:00
+19103445,Caney Creek,boys,2026-11-29T15:52:32+00:00
+64108f0e,Canton,boys,2026-11-29T15:52:32+00:00
+174a0ac8,Canyon,boys,2026-11-29T15:52:32+00:00
+f245a6bc,Canyon,boys,2026-11-29T15:52:32+00:00
+27fd61e9,Caprock,boys,2026-11-29T15:52:32+00:00
+6195d84f,Captain Shreve,boys,2026-11-29T15:52:32+00:00
+d3f38edd,Carroll,boys,2026-11-29T15:52:32+00:00
+54b8cd69,Castleberry,boys,2026-11-29T15:52:32+00:00
+a3d972a2,Cayuga,boys,2026-11-29T15:52:32+00:00
+e45e582f,Cedar Creek,boys,2026-11-29T15:52:32+00:00
+874602c4,Cedar Park,boys,2026-11-29T15:52:32+00:00
+86255d97,Cedar Ridge,boys,2026-11-29T15:52:32+00:00
+a779a2c9,Celina,boys,2026-11-29T15:52:32+00:00
+4f67c703,Center,boys,2026-11-29T15:52:32+00:00
+e8b3797e,Center Point,boys,2026-11-29T15:52:32+00:00
+c5bfd0a5,Centerville,boys,2026-11-29T15:52:32+00:00
+e04d8903,Central Catholic,boys,2026-11-29T15:52:32+00:00
+b03b0e8c,Central Heights,boys,2026-11-29T15:52:32+00:00
+7ce78471,Cesar E. Chavez,boys,2026-11-29T15:52:32+00:00
+59afadf6,Channelview,boys,2026-11-29T15:52:32+00:00
+04bf0891,Chaparral,boys,2026-11-29T15:52:32+00:00
+2aaba579,Chapel Hill,boys,2026-11-29T15:52:32+00:00
+aadeac68,Charlotte,boys,2026-11-29T15:52:32+00:00
+07bc2eff,Chester,boys,2026-11-29T15:52:32+00:00
+b12af79d,Chico,boys,2026-11-29T15:52:32+00:00
+8563cd02,Childress,boys,2026-11-29T15:52:32+00:00
+6c3f2ea6,Chillicothe,boys,2026-11-29T15:52:32+00:00
+5a9ab198,China Spring,boys,2026-11-29T15:52:32+00:00
+df400462,Chireno,boys,2026-11-29T15:52:32+00:00
+d880a262,Christ Academy,boys,2026-11-29T15:52:32+00:00
+65eef000,Christ the King Cathedral,boys,2026-11-29T15:52:32+00:00
+9785559a,Christian Heritage,boys,2026-11-29T15:52:32+00:00
+e2ed6c53,Christian Heritage,boys,2026-11-29T15:52:32+00:00
+c4a25a19,Christoval,boys,2026-11-29T15:52:32+00:00
+19a14813,Cinco Ranch,boys,2026-11-29T15:52:32+00:00
+899e1a48,Clarendon,boys,2026-11-29T15:52:32+00:00
+bf989c19,Clark,boys,2026-11-29T15:52:32+00:00
+e538c3a4,Claude,boys,2026-11-29T15:52:32+00:00
+fa03ec47,Clear Brook,boys,2026-11-29T15:52:32+00:00
+6c382b2d,Clear Creek,boys,2026-11-29T15:52:32+00:00
+35af8211,Clear Falls,boys,2026-11-29T15:52:32+00:00
+93e448a3,Clear Springs,boys,2026-11-29T15:52:32+00:00
+77dbddc0,Cleburne,boys,2026-11-29T15:52:32+00:00
+5577caed,Clemens,boys,2026-11-29T15:52:32+00:00
+841dd2cd,Cleveland,boys,2026-11-29T15:52:32+00:00
+09816b0e,Clifton,boys,2026-11-29T15:52:32+00:00
+5a8481e8,Clyde,boys,2026-11-29T15:52:32+00:00
+ba356691,Coldspring-Oakhurst,boys,2026-11-29T15:52:32+00:00
+740dd607,Cole,boys,2026-11-29T15:52:32+00:00
+846552d8,Coleman,boys,2026-11-29T15:52:32+00:00
+b4221f3b,College Station,boys,2026-11-29T15:52:32+00:00
+cd55b9aa,Colleyville Heritage,boys,2026-11-29T15:52:32+00:00
+f1d55a57,Colmesneil,boys,2026-11-29T15:52:32+00:00
+50c71f5d,Colorado,boys,2026-11-29T15:52:32+00:00
+924bd0f7,Columbia,boys,2026-11-29T15:52:32+00:00
+f2f76b6d,Comanche,boys,2026-11-29T15:52:32+00:00
+cf302cba,Como-Pickton,boys,2026-11-29T15:52:32+00:00
+3b201cd7,Connally,boys,2026-11-29T15:52:32+00:00
+cad40472,Conrad,boys,2026-11-29T15:52:32+00:00
+1ac86f83,Coolidge,boys,2026-11-29T15:52:32+00:00
+55e7ef00,Cooper,boys,2026-11-29T15:52:32+00:00
+aea0faaf,Cooper,boys,2026-11-29T15:52:32+00:00
+4be0fbea,Coppell,boys,2026-11-29T15:52:32+00:00
+caaa42e0,Copperas Cove,boys,2026-11-29T15:52:32+00:00
+f122ded9,Coram Deo Academy,boys,2026-11-29T15:52:32+00:00
+0d4488fa,Cornerstone Christian,boys,2026-11-29T15:52:32+00:00
+4a1e4cd2,Coronado,boys,2026-11-29T15:52:32+00:00
+f423dd09,Corpus Christi Moody,boys,2026-11-29T15:52:32+00:00
+fafabf5a,Corrigan-Camden,boys,2026-11-29T15:52:32+00:00
+3aabfe7c,Covenant,boys,2026-11-29T15:52:32+00:00
+46fbf069,Crane,boys,2026-11-29T15:52:32+00:00
+7bad2a6f,Creek View,boys,2026-11-29T15:52:32+00:00
+e0857736,Creekview,boys,2026-11-29T15:52:32+00:00
+4ac83942,Crockett,boys,2026-11-29T15:52:32+00:00
+eda24f7a,Crosby,boys,2026-11-29T15:52:32+00:00
+16892cf3,Crosbyton,boys,2026-11-29T15:52:32+00:00
+a124a966,Cross Plains,boys,2026-11-29T15:52:32+00:00
+f4cac4ab,Cross Roads,boys,2026-11-29T15:52:32+00:00
+0664c05c,Crowell,boys,2026-11-29T15:52:32+00:00
+8245e5ef,Crowley,boys,2026-11-29T15:52:32+00:00
+629fea1d,Crystal City,boys,2026-11-29T15:52:32+00:00
+4a2ccf17,Cuero,boys,2026-11-29T15:52:32+00:00
+ad8a237b,Cumberland Academy,boys,2026-11-29T15:52:32+00:00
+78ecb221,Cumby,boys,2026-11-29T15:52:32+00:00
+a4820d85,Cushing,boys,2026-11-29T15:52:32+00:00
+8f3c03df,Cypress Christian,boys,2026-11-29T15:52:32+00:00
+12c37b93,Cypress Creek,boys,2026-11-29T15:52:32+00:00
+9426bc41,Cypress Falls,boys,2026-11-29T15:52:32+00:00
+3f5f5faf,Cypress Lakes,boys,2026-11-29T15:52:32+00:00
+d674984e,Cypress Park,boys,2026-11-29T15:52:32+00:00
+926c1b16,Cypress Ranch,boys,2026-11-29T15:52:32+00:00
+1fca1ef4,Cypress Ridge,boys,2026-11-29T15:52:32+00:00
+35d647be,Cypress Springs,boys,2026-11-29T15:52:32+00:00
+775f0480,Cypress Woods,boys,2026-11-29T15:52:32+00:00
+d59d5e4a,D'Hanis,boys,2026-11-29T15:52:32+00:00
+9820a607,DaVinci Academy,boys,2026-11-29T15:52:32+00:00
+2693b06c,Dalhart,boys,2026-11-29T15:52:32+00:00
+1ce2d72b,Dallas Christian,boys,2026-11-29T15:52:32+00:00
+3365a4cd,Dallas Jesuit,boys,2026-11-29T15:52:32+00:00
+4eedaac9,Dawson,boys,2026-11-29T15:52:32+00:00
+c4980880,Dayton,boys,2026-11-29T15:52:32+00:00
+80384819,Decatur,boys,2026-11-29T15:52:32+00:00
+768197dc,Deer Park,boys,2026-11-29T15:52:32+00:00
+7d7af44a,Del Rio,boys,2026-11-29T15:52:32+00:00
+d023433f,Del Valle,boys,2026-11-29T15:52:32+00:00
+67a99499,Denison,boys,2026-11-29T15:52:32+00:00
+8b7a99b2,Denver City,boys,2026-11-29T15:52:32+00:00
+7949104d,Detroit,boys,2026-11-29T15:52:32+00:00
+715d688c,Devine,boys,2026-11-29T15:52:32+00:00
+8e9ef470,Diamond Hill-Jarvis,boys,2026-11-29T15:52:32+00:00
+1b88ec6d,Diboll,boys,2026-11-29T15:52:32+00:00
+98e34ba4,Dimmitt,boys,2026-11-29T15:52:32+00:00
+4522bb97,Dobie,boys,2026-11-29T15:52:32+00:00
+c60e5acd,Donna,boys,2026-11-29T15:52:32+00:00
+dacf9ced,Donna North,boys,2026-11-29T15:52:32+00:00
+c9cc3acb,Douglass,boys,2026-11-29T15:52:32+00:00
+b1d0d71b,Dripping Springs,boys,2026-11-29T15:52:32+00:00
+6e957d3d,Dublin,boys,2026-11-29T15:52:32+00:00
+3a07b229,Dumas,boys,2026-11-29T15:52:32+00:00
+d470a1c8,Dunbar,boys,2026-11-29T15:52:32+00:00
+556cde7f,Duncanville,boys,2026-11-29T15:52:32+00:00
+2a0563b4,Dynamic Prep,boys,2026-11-29T15:52:32+00:00
+437befd3,Early,boys,2026-11-29T15:52:32+00:00
+bb85ebc9,East Central,boys,2026-11-29T15:52:32+00:00
+fc546d62,East View,boys,2026-11-29T15:52:32+00:00
+bc9dedb6,Eastern Hills,boys,2026-11-29T15:52:32+00:00
+721a35c2,Eastland,boys,2026-11-29T15:52:32+00:00
+eae74343,Economedes,boys,2026-11-29T15:52:32+00:00
+e2722ccc,Ector,boys,2026-11-29T15:52:32+00:00
+4fe7d2d4,Edinburg,boys,2026-11-29T15:52:32+00:00
+85ffe074,Edison,boys,2026-11-29T15:52:32+00:00
+9e324432,Electra,boys,2026-11-29T15:52:32+00:00
+86d83ae5,Elgin,boys,2026-11-29T15:52:32+00:00
+33b9aee3,Ellison,boys,2026-11-29T15:52:32+00:00
+6d1a9a0a,Elysian Fields,boys,2026-11-29T15:52:32+00:00
+9feebc51,Emerson,boys,2026-11-29T15:52:32+00:00
+08c3914f,Emery/Weiner,boys,2026-11-29T15:52:32+00:00
+916f5473,Ennis,boys,2026-11-29T15:52:32+00:00
+82079ff8,Episcopal School of Dallas,boys,2026-11-29T15:52:32+00:00
+c2f0d976,Eula,boys,2026-11-29T15:52:32+00:00
+d39669d9,Eustace,boys,2026-11-29T15:52:32+00:00
+4a8d1ca4,Evadale,boys,2026-11-29T15:52:32+00:00
+0a718d53,Evant,boys,2026-11-29T15:52:32+00:00
+902016bb,FFANG,boys,2026-11-29T15:52:32+00:00
+8d22d4e0,Fairfield,boys,2026-11-29T15:52:32+00:00
+68359232,Faith Academy,boys,2026-11-29T15:52:32+00:00
+9a1e401e,Faith Academy,boys,2026-11-29T15:52:32+00:00
+aa387743,Falfurrias,boys,2026-11-29T15:52:32+00:00
+18d95aa7,Farmersville,boys,2026-11-29T15:52:32+00:00
+83059ad9,Ferris,boys,2026-11-29T15:52:32+00:00
+76a5f286,First Baptist,boys,2026-11-29T15:52:32+00:00
+aaf46c53,Florence,boys,2026-11-29T15:52:32+00:00
+41061aea,Flour Bluff,boys,2026-11-29T15:52:32+00:00
+21763f59,Floydada,boys,2026-11-29T15:52:32+00:00
+85895d85,Ford,boys,2026-11-29T15:52:32+00:00
+675bd2c2,Forestburg,boys,2026-11-29T15:52:32+00:00
+638a88ef,Forney,boys,2026-11-29T15:52:32+00:00
+d8716d93,Forsan,boys,2026-11-29T15:52:32+00:00
+9512ac6f,Fort Bend Bush,boys,2026-11-29T15:52:32+00:00
+841642a7,Fort Bend Clements,boys,2026-11-29T15:52:32+00:00
+be81d4a8,Fort Bend Dulles,boys,2026-11-29T15:52:32+00:00
+f1ff28b5,Fort Bend Elkins,boys,2026-11-29T15:52:32+00:00
+435246ce,Fort Bend Hightower,boys,2026-11-29T15:52:32+00:00
+49287265,Fort Bend Kempner,boys,2026-11-29T15:52:32+00:00
+bf77e3be,Fort Bend Travis,boys,2026-11-29T15:52:32+00:00
+6162d4cc,Fort Bend Willowridge,boys,2026-11-29T15:52:32+00:00
+cf9cf3c3,Fort Stockton,boys,2026-11-29T15:52:32+00:00
+4b846568,Fort Worth Christian,boys,2026-11-29T15:52:32+00:00
+201fc6a6,Fort Worth THESA,boys,2026-11-29T15:52:32+00:00
+3642dac0,Fossil Ridge,boys,2026-11-29T15:52:32+00:00
+4c4cc036,Foster,boys,2026-11-29T15:52:32+00:00
+59289b15,Fox Tech,boys,2026-11-29T15:52:32+00:00
+8954684f,Franklin,boys,2026-11-29T15:52:32+00:00
+9214cc36,Fredericksburg,boys,2026-11-29T15:52:32+00:00
+14f65c67,Freeman,boys,2026-11-29T15:52:32+00:00
+596dc8e2,Freer,boys,2026-11-29T15:52:32+00:00
+021ae453,Frenship,boys,2026-11-29T15:52:32+00:00
+97bf7f69,Friendswood,boys,2026-11-29T15:52:32+00:00
+8d12a56a,Frisco,boys,2026-11-29T15:52:32+00:00
+aa070480,Fruitvale,boys,2026-11-29T15:52:32+00:00
+31c3502e,Fulshear,boys,2026-11-29T15:52:32+00:00
+e2461031,Gainesville,boys,2026-11-29T15:52:32+00:00
+96a7ae1b,Galena Park,boys,2026-11-29T15:52:32+00:00
+09f1753f,Garden City,boys,2026-11-29T15:52:32+00:00
+763e4bed,Garland,boys,2026-11-29T15:52:32+00:00
+bb5d34b9,Garner,boys,2026-11-29T15:52:32+00:00
+f2b27cb9,Garrison,boys,2026-11-29T15:52:32+00:00
+e62f86e8,Gary,boys,2026-11-29T15:52:32+00:00
+ecccd38a,Gatesville,boys,2026-11-29T15:52:32+00:00
+6820437d,Gateway Charter Academy,boys,2026-11-29T15:52:32+00:00
+349a0ad0,Geneva,boys,2026-11-29T15:52:32+00:00
+5d10452b,George Ranch,boys,2026-11-29T15:52:32+00:00
+ccc79ced,Glen Rose,boys,2026-11-29T15:52:32+00:00
+5416e04d,Glenn,boys,2026-11-29T15:52:32+00:00
+fdf9f6b0,Godley,boys,2026-11-29T15:52:32+00:00
+381e0e37,Goliad,boys,2026-11-29T15:52:32+00:00
+aa72e10f,Goodrich,boys,2026-11-29T15:52:32+00:00
+402bccac,Gorman,boys,2026-11-29T15:52:32+00:00
+9f989c39,Grace Prep,boys,2026-11-29T15:52:32+00:00
+8d721187,Granbury,boys,2026-11-29T15:52:32+00:00
+b5edbd10,Grand Oaks,boys,2026-11-29T15:52:32+00:00
+9e5b42bb,Grandview,boys,2026-11-29T15:52:32+00:00
+7ddaa698,Grapevine,boys,2026-11-29T15:52:32+00:00
+b76a816e,Great Hearts Monte Vista,boys,2026-11-29T15:52:32+00:00
+4b37a09f,Great Hearts Northern Oaks,boys,2026-11-29T15:52:32+00:00
+343c815e,Greenhill,boys,2026-11-29T15:52:32+00:00
+6666d86f,Greenville,boys,2026-11-29T15:52:32+00:00
+2a824672,Gregory-Portland,boys,2026-11-29T15:52:32+00:00
+b57622bb,Groesbeck,boys,2026-11-29T15:52:32+00:00
+0b122a86,Groveton,boys,2026-11-29T15:52:32+00:00
+1b6a867e,Gustine,boys,2026-11-29T15:52:32+00:00
+acbbe0e1,HCCSA,boys,2026-11-29T15:52:32+00:00
+910c8454,Hale Center,boys,2026-11-29T15:52:32+00:00
+33cebbc7,Hallsville,boys,2026-11-29T15:52:32+00:00
+ffa488aa,Haltom,boys,2026-11-29T15:52:32+00:00
+9b751eeb,Hampton Prep,boys,2026-11-29T15:52:32+00:00
+afe91e8d,Hamshire-Fannett,boys,2026-11-29T15:52:32+00:00
+d4d55598,Hanna,boys,2026-11-29T15:52:32+00:00
+8a8898e5,Hardin-Jefferson,boys,2026-11-29T15:52:32+00:00
+b7b7af93,Harker Heights,boys,2026-11-29T15:52:32+00:00
+1bf59c8f,Harlan,boys,2026-11-29T15:52:32+00:00
+3bb9ad06,Harlandale,boys,2026-11-29T15:52:32+00:00
+e45f8e5b,Harlingen,boys,2026-11-29T15:52:32+00:00
+9749f10d,Harlingen South,boys,2026-11-29T15:52:32+00:00
+8b7ec824,Harmony,boys,2026-11-29T15:52:32+00:00
+9a96c998,Harrold,boys,2026-11-29T15:52:32+00:00
+d297e2af,Hart,boys,2026-11-29T15:52:32+00:00
+87fe7765,Haskell,boys,2026-11-29T15:52:32+00:00
+1378d680,Hawkins,boys,2026-11-29T15:52:32+00:00
+97b0045f,Hays,boys,2026-11-29T15:52:32+00:00
+3ad5fd96,Hearne,boys,2026-11-29T15:52:32+00:00
+2d09ed32,Hebbronville,boys,2026-11-29T15:52:32+00:00
+a9ea4d9b,Hebron,boys,2026-11-29T15:52:32+00:00
+6d023138,Heights,boys,2026-11-29T15:52:32+00:00
+1970c8f2,Hemphill,boys,2026-11-29T15:52:32+00:00
+251bc135,Hendrickson,boys,2026-11-29T15:52:32+00:00
+9c7e823e,Henrietta,boys,2026-11-29T15:52:32+00:00
+fc403b0b,Hereford,boys,2026-11-29T15:52:32+00:00
+e30db99e,Heritage,boys,2026-11-29T15:52:32+00:00
+fd5515a5,Heritage Christian,boys,2026-11-29T15:52:32+00:00
+8948d7ec,Hermleigh,boys,2026-11-29T15:52:32+00:00
+5da6dd1c,Hidalgo Early College,boys,2026-11-29T15:52:32+00:00
+51e46c1d,High Island,boys,2026-11-29T15:52:32+00:00
+e0cef0c4,Highland,boys,2026-11-29T15:52:32+00:00
+cd50b7d5,Hillsboro,boys,2026-11-29T15:52:32+00:00
+1eb7e579,Holland,boys,2026-11-29T15:52:32+00:00
+8a35dd4f,Holliday,boys,2026-11-29T15:52:32+00:00
+f4b8f7a6,Holy Cross Catholic Academy,boys,2026-11-29T15:52:32+00:00
+cc9663bb,Hondo,boys,2026-11-29T15:52:32+00:00
+9efb114d,Hooks,boys,2026-11-29T15:52:32+00:00
+5e99d711,Houston Christian,boys,2026-11-29T15:52:32+00:00
+df0f175f,Houston Math Science & Tech,boys,2026-11-29T15:52:32+00:00
+53e9b6fe,Hudson,boys,2026-11-29T15:52:32+00:00
+cf398af9,Hughes Springs,boys,2026-11-29T15:52:32+00:00
+1f0ac32e,Hull-Daisetta,boys,2026-11-29T15:52:32+00:00
+54d423c9,Humble,boys,2026-11-29T15:52:32+00:00
+2cef3090,Huntington,boys,2026-11-29T15:52:32+00:00
+78b3b0c6,Hutto,boys,2026-11-29T15:52:32+00:00
+1641c44e,Hyde Park,boys,2026-11-29T15:52:32+00:00
+2286cead,Hyde Park,boys,2026-11-29T15:52:32+00:00
+5ba338bf,IDEA Sports Park,boys,2026-11-29T15:52:32+00:00
+cb1602f1,Idalou,boys,2026-11-29T15:52:32+00:00
+c1d54fa8,Independence,boys,2026-11-29T15:52:32+00:00
+fd5a25bc,Industrial,boys,2026-11-29T15:52:32+00:00
+4b9fcf10,Ingleside,boys,2026-11-29T15:52:32+00:00
+aadc12d0,Ingram Moore,boys,2026-11-29T15:52:32+00:00
+bfd82b89,Iowa Colony,boys,2026-11-29T15:52:32+00:00
+0523c679,Irion County,boys,2026-11-29T15:52:32+00:00
+63a2bbb8,Irving,boys,2026-11-29T15:52:32+00:00
+92bcfa86,Italy,boys,2026-11-29T15:52:32+00:00
+d09f92df,Itasca,boys,2026-11-29T15:52:32+00:00
+155dc05e,JS Clark Leadership Academy,boys,2026-11-29T15:52:32+00:00
+e67a87db,Jacksboro,boys,2026-11-29T15:52:32+00:00
+57767bc9,Jacksonville,boys,2026-11-29T15:52:32+00:00
+2a4e4517,Jarrell,boys,2026-11-29T15:52:32+00:00
+61d78e67,Jefferson,boys,2026-11-29T15:52:32+00:00
+89ef55c1,Jefferson,boys,2026-11-29T15:52:32+00:00
+bb06b35d,Jefferson,boys,2026-11-29T15:52:32+00:00
+28f5568c,Jersey Village,boys,2026-11-29T15:52:32+00:00
+5c24c9b5,Jim Hill,boys,2026-11-29T15:52:32+00:00
+7d5af367,Jim Ned,boys,2026-11-29T15:52:32+00:00
+31353776,John F. Kennedy,boys,2026-11-29T15:52:32+00:00
+389a2397,John Paul II,boys,2026-11-29T15:52:32+00:00
+5e71fcd3,John Paul II,boys,2026-11-29T15:52:32+00:00
+70eeef3f,Johnson,boys,2026-11-29T15:52:32+00:00
+b7b35422,Johnson,boys,2026-11-29T15:52:32+00:00
+c49a0b98,Jonesboro,boys,2026-11-29T15:52:32+00:00
+1fb7ad95,Jordan,boys,2026-11-29T15:52:32+00:00
+a2ce0b71,Joshua,boys,2026-11-29T15:52:32+00:00
+bd32cf42,Jubilee Brownsville,boys,2026-11-29T15:52:32+00:00
+0ce5b8dc,Judson,boys,2026-11-29T15:52:32+00:00
+65a6e9d7,KIPP Houston,girls,2026-11-29T20:52:58+00:00
+f522b4cb,KIPP Sunnyside,girls,2026-11-29T20:52:58+00:00
+eb9891a7,Katy,boys,2026-11-29T15:52:32+00:00
+5b5c9c50,Kaufman,boys,2026-11-29T15:52:32+00:00
+63481374,Keller,boys,2026-11-29T15:52:32+00:00
+9ceca5c9,Kelly Catholic,boys,2026-11-29T15:52:32+00:00
+e91e9c95,Kemp,boys,2026-11-29T15:52:32+00:00
+31d9790a,Kenedy,boys,2026-11-29T15:52:32+00:00
+26eac6d5,Kennard,boys,2026-11-29T15:52:32+00:00
+094645c9,Kennedale,boys,2026-11-29T15:52:32+00:00
+892b2a06,Killeen,boys,2026-11-29T15:52:32+00:00
+0fe067e2,King,boys,2026-11-29T15:52:32+00:00
+9f4e6bb4,King,boys,2026-11-29T15:52:32+00:00
+34ee72f2,Kingdom Prep Academy,boys,2026-11-29T15:52:32+00:00
+93aaa88f,Kingwood,boys,2026-11-29T15:52:32+00:00
+4e0f41d4,Kingwood Park,boys,2026-11-29T15:52:32+00:00
+8ede5cf2,Kirbyville,boys,2026-11-29T15:52:32+00:00
+0d4009d3,Klein Cain,boys,2026-11-29T15:52:32+00:00
+5fabc01f,Klein Forest,boys,2026-11-29T15:52:32+00:00
+61e648c1,Knippa,boys,2026-11-29T15:52:32+00:00
+06829c18,Kountze,boys,2026-11-29T15:52:32+00:00
+7cdbf1a0,Krum,boys,2026-11-29T15:52:32+00:00
+cc4e57f7,LBJ Austin,boys,2026-11-29T15:52:32+00:00
+cecec3d4,LEE,boys,2026-11-29T15:52:32+00:00
+8ab1bed3,LSSS,boys,2026-11-29T15:52:32+00:00
+c683ffae,La Grange,boys,2026-11-29T15:52:32+00:00
+4f5f5bf0,La Joya,boys,2026-11-29T15:52:32+00:00
+f88147c7,La Marque,boys,2026-11-29T15:52:32+00:00
+523ae181,La Porte,boys,2026-11-29T15:52:32+00:00
+b8d7c027,Lago Vista,boys,2026-11-29T15:52:32+00:00
+0b1597e7,Lake Belton,boys,2026-11-29T15:52:32+00:00
+5848b61f,Lake Country Christian,boys,2026-11-29T15:52:32+00:00
+4308c707,Lake Dallas,boys,2026-11-29T15:52:32+00:00
+4b731f39,Lake Highlands,boys,2026-11-29T15:52:32+00:00
+1bacfc47,Lake View,boys,2026-11-29T15:52:32+00:00
+7ca50f74,Lake Worth,boys,2026-11-29T15:52:32+00:00
+8109dbc0,Lakehill Prep,boys,2026-11-29T15:52:32+00:00
+40bbee4e,Lamar,boys,2026-11-29T15:52:32+00:00
+faa7802b,Lamar,boys,2026-11-29T15:52:32+00:00
+1aa7d810,Lampasas,boys,2026-11-29T15:52:32+00:00
+d8af3744,Langham Creek,boys,2026-11-29T15:52:32+00:00
+448edc27,Las Cruces,boys,2026-11-29T15:52:32+00:00
+1c7174d3,Latexo,boys,2026-11-29T15:52:32+00:00
+58064169,Leadership Prep,boys,2026-11-29T15:52:32+00:00
+eee2fbed,Leander,boys,2026-11-29T15:52:32+00:00
+e35373c7,Lebanon Trail,boys,2026-11-29T15:52:32+00:00
+97f20acf,Lee,boys,2026-11-29T15:52:32+00:00
+95c592de,Legacy,boys,2026-11-29T15:52:32+00:00
+e8d3cf93,Legacy Christian Academy,boys,2026-11-29T15:52:32+00:00
+d9aa8bcb,Legacy Prep Christian Academy,boys,2026-11-29T15:52:32+00:00
+f169e2e1,Legacy Ranch,boys,2026-11-29T15:52:32+00:00
+e8c4a24a,Leonard,boys,2026-11-29T15:52:32+00:00
+bb5eb106,Levelland,boys,2026-11-29T15:52:32+00:00
+929dcb6e,Lewisville,boys,2026-11-29T15:52:32+00:00
+a8d510cb,Liberty,boys,2026-11-29T15:52:32+00:00
+d39fe5fa,Liberty,boys,2026-11-29T15:52:32+00:00
+4927e3a1,Liberty-Eylau,boys,2026-11-29T15:52:32+00:00
+45718c90,Life Waxahachie,boys,2026-11-29T15:52:32+00:00
+d919ca8f,Lincoln,boys,2026-11-29T15:52:32+00:00
+473ca6df,Lindale,boys,2026-11-29T15:52:32+00:00
+43c8d17a,Lindsay,boys,2026-11-29T15:52:32+00:00
+76bd6c4d,Lingleville,boys,2026-11-29T15:52:32+00:00
+e6cb1374,Little Cypress-Mauriceville,boys,2026-11-29T15:52:32+00:00
+9d2d300e,Little River Academy,boys,2026-11-29T15:52:32+00:00
+86e9f7c8,Live Oak Classical,boys,2026-11-29T15:52:32+00:00
+3ded6b9e,Livingston,boys,2026-11-29T15:52:32+00:00
+0be14d71,Llano,boys,2026-11-29T15:52:32+00:00
+5e4df5fb,Lockhart,boys,2026-11-29T15:52:32+00:00
+a8c93b05,Logos Prep Academy,boys,2026-11-29T15:52:32+00:00
+41e931ec,London,boys,2026-11-29T15:52:32+00:00
+1e63bfb4,Lone Oak,boys,2026-11-29T15:52:32+00:00
+51e1d104,Lone Star,boys,2026-11-29T15:52:32+00:00
+2c86ab29,Longview,boys,2026-11-29T15:52:32+00:00
+da02fadb,Lopez,boys,2026-11-29T15:52:32+00:00
+b7fc40a8,Lorena,boys,2026-11-29T15:52:32+00:00
+441c8f24,Los Fresnos,boys,2026-11-29T15:52:32+00:00
+761e1afd,Lovejoy,boys,2026-11-29T15:52:32+00:00
+61673d6e,Loyola College Prep,boys,2026-11-29T15:52:32+00:00
+8b20ab8e,Lubbock,boys,2026-11-29T15:52:32+00:00
+e1ac5d72,Lubbock-Cooper,boys,2026-11-29T15:52:32+00:00
+da124586,Lueders-Avoca,boys,2026-11-29T15:52:32+00:00
+e8601a8f,Lufkin,boys,2026-11-29T15:52:32+00:00
+7bac5338,Luling,boys,2026-11-29T15:52:32+00:00
+1b439bbd,Lumberton,boys,2026-11-29T15:52:32+00:00
+5096bfd1,Lutheran,boys,2026-11-29T15:52:32+00:00
+1c4264cd,Lyford,boys,2026-11-29T15:52:32+00:00
+9f141ff5,Lytle,boys,2026-11-29T15:52:32+00:00
+e5cb974b,Mabank,boys,2026-11-29T15:52:32+00:00
+22e4ea77,MacArthur,boys,2026-11-29T15:52:32+00:00
+664cad5c,MacArthur,boys,2026-11-29T15:52:32+00:00
+d3ebefce,Macedonian Christian,boys,2026-11-29T15:52:32+00:00
+9e49511f,Madison,boys,2026-11-29T15:52:32+00:00
+1d8ce25d,Magnolia,boys,2026-11-29T15:52:32+00:00
+5e2b1f44,Magnolia West,boys,2026-11-29T15:52:32+00:00
+f499e413,Manvel,boys,2026-11-29T15:52:32+00:00
+b2725a12,Marble Falls,boys,2026-11-29T15:52:32+00:00
+195e7693,Marshall,boys,2026-11-29T15:52:32+00:00
+3732ac29,Marshall,boys,2026-11-29T15:52:32+00:00
+43b9ecdd,Mart,boys,2026-11-29T15:52:32+00:00
+4a1308a1,Martin,boys,2026-11-29T15:52:32+00:00
+a0a0f450,Martins Mill,boys,2026-11-29T15:52:32+00:00
+5ee9b8b8,Martinsville,boys,2026-11-29T15:52:32+00:00
+a48a5647,May,boys,2026-11-29T15:52:32+00:00
+6f5880cb,Mayde Creek,boys,2026-11-29T15:52:32+00:00
+465d5384,Maypearl,boys,2026-11-29T15:52:32+00:00
+f69339b5,McAllen Memorial,boys,2026-11-29T15:52:32+00:00
+2c5edbe3,McCallum,boys,2026-11-29T15:52:32+00:00
+8e64dd04,McCollum,boys,2026-11-29T15:52:32+00:00
+7a6c6f1b,McGregor,boys,2026-11-29T15:52:32+00:00
+7c2e1ed2,McKinney Boyd,boys,2026-11-29T15:52:32+00:00
+17439ec8,McKinney Christian Academy,boys,2026-11-29T15:52:32+00:00
+b5ff9109,McLeod,boys,2026-11-29T15:52:32+00:00
+911b66e7,McMullen County,boys,2026-11-29T15:52:32+00:00
+2af99086,McNeil,boys,2026-11-29T15:52:32+00:00
+88045c1b,Meadow,boys,2026-11-29T15:52:32+00:00
+20c6c691,Melissa,boys,2026-11-29T15:52:32+00:00
+77bbf87a,Memorial,boys,2026-11-29T15:52:32+00:00
+c280124c,Memorial,boys,2026-11-29T15:52:32+00:00
+e78f7230,Memorial,boys,2026-11-29T15:52:32+00:00
+4b415aa7,Memphis,boys,2026-11-29T15:52:32+00:00
+ccd24da9,Mercedes,boys,2026-11-29T15:52:32+00:00
+ed84ffea,Meridian,boys,2026-11-29T15:52:32+00:00
+49748ca3,Mesquite,boys,2026-11-29T15:52:32+00:00
+577f6b3c,Midland,boys,2026-11-29T15:52:32+00:00
+08079403,Midland Christian,boys,2026-11-29T15:52:32+00:00
+3b2b09f5,Midland Classical Academy,boys,2026-11-29T15:52:32+00:00
+d4915b03,Midlothian,boys,2026-11-29T15:52:32+00:00
+405e39bb,Midway,boys,2026-11-29T15:52:32+00:00
+68a80fa7,Midway,boys,2026-11-29T15:52:32+00:00
+372aa92e,Milano,boys,2026-11-29T15:52:32+00:00
+82c030b7,Milby,boys,2026-11-29T15:52:32+00:00
+8abfc59f,Miller,boys,2026-11-29T15:52:32+00:00
+8b5b23e8,Miller Grove,boys,2026-11-29T15:52:32+00:00
+b5368a33,Millsap,boys,2026-11-29T15:52:32+00:00
+1ad6ac8a,Mineral Wells,boys,2026-11-29T15:52:32+00:00
+353d6d32,Mission,boys,2026-11-29T15:52:32+00:00
+c8567519,Mission Veterans Memorial,boys,2026-11-29T15:52:32+00:00
+41acd295,Molina,boys,2026-11-29T15:52:32+00:00
+7995b72f,Monahans,boys,2026-11-29T15:52:32+00:00
+eb0a7251,Monterey,boys,2026-11-29T15:52:32+00:00
+d60711a7,Montgomery,boys,2026-11-29T15:52:32+00:00
+658dab8d,Montwood,boys,2026-11-29T15:52:32+00:00
+6a45390f,Moran,boys,2026-11-29T15:52:32+00:00
+b17e201f,Morton,boys,2026-11-29T15:52:32+00:00
+b5e657b1,Morton,boys,2026-11-29T15:52:32+00:00
+4d4ff908,Moulton,boys,2026-11-29T15:52:32+00:00
+d9384eb9,Mount Vernon,boys,2026-11-29T15:52:32+00:00
+f29f18b8,Mt. Enterprise,boys,2026-11-29T15:52:32+00:00
+44a227c9,Muleshoe,boys,2026-11-29T15:52:32+00:00
+b96ae312,Mullin,boys,2026-11-29T15:52:32+00:00
+a950501a,Munday,boys,2026-11-29T15:52:32+00:00
+a96a2141,NBCA,boys,2026-11-29T15:52:32+00:00
+001393ea,NVTO,boys,2026-11-29T15:52:32+00:00
+f1d2cc0b,Naaman Forest,boys,2026-11-29T15:52:32+00:00
+d88cc713,Nacogdoches,boys,2026-11-29T15:52:32+00:00
+849a7740,Natchitoches Central,boys,2026-11-29T15:52:32+00:00
+fb4113c9,Navarro,boys,2026-11-29T15:52:32+00:00
+3e1efaed,Navasota,boys,2026-11-29T15:52:32+00:00
+be4e404c,Nazareth,boys,2026-11-29T15:52:32+00:00
+4a31a92c,Nederland,boys,2026-11-29T15:52:32+00:00
+67de1d3e,New Caney,boys,2026-11-29T15:52:32+00:00
+62a58ab0,New Home,boys,2026-11-29T15:52:32+00:00
+df6a18a1,Newman Smith,boys,2026-11-29T15:52:32+00:00
+9f4777ec,Nimitz,boys,2026-11-29T15:52:32+00:00
+6b8bbbce,Nocona,boys,2026-11-29T15:52:32+00:00
+a32ceff1,Nolan Catholic,boys,2026-11-29T15:52:32+00:00
+4fc9dcd1,Non Varsity Opponent,boys,2026-11-29T15:52:32+00:00
+0fde41c8,Nordheim,boys,2026-11-29T15:52:32+00:00
+de80ccc0,Normangee,boys,2026-11-29T15:52:32+00:00
+581b20ea,North Dallas,boys,2026-11-29T15:52:32+00:00
+a21cddc5,North Hopkins,boys,2026-11-29T15:52:32+00:00
+71370ca8,North Lamar,boys,2026-11-29T15:52:32+00:00
+fc4f1466,North Side,boys,2026-11-29T15:52:32+00:00
+abf217f7,Northbrook,boys,2026-11-29T15:52:32+00:00
+28b42f49,Northeast Early College,boys,2026-11-29T15:52:32+00:00
+e29106f7,Northland Christian,boys,2026-11-29T15:52:32+00:00
+6d07ee0f,Northside,boys,2026-11-29T15:52:32+00:00
+f5396522,O'Connell,boys,2026-11-29T15:52:32+00:00
+185b1317,O'Connor,boys,2026-11-29T15:52:32+00:00
+cb656755,ON1 Prep Academy,boys,2026-11-29T15:52:32+00:00
+76f9f256,Oak Cliff Faith Family Academy,boys,2026-11-29T15:52:32+00:00
+d330a4be,Oak Ridge,boys,2026-11-29T15:52:32+00:00
+9c648b8b,Oakridge,boys,2026-11-29T15:52:32+00:00
+54799b3d,Oakwood,boys,2026-11-29T15:52:32+00:00
+0c62fe3a,Odessa,boys,2026-11-29T15:52:32+00:00
+44c5ec75,Olney,boys,2026-11-29T15:52:32+00:00
+91af814f,Olton,boys,2026-11-29T15:52:32+00:00
+b3d530ff,Onalaska,boys,2026-11-29T15:52:32+00:00
+688f290c,Orangefield,boys,2026-11-29T15:52:32+00:00
+a16278dc,Organ Mountain,boys,2026-11-29T15:52:32+00:00
+e0102cce,Ozen,boys,2026-11-29T15:52:32+00:00
+5a956896,Paducah,boys,2026-11-29T15:52:32+00:00
+5139deb1,Paetow,boys,2026-11-29T15:52:32+00:00
+3f7ced87,Palestine,boys,2026-11-29T15:52:32+00:00
+f93e2223,Palmer,boys,2026-11-29T15:52:32+00:00
+61345212,Palmview,boys,2026-11-29T15:52:32+00:00
+7c4c5c93,Palo Duro,boys,2026-11-29T15:52:32+00:00
+13a06156,Pantego Christian,boys,2026-11-29T15:52:32+00:00
+ba4ec0a4,Panther Creek,boys,2026-11-29T15:52:32+00:00
+7f2b9540,Parker-Tarrant HomeSchool,boys,2026-11-29T15:52:32+00:00
+b7c4d07d,Parkway,boys,2026-11-29T15:52:32+00:00
+96fd1b05,Paschal,boys,2026-11-29T15:52:32+00:00
+d81fbe77,Pearce,boys,2026-11-29T15:52:32+00:00
+d5f522b2,Pearsall,boys,2026-11-29T15:52:32+00:00
+e7ad4d9c,Peaster,boys,2026-11-29T15:52:32+00:00
+e7143c77,Permian,boys,2026-11-29T15:52:32+00:00
+c4e02e35,Perrin-Whitt,boys,2026-11-29T15:52:32+00:00
+935bd1e1,Petersburg,boys,2026-11-29T15:52:32+00:00
+c1746454,Petrolia,boys,2026-11-29T15:52:32+00:00
+924adaf4,Pewitt,boys,2026-11-29T15:52:32+00:00
+47648dd4,Pflugerville,boys,2026-11-29T15:52:32+00:00
+c8e0c678,Pflugerville Connally,boys,2026-11-29T15:52:32+00:00
+96e31ae8,Pharr-San Juan-Alamo Memorial,boys,2026-11-29T15:52:32+00:00
+46c93fbd,Pharr-San Juan-Alamo North,boys,2026-11-29T15:52:32+00:00
+25344d3c,Pieper,boys,2026-11-29T15:52:32+00:00
+e9327a8f,Pine Tree,boys,2026-11-29T15:52:32+00:00
+a9db6148,Pineywoods Community Academy,boys,2026-11-29T15:52:32+00:00
+2ca3712c,Pinkston,boys,2026-11-29T15:52:32+00:00
+90b59be3,Pioneer,boys,2026-11-29T15:52:32+00:00
+7380fad2,Pioneer Tech & Arts Academy,boys,2026-11-29T15:52:32+00:00
+6e4cd0e9,Plains,boys,2026-11-29T15:52:32+00:00
+36acc361,Plainview,boys,2026-11-29T15:52:32+00:00
+4c3acd9e,Plano,boys,2026-11-29T15:52:32+00:00
+6d2d144e,Plano East,boys,2026-11-29T15:52:32+00:00
+25d7c03e,Plano West,boys,2026-11-29T15:52:32+00:00
+15a3300a,Pleasant Grove,boys,2026-11-29T15:52:32+00:00
+12da6da1,Pleasanton,boys,2026-11-29T15:52:32+00:00
+1fbaea09,Poolville,boys,2026-11-29T15:52:32+00:00
+96083d72,Port Arthur Memorial,boys,2026-11-29T15:52:32+00:00
+293e3cd1,Port Isabel,boys,2026-11-29T15:52:32+00:00
+d45fe67b,Port Neches-Groves,boys,2026-11-29T15:52:32+00:00
+3ecc271b,Porter,boys,2026-11-29T15:52:32+00:00
+a15a8e1f,Porter,boys,2026-11-29T15:52:32+00:00
+cba50d7c,Post,boys,2026-11-29T15:52:32+00:00
+00675b34,Poteet,boys,2026-11-29T15:52:32+00:00
+5dd60dfc,Poteet,boys,2026-11-29T15:52:32+00:00
+1ff12aea,Prairiland,boys,2026-11-29T15:52:32+00:00
+d978f4b8,Prestonwood Christian,boys,2026-11-29T15:52:32+00:00
+98cd3931,Prince of Peace,boys,2026-11-29T15:52:32+00:00
+e268a588,Princeton,boys,2026-11-29T15:52:32+00:00
+b6c18ae1,Prosper,boys,2026-11-29T15:52:32+00:00
+22cebb58,Quanah,boys,2026-11-29T15:52:32+00:00
+921999b5,Queen City,boys,2026-11-29T15:52:32+00:00
+08a79b1f,Ralls,boys,2026-11-29T15:52:32+00:00
+3f856a70,Randall,boys,2026-11-29T15:52:32+00:00
+8edeaac4,Randle,boys,2026-11-29T15:52:32+00:00
+24fe53ee,Randolph,boys,2026-11-29T15:52:32+00:00
+e74bd9fa,Ray,boys,2026-11-29T15:52:32+00:00
+5351023e,Raymondville,boys,2026-11-29T15:52:32+00:00
+f6ec707a,Reagan,boys,2026-11-29T15:52:32+00:00
+20bd10d9,Reagan County,boys,2026-11-29T15:52:32+00:00
+6edfa2e8,Red Oak,boys,2026-11-29T15:52:32+00:00
+584d6af3,Red River,boys,2026-11-29T15:52:32+00:00
+9f3a5219,Redwater,boys,2026-11-29T15:52:32+00:00
+5b95ec09,Reedy,boys,2026-11-29T15:52:32+00:00
+9e128bdc,Regents,boys,2026-11-29T15:52:32+00:00
+30b4fd76,Rice,boys,2026-11-29T15:52:32+00:00
+8493540b,Richardson,boys,2026-11-29T15:52:32+00:00
+c9ab2215,Richland,boys,2026-11-29T15:52:32+00:00
+6c52102d,Ridge Point,boys,2026-11-29T15:52:32+00:00
+3be6a418,Riesel,boys,2026-11-29T15:52:32+00:00
+5224518e,Rio Grande City,boys,2026-11-29T15:52:32+00:00
+3a0687f6,Rio Hondo,boys,2026-11-29T15:52:32+00:00
+4bf1a13b,Rising Star,boys,2026-11-29T15:52:32+00:00
+9c043771,Rivercrest,boys,2026-11-29T15:52:32+00:00
+e54c2e64,Robstown,boys,2026-11-29T15:52:32+00:00
+1139dfe0,Roby,boys,2026-11-29T15:52:32+00:00
+5c18d170,Rocksprings,boys,2026-11-29T15:52:32+00:00
+2f9d779a,Rockwall,boys,2026-11-29T15:52:32+00:00
+67a5c354,Rockwall-Heath,boys,2026-11-29T15:52:32+00:00
+8dee9b95,Rogers,boys,2026-11-29T15:52:32+00:00
+79449fe6,Roma,boys,2026-11-29T15:52:32+00:00
+ab5c531b,Roosevelt,boys,2026-11-29T15:52:32+00:00
+ba7a97b9,Round Rock,boys,2026-11-29T15:52:32+00:00
+76679987,Round Rock Westwood,boys,2026-11-29T15:52:32+00:00
+39364f8f,Rouse,boys,2026-11-29T15:52:32+00:00
+9684836a,Rowe,boys,2026-11-29T15:52:32+00:00
+289a6016,Royse City,boys,2026-11-29T15:52:32+00:00
+0040b9eb,Rudder,boys,2026-11-29T15:52:32+00:00
+e78a3153,Runge,boys,2026-11-29T15:52:32+00:00
+7d335337,S & S Consolidated,boys,2026-11-29T15:52:32+00:00
+b2b38e37,SA Roosevelt,boys,2026-11-29T15:52:32+00:00
+060d403a,SAPHS,boys,2026-11-29T15:52:32+00:00
+139a82b3,SATLCA,boys,2026-11-29T15:52:32+00:00
+91032548,Sabinal,boys,2026-11-29T15:52:32+00:00
+2905abce,Sabine,boys,2026-11-29T15:52:32+00:00
+073547c6,Sabine Pass,boys,2026-11-29T15:52:32+00:00
+aa80daaa,Sachse,boys,2026-11-29T15:52:32+00:00
+19f276da,Saint Jo,boys,2026-11-29T15:52:32+00:00
+33ab004d,Saint Mary's Hall,boys,2026-11-29T15:52:32+00:00
+bd4dd10c,Salado,boys,2026-11-29T15:52:32+00:00
+aed29181,Saltillo,boys,2026-11-29T15:52:32+00:00
+3704f627,Sam Rayburn,boys,2026-11-29T15:52:32+00:00
+ccccec17,Sam Rayburn,boys,2026-11-29T15:52:32+00:00
+cd796baa,San Angelo HomeSchool,boys,2026-11-29T15:52:32+00:00
+4f1b40ba,San Antonio Christian,boys,2026-11-29T15:52:32+00:00
+72474c5c,San Antonio Memorial,boys,2026-11-29T15:52:32+00:00
+55e71a00,San Diego,boys,2026-11-29T15:52:32+00:00
+742f5069,San Perlita,boys,2026-11-29T15:52:32+00:00
+24c5d4d2,Sanger,boys,2026-11-29T15:52:32+00:00
+6a3aac06,Santa Fe,boys,2026-11-29T15:52:32+00:00
+53db58cd,Santa Gertrudis Academy,boys,2026-11-29T15:52:32+00:00
+3ebbd1b2,Santa Maria,boys,2026-11-29T15:52:32+00:00
+68bf4b0f,Santa Rosa,boys,2026-11-29T15:52:32+00:00
+afd064a9,Santo,boys,2026-11-29T15:52:32+00:00
+17b9da73,Schulenburg,boys,2026-11-29T15:52:32+00:00
+bfec43b0,Scurry-Rosser,boys,2026-11-29T15:52:32+00:00
+ca5d2b51,Seagraves,boys,2026-11-29T15:52:32+00:00
+ec178cdb,Seguin,boys,2026-11-29T15:52:32+00:00
+791701cc,Seminole,boys,2026-11-29T15:52:32+00:00
+94d4d871,Seymour,boys,2026-11-29T15:52:32+00:00
+a1f3294a,Shallowater,boys,2026-11-29T15:52:32+00:00
+746dda3f,Sharpstown,boys,2026-11-29T15:52:32+00:00
+c12d56d0,Shelbyville,boys,2026-11-29T15:52:32+00:00
+66185f95,Shepherd,boys,2026-11-29T15:52:32+00:00
+aa7866d1,Sherman,boys,2026-11-29T15:52:32+00:00
+6b86c6f0,Shoemaker,boys,2026-11-29T15:52:32+00:00
+aeed0f27,Silverton,boys,2026-11-29T15:52:32+00:00
+26f87451,Slocum,boys,2026-11-29T15:52:32+00:00
+9c4be553,Smithson Valley,boys,2026-11-29T15:52:32+00:00
+2cbe7421,Snook,boys,2026-11-29T15:52:32+00:00
+70639939,Snyder,boys,2026-11-29T15:52:32+00:00
+aefa113f,Somerset,boys,2026-11-29T15:52:32+00:00
+44c297f9,Somerset Academy Collegiate,boys,2026-11-29T15:52:32+00:00
+c65d657c,Somerville,boys,2026-11-29T15:52:32+00:00
+e2352974,Sonora,boys,2026-11-29T15:52:32+00:00
+f5a92668,Sotomayor,boys,2026-11-29T15:52:32+00:00
+8530c815,South Garland,boys,2026-11-29T15:52:32+00:00
+57adbc5a,South Hills,boys,2026-11-29T15:52:32+00:00
+f9ff48d2,South Houston,boys,2026-11-29T15:52:32+00:00
+7cb7e6a9,South Oak Cliff,boys,2026-11-29T15:52:32+00:00
+912dd3ea,South San Antonio,boys,2026-11-29T15:52:32+00:00
+edfcb165,Southcrest Christian,boys,2026-11-29T15:52:32+00:00
+fbce2bd4,Southlake Carroll,boys,2026-11-29T15:52:32+00:00
+1cdb7c94,Southside,boys,2026-11-29T15:52:32+00:00
+0be43533,Southwest,boys,2026-11-29T15:52:32+00:00
+3c8d3bbe,Southwest,boys,2026-11-29T15:52:32+00:00
+92239831,Southwest Legacy,boys,2026-11-29T15:52:32+00:00
+926cbc9b,Spearman,boys,2026-11-29T15:52:32+00:00
+e88f853d,Splendora,boys,2026-11-29T15:52:32+00:00
+000218c2,Spring,boys,2026-11-29T15:52:32+00:00
+fa7a6c61,Spring Hill,boys,2026-11-29T15:52:32+00:00
+43e360ae,Spring Woods,boys,2026-11-29T15:52:32+00:00
+e3eeb2ac,Springtown,boys,2026-11-29T15:52:32+00:00
+2f343f54,Spur,boys,2026-11-29T15:52:32+00:00
+10dfc2f0,St. Andrew's,boys,2026-11-29T15:52:32+00:00
+27a69e2f,St. Anthony,boys,2026-11-29T15:52:32+00:00
+8c096e8f,St. Augustine,boys,2026-11-29T15:52:32+00:00
+07d6dbed,St. Francis Episcopal,boys,2026-11-29T15:52:32+00:00
+a0623466,St. Joseph,boys,2026-11-29T15:52:32+00:00
+4d7f84d4,St. Joseph Academy,boys,2026-11-29T15:52:32+00:00
+bbf663fa,St. Paul,boys,2026-11-29T15:52:32+00:00
+f73107bd,St. Stephen's Episcopal,boys,2026-11-29T15:52:32+00:00
+576ba5ab,St. Thomas Catholic,boys,2026-11-29T15:52:32+00:00
+63c0c7fd,Sterling,boys,2026-11-29T15:52:32+00:00
+934fa0e4,Stevens,boys,2026-11-29T15:52:32+00:00
+a8a883aa,Stony Point,boys,2026-11-29T15:52:32+00:00
+83473951,Strake Jesuit,boys,2026-11-29T15:52:32+00:00
+db922f92,Stratford,boys,2026-11-29T15:52:32+00:00
+016461cc,Sulphur Springs,boys,2026-11-29T15:52:32+00:00
+7deffa9d,Sunnyvale,boys,2026-11-29T15:52:32+00:00
+e66503ab,Sweeny,boys,2026-11-29T15:52:32+00:00
+1a9fd993,Sweetwater,boys,2026-11-29T15:52:32+00:00
+00000000,TBA,boys,2026-11-29T15:52:32+00:00
+9d3e5490,TCPS,boys,2026-11-29T15:52:32+00:00
+57cd156b,Taft,boys,2026-11-29T15:52:32+00:00
+bfd4ea38,Taft,boys,2026-11-29T15:52:32+00:00
+502e62c9,Tahoka,boys,2026-11-29T15:52:32+00:00
+eec31149,Tarkington,boys,2026-11-29T15:52:32+00:00
+acf88208,Tascosa,boys,2026-11-29T15:52:32+00:00
+d935e76f,Tatum,boys,2026-11-29T15:52:32+00:00
+bc408fba,Taylor,boys,2026-11-29T15:52:32+00:00
+9c96e151,Teague,boys,2026-11-29T15:52:32+00:00
+83332060,Temple,boys,2026-11-29T15:52:32+00:00
+c708e4cf,Tenaha,boys,2026-11-29T15:52:32+00:00
+b1970802,Terrell,boys,2026-11-29T15:52:32+00:00
+e8e31b3e,Terry,boys,2026-11-29T15:52:32+00:00
+8c113220,Texas,boys,2026-11-29T15:52:32+00:00
+c2a86890,Texas Lions Academy,boys,2026-11-29T15:52:32+00:00
+428595e4,Texas Wind,boys,2026-11-29T15:52:32+00:00
+b99aa039,Texline,boys,2026-11-29T15:52:32+00:00
+31d78fa7,The Awty International,boys,2026-11-29T15:52:32+00:00
+15f74e18,The Colony,boys,2026-11-29T15:52:32+00:00
+a9887370,The Woodlands,boys,2026-11-29T15:52:32+00:00
+b8f03fd1,Thrall,boys,2026-11-29T15:52:32+00:00
+affb3d4b,Three Rivers,boys,2026-11-29T15:52:32+00:00
+0361f969,Throckmorton,boys,2026-11-29T15:52:32+00:00
+d19d4a63,Timber Creek,boys,2026-11-29T15:52:32+00:00
+2702ded0,Tivy,boys,2026-11-29T15:52:32+00:00
+d6fb5a7a,Tomball Memorial,boys,2026-11-29T15:52:32+00:00
+b4965d0e,Tompkins,boys,2026-11-29T15:52:32+00:00
+b6e1f3f8,Tournament Opponent,boys,2026-11-29T15:52:32+00:00
+60f817c9,Travis,boys,2026-11-29T15:52:32+00:00
+3275e086,Trenton,boys,2026-11-29T15:52:32+00:00
+764ab384,Trinity,boys,2026-11-29T15:52:32+00:00
+8cea4695,Trinity Christian,boys,2026-11-29T15:52:32+00:00
+fdebedfd,Trinity Christian,boys,2026-11-29T15:52:32+00:00
+ccc417f2,Trinity Christian Academy,boys,2026-11-29T15:52:32+00:00
+e37fd22c,Trinity Leadership,boys,2026-11-29T15:52:32+00:00
+0d10bc31,Troup,boys,2026-11-29T15:52:32+00:00
+f4d5b89b,Tuloso-Midway,boys,2026-11-29T15:52:32+00:00
+362898a4,Turner,boys,2026-11-29T15:52:32+00:00
+a0ac44ab,Tyler,boys,2026-11-29T15:52:32+00:00
+b8973f6f,Tyler HEAT,boys,2026-11-29T15:52:32+00:00
+67e3cacb,Tyler Legacy,boys,2026-11-29T15:52:32+00:00
+7ed36113,UME Preparatory Academy,boys,2026-11-29T15:52:32+00:00
+6f544e3b,Union Hill,boys,2026-11-29T15:52:32+00:00
+4a654ac5,United,boys,2026-11-29T15:52:32+00:00
+fecd5716,United South,boys,2026-11-29T15:52:32+00:00
+d4f668a7,University,boys,2026-11-29T15:52:32+00:00
+4eb51011,Uplift Ascend Prep,boys,2026-11-29T15:52:32+00:00
+4e277736,Uplift Elevate Prep,boys,2026-11-29T15:52:32+00:00
+e53e917c,Uvalde,boys,2026-11-29T15:52:32+00:00
+548d3823,Valley Mills,boys,2026-11-29T15:52:32+00:00
+4dc9e75d,Valley View,boys,2026-11-29T15:52:32+00:00
+da738fc5,Valley View,boys,2026-11-29T15:52:32+00:00
+991e7a51,Van,boys,2026-11-29T15:52:32+00:00
+92377b02,Van Alstyne,boys,2026-11-29T15:52:32+00:00
+bfe64fc4,Vandegrift,boys,2026-11-29T15:52:32+00:00
+0c22c784,Vanguard College Prep,boys,2026-11-29T15:52:32+00:00
+23bae8a4,Varsity Opponent,boys,2026-11-29T15:52:32+00:00
+7964636a,Vega,boys,2026-11-29T15:52:32+00:00
+5a7d7b93,Venus,boys,2026-11-29T15:52:32+00:00
+dc0d95b1,Veribest,boys,2026-11-29T15:52:32+00:00
+5b6e216b,Veritas Academy,boys,2026-11-29T15:52:32+00:00
+e418336a,Veritas Academy,boys,2026-11-29T15:52:32+00:00
+5987f6d0,Veterans Memorial,boys,2026-11-29T15:52:32+00:00
+5ca991db,Veterans Memorial,boys,2026-11-29T15:52:32+00:00
+6128279b,Vidor,boys,2026-11-29T15:52:32+00:00
+33e7d954,Village,boys,2026-11-29T15:52:32+00:00
+de413dd4,Village Tech,boys,2026-11-29T15:52:32+00:00
+447ed459,Waco,boys,2026-11-29T15:52:32+00:00
+5e9a169e,Wakeland,boys,2026-11-29T15:52:32+00:00
+7d929116,Wall,boys,2026-11-29T15:52:32+00:00
+2c0c2624,Waller,boys,2026-11-29T15:52:32+00:00
+0e9106ab,Walnut Grove,boys,2026-11-29T15:52:32+00:00
+a221d051,Waltrip,boys,2026-11-29T15:52:32+00:00
+27499ee4,Warren,boys,2026-11-29T15:52:32+00:00
+5c916530,Washington,boys,2026-11-29T15:52:32+00:00
+87734fb1,Weatherford,boys,2026-11-29T15:52:32+00:00
+387fc107,Weiss,boys,2026-11-29T15:52:32+00:00
+c56f03d1,Weslaco,boys,2026-11-29T15:52:32+00:00
+0fa7eda8,Weslaco East,boys,2026-11-29T15:52:32+00:00
+28a2a5f3,West,boys,2026-11-29T15:52:32+00:00
+99c8416b,West Brook,boys,2026-11-29T15:52:32+00:00
+53835be8,West Fork,boys,2026-11-29T15:52:32+00:00
+f2220563,West Hardin,boys,2026-11-29T15:52:32+00:00
+77188e18,West Mesquite,boys,2026-11-29T15:52:32+00:00
+80980c3e,West Orange-Stark,boys,2026-11-29T15:52:32+00:00
+fa11b3de,West Plains,boys,2026-11-29T15:52:32+00:00
+63db2671,West Texas,boys,2026-11-29T15:52:32+00:00
+58a0f2cb,Westbrook,boys,2026-11-29T15:52:32+00:00
+22b31822,Westbury Christian,boys,2026-11-29T15:52:32+00:00
+2660bce4,Westfield,boys,2026-11-29T15:52:32+00:00
+001aabf6,Westlake,boys,2026-11-29T15:52:32+00:00
+05364ca0,Westside,boys,2026-11-29T15:52:32+00:00
+ecec0419,Wharton,boys,2026-11-29T15:52:32+00:00
+ccab0eca,White,boys,2026-11-29T15:52:32+00:00
+5accade2,White Deer,boys,2026-11-29T15:52:32+00:00
+8a9d6afe,White Oak,boys,2026-11-29T15:52:32+00:00
+6bb655cf,Whitehouse,boys,2026-11-29T15:52:32+00:00
+d311ad59,Whitesboro,boys,2026-11-29T15:52:32+00:00
+144b3d5f,Whitewright,boys,2026-11-29T15:52:32+00:00
+c45dad56,Wildorado,boys,2026-11-29T15:52:32+00:00
+be659aa5,Willis,boys,2026-11-29T15:52:32+00:00
+3e4f3d68,Wills Point,boys,2026-11-29T15:52:32+00:00
+36c0cace,Wilson,boys,2026-11-29T15:52:32+00:00
+4ccbc2a2,Wimberley,boys,2026-11-29T15:52:32+00:00
+4757941c,Winn,boys,2026-11-29T15:52:32+00:00
+4ce9cd12,Winona,boys,2026-11-29T15:52:32+00:00
+1aa55529,Wolfe City,boys,2026-11-29T15:52:32+00:00
+c3a36505,Woodville,boys,2026-11-29T15:52:32+00:00
+430b5b93,Wortham,boys,2026-11-29T15:52:32+00:00
+2bcf80ae,Worthing,boys,2026-11-29T15:52:32+00:00
+11973648,Wylie,boys,2026-11-29T15:52:32+00:00
+e4827d31,Wylie,boys,2026-11-29T15:52:32+00:00
+c149e3e8,Yantis,boys,2026-11-29T15:52:32+00:00
+eb2ac5c9,Yavneh Academy,boys,2026-11-29T15:52:32+00:00
+445c3420,Yorktown,boys,2026-11-29T15:52:32+00:00
+eb6ff654,Young Men's Leadership Academy,boys,2026-11-29T15:52:32+00:00
+53ead7c1,Zapata,boys,2026-11-29T15:52:32+00:00
+637a439c,Zephyr,boys,2026-11-29T15:52:32+00:00

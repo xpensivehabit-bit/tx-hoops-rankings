@@ -1,0 +1,5 @@
+batch_id,gender,game_date,captured_at,mode,page_games,page_summary_count,rows_received,teams_received,keys_fnv,db_keys_fnv,complete,file
+g10202026-mx2bfdge,girls,2026-10-20,2026-11-29T20:52:58+00:00,full,0,0,0,0,811c9dc5,811c9dc5,1,snapshots/2026-10-20/girls_g10202026-mx2bfdge.txt
+g10282026-mx2bfemu,girls,2026-10-28,2026-11-29T20:52:58+00:00,delta,1,1,1,2,5791d538,5791d538,1,snapshots/2026-10-28/girls_g10282026-mx2bfemu.txt
+b11242026-mx20l4ez,boys,2026-11-24,2026-11-29T15:52:32+00:00,full,477,477,477,881,8b13cb6e,8b13cb6e,1,snapshots/2026-11-24/boys_b11242026-mx20l4ez.txt
+b11242026-mx2bfjj4,boys,2026-11-24,2026-11-29T20:52:58+00:00,delta,477,477,10,0,8b13cb6e,8b13cb6e,1,snapshots/2026-11-24/boys_b11242026-mx2bfjj4.txt

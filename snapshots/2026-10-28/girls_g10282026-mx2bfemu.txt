@@ -1,0 +1,5 @@
+H|g10282026-mx2bfemu|10/28/2026|girls|1|1|1|2|1|delta|5791d538
+T|f522b4cb|KIPP Sunnyside
+T|65a6e9d7|KIPP Houston
+G|788e10a6b6bc|f522b4cb|34|65a6e9d7|21|F
+C|0|3|e51fc6f3
