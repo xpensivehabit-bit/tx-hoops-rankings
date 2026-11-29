@@ -1,0 +1,23 @@
+H|b11022026-mx2gn74v|11/02/2026|boys|9|9|9|10|1|delta|055072e9
+T|d1ad237b|Clariden
+T|ae36250c|Coram Deo Academy Rhetoric
+T|933d34b9|River City Believers Academy
+T|9aec9c81|Griffin School
+T|cc926ee0|Harmony Science Academy
+T|1cc726a9|Harmony Science Academy
+T|0c3b3afe|KIPP University Prep
+T|540aeaad|JLVUP
+T|4a2faecd|ILTG
+T|8b6a9573|Legacy Prep
+G|cf3280c60fe0|d1ad237b|35|ae36250c|30|F
+G|a5d34a4ae432|u:Texas Empowerment Academy||u:East Austin College Prep||M
+U|a5d34a4ae432|cfae71cd,789565ee
+G|85bc1afd0952|u:BACHS|47|u:Varsity Opponent|45|F
+U|85bc1afd0952|23bae8a4,511f19ae
+G|dcb906b55143|4fc9dcd1|47|933d34b9|45|F
+G|d62e5baaed3e|9aec9c81|45|cc926ee0|67|F
+G|bac83eeb487a|b69e884a|111|1cc726a9|27|F
+G|e4dfbd121112|0c3b3afe|59|540aeaad|62|F
+G|6498b64f2020|4a2faecd|10|58064169|74|F
+G|c50041733d2a|59e8abc8|110|8b6a9573|19|F
+C|0|21|a88fd091

@@ -1,0 +1,46 @@
+H|b11092026-mx2gsrn6|11/09/2026|boys|29|29|29|9|1|delta|f169da3f
+T|ca34546f|Holy Cross Christian Academy
+T|534331f8|KIPP Somos Collegiate
+T|ac4d6a68|SBUM
+T|bb7e7b23|SBUM
+T|227a6f6e|IDEA Pharr
+T|329f287d|Plainview Classical Academy
+T|4583e3df|ILTKW
+T|c0c54ea3|IDEA Rise College Prep
+T|b8ba8e6a|Marine Military Academy
+G|3582558c86bf|1b439bbd||4a31a92c||M
+G|86d4aa010e96|fea8d21f|58|2c92069e|80|F
+G|f60c292e967e|u:Non Varsity Opponent|18|u:Valor Kyle|49|F
+U|f60c292e967e|28399bff,4fc9dcd1
+G|ea6663031d42|7aef9350||4a31a92c||M
+G|dd4124758d4e|ca34546f|7|d94c0f1d|98|F
+G|bb2d71e5873e|201fc6a6|30|f24e9c8c|68|F
+G|96f5147674d9|13a06156|36|a32ceff1|71|F
+G|7c48701fcb0f|u:Austin Peace Academy|28|u:Texas Empowerment Academy|43|F
+U|7c48701fcb0f|789565ee,b872c416
+G|369489fcd82e|b76a816e|53|23bae8a4|25|F
+G|6d4ea7b2f3d3|u:PTAAM|42|u:Atlas Prep|49|F
+U|6d4ea7b2f3d3|70ea3b7a,b58cfaab
+G|ff6bc1839d74|u:Great Hearts Irving||u:Founders Classical Academy||M
+U|ff6bc1839d74|dba45dd4,7ccfe446
+G|a69f99af7267|23bae8a4|31|19f27531|67|F
+G|3eb400673046|933d34b9|36|534331f8|50|F
+G|455da64e1bf9|ac4d6a68|37|bb7e7b23|21|F
+G|d37197ed9112|902016bb|53|af192c07|38|F
+G|659fc08b83eb|603db62b|67|227a6f6e|25|F
+G|b6630f179a25|u:Shady Acres Christian|54|u:Briarwood|29|F
+U|b6630f179a25|2665e7e9,911e2af7
+G|a12c116228f5|e66c26a2|67|d1ad237b|65|F
+G|4fb51839442e|4eb51011|42|4e277736|77|F
+G|80b0a1c159f3|102c25ee|48|5b6e216b|63|F
+G|75c96752cf51|c3fa9385|30|90501aa5|56|F
+G|0e7980d8a789|9d756e68|33|2ed1fb6f|82|F
+G|5ae330634ab5|u:Varsity Opponent|25|u:South Texas Christian Academy|58|F
+U|5ae330634ab5|cef48044,23bae8a4
+G|116c1c65ae89|f4b8f7a6|63|329f287d|42|F
+G|ac06d879c24d|0c3b3afe|59|23bae8a4|29|F
+G|ed697042dd6c|4583e3df|58|33e7d954|73|F
+G|0070c1d021f5|0cc2efc8|50|c0c54ea3|40|F
+G|7d286d73de35|23bae8a4|22|a374176c|63|F
+G|de34f48ab79d|b8ba8e6a|77|23bae8a4|52|F
+C|0|44|b7a05d4a

@@ -1,0 +1,21 @@
+H|b11112026-mx2gwusd|11/11/2026|boys|13|13|13|5|1|delta|b2348d62
+T|df21220b|Valor Leander
+T|cf2a3a28|IDEA Montopolis
+T|320de46f|IDEA Round Rock Tech
+T|45962d0a|Advantage Academy
+T|06fde935|IDEA Bluff Springs
+G|ca58f9312ec4|d15c6397||cecec3d4||M
+G|65d4723eae60|57adbc5a|37|7ca50f74|54|F
+G|cd4704c99ce0|9aec9c81|43|f61da986|36|F
+G|8dc028646fb2|df21220b|35|28399bff|60|F
+G|d5343fca9da2|cf2a3a28|16|320de46f|52|F
+G|16f95c80d363|c2a86890|62|10dfc2f0|54|F
+G|dcff87de1c3f|ac8b5b94|59|de239b8c|103|F
+G|3e08191045d7|e29106f7|53|f5e6ad07|81|F
+G|7f4956f8d1f9|45962d0a|38|19f27531|103|F
+G|69252376eea0|9b751eeb|50|23bae8a4|43|F
+G|c787f43c7497|cc926ee0|20|06fde935|28|F
+G|be0597118073|23bae8a4|24|58064169|97|F
+G|3687983d8f58|u:ON1 Prep Academy|38|u:BigTyme Prep Academy|85|F
+U|3687983d8f58|511ac99f,cb656755
+C|0|19|54bc7125

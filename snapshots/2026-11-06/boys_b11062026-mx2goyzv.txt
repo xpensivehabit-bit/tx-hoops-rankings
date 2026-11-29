@@ -1,0 +1,76 @@
+H|b11062026-mx2goyzv|11/06/2026|boys|50|50|50|21|1|delta|b3421d21
+T|28a16c58|DasCHE
+T|1884e1c3|CHSM
+T|48cf6a62|Great Hearts Invictus
+T|ca052c42|Concordia
+T|b070e868|Wayside: Sci-Tech
+T|4ee61939|Midessa
+T|7773eb69|Dallas HSAA
+T|c7bd91eb|Hill Country Christian
+T|fd2e7b3d|Winston
+T|4ea52a5d|HSIFW
+T|c82a9edf|Uplift Mighty Prep
+T|19f27531|Newman International Academy
+T|a76f232f|Covenant Academy
+T|e76c32b9|Meridian
+T|bb57cf0a|Savio
+T|b5cabfce|GHSA
+T|90c11ac1|Cristo Rey Dallas College Prep
+T|d46425fe|Longview Christian
+T|f2e55ea5|ACPA
+T|35ad9fb9|John Paul II
+T|b42b9786|Poetry Community Christian
+G|77abc0a3389a|9f989c39|98|389a2397|72|F
+G|69da5b5cfdd7|d978f4b8|64|2c505ced|71|F
+G|024c341b6333|ac8b5b94|60|836a0cd1|53|F
+G|d7d0bc73f239|f24e9c8c|46|08079403|35|F
+G|fd0e7f6100b5|584d6af3|56|f5e6ad07|68|F
+G|3b7c3f4a8578|201fc6a6|56|28a16c58|63|F
+G|16f4ef2852ae|9a1e401e|53|576ba5ab|87|F
+G|361f3c01d8ac|1884e1c3|45|f4389603|59|F
+G|0b5b67f184c0|de239b8c|93|8f3c03df|56|F
+G|16ce529ff6b5|48cf6a62|30|b76a816e|47|F
+G|70884e336014|ca052c42|35|b070e868|40|F
+G|68140202e482|1a7f185b|32|ae36250c|39|F
+G|6dd31355787d|0cc2efc8|64|cdb40745|55|F
+G|d5538413fc11|fa8fbda2|41|27a69e2f|67|F
+G|de186e2a76e2|f7a32595|46|7b29342d|69|F
+G|bf6796906acf|4ee61939|43|3b2b09f5|76|F
+G|824b8aaf09c0|7ccfe446|38|36ce375e|104|F
+G|d6995da1c8eb|9a1e401e|32|27a69e2f|57|F
+G|4a0eebb46346|7773eb69|62|584d6af3|47|F
+G|a77fe0ff6432|7f2b9540|78|201fc6a6|52|F
+G|2d52b9070ac5|c7bd91eb|60|8608a39c|73|F
+G|66817756dc49|6e4d8c1c|26|e10f1a67|75|F
+G|bde6cf40434a|d0268f8e|47|4e4786ce|43|F
+G|d7459ac1ece2|c3222e4d|27|9ea2b8bd|66|F
+G|bb87345086f3|23bae8a4|27|349a0ad0|56|F
+G|a9ef3732fc64|933d34b9|29|fd2e7b3d|63|F
+G|ed914464bee0|23bae8a4|27|8cea4695|78|F
+G|d7349690e9bc|4977f5a1|69|9aec9c81|72|F
+G|6b6d0a1231a8|e25ef575|39|4f1b40ba|68|F
+G|f532c4ee9a34|4ea52a5d|34|192d9b46|47|F
+G|403e72740970|c82a9edf||4eb51011||M
+G|b644f7c0ee98|19f27531|53|9b751eeb|41|F
+G|d389e9c9bc21|58064169|47|fdebedfd|72|F
+G|e2d0ca995b94|u:BACHS|41|u:Non Varsity Opponent|42|F
+U|e2d0ca995b94|4fc9dcd1,511f19ae
+G|425e6ffab7a8|c1d56df6|59|a76f232f|38|F
+G|22c679a84314|e04d8903|58|2c6be654|44|F
+G|98e458c1111c|e76c32b9|41|bb57cf0a|34|F
+G|df55dd16fafe|b5cabfce|34|d1ad237b|73|F
+G|51327dad4534|ccc417f2|67|6712f4de|34|F
+G|6878fa467a98|90c11ac1|30|36d002d1|87|F
+G|afb78dcc439a|686fabb3|54|d46425fe|47|F
+G|2c12d2d0b6f1|9ab1ec54|48|1cc726a9|51|F
+G|4641f734d1e7|f2e55ea5|14|c5502889|65|F
+G|963b3e69f684|35ad9fb9|48|5b6e216b|61|F
+G|4fa8b01d9906|u:Varsity Opponent|65|u:BigTyme Prep Academy|62|F
+U|4fa8b01d9906|511ac99f,23bae8a4
+G|1a027136f713|b42b9786|64|cc57c665|67|F
+G|fc36409f0525|c1d56df6|60|23bae8a4|38|F
+G|68761fcfee3e|aea8925c|35|d41c2bf4|70|F
+G|e7c6637b6885|u:Varsity Opponent|64|u:FFANB|62|F
+U|e7c6637b6885|c6938b35,23bae8a4
+G|b13ad5ecb2e9|40c21909|56|bdc7d4ae|80|F
+C|0|74|3bd184c0

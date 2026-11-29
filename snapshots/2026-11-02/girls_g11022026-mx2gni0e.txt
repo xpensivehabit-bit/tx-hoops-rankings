@@ -1,0 +1,11 @@
+H|g11022026-mx2gni0e|11/02/2026|girls|8|8|8|0|1|delta|5a75582a
+G|e34ba40fbb6b|921999b5||f74ad552||M
+G|546cdee9f65a|feb49ca4||f74ad552||M
+G|dea39565053a|8a35dd4f||d77ce962||M
+G|a232fc233a2b|cb1602f1||cb96270d||M
+G|df7fa8909069|u:East Austin College Prep||u:Texas Empowerment Academy||M
+U|df7fa8909069|789565ee,cfae71cd
+G|dfa2dc501ba8|1449efc9|26|f522b4cb|56|F
+G|daf9e9c59110|9aec9c81|19|cc926ee0|39|F
+G|439fc40b8aad|4a2faecd|32|58064169|7|F
+C|0|9|ad487fa7

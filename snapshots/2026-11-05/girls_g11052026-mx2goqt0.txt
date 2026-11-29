@@ -1,0 +1,36 @@
+H|g11052026-mx2goqt0|11/05/2026|girls|27|27|27|6|1|delta|7b3c0d22
+T|9b0575d8|Cornerstone Christian Academy
+T|0640407f|TWCA
+T|0e64931a|Incarnate Word Academy
+T|36d002d1|Southwest Christian School
+T|fde8af61|Valor Preparatory Academy
+T|c00b5b3d|Frassati Catholic
+G|03c44c17f52a|bbb8b0d3|32|dc99a26c|39|F
+G|4fd5dc67779e|83d5b723|23|fafabf5a|22|F
+G|4edc319662a9|d94c0f1d|62|de8433ff|23|F
+G|979f20f15f47|b83fcfeb|50|9b0575d8|49|F
+G|8dcd15ccf129|374962f8|19|33e7d954|45|F
+G|b728bd97e36d|8cea4695|102|23bae8a4|41|F
+G|793bc229ed40|e8d3cf93|28|5656a487|30|F
+G|5c8c9266d9a5|c5502889|52|23bae8a4|7|F
+G|f1b8bd48bba3|667fec53|54|9ea2b8bd|27|F
+G|94d01f5a41a6|0640407f|65|0e64931a|10|F
+G|5d81b6a3b389|197f14c5|42|4f1b40ba|35|F
+G|f7f961c3d876|fb1853cf||c45e2811||M
+G|5998933f2b4c|846ed0cb|22|b2fbb269|54|F
+G|e26e1b15959b|9ef6ddba|42|a96a2141|30|F
+G|745abe4e95ee|05c4103a|29|bfcdb0f3|21|F
+G|3012407380d6|36d002d1|59|d978f4b8|45|F
+G|21748b26d18f|d9aa8bcb|31|c49e5671|64|F
+G|1c9a76923c6a|e73f31cb|20|76a5f286|68|F
+G|dd06c56d38f1|52c6c512|20|5096bfd1|61|F
+G|abd10fddb9e8|3aabfe7c|45|eb2ac5c9|43|F
+G|f1e265d2b153|ccc417f2|35|6712f4de|24|F
+G|648dbc26931a|acbbe0e1|11|fde8af61|54|F
+G|301aecdd2e5f|ca943d19|44|ff819d7d|38|F
+G|7f082ba289e7|ac8b5b94|19|5840d99e|56|F
+G|333526dc809b|c00b5b3d||90501aa5||M
+G|9ebbf93246e8|c3222e4d|17|fdebedfd|35|F
+G|b2e655dd3745|u:DASH|16|u:Texas Truth HomeSchool|66|F
+U|b2e655dd3745|aee6f8ca,374962f8
+C|0|34|6e8b35a4

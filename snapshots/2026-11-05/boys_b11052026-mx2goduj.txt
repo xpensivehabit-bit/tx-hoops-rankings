@@ -1,0 +1,70 @@
+H|b11052026-mx2goduj|11/05/2026|boys|40|40|40|22|1|delta|9b463baf
+T|6c2c0829|Yes Prep Southwest
+T|78661454|Yes Prep Southside
+T|1e65eb7f|Texoma Christian
+T|28399bff|Valor Kyle
+T|ff819d7d|Faith Christian
+T|4e7d0c66|Dallas Christian Academy
+T|333ab33d|INWHS
+T|b6e54802|Legacy Christian Academy
+T|894a6b47|CCCA
+T|5656a487|Houston Adventist Academy
+T|a200d015|Shelton
+T|a259e4ba|Headwaters
+T|9ab1ec54|School of the Woods
+T|c5502889|Providence Academy
+T|fb1853cf|Harvest Christian
+T|c45e2811|Wichita Christian
+T|e66c26a2|Harvest Christian Academy
+T|b2fbb269|Victory Baptist Academy
+T|c49e5671|Rosehill Christian
+T|1b2c0b15|KIPP Austin Collegiate
+T|39f057ed|Spirit Life Academy
+T|c3fa9385|Founders Classical Academy
+G|3f8d0133a133|e10f1a67|52|2c505ced|42|F
+G|756844689758|5848b61f|38|17439ec8|71|F
+G|4774d17b0f01|d978f4b8|55|d0268f8e|50|F
+G|c0417c77cd20|389a2397|75|4e4786ce|62|F
+G|449baa701fe2|6c2c0829|31|78661454|12|F
+G|910a4faecb9b|6e4d8c1c|42|9f989c39|70|F
+G|144f290ee7d6|7fd74242|53|1e65eb7f|39|F
+G|e99c1420fe09|9e128bdc|92|28399bff|26|F
+G|49b009661f87|cfdc0021|40|a7479109|47|F
+G|6fc503e873f0|ca943d19|61|ff819d7d|51|F
+G|3faedb42540c|52c6c512|36|5096bfd1|45|F
+G|250a726009d6|d94c0f1d|75|de8433ff|77|F
+G|f3852330c8cd|u:Dallas Christian Academy|44|u:Mid-Missouri HomeSchool|54|F
+U|f3852330c8cd|9c0a5799,4e7d0c66
+G|d5919ffd1ab4|4e7d0c66|78|333ab33d|71|F
+G|c13ee5c5906d|b6e54802|14|894a6b47|78|F
+G|8ff2cad2ae27|e8d3cf93|54|5656a487|40|F
+G|4f6cbe2da2be|f122ded9|51|a200d015|47|F
+G|39dc3340a12b|2ed1fb6f|86|6432597b|60|F
+G|ddd127e786ee|9aec9c81|53|a259e4ba|13|F
+G|76fa542c580a|u:Varsity Opponent|24|u:Angleton Christian|77|F
+U|76fa542c580a|3a3722bf,23bae8a4
+G|fc9e676c2c85|13fff1e8|48|9ab1ec54|54|F
+G|ee173853b7d9|c5502889|61|23bae8a4|14|F
+G|4067aeb51f97|u:Dallas HSAA Red|66|u:Great Hearts Irving|33|F
+U|4067aeb51f97|7ccfe446,1a74165d
+G|0888e1710540|u:Uplift Luna Prep|40|u:Atlas Prep|50|F
+U|0888e1710540|70ea3b7a,37360b5b
+G|35f119c024b3|141136e3|34|6531e480|52|F
+G|000e40a62969|fb1853cf||c45e2811||M
+G|48e826706eb7|e66c26a2|57|c45e2811|23|F
+G|8d06c9f99bb9|u:Crestmont Christian Prep|35|u:Gateway Christian|43|F
+U|8d06c9f99bb9|646ebfaf,9fba232b
+G|63095b323ff4|9ef6ddba|73|a96a2141|85|F
+G|96a181c79102|846ed0cb|32|b2fbb269|62|F
+G|c73ff29936dd|7e8a1e39|55|1641c44e|79|F
+G|79cca90e3cb2|3a0d0145|62|02d7934e|64|F
+G|ee7de9dee71f|d9aa8bcb|62|c49e5671|45|F
+G|06f51f613062|33e7d954|41|e1e03b1c|31|F
+G|9a63c91d4d5f|1ce2d72b|24|4b846568|82|F
+G|f7698f69345f|1b2c0b15|21|dfc29e3e|96|F
+G|a448e18b7c47|39f057ed|37|dc99a26c|40|F
+G|0e88ed467435|4fc9dcd1|52|c3fa9385|48|F
+G|0d4d5081c917|5437577b|48|59e8abc8|100|F
+G|de69e9cdad8d|u:Varsity Opponent|32|u:Great Hearts Invictus|40|F
+U|de69e9cdad8d|48cf6a62,23bae8a4
+C|0|68|bd37db9a

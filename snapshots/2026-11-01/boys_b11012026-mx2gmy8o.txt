@@ -1,0 +1,5 @@
+H|b11012026-mx2gmy8o|11/01/2026|boys|2|2|2|0|1|delta|f10bf70a
+G|af57451b9823|u:Calvary Way Academy|83|u:Varsity Opponent|60|F
+U|af57451b9823|23bae8a4,73515a42
+G|7404f50e11e2|bdc7d4ae|56|23bae8a4|49|F
+C|0|3|ca9dbb37

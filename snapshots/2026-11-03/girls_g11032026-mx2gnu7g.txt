@@ -1,0 +1,45 @@
+H|g11032026-mx2gnu7g|11/03/2026|girls|35|35|35|7|1|delta|0ff43ab0
+T|877bb13a|Cranfills Gap
+T|36ce375e|North Hills Prep
+T|dba45dd4|Founders Classical Academy
+T|c45a8e96|Woden
+T|3800d49b|San Angelo Christian
+T|6e4d8c1c|Legacy Christian Academy
+T|0cc2efc8|Westlake Academy
+G|149359034bd4|ca5d2b51||a106980c||M
+G|4dbfd62b4ae7|5777d7b8||1a2f22a3||M
+G|dbbec8981f94|4fc9dcd1||53e9b6fe||M
+G|93433606e63a|9c043771||2e6d7bd4||M
+G|d84881a378d0|877bb13a||ce849043||M
+G|a34e47543a16|16892cf3||068d65cb||M
+G|5d62d2010cda|b6109570||7d929116||M
+G|f5fda38d0dcc|f88147c7|40|850020a1|44|F
+G|506374689e7c|u:Cherokee||u:Panther Creek||M
+U|506374689e7c|913eecca,ce3928dc
+G|6b2c4d13cd41|95cf8dfa||6c3f2ea6||M
+G|0a24a691103c|36ce375e|26|dba45dd4|29|F
+G|f1a8dc40ad8f|7d9493fa|0|b24e950f|0|F
+G|ca7541c7d6f5|8b5e5d6e||764ab384||M
+G|73dd35ce56ec|1e606bbf|25|aeed0f27|14|F
+G|61518a6af5cb|9e9672fd||09f1753f||M
+G|2d66532e76fd|440124c0||aca6e0de||M
+G|64d850407056|df290f56||89ef55c1||M
+G|cab62ccad863|c45a8e96||53e9b6fe||M
+G|724e0c324d90|f1d2cc0b||8493540b||M
+G|cf41b95c383e|06829c18|27|4a31a92c|54|F
+G|7501bdc3546f|fb32d076||ec178cdb||M
+G|3e55b3161324|8e64dd04||c4703c75||M
+G|def8a069af20|2c0c2624||5fabc01f||M
+G|c10e68a6edd7|cd796baa|56|3800d49b|6|F
+G|763e3a6c5063|7b29342d|42|7dfe1006|20|F
+G|d51a549823a6|fa8fbda2|52|d9aa8bcb|22|F
+G|c8fc70523db3|18d95aa7||6dd0445b||M
+G|0b5d0ac4afa3|cdb40745||4e277736||M
+G|d3e5cb35c311|cc926ee0|13|f61da986|43|F
+G|333b55659585|6e4d8c1c|26|0cc2efc8|32|F
+G|73b63e6e2978|2aaba579||15a3300a||M
+G|22e0c34fef73|caa25f3b|52|f7a32595|23|F
+G|73de8cf67f63|63c0c7fd||afe91e8d||M
+G|0616228ec6ad|8edeaac4||f9ff48d2||M
+G|0fc7feb542da|aea8925c|47|23bae8a4|65|F
+C|0|43|79482b21

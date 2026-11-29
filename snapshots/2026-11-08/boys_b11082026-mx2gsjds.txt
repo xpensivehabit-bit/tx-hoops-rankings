@@ -1,0 +1,5 @@
+H|b11082026-mx2gsjds|11/08/2026|boys|2|2|2|0|1|delta|141cefa9
+G|afb27e50bce5|u:Varsity Opponent|54|u:BigTyme Prep Academy|70|F
+U|afb27e50bce5|511ac99f,23bae8a4
+G|dcc10c456103|c2a86890|55|bdc7d4ae|64|F
+C|0|3|c6710406

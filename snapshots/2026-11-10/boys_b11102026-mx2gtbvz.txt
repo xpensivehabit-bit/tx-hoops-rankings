@@ -1,0 +1,141 @@
+H|b11102026-mx2gtbvz|11/10/2026|boys|97|97|97|38|1|delta|588a191c
+T|761d7b72|Yes Prep Southeast
+T|90bd5e11|Waxahachie Prep
+T|36eed482|Liberty Christian Academy
+T|733d9552|Lakewood Presbyterian
+T|4ab4b02b|Lakeland Christian Academy
+T|313bdb6b|Yes College Prep North Central
+T|4af0a632|Coastal Christian HomeSchool
+T|0c39691f|Pharr-San Juan-Alamo Southwest
+T|d8acd09b|Pawnee
+T|6038f8ce|Arlington Heights Christian
+T|d167fa5c|North Dallas Adventist Academy
+T|eff525bb|McDade
+T|789565ee|Texas Empowerment Academy
+T|229668b6|Williams Prep
+T|70ea3b7a|Atlas Prep
+T|e006a77a|All Saints Episcopal School
+T|b03dfd3a|Amarillo Collegiate Academy
+T|b0a62eec|Dallas Lutheran
+T|b08cf051|HSOEA
+T|b9a858f5|Christian Life Preparatory
+T|548a19dd|Lighthouse HomeSchool
+T|6ee713b7|Beren Academy
+T|87aaab39|Hill Country Knights
+T|4d1cfbc7|Patterson Institute
+T|41a88e02|Jesus Chapel
+T|07ec957d|Grace Christian Academy
+T|0ae29898|Iowa
+T|6ee1d140|Regents Academy
+T|776e1b74|All Saints
+T|bf555ae0|Spring Baptist Academy
+T|1039c12c|Fellowship Academy
+T|33433be1|Christian Life Academy
+T|d9dc526b|Marshall Christian Academy
+T|1e166fb4|Trinity
+T|b8a0e51c|MTLCA
+T|db89a8ac|San Marcos Academy
+T|c0eb2460|Science and Tech
+T|c7f86030|ILTWLO
+G|ae037f41992c|016461cc||8c113220||M
+G|d3ad8f840174|d45fe67b||47f1cbdd||M
+G|4b39e6bd813a|78661454|20|761d7b72|41|F
+G|e03970bdef27|cfdc0021|48|90bd5e11|29|F
+G|bdb97aff5d10|36eed482|62|6432597b|92|F
+G|643f6f62825c|733d9552|24|4ab4b02b|68|F
+G|ff252ee5be9a|23bae8a4|42|6f5880cb|63|F
+G|91bb6c318bac|6c2c0829|55|313bdb6b|42|F
+G|728dcea8ff8c|9f989c39|73|d8909397|74|F
+G|835c0407207e|d314e2d4|40|8f3c03df|62|F
+G|182e562678b3|c8215255|41|9b0575d8|40|F
+G|ba26b60538db|e16c086a||9e5b42bb||M
+G|51fcf14b5911|4af0a632|43|240688d4|70|F
+G|183bc498339b|0c39691f||6eec6813||M
+G|d9c7d258b751|d8acd09b|11|6038f8ce|62|F
+G|c5e77711759e|5e4edbf6||eae74343||M
+G|999d9cdf5a53|ba0cf114|41|9201e0b1|40|F
+G|302017b6b44d|4ee61939|50|4eedaac9|28|F
+G|49988b4ef7f0|d167fa5c|60|ae36250c|39|F
+G|dba6b76d428b|eff525bb|38|789565ee|66|F
+G|c548dbfaddc2|197f14c5|59|9a1e401e|62|F
+G|503584ec6c59|a8c93b05|37|9ceca5c9|79|F
+G|e6365b6d89b3|86e9f7c8|72|d94c0f1d|49|F
+G|8d88243cc203|33e7d954|42|5e99d711|102|F
+G|e9ccd5d3c561|229668b6|27|70ea3b7a|59|F
+G|8f0db8e24a3a|102c25ee|58|10dfc2f0|48|F
+G|a40116eb5bba|ccc417f2|74|1e65eb7f|41|F
+G|f346b9225215|0d9e3131|55|7e8a1e39|56|F
+G|187c1f9068ec|b070e868|42|9aec9c81|61|F
+G|dcd54e59c7c6|655660f8|66|6606a160|31|F
+G|49548c035167|caa25f3b|58|7b29342d|54|F
+G|a121e8cffb42|99559398|48|e006a77a|54|F
+G|ba11ee4b7f53|201fc6a6|32|e10f1a67|80|F
+G|20323b6e9084|cd796baa|81|8681869e|9|F
+G|cffe962a4d9b|08079403|46|3b2b09f5|19|F
+G|aeeb38e801cf|f72a2b21|32|b03dfd3a|38|F
+G|ef1bad4d9ce5|d978f4b8|68|2c505ced|48|F
+G|3f492965b205|653aff15||6e957d3d||M
+G|a72fbb364baf|e8d3cf93|43|a9332364|68|F
+G|bd9ddba92e20|22b31822|43|fa8fbda2|42|F
+G|9897089dbac9|3aabfe7c|75|b0a62eec|48|F
+G|4df077d97f01|dfc29e3e|48|dba99dab|43|F
+G|c0ecf77e21ee|b08cf051|21|f7a32595|77|F
+G|acdf47f66bb4|5848b61f|31|4b846568|60|F
+G|794520776502|bfcdb0f3||b9a858f5||M
+G|0a5e6cb8503e|8f5677e1||a21cddc5||M
+G|fc5c4c8b41dd|227a6f6e|26|d3ebefce|68|F
+G|93b3b947b08d|f73107bd|53|35ad9fb9|55|F
+G|3ac9c4dffd2c|1641c44e|47|36d002d1|75|F
+G|22da788b049f|925bbc22|31|a200d015|32|F
+G|ffc666aea9c9|u:ACPA|19|u:St. Mary's|43|F
+U|ffc666aea9c9|d6400093,f2e55ea5
+G|51a923708472|548a19dd|18|1cc726a9|64|F
+G|456b3fe82935|c49e5671|57|c00b5b3d|48|F
+G|979b75804e9c|6ee713b7|43|08c3914f|58|F
+G|4c1e86b2bec0|87aaab39|15|ca052c42|44|F
+G|68183ead9c82|b263cbe9|22|1a7f185b|65|F
+G|710221bfd1d2|4f1b40ba|46|349a0ad0|53|F
+G|1cd423bbc84d|4cdba2a9|29|73a478d3|31|F
+G|523e2915dcf0|4d1cfbc7|57|41a88e02|38|F
+G|6d626b66760e|fd2e7b3d|43|23bae8a4|33|F
+G|0cc10e669ca8|07ec957d|34|8d9b43fa|73|F
+G|8336d46445a3|9d3e5490|48|d9aa8bcb|41|F
+G|4adc30fd9e3c|c1d56df6|68|3a0d0145|66|F
+G|57a435fb7101|52c6c512|16|836a0cd1|78|F
+G|2aea14810f61|0ae29898||afe91e8d||M
+G|86e5fbe5f70a|6ee1d140|39|e1fecb4d|65|F
+G|373b3d9f2256|u:Crestmont Christian Prep|64|u:Varsity Opponent|53|F
+U|373b3d9f2256|23bae8a4,9fba232b
+G|f2f658979b96|921999b5||924adaf4||M
+G|e5418db6dc18|ff1dc48d|39|776e1b74|60|F
+G|b33f5cf4f323|192d9b46|46|562eeaea|74|F
+G|5a8ef7faced8|4977f5a1|49|1577c291|80|F
+G|3cd9904160ac|bf555ae0|67|9ab1ec54|55|F
+G|192aa045d7b2|b6e54802|7|9820a607|101|F
+G|a3d5c3107018|0c3837a7|66|d41c2bf4|79|F
+G|6e69b29195f0|0d4488fa|54|33ab004d|85|F
+G|0bd4bfa576cf|de8433ff|56|1039c12c|15|F
+G|8f75d2fd182c|23bae8a4|44|6712f4de|47|F
+G|82191be533bd|b118f000|45|aea0faaf|62|F
+G|2331f4d68487|b2fbb269|48|e66c26a2|30|F
+G|b8767e2fff02|23bae8a4|28|b0b76c4e|62|F
+G|272512153429|33433be1|33|fdebedfd|63|F
+G|c311f6342f65|e29106f7|54|626b31ef|42|F
+G|c6ef1d2047ff|d9dc526b|28|d46425fe|32|F
+G|9a611095db9e|1e166fb4|45|b8a0e51c|38|F
+G|beef35114fcb|6e4d8c1c|58|d0268f8e|62|F
+G|dc2abdf5f2c3|686fabb3|42|b83fcfeb|59|F
+G|dc852d89ba72|90c11ac1|38|1ce2d72b|36|F
+G|d417d6769d2b|13fff1e8|49|6531e480|46|F
+G|e72493f5b3fe|db89a8ac|59|bb57cf0a|47|F
+G|6fc6e10b0004|f5e6ad07|55|b1209c81|97|F
+G|f66cd762e817|c0eb2460|48|dc99a26c|38|F
+G|0a6aa631dea0|u:Gateway Christian|61|u:Non Varsity Opponent|68|F
+U|0a6aa631dea0|4fc9dcd1,646ebfaf
+G|f9a52f1ed2de|4fc9dcd1|38|aea8925c|62|F
+G|3b901d6b4f77|57033f1b|66|c7f86030|30|F
+G|6e32b51c1599|u:Great Hearts Invictus|20|u:Great Hearts Western Hills|51|F
+U|6e32b51c1599|e25ef575,48cf6a62
+G|e5a32f0bccb2|a7479109||23bae8a4||M
+G|c1135d729ca8|23bae8a4|70|59e8abc8|84|F
+C|0|139|8a9e7a7f

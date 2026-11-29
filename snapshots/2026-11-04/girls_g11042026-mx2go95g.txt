@@ -1,0 +1,5 @@
+H|g11042026-mx2go95g|11/04/2026|girls|2|2|2|1|1|delta|b8380c6f
+T|e3c0481b|Kipp Academy West
+G|787e39b3f41a|9b751eeb|10|36ce375e|47|F
+G|3d6a6da0d41d|e3c0481b|4|f522b4cb|47|F
+C|0|3|90ec2264

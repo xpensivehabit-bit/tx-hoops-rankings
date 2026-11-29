@@ -1,0 +1,36 @@
+H|b11032026-mx2gnmut|11/03/2026|boys|19|19|19|14|1|delta|57d8e4ea
+T|d314e2d4|Providence Classical
+T|cdb40745|Summit International Prep
+T|f61da986|Idea Pflugerville
+T|f7a32595|Valor North Austin
+T|cca561f4|Airline
+T|846ed0cb|Stephenville FAITH
+T|b263cbe9|Hill
+T|7b29342d|Grace Academy
+T|7dfe1006|Valor South Austin
+T|6531e480|Cornerstone Christian Academy
+T|dfc29e3e|San Juan Diego Catholic
+T|686fabb3|Garland Christian Academy
+T|c3222e4d|Brighter Horizons Academy
+T|b0f90f1b|Wildfire HSA
+G|bcfbb3d0c62e|d314e2d4|72|6432597b|55|F
+G|60852e6b8bf9|141136e3|51|96e860c0|60|F
+G|1b044c592ce0|cdb40745|49|4e277736|48|F
+G|1284e6cc6999|e29106f7|33|8f3c03df|58|F
+G|e4a5a91a20ef|cc926ee0|32|f61da986|38|F
+G|e4c3d9d657f2|cd796baa|60|23bae8a4|45|F
+G|a08fa8605f84|c8215255|46|ae36250c|44|F
+G|3dc71b5b8275|caa25f3b|64|f7a32595|35|F
+G|62c7a39434d5|cca561f4||61673d6e||M
+G|b6c80d83d333|d9aa8bcb|64|626b31ef|49|F
+G|c801d2ec3a71|846ed0cb|71|b263cbe9|23|F
+G|a8653755ff05|7b29342d|84|7dfe1006|10|F
+G|c6b5adc540c7|113f4e42|44|6712f4de|55|F
+G|d5f0143d386a|u:McCauley Christian Academy|28|u:Crestmont Christian Prep|62|F
+U|d5f0143d386a|9fba232b,7e9cfeac
+G|3c42dbcd9a92|ccc417f2|74|d41c2bf4|55|F
+G|a7f449219836|6531e480|47|13fff1e8|51|F
+G|7f6545afbc74|7e8a1e39|68|dfc29e3e|45|F
+G|763e8f9a7fa5|686fabb3|55|c3222e4d|51|F
+G|3e7dc2972fcc|aea8925c|73|b0f90f1b|35|F
+C|0|34|a763b11a

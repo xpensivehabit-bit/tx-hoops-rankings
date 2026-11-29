@@ -1,0 +1,14 @@
+H|g11112026-mx2gx10n|11/11/2026|girls|9|9|9|3|1|delta|97593f1d
+T|c8af82e3|BASIS Shavano
+T|ba657f3a|KIPP Journey Collegiate
+T|f6b7b43f|Wisdom
+G|3187556c09a9|3770e40c|54|381e0e37|40|F
+G|a8310f273dad|affb3d4b|11|4b26f504|67|F
+G|846e07f59913|df21220b|17|28399bff|22|F
+G|00c4be8113c1|c8af82e3|30|534331f8|51|F
+G|d8abb6d388ba|9aec9c81|18|f61da986|43|F
+G|c8fecda92997|ba657f3a|31|f522b4cb|56|F
+G|e1b1d98bf46f|cc926ee0|11|06fde935|12|F
+G|4bab6b16dab2|23bae8a4||58064169||M
+G|389da73a8e5a|3adca98f|51|f6b7b43f|5|F
+C|0|12|5154f9f9

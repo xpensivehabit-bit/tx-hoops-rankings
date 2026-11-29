@@ -1,0 +1,12 @@
+H|b11042026-mx2go43o|11/04/2026|boys|6|6|6|4|1|delta|e6f708a8
+T|e25ef575|Great Hearts Western Hills
+T|7ccfe446|Great Hearts Irving
+T|f5ee8b61|Newman International Academy
+T|f8101bdc|NYOS Charter
+G|dce45318bfb8|58064169|101|36ce375e|58|F
+G|ca3b70fecc7a|b76a816e||e25ef575||M
+G|854be882d5d0|4a2faecd|70|7ccfe446|48|F
+G|948a7b1dd2c8|f5ee8b61|43|0cc2efc8|73|F
+G|56c6fb0e264b|cc926ee0|32|f8101bdc|77|F
+G|c6bdcc3bae84|23bae8a4||4eb51011||M
+C|0|10|bbce1881
