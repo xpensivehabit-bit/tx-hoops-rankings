@@ -80,18 +80,23 @@ commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
      their own files to it: send only these five, never remove or change anything else.
 
    **How to publish.** Scheduled runs don't have the `mcp__claude-artifacts__` tools; they have the built-in
-   `Artifact` tool. For each page, one at a time:
+   `Artifact` tool (tested 11/29 on the Homepage: other files kept, page unchanged). For each page, one at a time:
    1. `Artifact` with `action: "read"` and the page's `url`. This is required before any publish to it. The
-      result names the saved file that holds the live page (the page's own `index.html`).
-   2. `Artifact` publish with `url` and `files` mapping each served path above to its local file (for the
-      Homepage: `{"hoops/data/meta.json": "site/data/meta.json", ...}`), and no `file_path`. Files left out
-      are kept. If that publish is refused because it needs the page, publish again with the same `url`
-      and `files` plus `file_path` = the saved file from step 1, exactly as read (never `site/index.html`,
-      never an edited copy). If a publish is refused because the page changed meanwhile, read it again and
-      redo this step once. Never pass `force`, `title`, `icon` or `capabilities`, and never map a path to `null`.
-   3. Check: `Artifact` with `action: "list"`, `scope: "files"` and the page's `url`; every file you sent
-      must be listed, and the page's other files must still be there (for the Homepage, around 80 files,
-      including `index.html`, `thumbs/` and `styles/`).
+      result names the saved file that holds the live page.
+   2. `python3 site/unwrap_page.py <that saved file> .publish/<page>.html` (e.g. `.publish/homepage.html`).
+      The built-in tool wraps every page it publishes in an extra outer document; this strips those layers so
+      they don't pile up day after day. If it exits with an error, skip this page and say so in the report.
+   3. `Artifact` publish with `url`, `file_path` = `.publish/<page>.html` (required: a publish of `files`
+      alone is refused), and `files` mapping each served path above to its local file, for the Homepage
+      `{"hoops/data/meta.json": "site/data/meta.json", "hoops/data/boys.json": "site/data/boys.json", ...}`.
+      Every source file must be inside the working directory (the clone); copy it there first if not.
+      Files left out are kept. If a publish is refused because the page changed meanwhile, start again at
+      1 once. Never pass `force`, `title`, `icon`, `capabilities` or `contract`, never map a path to `null`,
+      and never publish `site/index.html` or any edited copy of the page.
+   4. Check: `Artifact` with `action: "list"`, `scope: "files"` and the page's `url`: every file you sent
+      must show the new sha256, and the page's other files must still be there (for the Homepage about 84
+      files, including `index.html`, `thumbs/` and `styles/`).
+   `.publish/` is scratch: don't commit it.
    If the `mcp__claude-artifacts__` tools are available instead (an interactive session), use
    `publish_files` with mode `patch`, `base_version` from `get_artifact` and `shared_live` set to the
    page's `read` value whenever that is not `owner`. Never use mode `replace`.
