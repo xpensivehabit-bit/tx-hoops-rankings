@@ -81,10 +81,10 @@ footer{color:var(--mute);font-size:13px}
   <option value="state">Statewide</option>
   <optgroup label="UIL class"><option value="6a">6A</option><option value="5a">5A</option><option value="4a">4A</option><option value="3a">3A</option><option value="2a">2A</option><option value="1a">1A</option></optgroup>
   <option value="private">Private schools</option>
-  <optgroup label="Metro"><option value="houston">Houston area</option><option value="dfw">Dallas–Fort Worth</option></optgroup>
  </select></label>
+ <label class="fld" id="mf"><span>Metro</span><select id="sm"><option value="">All of Texas</option><option value="houston">Houston area</option><option value="dfw">DFW</option></select></label>
  <label class="fld" id="ff"><span id="fl">Filter</span><select id="f1"></select></label>
- <label class="fld"><span>Search</span><input id="q" type="search" placeholder="Team or city"></label>
+ <label class="fld"><span>Search for a team</span><input id="q" type="search" placeholder="Team or city"></label>
  <button class="how" id="how" aria-pressed="false">How it works</button>
 </div></div>
 <main class="band"><div class="wrap" id="view"><p class="empty">Loading…</p></div></main>
@@ -93,8 +93,9 @@ footer{color:var(--mute);font-size:13px}
 <script>
 {
 const UIL=['6A','5A','4A','3A','2A','1A'];
-const VIEWS=['state','6a','5a','4a','3a','2a','1a','private','houston','dfw','about'];
-const S={g:'boys',v:'state',last:'state',q:'',f1:'',n:50,meta:null,data:{},games:{}};
+const VIEWS=['state','6a','5a','4a','3a','2a','1a','private','about'];
+const METROS={houston:['Houston','Houston area'],dfw:['DFW','Dallas–Fort Worth']};
+const S={g:'boys',v:'state',m:'',last:'state',q:'',f1:'',n:50,meta:null,data:{},games:{}};
 const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt1=x=>x==null?'':(x>0?'+':'')+x.toFixed(1);
@@ -114,25 +115,32 @@ async function load(g){
 async function games(g){if(!S.games[g])S.games[g]=await getJSON('data/games_'+g+'.json');return S.games[g]}
 
 function readHash(){
-  const m=(location.hash||'').match(/^#(boys|girls)-([a-z0-9]+)$/);
-  if(m&&VIEWS.includes(m[2])&&(m[1]!==S.g||m[2]!==S.v)){
-    if(m[2]!==S.v){S.f1='';S.n=50}
-    S.g=m[1];S.v=m[2];if(m[2]!=='about')S.last=m[2];
-  }
+  const m=(location.hash||'').match(/^#(boys|girls)-([a-z0-9]+)(?:-(houston|dfw))?$/);
+  if(!m)return;
+  let v=m[2],mt=m[3]||'';
+  if(METROS[v]){mt=v;v='state'}   // older links: #boys-houston
+  if(!VIEWS.includes(v))return;
+  if(v!==S.v||(v!=='about'&&mt!==S.m)){S.f1='';S.n=50}
+  S.g=m[1];S.v=v;if(v!=='about'){S.last=v;S.m=mt}
 }
-function go(g,v){location.hash=g+'-'+v}
+function go(g,v,mt){location.hash=g+'-'+v+(v!=='about'&&mt?'-'+mt:'')}
 
 function listFor(D){
   const v=S.v;let rows,rk,title,sub;
-  if(v==='state'){rows=D.T;rk='rank_state';title='Statewide';sub='Every ranked team, all classes'}
+  if(v==='state'){rows=D.T;rk='rank_state';title='Statewide';sub='All classes'}
   else if(isUIL(v)){const c=v.toUpperCase();rows=D.T.filter(t=>t.class===c);rk='rank_class';title='Class '+c;sub='UIL '+c}
-  else if(v==='private'){rows=D.T.filter(t=>!UIL.includes(t.class));rk=null;title='Private schools';sub='TAPPS, SPC and other leagues, ranked together'}
-  else{const m=v==='dfw'?'DFW':'Houston';rows=D.T.filter(t=>t.metro===m);rk='rank_metro';title=m==='DFW'?'Dallas–Fort Worth':'Houston area';sub=m==='DFW'?'Dallas and Fort Worth metro, all classes':'Full Houston metro, all classes'}
+  else{rows=D.T.filter(t=>!UIL.includes(t.class));rk=null;title='Private schools';sub='TAPPS, SPC and other leagues, ranked together'}
+  if(S.m){
+    const [key,name]=METROS[S.m];rows=rows.filter(t=>t.metro===key);
+    rk=v==='state'?'rank_metro':null;
+    title=v==='state'?name:title+' · '+name;
+    sub=(S.m==='dfw'?'Dallas and Fort Worth metro':'Full Houston metro')+(v==='state'?', all classes':'')+'; ranked within the metro';
+  }
   return {rows:rows.map((t,i)=>({...t,vr:rk?t[rk]:i+1})),title,sub};
 }
 
 function setControls(all){
-  $('sg').value=S.g;$('sv').value=S.v==='about'?S.last:S.v;if($('q').value!==S.q)$('q').value=S.q;
+  $('sg').value=S.g;$('sv').value=S.v==='about'?S.last:S.v;$('sm').value=S.m;if($('q').value!==S.q)$('q').value=S.q;
   $('how').setAttribute('aria-pressed',String(S.v==='about'));
   let label='Class',opts;
   if(isUIL(S.v)){label='District';const ds=[...new Set(all.map(t=>t.district).filter(Boolean))].sort((a,b)=>parseInt(a)-parseInt(b));opts=[['','All districts'],...ds.map(d=>[d,d])]}
@@ -140,7 +148,7 @@ function setControls(all){
   else opts=[['','All classes'],...UIL.map(c=>[c,c]),['private','Private']];
   $('fl').textContent=label;
   $('f1').innerHTML=opts.map(([k,l])=>`<option value="${esc(k)}">${esc(l)}</option>`).join('');$('f1').value=S.f1;
-  for(const id of ['ff','q'])$(id).closest('.fld').style.display=S.v==='about'?'none':'';
+  for(const id of ['ff','q','mf'])$(id).closest('.fld').style.display=S.v==='about'?'none':'';
 }
 function applyF(rows){
   const q=S.q.trim().toLowerCase();
@@ -159,11 +167,11 @@ function rankView(D,list){
   const hi=rows.length?Math.max(...rows.map(t=>t.rating)):1,lo=rows.length?Math.min(...rows.map(t=>t.rating)):0;
   const pct=x=>Math.max(4,Math.round(100*(x-lo)/((hi-lo)||1)));
   const showCls=!isUIL(S.v),g=S.g==='boys'?'Boys':'Girls',top=(!S.q&&!S.f1)?shown.slice(0,3):[];
-  let h=`<div class="vh"><h2>${g} · ${esc(title)}</h2><div class="sub">${esc(sub)} · ${shown.length.toLocaleString()} teams</div></div>`;
+  let h=`<div class="vh"><h2>${g} · ${esc(title)}</h2><div class="sub">${esc(sub)} · ${shown.length.toLocaleString()} ${shown.length===1?'team':'teams'}</div></div>`;
   if(top.length)h+=`<div class="podium">${top.map(t=>`<button class="pod" data-k="${esc(t.key)}"><span class="rk num">${t.vr}</span><b>${esc(t.name)}</b><span>${t.wins}-${t.losses} · ${esc(t.class)}${t.district?' · '+esc(t.district):''} · rating ${t.rating.toFixed(1)}</span><div class="meter"><i style="width:${pct(t.rating)}%"></i></div></button>`).join('')}</div>`;
   if(!shown.length)return h+`<p class="empty">No teams match that search.</p>`;
   h+=`<div class="scroll"><table><thead><tr><th class="r">#</th><th>Team</th>${showCls?'<th class="hide-s">Class</th>':''}<th class="r">W-L</th><th class="r">Rating</th><th class="r hide-s">SOS</th><th class="r hide-s">Margin</th><th class="hide-s">Last 5</th></tr></thead><tbody>`;
-  h+=shown.slice(0,S.n).map(t=>`<tr data-k="${esc(t.key)}"><td class="r rk2">${t.vr}</td><td class="tm"><b>${esc(t.name)}</b><small>${showCls?'<span class="show-s">'+esc(t.class)+' · </span>':''}${esc(t.city)}${t.district?' · '+esc(t.district):''}${t.metro&&!['houston','dfw'].includes(S.v)?' · '+esc(t.metro):''}</small></td>${showCls?`<td class="hide-s">${esc(t.class)}</td>`:''}<td class="r">${t.wins}-${t.losses}</td><td><div class="rt">${t.rating.toFixed(1)}<div class="meter"><i style="width:${pct(t.rating)}%"></i></div></div></td><td class="r hide-s">${fmt1(t.sos)}</td><td class="r hide-s">${fmt1(t.avg_margin)}</td><td class="hide-s">${l5(t.last5)}</td></tr>`).join('');
+  h+=shown.slice(0,S.n).map(t=>`<tr data-k="${esc(t.key)}"><td class="r rk2">${t.vr}</td><td class="tm"><b>${esc(t.name)}</b><small>${showCls?'<span class="show-s">'+esc(t.class)+' · </span>':''}${esc(t.city)}${t.district?' · '+esc(t.district):''}${t.metro&&!S.m?' · '+esc(t.metro):''}</small></td>${showCls?`<td class="hide-s">${esc(t.class)}</td>`:''}<td class="r">${t.wins}-${t.losses}</td><td><div class="rt">${t.rating.toFixed(1)}<div class="meter"><i style="width:${pct(t.rating)}%"></i></div></div></td><td class="r hide-s">${fmt1(t.sos)}</td><td class="r hide-s">${fmt1(t.avg_margin)}</td><td class="hide-s">${l5(t.last5)}</td></tr>`).join('');
   h+=`</tbody></table></div>`;
   if(shown.length>S.n)h+=`<button class="more" id="more">Show ${Math.min(50,shown.length-S.n)} more (${shown.length-S.n} left)</button>`;
   return h;
@@ -215,11 +223,12 @@ document.addEventListener('click',e=>{
 });
 $('bk').onclick=hide;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
-$('sg').onchange=()=>go($('sg').value,S.v);
-$('sv').onchange=()=>{S.q='';go(S.g,$('sv').value)};
+$('sg').onchange=()=>go($('sg').value,S.v,S.m);
+$('sv').onchange=()=>go(S.g,$('sv').value,S.m);
+$('sm').onchange=()=>go(S.g,S.v==='about'?S.last:S.v,$('sm').value);
 $('f1').onchange=()=>{S.f1=$('f1').value;S.n=50;render()};
 $('q').oninput=()=>{S.q=$('q').value;S.n=50;render()};
-$('how').onclick=()=>go(S.g,S.v==='about'?S.last:'about');
+$('how').onclick=()=>go(S.g,S.v==='about'?S.last:'about',S.m);
 window.addEventListener('hashchange',()=>{hide();render()});
 
 (async()=>{

@@ -14,5 +14,5 @@ rankings page; share it only inside VYPE.
 - Hosting: the private Claude artifact "Texas Hoops Rankings",
   https://claude.ai/artifact/HrouysAFWqZsiLoCvasfum (slug 88869321-c644-40ec-8eac-f4ebab54310c).
   The daily run (RUNBOOK step 6) republishes both pages' data files after each capture.
-- Views are linkable: `#boys-6a`, `#girls-houston`, `#girls-about`, ...
+- Views are linkable: `#boys-6a`, `#girls-state-houston`, `#boys-5a-dfw`, `#girls-about` (older `#boys-houston` links still work).
 - To try it locally: `cd site && python3 -m http.server`, then open http://localhost:8000.
