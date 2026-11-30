@@ -4,7 +4,7 @@ Model: for each game, margin(team2 - team1) = r2 - r1 + h*home + noise, where te
 second (the home team for non-neutral games; MaxPreps does not mark neutral sites, so h comes out smaller than
 a true home edge). Ratings are in points against an average team.
 
-- Margins are capped (default 25) so running up the score adds nothing.
+- Margins are capped (default 30) so running up the score adds nothing.
 - Recent games weigh more (half-life in days).
 - Each team is pulled toward the average of its class (6A ... 1A, TAPPS 6A, SPC ...) with a strength of
   `prior_games` games; class averages are fitted from the games, so the pull fades as a team plays.
@@ -18,7 +18,9 @@ import argparse, csv, datetime, math, pathlib, sqlite3, collections
 import numpy as np
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-DEFAULTS = dict(cap=25.0, half_life=60.0, prior_games=3.0, class_prior_games=15.0, min_games=1)
+# Backtest 2026-11-29 (predict each date from earlier games, 11/15-11/28): cap 30 / prior 1.5 / half-life 60
+# lowered girls' Brier score 0.1794 -> 0.1737 (accuracy 72.7% -> 74.4%) and left boys level (0.2023 -> 0.2023).
+DEFAULTS = dict(cap=30.0, half_life=60.0, prior_games=1.5, class_prior_games=15.0, min_games=1)
 
 
 def load_schools():

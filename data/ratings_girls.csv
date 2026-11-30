@@ -1,0 +1,1575 @@
+rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,rating,sos,wins,losses,games,avg_margin,team_key
+1,1,1,Walnut Grove,Prosper,6A,6-6A,I,DFW,Collin,30.62,13.84,10,0,10,24.3,0e9106ab
+2,2,1,Kingwood,Kingwood,6A,17-6A,III,Houston,Harris,29.25,10.03,14,2,16,34.9,93aaa88f
+3,1,2,Argyle,Argyle,5A,5-5A,I,DFW,Denton,28.7,19.01,9,1,10,15.6,c45343b8
+4,3,3,Southlake Carroll,Southlake,6A,4-6A,I,DFW,Tarrant,27.86,8.22,8,0,8,26.2,fbce2bd4
+5,4,,Tyler Legacy,Tyler,6A,10-6A,II,,Smith,27.77,10.56,8,1,9,27.2,67e3cacb
+6,5,,Taft,San Antonio,6A,29-6A,IV,,Bexar,27.14,8.8,11,1,12,32.9,bfd4ea38
+7,6,2,King,Houston,6A,17-6A,III,Houston,Harris,27.12,14.71,11,1,12,18.2,f574c035
+8,7,3,Klein Collins,Spring,6A,15-6A,II,Houston,Harris,26.96,11.27,10,2,12,23.4,440703e6
+9,1,4,Sunnyvale,Sunnyvale,4A,13-4A,II,DFW,Dallas,26.8,7.84,7,0,7,35.6,7deffa9d
+10,8,,Chaparral,Killeen,6A,12-6A,II,,Bell,26.43,13.57,9,1,10,18.0,04bf0891
+11,2,,Anderson,Austin,5A,24-5A,III,,Travis,26.4,6.58,14,0,14,25.6,65454546
+12,1,,Lipan,Lipan,2A,12-2A,II,,Hood,26.07,11.81,8,0,8,22.8,28dd0a07
+13,9,,Westlake,Austin,6A,25-6A,IV,,Travis,25.97,17.94,9,1,10,12.5,001aabf6
+14,10,4,Fort Bend Elkins,Missouri City,6A,21-6A,III,Houston,Fort Bend,25.59,14.16,10,0,10,16.1,f1ff28b5
+15,11,5,Summer Creek,Houston,6A,17-6A,III,Houston,Harris,25.21,14.26,12,2,14,13.7,2eca2ffb
+16,12,5,Guyer,Denton,6A,5-6A,I,DFW,Denton,24.82,11.92,6,1,7,17.9,af3babf8
+17,13,,Pharr-San Juan-Alamo North,Pharr,6A,32-6A,IV,,Hidalgo,24.78,3.89,9,0,9,32.7,46c93fbd
+18,14,,Wagner,San Antonio,6A,27-6A,IV,,Bexar,24.71,15.51,8,1,9,16.9,c4703c75
+19,15,6,Cypress Woods,Cypress,6A,16-6A,II,Houston,Harris,24.63,10.54,11,2,13,18.0,775f0480
+20,16,7,Manvel,Manvel,6A,19-6A,III,Houston,Brazoria,24.61,15.23,9,3,12,17.1,f499e413
+21,17,6,Wakeland,Frisco,6A,5-6A,I,DFW,Collin,24.52,17.12,11,3,14,10.6,5e9a169e
+22,18,,Weslaco,Weslaco,6A,31-6A,IV,,Hidalgo,24.38,9.27,9,1,10,26.1,c56f03d1
+23,3,,Boerne,Boerne,5A,26-5A,IV,,Kendall,23.91,7.76,7,0,7,27.0,314a23ff
+24,1,8,Houston Christian,Houston,Private (unverified),,,Houston,Harris,23.53,12.25,7,0,7,17.0,5e99d711
+25,4,,Rowe,Mcallen,5A,31-5A,IV,,Hidalgo,23.42,7.72,9,2,11,29.3,9684836a
+26,19,7,Bell,Hurst,6A,8-6A,I,DFW,Tarrant,23.1,2.34,12,0,12,33.2,786208bd
+27,5,,Palo Duro,Amarillo,5A,3-5A,I,,Potter,22.99,8.3,7,0,7,31.7,7c4c5c93
+28,20,8,Plano West,Plano,6A,7-6A,I,DFW,Collin,22.98,0.52,6,0,6,40.3,25d7c03e
+29,21,9,V.R. Eaton,Fort Worth,6A,4-6A,I,DFW,Tarrant,22.8,10.8,6,1,7,21.1,998e6edc
+30,2,9,CHSA HomeSchool Maroon,Houston,Private (unverified),,,Houston,Harris,22.71,6.24,14,2,16,22.1,57033f1b
+31,1,10,Greenhill,Addison,SPC,,,DFW,Dallas,22.61,12.36,7,1,8,13.6,343c815e
+32,22,,Sotomayor,San Antonio,6A,29-6A,IV,,Bexar,22.49,11.31,8,1,9,15.7,f5a92668
+33,23,,Franklin,El Paso,6A,1-6A,I,,El Paso,22.35,7.44,8,0,8,25.0,8954684f
+34,24,10,Grand Oaks,Spring,6A,13-6A,II,Houston,Harris,22.35,13.56,7,2,9,15.8,b5edbd10
+35,25,11,Duncanville,Duncanville,6A,11-6A,II,DFW,Dallas,22.32,14.27,8,3,11,11.6,556cde7f
+36,6,,Burges,El Paso,5A,1-5A,I,,El Paso,22.3,9.48,7,1,8,20.4,540b1cdb
+37,26,,Steele,Cibolo,6A,27-6A,IV,,Bexar,22.07,16.71,5,3,8,7.5,dd7f6cd3
+38,27,11,Barbers Hill,Mt Belvieu,6A,18-6A,III,Houston,Chambers,22.06,12.85,9,4,13,10.9,d874e33f
+39,28,,Johnson,San Antonio,6A,28-6A,IV,,Bexar,21.82,5.61,9,1,10,22.7,b7b35422
+40,7,,Frenship Memorial,Lubbock,5A,3-5A,I,,Lubbock,21.81,5.99,5,0,5,35.6,cbd6726f
+41,2,12,Mabank,Mabank,4A,15-4A,II,DFW,Kaufman,21.66,2.86,9,0,9,28.0,e5cb974b
+42,29,,Vandegrift,Austin,6A,24-6A,III,,Travis,21.5,12.13,8,3,11,11.7,bfe64fc4
+43,30,,Warren,San Antonio,6A,29-6A,IV,,Bexar,21.21,6.22,6,2,8,37.2,27499ee4
+44,8,13,Richland,Prosper,5A,6-5A,I,DFW,Collin,21.19,11.09,8,1,9,17.7,c9ab2215
+45,31,14,Rock Hill,Frisco,6A,6-6A,I,DFW,Collin,21.12,12.37,7,3,10,12.5,ac4846ed
+46,9,,Legacy,Wichita Falls,5A,4-5A,I,,Wichita,20.99,5.6,8,0,8,23.6,95c592de
+47,32,15,Marcus,Flower Mound,6A,5-6A,I,DFW,Denton,20.93,13.13,8,2,10,11.3,7c0e57a9
+48,33,16,Braswell,Little Elm,6A,5-6A,I,DFW,Denton,20.71,13.23,6,1,7,12.0,4d737300
+49,3,,Davenport,San Antonio,4A,27-4A,IV,,Bexar,20.69,1.9,4,0,4,41.5,032ffe24
+50,34,,Lake Travis,Austin,6A,25-6A,IV,,Travis,20.67,8.38,8,3,11,17.0,e095cff2
+51,35,12,Clear Creek,League City,6A,18-6A,III,Houston,Galveston,20.47,8.53,7,1,8,21.2,6c382b2d
+52,36,17,Flower Mound,Flower Mound,6A,5-6A,I,DFW,Denton,20.41,15.07,5,1,6,9.5,bba7da7b
+53,1,,Pottsboro,Pottsboro,3A,10-3A,II,,Grayson,20.36,6.58,11,1,12,18.7,8f5677e1
+54,37,13,Tomball,Tomball,6A,15-6A,II,Houston,Harris,20.34,11.32,10,1,11,12.2,dbe44b91
+55,3,,Live Oak Classical,Waco,Private (unverified),,,,Mclennan,20.28,-1.66,10,0,10,34.3,86e9f7c8
+56,38,,Longview,Longview,6A,10-6A,II,,Gregg,20.27,11.33,7,1,8,13.0,2c86ab29
+57,39,14,Shadow Creek,Pearland,6A,19-6A,III,Houston,Brazoria,20.19,14.74,6,3,9,8.4,4a5796c8
+58,40,15,North Shore,Houston,6A,17-6A,III,Houston,Harris,20.18,11.13,8,5,13,13.7,0bcb98b4
+59,10,18,Joshua,Joshua,5A,8-5A,I,DFW,Johnson,19.96,12.36,7,1,8,11.6,a2ce0b71
+60,41,16,Nimitz,Houston,6A,14-6A,II,Houston,Harris,19.87,15.06,3,2,5,9.2,be2176cc
+61,42,,Edinburg,Edinburg,6A,31-6A,IV,,Hidalgo,19.73,11.86,6,2,8,14.6,4fe7d2d4
+62,43,17,Clear Springs,League City,6A,18-6A,III,Houston,Galveston,19.73,8.0,11,2,13,16.5,93e448a3
+63,11,18,Friendswood,Friendswood,5A,20-5A,III,Houston,Galveston,19.73,9.28,8,2,10,16.7,97bf7f69
+64,44,,Harlingen,Harlingen,6A,32-6A,IV,,Cameron,19.72,7.02,8,1,9,15.3,e45f8e5b
+65,45,19,Wylie,Wylie,6A,9-6A,II,DFW,Collin,19.69,13.39,4,3,7,17.6,11973648
+66,2,,Gunter,Gunter,3A,10-3A,II,,Grayson,19.58,0.74,8,0,8,27.2,4b379f1c
+67,12,20,Ryan,Denton,5A,6-5A,I,DFW,Denton,19.41,14.75,6,2,8,8.9,e90c17da
+68,46,,East Central,San Antonio,6A,27-6A,IV,,Bexar,19.36,10.26,10,2,12,11.8,bb85ebc9
+69,47,19,Clear Falls,League City,6A,18-6A,III,Houston,Galveston,19.34,11.2,7,2,9,11.0,35af8211
+70,48,20,Pearland,Pearland,6A,19-6A,III,Houston,Brazoria,19.28,12.87,10,2,12,8.9,554db2c5
+71,13,,College Station,College Station,5A,17-5A,III,,Brazos,19.28,6.74,9,1,10,18.1,b4221f3b
+72,14,,Liberty Hill,Liberty Hill,5A,16-5A,II,,Williamson,19.18,8.56,6,3,9,17.9,8ad78532
+73,15,,Tascosa,Amarillo,5A,3-5A,I,,Potter,19.05,3.26,10,0,10,24.7,acf88208
+74,16,,Amarillo,Amarillo,5A,3-5A,I,,Potter,18.79,6.29,6,1,7,17.7,8dd9d584
+75,17,,Hanks,El Paso,5A,2-5A,I,,El Paso,18.71,4.63,5,0,5,27.6,60438c1b
+76,4,,Lindale,Lindale,4A,15-4A,II,,Smith,18.65,10.29,7,2,9,13.6,473ca6df
+77,1,,Gordon,Gordon,1A,13-1A,II,,Palo Pinto,18.61,-0.13,9,1,10,43.3,a4a20760
+78,49,21,Cypress Springs,Cypress,6A,23-6A,III,Houston,Harris,18.58,13.84,8,3,11,8.5,35d647be
+79,50,,Del Valle,Del Valle,6A,26-6A,IV,,Travis,18.37,8.6,5,3,8,17.4,d023433f
+80,5,,China Spring,China Spring,4A,24-4A,III,,Mclennan,18.32,5.77,7,1,8,22.1,5a9ab198
+81,51,,Harlan,San Antonio,6A,29-6A,IV,,Bexar,18.22,11.98,4,2,6,9.8,1bf59c8f
+82,52,21,Aledo,Aledo,6A,3-6A,I,DFW,Parker,18.19,8.97,6,3,9,10.6,f26565c0
+83,2,,Christoval,Christoval,2A,7-2A,I,,Tom Green,18.17,2.11,5,1,6,24.0,c4a25a19
+84,2,,Broaddus,Broaddus,1A,27-1A,IV,,San Augustine,18.15,10.96,4,2,6,23.2,4677beb9
+85,18,22,Crandall,Crandall,5A,15-5A,II,DFW,Kaufman,18.13,7.81,6,3,9,13.6,fcaf3aa2
+86,53,22,Alief Hastings,Houston,6A,20-6A,III,Houston,Harris,18.09,10.28,9,4,13,16.5,f956b89b
+87,4,,St. Joseph Academy,Brownsville,Private (unverified),,,,Cameron,18.07,7.15,6,2,8,24.5,4d7f84d4
+88,54,,Southwest,San Antonio,6A,30-6A,IV,,Bexar,18.06,4.35,8,2,10,19.4,3c8d3bbe
+89,6,,Edcouch-Elsa,Edcouch,4A,32-4A,IV,,Hidalgo,17.86,-5.42,5,0,5,40.2,025f38f7
+90,55,,Pieper,San Antonio,6A,27-6A,IV,,Bexar,17.84,12.34,6,2,8,10.4,25344d3c
+91,5,23,St. John XXIII,Katy,Private (unverified),,,Houston,Harris,17.81,-4.67,5,0,5,45.6,3a0d0145
+92,56,23,Mansfield,Mansfield,6A,11-6A,II,DFW,Tarrant,17.8,8.58,7,2,9,12.1,2e2af98d
+93,3,,Whiteface,Whiteface,1A,5-1A,I,,Cochran,17.57,-1.98,8,0,8,28.8,e60c8651
+94,57,24,Allen,Allen,6A,6-6A,I,DFW,Collin,17.56,13.95,8,3,11,7.1,0bad373d
+95,19,25,Reedy,Frisco,5A,6-5A,I,DFW,Collin,17.53,8.86,9,3,12,11.8,5b95ec09
+96,58,,La Joya,La Joya,6A,31-6A,IV,,Hidalgo,17.46,4.17,9,1,10,16.2,4f5f5bf0
+97,59,26,Skyline,Dallas,6A,11-6A,II,DFW,Dallas,17.43,-4.75,6,1,7,33.4,cc700fa7
+98,3,,Liberty-Eylau,Texarkana,3A,11-3A,II,,Bowie,17.41,2.48,7,1,8,24.4,4927e3a1
+99,4,,Buffalo,Buffalo,3A,17-3A,III,,Leon,17.39,7.69,5,1,6,15.3,f9d092ee
+100,60,27,Wylie East,Wylie,6A,9-6A,II,DFW,Collin,17.36,12.41,7,2,9,6.0,33e62773
+101,6,,Saint Mary's Hall,San Antonio,Private (unverified),,,,Bexar,17.33,1.14,6,0,6,27.7,33ab004d
+102,7,28,Prestonwood Christian,Plano,Private (unverified),,,DFW,Collin,17.32,9.08,9,2,11,12.4,d978f4b8
+103,61,24,Cypress Lakes,Katy,6A,16-6A,II,Houston,Harris,17.29,14.21,6,7,13,4.5,3f5f5faf
+104,20,,Wylie,Abilene,5A,4-5A,I,,Taylor,17.28,16.53,4,4,8,6.5,e4827d31
+105,21,,Medina Valley,Castroville,5A,28-5A,IV,,Medina,17.12,10.03,7,2,9,12.4,3ba24937
+106,7,,Seminole,Seminole,4A,3-4A,I,,Gaines,17.07,16.1,5,4,9,5.6,791701cc
+107,8,,Bridge City,Bridge City,4A,18-4A,III,,Orange,17.07,1.18,8,2,10,25.5,c1fbfb8d
+108,22,,Weiss,Pflugerville,5A,23-5A,III,,Travis,16.99,13.61,8,5,13,6.8,387fc107
+109,62,29,McKinney Boyd,Mckinney,6A,6-6A,I,DFW,Collin,16.96,12.5,4,3,7,7.0,7c2e1ed2
+110,63,25,Humble,Humble,6A,17-6A,III,Houston,Harris,16.93,0.44,8,1,9,19.3,54d423c9
+111,64,30,McKinney,Mckinney,6A,6-6A,I,DFW,Collin,16.84,4.15,7,1,8,18.4,4792a8e7
+112,65,31,Timber Creek,Fort Worth,6A,4-6A,I,DFW,Tarrant,16.84,6.35,3,2,5,12.8,d19d4a63
+113,66,,Lake Belton,Temple,6A,12-6A,II,,Bell,16.66,8.29,11,1,12,10.9,0b1597e7
+114,23,32,Melissa,Melissa,5A,9-5A,II,DFW,Collin,16.64,9.08,7,4,11,15.1,20c6c691
+115,67,26,Atascocita,Humble,6A,17-6A,III,Houston,Harris,16.63,7.77,7,4,11,16.8,2556953b
+116,68,27,Conroe,Conroe,6A,13-6A,II,Houston,Montgomery,16.43,6.62,7,2,9,17.9,2f443aaf
+117,69,28,Bridgeland,Cypress,6A,23-6A,III,Houston,Harris,16.43,12.65,6,3,9,6.6,b6d83e40
+118,9,,Gonzales,Gonzales,4A,29-4A,IV,,Gonzales,16.37,-2.72,7,1,8,29.6,65b2b405
+119,10,33,Lake Dallas,Corinth,4A,9-4A,II,DFW,Denton,16.29,7.78,7,1,8,13.9,4308c707
+120,70,29,Foster,Richmond,6A,23-6A,III,Houston,Fort Bend,16.27,6.11,9,2,11,13.4,4c4cc036
+121,11,34,Springtown,Springtown,4A,7-4A,I,DFW,Parker,16.2,1.45,7,0,7,22.0,e3eeb2ac
+122,24,,Georgetown,Georgetown,5A,23-5A,III,,Williamson,16.18,6.96,10,0,10,12.2,64b145cb
+123,71,,Brennan,San Antonio,6A,29-6A,IV,,Bexar,16.17,12.47,8,6,14,4.6,51a52eb7
+124,25,,Whitehouse,Whitehouse,5A,10-5A,II,,Smith,16.17,4.25,5,3,8,24.2,6bb655cf
+125,72,35,Keller,Keller,6A,4-6A,I,DFW,Tarrant,16.15,8.07,5,4,9,9.6,63481374
+126,73,30,Spring,Spring,6A,14-6A,II,Houston,Harris,16.13,3.46,6,5,11,15.2,000218c2
+127,5,,Wall,Wall,3A,5-3A,I,,Tom Green,16.05,11.65,2,2,4,20.5,7d929116
+128,12,36,Decatur,Decatur,4A,7-4A,I,DFW,Wise,16.04,5.39,5,2,7,29.6,80384819
+129,8,,Hyde Park,Austin,Private (unverified),,,,Travis,15.99,2.04,8,2,10,23.3,1641c44e
+130,74,37,North Forney,Forney,6A,10-6A,II,DFW,Kaufman,15.97,6.28,7,4,11,14.6,1cc5cc49
+131,9,31,Second Baptist,Houston,Private (unverified),,,Houston,Harris,15.96,8.58,6,2,8,11.9,7a5b2cce
+132,26,,Brenham,Brenham,5A,17-5A,III,,Washington,15.93,6.91,9,3,12,14.0,4da31f19
+133,3,,Martins Mill,Ben Wheeler,2A,20-2A,III,,Van Zandt,15.91,9.06,6,2,8,14.1,a0a0f450
+134,75,32,Dawson,Pearland,6A,19-6A,III,Houston,Brazoria,15.79,12.07,8,4,12,8.2,34cc3bac
+135,76,33,Fort Bend Travis,Richmond,6A,21-6A,III,Houston,Fort Bend,15.78,11.18,8,4,12,6.9,bf77e3be
+136,77,,Alexander,Laredo,6A,30-6A,IV,,Webb,15.73,7.37,7,3,10,11.6,0c82b6cb
+137,27,38,Chisholm Trail,Fort Worth,5A,5-5A,I,DFW,Tarrant,15.7,8.02,7,2,9,12.4,3abc63e6
+138,28,,McAllen Memorial,Mcallen,5A,31-5A,IV,,Hidalgo,15.7,12.53,5,4,9,8.8,f69339b5
+139,78,39,Keller Central,Keller,6A,4-6A,I,DFW,Tarrant,15.69,-1.26,8,1,9,20.3,131cdbf1
+140,4,,Ozona,Ozona,2A,6-2A,I,,Crockett,15.67,3.29,6,0,6,22.2,52eeeaf7
+141,79,34,Katy Taylor,Katy,6A,22-6A,III,Houston,Harris,15.67,3.97,11,3,14,16.4,5bd84368
+142,29,,Harlingen South,Harlingen,5A,32-5A,IV,,Cameron,15.65,0.9,8,1,9,21.9,9749f10d
+143,5,,Woden,Woden,2A,23-2A,III,,Nacogdoches,15.65,3.81,6,1,7,17.7,c45a8e96
+144,6,,Orangefield,Orangefield,3A,22-3A,III,,Orange,15.5,3.94,7,2,9,19.2,688f290c
+145,80,35,Fort Bend Hightower,Missouri City,6A,21-6A,III,Houston,Fort Bend,15.49,5.05,5,2,7,16.7,435246ce
+146,81,,United,Laredo,6A,30-6A,IV,,Webb,15.47,12.27,8,5,13,6.1,4a654ac5
+147,30,,West Brook,Beaumont,5A,19-5A,III,,Jefferson,15.25,13.24,7,4,11,4.1,99c8416b
+148,10,40,Southwest Christian School,Fort Worth,Private (unverified),,,DFW,Tarrant,15.19,12.14,4,3,7,6.9,36d002d1
+149,82,36,Katy,Katy,6A,22-6A,III,Houston,Harris,15.17,8.54,9,3,12,14.0,eb9891a7
+150,31,,Mt. Pleasant,Mt Pleasant,5A,10-5A,II,,Titus,15.14,4.78,5,1,6,17.2,3c01ff57
+151,83,,Stony Point,Round Rock,6A,25-6A,IV,,Williamson,15.11,13.18,5,5,10,2.6,a8a883aa
+152,32,,Frenship,Wolfforth,5A,3-5A,I,,Lubbock,15.1,8.49,4,2,6,10.2,021ae453
+153,84,41,Weatherford,Weatherford,6A,3-6A,I,DFW,Parker,15.05,13.08,5,4,9,3.8,87734fb1
+154,13,,Pleasant Grove,Texarkana,4A,14-4A,II,,Bowie,15.03,2.05,6,0,6,17.2,15a3300a
+155,7,,Muleshoe,Muleshoe,3A,2-3A,I,,Bailey,15.0,-7.98,5,0,5,50.2,44a227c9
+156,6,,New Home,New Home,2A,4-2A,I,,Lynn,15.0,1.73,6,1,7,17.1,62a58ab0
+157,33,37,La Porte,La Porte,5A,20-5A,III,Houston,Harris,14.95,12.49,7,5,12,4.2,523ae181
+158,14,,Glen Rose,Glen Rose,4A,6-4A,I,,Somervell,14.95,4.76,7,2,9,16.3,ccc79ced
+159,15,42,Bridgeport,Bridgeport,4A,7-4A,I,DFW,Wise,14.92,14.05,5,3,8,4.0,257d34de
+160,8,43,Peaster,Peaster,3A,7-3A,I,DFW,Parker,14.91,-1.2,8,2,10,22.9,e7ad4d9c
+161,11,44,Fort Worth THESA,Fort Worth,Private (unverified),,,DFW,Tarrant,14.89,3.52,9,2,11,24.7,201fc6a6
+162,16,,Estacado,Lubbock,4A,5-4A,I,,Lubbock,14.84,-1.59,7,0,7,29.4,6bc87bec
+163,34,45,Lancaster,Lancaster,5A,15-5A,II,DFW,Dallas,14.82,14.04,5,4,9,9.4,1a6caeca
+164,85,46,Red Oak,Red Oak,6A,11-6A,II,DFW,Ellis,14.79,12.33,6,3,9,3.6,6edfa2e8
+165,35,,Huntsville,Huntsville,5A,17-5A,III,,Walker,14.77,9.85,6,4,10,10.2,db96ef3f
+166,86,38,The Woodlands,The Woodlands,6A,13-6A,II,Houston,Montgomery,14.71,9.03,6,3,9,11.1,a9887370
+167,87,39,Fulshear,Fulshear,6A,23-6A,III,Houston,Fort Bend,14.7,13.86,6,4,10,1.5,31c3502e
+168,88,,United South,Laredo,6A,30-6A,IV,,Webb,14.62,12.67,3,5,8,1.8,fecd5716
+169,89,,San Marcos,San Marcos,6A,27-6A,IV,,Hays,14.51,3.3,6,3,9,13.7,08b14d91
+170,7,,Gruver,Gruver,2A,1-2A,I,,Hansford,14.48,2.89,5,1,6,18.8,f4408aa0
+171,9,,Lorena,Lorena,3A,18-3A,III,,Mclennan,14.45,4.21,6,2,8,19.6,b7fc40a8
+172,90,47,North Garland,Garland,6A,9-6A,II,DFW,Dallas,14.44,-4.95,6,0,6,26.3,ee068281
+173,12,40,Episcopal,Bellaire,Private (unverified),,,Houston,Harris,14.42,3.39,6,0,6,19.5,5b73808d
+174,36,48,Lone Star,Frisco,5A,6-5A,I,DFW,Collin,14.4,13.24,8,4,12,4.2,51e1d104
+175,37,,Sharyland,Mission,5A,30-5A,IV,,Hidalgo,14.4,10.57,5,3,8,11.5,aab923b5
+176,10,,Industrial,Vanderbilt,3A,24-3A,III,,Jackson,14.39,1.07,8,1,9,21.6,fd5a25bc
+177,17,,Henderson,Henderson,4A,16-4A,II,,Rusk,14.33,-6.59,9,0,9,28.1,5bc33aef
+178,18,,Canton,Canton,4A,15-4A,II,,Van Zandt,14.23,9.94,5,4,9,7.6,64108f0e
+179,91,,O'Connor,Helotes,6A,29-6A,IV,,Bexar,14.16,14.96,6,6,12,-0.6,185b1317
+180,13,41,St. Agnes Academy,Houston,Private (unverified),,,Houston,Harris,14.08,9.94,3,1,4,14.2,44acfa90
+181,38,,Shoemaker,Killeen,5A,16-5A,II,,Bell,14.05,15.88,3,7,10,-0.7,6b86c6f0
+182,92,49,South Grand Prairie,Grand Prairie,6A,8-6A,I,DFW,Dallas,14.02,11.26,5,5,10,3.4,316a1cd0
+183,39,,Sam Houston,San Antonio,5A,27-5A,IV,,Bexar,13.84,4.62,6,2,8,18.1,3de0639a
+184,8,,Muenster,Muenster,2A,13-2A,II,,Cooke,13.83,7.27,5,3,8,10.1,2487eec4
+185,9,,Nocona,Nocona,2A,11-2A,II,,Montague,13.83,3.28,5,0,5,19.6,6b8bbbce
+186,14,,Texas Truth HomeSchool,College Station,Private (unverified),,,,Brazos,13.79,3.75,7,3,10,19.8,aee6f8ca
+187,1,,Holy Cross Catholic Academy,Amarillo,TAPPS 2A,,,,Potter,13.79,-11.05,4,0,4,46.0,f4b8f7a6
+188,40,42,Randle,Richmond,5A,22-5A,III,Houston,Fort Bend,13.78,7.59,8,4,12,10.2,8edeaac4
+189,93,,Midway,Waco,6A,12-6A,II,,Mclennan,13.75,9.16,7,6,13,5.9,68a80fa7
+190,11,,Tidehaven,El Maton,3A,24-3A,III,,Matagorda,13.71,-2.62,9,1,10,21.0,30ad5797
+191,19,,Bullard,Bullard,4A,17-4A,III,,Smith,13.71,2.21,10,1,11,15.2,8c6b258e
+192,94,50,Plano,Plano,6A,7-6A,I,DFW,Collin,13.7,9.3,6,5,11,6.3,4c3acd9e
+193,41,43,Almeta Crawford,Rosharon,5A,22-5A,III,Houston,Fort Bend,13.69,4.83,9,3,12,24.4,afa276f8
+194,95,,Marshall,San Antonio,6A,29-6A,IV,,Bexar,13.64,2.33,4,3,7,14.3,195e7693
+195,10,,Cisco,Cisco,2A,9-2A,II,,Eastland,13.64,8.12,8,3,11,10.5,f58cd087
+196,96,,Hays,Buda,6A,26-6A,IV,,Hays,13.62,5.39,7,1,8,9.9,97b0045f
+197,42,51,Cedar Hill,Cedar Hill,5A,15-5A,II,DFW,Dallas,13.61,15.09,3,4,7,0.6,a1c9db21
+198,97,52,Lake Ridge,Mansfield,6A,11-6A,II,DFW,Tarrant,13.54,11.07,8,6,14,4.9,4e05ea4f
+199,12,,Holliday,Holliday,3A,6-3A,I,,Archer,13.52,-0.66,6,2,8,22.6,8a35dd4f
+200,20,53,Lake Worth,Lake Worth,4A,7-4A,I,DFW,Tarrant,13.51,-2.12,11,0,11,19.6,7ca50f74
+201,11,,Wellington,Wellington,2A,2-2A,I,,Collingsworth,13.49,2.55,6,1,7,17.1,cdc456d9
+202,1,,Cornerstone Christian,San Antonio,TCAL,,,,Bexar,13.48,6.61,6,4,10,16.0,0d4488fa
+203,43,,Beaumont United,Beaumont,5A,19-5A,III,,Jefferson,13.48,2.44,10,3,13,13.2,f57549e0
+204,44,44,Splendora,Splendora,5A,18-5A,III,Houston,Montgomery,13.44,-0.73,5,2,7,21.0,e88f853d
+205,12,,Refugio,Refugio,2A,31-2A,IV,,Refugio,13.43,2.13,5,1,6,24.3,3770e40c
+206,45,,Bastrop,Bastrop,5A,24-5A,III,,Bastrop,13.4,0.63,8,1,9,16.9,a03335a4
+207,13,,Trinity,Trinity,3A,20-3A,III,,Trinity,13.4,5.29,7,2,9,10.7,e89ae7df
+208,46,45,Angleton,Angleton,5A,20-5A,III,Houston,Brazoria,13.38,6.81,5,3,8,8.6,8f96a6c0
+209,47,54,McKinney North,Mckinney,5A,9-5A,II,DFW,Collin,13.32,14.14,6,5,11,0.5,f634eab6
+210,21,,La Vernia,La Vernia,4A,29-4A,IV,,Wilson,13.3,5.25,5,2,7,14.7,731ae8c9
+211,13,,Chireno,Chireno,2A,23-2A,III,,Nacogdoches,13.3,6.35,8,1,9,9.3,df400462
+212,22,55,Krum,Krum,4A,9-4A,II,DFW,Denton,13.24,2.61,4,1,5,15.2,7cdbf1a0
+213,48,56,Community,Nevada,5A,9-5A,II,DFW,Collin,13.21,3.62,6,2,8,14.0,0c9b88a5
+214,49,,McAllen,Mcallen,5A,31-5A,IV,,Hidalgo,13.14,4.69,3,2,5,15.8,17a3ef93
+215,98,,Eastwood,El Paso,6A,1-6A,I,,El Paso,13.1,3.64,5,1,6,10.7,8ba636bc
+216,23,57,Brock,Brock,4A,6-4A,I,DFW,Parker,13.09,11.44,5,5,10,10.7,0e1ad0e3
+217,14,,Franklin,Franklin,3A,19-3A,III,,Robertson,13.07,-0.22,6,1,7,22.3,85e9f244
+218,50,,Boerne-Champion,Boerne,5A,26-5A,IV,,Kendall,13.06,4.59,6,4,10,17.2,de591d37
+219,99,58,Rowlett,Rowlett,6A,9-6A,II,DFW,Dallas,13.01,7.58,4,3,7,11.7,ce271035
+220,15,,Veritas Academy,Austin,Private (unverified),,,,Travis,13.0,-2.83,2,0,2,47.0,5b6e216b
+221,51,,Lubbock-Cooper,Lubbock,5A,3-5A,I,,Lubbock,13.0,10.85,4,4,8,3.9,e1ac5d72
+222,100,46,Dickinson,Dickinson,6A,18-6A,III,Houston,Galveston,12.98,16.47,4,6,10,-1.7,b510c55b
+223,52,47,Montgomery,Montgomery,5A,17-5A,III,Houston,Montgomery,12.96,6.44,5,2,7,10.3,d60711a7
+224,16,,Brazos Christian,Bryan,Private (unverified),,,,Brazos,12.94,-2.0,6,1,7,26.1,c783d585
+225,17,,Trinity Christian,Lubbock,Private (unverified),,,,Lubbock,12.92,-3.24,8,1,9,29.6,8cea4695
+226,15,,Grand Saline,Grand Saline,3A,15-3A,II,,Van Zandt,12.89,-4.66,8,1,9,25.1,45893e0e
+227,101,59,Boswell,Fort Worth,6A,4-6A,I,DFW,Tarrant,12.87,13.74,6,7,13,0.8,2c92069e
+228,53,,McCollum,San Antonio,5A,26-5A,IV,,Bexar,12.86,7.63,8,1,9,5.3,8e64dd04
+229,16,60,Paradise,Paradise,3A,8-3A,I,DFW,Wise,12.86,11.06,5,3,8,7.0,a0bcecca
+230,24,,Chapel Hill,Tyler,4A,16-4A,II,,Smith,12.83,9.16,6,5,11,6.9,11f9673d
+231,25,,London,Corpus Christi,4A,30-4A,IV,,Nueces,12.83,4.14,5,2,7,14.1,41e931ec
+232,26,,Wimberley,Wimberley,4A,27-4A,IV,,Hays,12.83,0.96,5,1,6,23.3,4ccbc2a2
+233,54,,Canutillo,Canutillo,5A,1-5A,I,,El Paso,12.81,4.36,5,3,8,10.4,b4713352
+234,55,61,Midlothian,Midlothian,5A,15-5A,II,DFW,Ellis,12.7,7.61,4,4,8,8.5,d4915b03
+235,27,,Pittsburg,Pittsburg,4A,14-4A,II,,Camp,12.69,-1.7,5,1,6,22.5,0e7f914c
+236,102,,Austin,Austin,6A,26-6A,IV,,Travis,12.66,2.78,8,2,10,11.1,cc5c01f6
+237,17,,Carrizo Springs,Carrizo Springs,3A,28-3A,IV,,Dimmit,12.62,2.2,7,1,8,14.5,d1f9fd2d
+238,18,,Edgewood,Edgewood,3A,15-3A,II,,Van Zandt,12.62,3.17,4,2,6,14.8,df290f56
+239,4,,Graford,Graford,1A,17-1A,III,,Palo Pinto,12.59,-0.96,9,0,9,16.6,3720bd45
+240,103,48,Cypress Falls,Houston,6A,16-6A,II,Houston,Harris,12.52,6.63,6,3,9,6.8,9426bc41
+241,56,,Flour Bluff,Corpus Christi,5A,29-5A,IV,,Nueces,12.51,5.9,3,2,5,9.0,41061aea
+242,104,49,Cypress Park,Cypress,6A,23-6A,III,Houston,Harris,12.48,3.15,7,2,9,11.6,d674984e
+243,57,62,Grapevine,Grapevine,5A,12-5A,II,DFW,Tarrant,12.45,12.32,4,4,8,3.4,7ddaa698
+244,28,,Fredericksburg,Fredericksburg,4A,27-4A,IV,,Gillespie,12.42,2.68,6,3,9,17.2,9214cc36
+245,18,,Savio,Austin,Private (unverified),,,,Travis,12.41,-2.6,5,1,6,31.2,bb57cf0a
+246,105,50,Tomball Memorial,Tomball,6A,15-6A,II,Houston,Harris,12.39,5.26,6,5,11,9.7,d6fb5a7a
+247,106,51,Tompkins,Katy,6A,22-6A,III,Houston,Harris,12.36,10.39,4,8,12,5.0,b4965d0e
+248,107,63,Crowley,Crowley,6A,11-6A,II,DFW,Tarrant,12.28,7.79,9,5,14,4.4,8245e5ef
+249,108,64,Plano East,Plano,6A,7-6A,I,DFW,Collin,12.27,7.63,7,4,11,8.6,6d2d144e
+250,29,,Jasper,Jasper,4A,18-4A,III,,Jasper,12.25,-1.15,11,3,14,18.3,47f1cbdd
+251,58,52,Santa Fe,Santa Fe,5A,20-5A,III,Houston,Galveston,12.24,3.3,7,5,12,13.9,6a3aac06
+252,19,,New Waverly,New Waverly,3A,20-3A,III,,Walker,12.12,-7.62,7,0,7,28.0,480b2118
+253,14,,Mason,Mason,2A,7-2A,I,,Mason,12.12,0.94,8,0,8,13.9,823c9b40
+254,15,,La Villa,La Villa,2A,32-2A,IV,,Hidalgo,12.08,-7.71,8,0,8,28.0,8e43bc11
+255,19,,St. Paul,Shiner,Private (unverified),,,,Lavaca,12.07,0.45,2,0,2,26.0,bbf663fa
+256,59,,Corpus Christi Veterans Memorial,Corpus Christi,5A,29-5A,IV,,Nueces,12.03,5.22,9,3,12,9.7,f0fde8bd
+257,30,65,Lincoln,Dallas,4A,11-4A,II,DFW,Dallas,11.98,14.96,4,5,9,-0.4,d919ca8f
+258,31,,Levelland,Levelland,4A,5-4A,I,,Hockley,11.96,-3.13,6,1,7,24.4,bb5eb106
+259,32,,Livingston,Livingston,4A,19-4A,III,,Polk,11.88,2.73,8,2,10,14.4,3ded6b9e
+260,109,,Clemens,Schertz,6A,27-6A,IV,,Guadalupe,11.86,6.67,7,5,12,7.6,5577caed
+261,110,66,Rockwall,Rockwall,6A,10-6A,II,DFW,Rockwall,11.85,16.03,6,5,11,-4.9,2f9d779a
+262,20,,Anderson-Shiro,Anderson,3A,20-3A,III,,Grimes,11.83,3.16,4,1,5,14.4,0fc8c45f
+263,1,,Brook Hill,Bullard,TAPPS 5A,,,,Smith,11.82,5.46,7,4,11,9.5,667fec53
+264,20,53,Cooper,The Woodlands,Private (unverified),,,Houston,Montgomery,11.82,-6.84,3,0,3,44.7,aea0faaf
+265,33,,Liberty,Lubbock,4A,5-4A,I,,Lubbock,11.79,9.08,4,2,6,6.8,332f99b6
+266,21,,Mount Vernon,Mount Vernon,3A,14-3A,II,,Franklin,11.69,3.88,6,2,8,11.6,d9384eb9
+267,22,67,Lone Oak,Lone Oak,3A,15-3A,II,DFW,Hunt,11.67,-2.79,4,1,5,29.4,1e63bfb4
+268,21,,Marshall Christian Academy,Marshall,Private (unverified),,,,Harrison,11.62,-3.75,5,0,5,21.6,d9dc526b
+269,16,,Olton,Olton,2A,3-2A,I,,Lamb,11.61,-6.33,5,1,6,32.2,91af814f
+270,111,68,Hebron,Carrollton,6A,5-6A,I,DFW,Dallas,11.56,9.04,6,3,9,3.7,a9ea4d9b
+271,17,,Union Grove,Gladewater,2A,20-2A,III,,Gregg,11.54,-8.78,6,1,7,33.0,93c98800
+272,23,,Vernon,Vernon,3A,6-3A,I,,Wilbarger,11.53,-5.93,4,0,4,23.5,a1fbfa28
+273,22,69,John Paul II,Plano,Private (unverified),,,DFW,Collin,11.5,5.48,9,2,11,7.5,389a2397
+274,112,70,Royse City,Royse City,6A,10-6A,II,DFW,Rockwall,11.48,10.73,5,4,9,1.8,289a6016
+275,34,71,North Hills Prep,Irving,4A,10-4A,II,DFW,Dallas,11.45,-5.44,4,1,5,25.4,36ce375e
+276,60,,Crockett,Austin,5A,24-5A,III,,Travis,11.45,-0.82,7,2,9,15.9,ce1be5f2
+277,35,,Jones,Beeville,4A,31-4A,IV,,Bee,11.32,1.18,2,0,2,18.5,3eccfd09
+278,36,,Harmony Science Academy,El Paso,4A,1-4A,I,,El Paso,11.32,-8.81,5,1,6,43.5,dc426f89
+279,61,,University,Waco,5A,16-5A,II,,Mclennan,11.25,7.07,4,3,7,10.3,d4f668a7
+280,2,,San Jacinto Christian Academy,Amarillo,TAPPS 2A,,,,Potter,11.24,-6.82,3,0,3,26.7,f72a2b21
+281,23,72,Dallas HSAA,Plano,Private (unverified),,,DFW,Collin,11.2,10.48,2,0,2,14.0,7773eb69
+282,113,,Canyon,New Braunfels,6A,27-6A,IV,,Comal,11.16,2.95,7,3,10,8.5,174a0ac8
+283,24,,Harvest Christian,Edinburg,Private (unverified),,,,Hidalgo,11.16,5.49,5,2,7,10.6,b0b76c4e
+284,18,,Collinsville,Collinsville,2A,13-2A,II,,Grayson,11.16,-5.06,6,1,7,26.4,cc04b6ea
+285,37,,Hillsboro,Hillsboro,4A,12-4A,II,,Hill,11.08,-2.51,5,1,6,27.2,cd50b7d5
+286,114,54,Jordan,Fulshear,6A,22-6A,III,Houston,Fort Bend,11.01,6.98,5,5,10,4.7,1fb7ad95
+287,24,,Central Heights,Nacogdoches,3A,21-3A,III,,Nacogdoches,10.97,-0.21,6,2,8,13.5,b03b0e8c
+288,62,,Coronado,Lubbock,5A,3-5A,I,,Lubbock,10.96,5.87,2,3,5,9.8,4a1e4cd2
+289,19,,San Augustine,San Augustine,2A,23-2A,III,,San Augustine,10.93,0.36,7,1,8,18.9,7bb85f5a
+290,25,73,Grace Prep,Arlington,Private (unverified),,,DFW,Tarrant,10.92,8.34,7,2,9,5.9,9f989c39
+291,20,,Hawkins,Hawkins,2A,20-2A,III,,Wood,10.9,-0.96,7,3,10,18.4,1378d680
+292,38,,Graham,Graham,4A,6-4A,I,,Young,10.9,-1.59,4,1,5,18.2,d9bf8331
+293,5,,Saltillo,Saltillo,1A,20-1A,III,,Hopkins,10.88,-3.79,8,1,9,20.9,aed29181
+294,25,,Quitman,Quitman,3A,14-3A,II,,Wood,10.86,5.9,6,2,8,9.5,334f2bb7
+295,115,,Round Rock,Round Rock,6A,25-6A,IV,,Williamson,10.85,7.94,7,5,12,5.1,ba7a97b9
+296,21,,Leon,Jewett,2A,25-2A,IV,,Leon,10.83,-6.73,3,0,3,26.0,451d5a5b
+297,26,,Karnes City,Karnes City,3A,26-3A,IV,,Karnes,10.74,2.75,5,2,7,14.3,babcad38
+298,63,,Highlands,San Antonio,5A,27-5A,IV,,Bexar,10.73,-0.48,6,2,8,16.6,d15c6397
+299,116,,Reagan,San Antonio,6A,28-6A,IV,,Bexar,10.71,9.3,4,7,11,4.5,f6ec707a
+300,39,,North Lamar,Paris,4A,14-4A,II,,Lamar,10.68,8.63,3,1,4,8.5,71370ca8
+301,64,74,Centennial,Burleson,5A,8-5A,I,DFW,Johnson,10.67,10.23,3,2,5,3.6,38f364bc
+302,6,,Westbrook,Westbrook,1A,14-1A,II,,Mitchell,10.67,-7.26,5,1,6,33.0,58a0f2cb
+303,117,,Judson,Converse,6A,27-6A,IV,,Bexar,10.64,14.18,5,6,11,-3.1,0ce5b8dc
+304,118,55,Seven Lakes,Katy,6A,22-6A,III,Houston,Harris,10.56,13.56,5,5,10,-1.9,2d51e95d
+305,7,,Paint Creek,Haskell,1A,15-1A,II,,Haskell,10.55,-7.07,5,0,5,30.8,6906837b
+306,27,,Valley View,Valley View,3A,8-3A,I,,Cooke,10.45,3.5,6,2,8,8.8,da738fc5
+307,40,75,Caddo Mills,Caddo Mills,4A,13-4A,II,DFW,Hunt,10.43,7.3,3,2,5,15.6,55a8e3f6
+308,65,,Nixon,Laredo,5A,28-5A,IV,,Webb,10.41,6.08,6,5,11,7.8,4d5f8498
+309,26,76,Victory Baptist Academy,Weatherford,Private (unverified),,,DFW,Parker,10.4,-8.81,3,0,3,31.7,b2fbb269
+310,28,,Bushland,Bushland,3A,1-3A,I,,Potter,10.36,-0.31,5,1,6,15.2,90352165
+311,66,77,Paschal,Fort Worth,5A,7-5A,I,DFW,Tarrant,10.32,8.61,2,2,4,7.5,96fd1b05
+312,29,,Hondo,Hondo,3A,28-3A,IV,,Medina,10.27,-0.83,4,1,5,19.2,cc9663bb
+313,67,,MacArthur,San Antonio,5A,25-5A,IV,,Bexar,10.25,4.22,5,4,9,9.9,664cad5c
+314,68,78,Highland Park,Dallas,5A,12-5A,II,DFW,Dallas,10.24,10.76,6,5,11,1.5,ce78b157
+315,69,79,Saginaw,Saginaw,5A,5-5A,I,DFW,Tarrant,10.24,6.15,5,3,8,10.9,fea8d21f
+316,22,,Panhandle,Panhandle,2A,2-2A,I,,Carson,10.23,10.43,3,2,5,6.2,fb17b652
+317,41,,Brownsboro,Brownsboro,4A,15-4A,II,,Henderson,10.12,6.13,6,1,7,8.1,b681a560
+318,27,80,Ovilla Christian,Red Oak,Private (unverified),,,DFW,Ellis,10.11,-4.1,3,0,3,24.3,a93077e8
+319,8,,Lohn,Lohn,1A,12-1A,II,,Mcculloch,10.09,-5.14,9,1,10,21.8,8681869e
+320,28,,Antonian Prep,San Antonio,Private (unverified),,,,Bexar,10.08,10.62,5,5,10,1.0,de239b8c
+321,23,,Goldthwaite,Goldthwaite,2A,9-2A,II,,Mills,10.04,0.58,8,2,10,14.8,08ffebb8
+322,42,,John F. Kennedy,San Antonio,4A,28-4A,IV,,Bexar,10.01,-5.51,8,3,11,25.7,31353776
+323,70,,Harlandale,San Antonio,5A,26-5A,IV,,Bexar,10.01,5.37,6,3,9,8.0,3bb9ad06
+324,30,,Winnsboro,Winnsboro,3A,14-3A,II,,Wood,9.96,12.29,5,3,8,-1.0,2a6f5805
+325,31,,Rains,Emory,3A,15-3A,II,,Rains,9.92,7.79,6,2,8,7.2,63dd93c9
+326,119,56,Jersey Village,Houston,6A,16-6A,II,Houston,Harris,9.84,8.4,4,4,8,4.8,28f5568c
+327,71,,Donna,Donna,5A,31-5A,IV,,Hidalgo,9.84,4.34,4,3,7,8.0,c60e5acd
+328,24,,LaPoynor,Larue,2A,20-2A,III,,Henderson,9.77,0.42,8,2,10,15.5,f8979a1a
+329,120,57,Oak Ridge,Conroe,6A,13-6A,II,Houston,Montgomery,9.72,8.2,5,5,10,3.4,d330a4be
+330,29,,Midland Christian,Midland,Private (unverified),,,,Midland,9.7,8.92,3,1,4,5.0,08079403
+331,121,58,Cleveland,Cleveland,6A,13-6A,II,Houston,Liberty,9.66,-2.96,6,2,8,15.4,841dd2cd
+332,43,,Floresville,Floresville,4A,29-4A,IV,,Wilson,9.65,8.62,3,4,7,3.4,9366f169
+333,32,,Slaton,Slaton,3A,2-3A,I,,Lubbock,9.6,5.17,4,3,7,8.9,a2302efc
+334,122,,SA Roosevelt,San Antonio,6A,28-6A,IV,,Bexar,9.6,1.48,4,3,7,8.1,b2b38e37
+335,1,,Lubbock Christian,Lubbock,TAPPS 4A,,,,Lubbock,9.59,-3.44,6,1,7,20.3,bd271d7b
+336,44,81,Ponder,Ponder,4A,9-4A,II,DFW,Denton,9.57,4.24,6,3,9,7.7,df51212e
+337,72,82,Centennial,Frisco,5A,11-5A,II,DFW,Collin,9.5,1.64,7,1,8,13.4,2f469700
+338,73,,Lehman,Kyle,5A,25-5A,IV,,Hays,9.49,6.92,4,4,8,4.9,69866610
+339,30,83,Ursuline Academy,Dallas,Private (unverified),,,DFW,Dallas,9.49,7.59,7,4,11,5.5,eed13c83
+340,74,,Southside,San Antonio,5A,28-5A,IV,,Bexar,9.45,-2.74,8,1,9,18.1,1cdb7c94
+341,123,,Pebble Hills,El Paso,6A,1-6A,I,,El Paso,9.43,7.77,7,4,11,1.5,49a06215
+342,25,,Santo,Santo,2A,12-2A,II,,Palo Pinto,9.42,4.28,5,3,8,7.6,afd064a9
+343,26,,Yorktown,Yorktown,2A,28-2A,IV,,Dewitt,9.41,0.7,3,2,5,13.4,445c3420
+344,124,59,Clear Lake,Houston,6A,18-6A,III,Houston,Harris,9.41,10.27,6,7,13,-0.8,536af9fc
+345,9,,Fannindel,Ladonia,1A,19-1A,III,,Delta,9.38,-9.05,7,1,8,27.1,6d3e7c5c
+346,75,60,Iowa Colony,Iowa Colony,5A,20-5A,III,Houston,Brazoria,9.38,8.39,7,7,14,4.6,bfd82b89
+347,45,,Palestine,Palestine,4A,17-4A,III,,Anderson,9.37,11.04,3,2,5,2.4,3f7ced87
+348,125,61,Magnolia West,Magnolia,6A,15-6A,II,Houston,Montgomery,9.36,6.96,6,6,12,1.6,5e2b1f44
+349,33,,Dalhart,Dalhart,3A,1-3A,I,,Dallam,9.32,-3.91,6,0,6,18.0,2693b06c
+350,76,84,Midlothian Heritage,Midlothian,5A,15-5A,II,DFW,Ellis,9.25,6.66,5,2,7,5.6,3d69ea74
+351,77,85,Heritage,Frisco,5A,11-5A,II,DFW,Collin,9.23,10.43,6,6,12,1.6,e30db99e
+352,78,,Port Arthur Memorial,Port Arthur,5A,19-5A,III,,Jefferson,9.21,10.85,4,5,9,1.3,96083d72
+353,27,62,Danbury,Danbury,2A,28-2A,IV,Houston,Brazoria,9.17,-3.62,8,3,11,20.7,0d6217d4
+354,46,,Stephenville,Stephenville,4A,6-4A,I,,Erath,9.09,5.26,4,1,5,8.4,1e60baaa
+355,126,86,Arlington,Arlington,6A,3-6A,I,DFW,Tarrant,9.07,2.36,8,3,11,8.5,8b5e5d6e
+356,28,,Thorndale,Thorndale,2A,27-2A,IV,,Milam,9.04,-9.34,4,0,4,26.2,09f60ef6
+357,79,,Glenn,Leander,5A,23-5A,III,,Williamson,8.95,16.58,5,4,9,-5.7,5416e04d
+358,127,87,Prosper,Prosper,6A,6-6A,I,DFW,Collin,8.95,9.04,4,4,8,0.4,b6c18ae1
+359,80,,Sherman,Sherman,5A,9-5A,II,,Grayson,8.86,3.25,7,4,11,8.6,aa7866d1
+360,128,88,Horn,Mesquite,6A,10-6A,II,DFW,Dallas,8.83,0.1,5,2,7,8.9,2a8fbc98
+361,129,63,Deer Park,Deer Park,6A,18-6A,III,Houston,Harris,8.79,5.31,4,5,9,5.7,768197dc
+362,10,,Moulton,Moulton,1A,30-1A,IV,,Lavaca,8.78,0.07,7,2,9,14.8,4d4ff908
+363,29,,Mumford,Mumford,2A,26-2A,IV,,Robertson,8.76,-8.63,3,0,3,33.3,58adcc7e
+364,130,,Cedar Ridge,Round Rock,6A,25-6A,IV,,Williamson,8.76,8.37,2,3,5,-0.2,86255d97
+365,30,,Seymour,Seymour,2A,11-2A,II,,Baylor,8.76,1.86,7,2,9,21.0,94d4d871
+366,131,64,Dobie,Houston,6A,19-6A,III,Houston,Harris,8.74,5.41,5,4,9,3.7,4522bb97
+367,34,,Poth,Poth,3A,27-3A,IV,,Wilson,8.69,8.06,4,1,5,0.4,3ad71b3a
+368,35,,Shallowater,Shallowater,3A,2-3A,I,,Lubbock,8.68,8.23,3,2,5,3.6,a1f3294a
+369,31,89,Dynamic Prep,Irving,Private (unverified),,,DFW,Dallas,8.61,10.92,1,0,1,21.0,2a0563b4
+370,32,65,Christian Homeschool Sports Ministries,Spring,Private (unverified),,,Houston,Harris,8.6,9.13,4,3,7,2.3,1884e1c3
+371,81,66,Dayton,Dayton,5A,19-5A,III,Houston,Liberty,8.6,0.97,7,2,9,13.2,c4980880
+372,132,90,Lake Highlands,Dallas,6A,7-6A,I,DFW,Dallas,8.58,8.85,5,2,7,0.4,4b731f39
+373,133,,Vista Ridge,Cedar Park,6A,24-6A,III,,Williamson,8.53,7.62,5,6,11,0.6,574323d2
+374,36,,Stanton,Stanton,3A,3-3A,I,,Martin,8.53,-1.98,4,1,5,17.4,7a9a36ae
+375,31,,Bowie,Simms,2A,16-2A,II,,Bowie,8.52,-0.79,3,3,6,15.2,12b8c8e1
+376,11,,Ira,Ira,1A,14-1A,II,,Scurry,8.51,-3.35,8,2,10,17.9,ea63b398
+377,37,,Pineywoods Community Academy,Lufkin,3A,21-3A,III,,Angelina,8.47,-0.94,5,2,7,14.6,a9db6148
+378,32,,Cooper,Cooper,2A,14-2A,II,,Delta,8.46,1.2,6,3,9,12.2,20441c1b
+379,47,,Calhoun,Port Lavaca,4A,30-4A,IV,,Calhoun,8.42,-4.13,4,2,6,19.7,c33f108a
+380,48,,Riverside,El Paso,4A,2-4A,I,,El Paso,8.37,-5.06,7,2,9,23.9,348cf5eb
+381,33,91,Kingdom Collegiate Academy,Desoto,Private (unverified),,,DFW,Dallas,8.32,10.27,2,1,3,4.0,4e4786ce
+382,49,,Brownwood,Brownwood,4A,6-4A,I,,Brown,8.31,5.67,4,2,6,5.7,8a4b5d8d
+383,33,,Somerville,Somerville,2A,26-2A,IV,,Burleson,8.31,-8.39,10,0,10,23.1,c65d657c
+384,2,92,Legion Preparatory Academy,Dallas,TCAL,,,DFW,Dallas,8.27,17.21,1,3,4,-11.2,32c5ee89
+385,12,,Jayton,Jayton,1A,8-1A,I,,Kent,8.2,-4.37,4,1,5,25.2,5d2ce3f8
+386,38,,West Oso,Corpus Christi,3A,29-3A,IV,,Nueces,8.05,4.95,5,2,7,5.6,f76f6b08
+387,134,,Montwood,El Paso,6A,1-6A,I,,El Paso,8.01,3.61,2,3,5,4.0,658dab8d
+388,135,67,Magnolia,Magnolia,6A,15-6A,II,Houston,Montgomery,7.96,2.65,5,4,9,4.8,1d8ce25d
+389,39,,Lamesa,Lamesa,3A,3-3A,I,,Dawson,7.95,0.16,4,0,4,12.0,e9043805
+390,34,68,Kinkaid,Houston,Private (unverified),,,Houston,Harris,7.9,6.97,4,4,8,4.4,1a1233a9
+391,35,,Austin Royals HomeSchool,Austin,Private (unverified),,,,Travis,7.9,-5.41,9,1,10,25.0,caa25f3b
+392,136,,Los Fresnos,Los Fresnos,6A,32-6A,IV,,Cameron,7.86,-2.71,4,2,6,16.8,441c8f24
+393,36,,All Saints Episcopal School,Lubbock,Private (unverified),,,,Lubbock,7.81,-7.14,4,0,4,22.2,e006a77a
+394,34,,Alba-Golden,Alba,2A,15-2A,II,,Wood,7.8,0.58,7,4,11,8.3,849b94e0
+395,35,,Frankston,Frankston,2A,20-2A,III,,Anderson,7.76,-0.48,5,2,7,19.0,007aacc8
+396,137,69,Cinco Ranch,Katy,6A,22-6A,III,Houston,Harris,7.73,6.9,9,6,15,3.4,19a14813
+397,40,,Jacksboro,Jacksboro,3A,6-3A,I,,Jack,7.71,4.48,4,2,6,5.8,e67a87db
+398,50,,Hudson,Lufkin,4A,17-4A,III,,Angelina,7.7,5.66,4,2,6,3.7,53e9b6fe
+399,138,,Clark,San Antonio,6A,28-6A,IV,,Bexar,7.69,10.77,4,5,9,-2.0,bf989c19
+400,36,,Joaquin,Joaquin,2A,23-2A,III,,Shelby,7.64,-6.13,10,2,12,17.9,54b389da
+401,13,,Avery,Avery,1A,20-1A,III,,Red River,7.63,-8.05,6,1,7,24.0,6af25790
+402,37,,Abernathy,Abernathy,2A,4-2A,I,,Hale,7.61,-3.86,6,2,8,15.2,cb96270d
+403,41,,Crystal City,Crystal City,3A,28-3A,IV,,Zavala,7.6,-2.59,5,2,7,14.4,629fea1d
+404,139,,Dripping Springs,Dripping Springs,6A,26-6A,IV,,Hays,7.56,7.45,6,6,12,-0.2,b1d0d71b
+405,42,,Tolar,Tolar,3A,7-3A,I,,Hood,7.49,7.14,4,3,7,2.6,29547014
+406,82,,Hendrickson,Pflugerville,5A,23-5A,III,,Travis,7.43,11.33,4,2,6,-1.8,251bc135
+407,1,93,Bishop Lynch,Dallas,TAPPS 6A,,,DFW,Dallas,7.43,11.78,3,5,8,-2.6,f24e9c8c
+408,83,,Americas,El Paso,5A,2-5A,I,,El Paso,7.42,13.28,2,3,5,-7.0,fb103f2b
+409,140,,Johnson,Buda,6A,26-6A,IV,,Hays,7.4,2.21,8,3,11,6.5,70eeef3f
+410,51,,Mineral Wells,Mineral Wells,4A,6-4A,I,,Palo Pinto,7.39,-2.08,5,1,6,11.8,1ad6ac8a
+411,84,70,Milby,Houston,5A,21-5A,III,Houston,Harris,7.39,-8.12,4,1,5,25.0,82c030b7
+412,52,94,Eastern Hills,Fort Worth,4A,8-4A,I,DFW,Tarrant,7.33,0.44,6,5,11,11.4,bc9dedb6
+413,141,71,Klein Cain,Houston,6A,15-6A,II,Houston,Harris,7.32,9.12,6,6,12,-2.0,0d4009d3
+414,142,72,Memorial,Houston,6A,20-6A,III,Houston,Harris,7.31,9.93,4,9,13,-1.8,e78f7230
+415,37,95,Covenant Christian,Colleyville,Private (unverified),,,DFW,Tarrant,7.3,-4.07,3,2,5,23.6,bf457af0
+416,143,,Vela,Edinburg,6A,31-6A,IV,,Hidalgo,7.28,7.11,4,5,9,4.6,a991f7b5
+417,144,73,Westfield,Houston,6A,14-6A,II,Houston,Harris,7.24,6.95,2,3,5,-0.4,2660bce4
+418,38,,Good Samaritan HomeSchool,Fred,Private (unverified),,,,Tyler,7.23,-7.82,3,0,3,30.0,2ed1fb6f
+419,85,,Tyler,Tyler,5A,10-5A,II,,Smith,7.18,8.45,4,6,10,-2.0,a0ac44ab
+420,38,,Plains,Plains,2A,5-2A,I,,Yoakum,7.16,-9.78,4,0,4,23.5,6e4cd0e9
+421,14,,Irion County,Mertzon,1A,11-1A,II,,Irion,7.09,6.41,2,1,3,9.7,0523c679
+422,39,,Incarnate Word Academy,Corpus Christi,Private (unverified),,,,Nueces,7.07,-1.95,8,2,10,12.1,8608a39c
+423,53,,Van Alstyne,Van Alstyne,4A,9-4A,II,,Grayson,7.04,2.12,5,3,8,5.6,92377b02
+424,43,,Coahoma,Coahoma,3A,3-3A,I,,Howard,7.01,6.5,2,2,4,3.5,9c86a720
+425,86,,Lufkin,Lufkin,5A,17-5A,III,,Angelina,7.0,10.62,4,4,8,-7.0,e8601a8f
+426,44,,Malakoff,Malakoff,3A,15-3A,II,,Henderson,7.0,-1.48,5,3,8,12.2,eafce683
+427,54,74,Worthing,Houston,4A,21-4A,III,Houston,Harris,6.97,-5.32,4,1,5,18.2,2bcf80ae
+428,55,,Lampasas,Lampasas,4A,25-4A,IV,,Lampasas,6.96,2.8,7,3,10,8.7,1aa7d810
+429,45,,Howe,Howe,3A,10-3A,II,,Grayson,6.95,-11.55,6,0,6,25.7,c37f2374
+430,46,,Eustace,Eustace,3A,15-3A,II,,Henderson,6.95,-1.93,6,2,8,15.6,d39669d9
+431,39,,Hico,Hico,2A,17-2A,III,,Hamilton,6.95,0.77,4,2,6,12.0,f92b6758
+432,40,,Holy Cross,Midland,Private (unverified),,,,Midland,6.92,-6.54,1,0,1,46.0,794b6dca
+433,47,,East Bernard,East Bernard,3A,23-3A,III,,Wharton,6.92,7.08,2,1,3,5.0,92202ed7
+434,40,,Burton,Burton,2A,26-2A,IV,,Washington,6.91,3.75,3,4,7,5.7,928a2de7
+435,41,,Windthorst,Windthorst,2A,11-2A,II,,Archer,6.75,-10.99,1,0,1,40.0,84a25c1f
+436,48,,Van Vleck,Van Vleck,3A,24-3A,III,,Matagorda,6.72,-2.49,10,4,14,15.1,b4489af2
+437,49,,Gladewater,Gladewater,3A,12-3A,II,,Gregg,6.69,-9.37,2,0,2,33.0,250773e0
+438,50,,Cole,San Antonio,3A,27-3A,IV,,Bexar,6.65,5.72,5,3,8,2.2,740dd607
+439,41,96,Providence Academy,Rockwall,Private (unverified),,,DFW,Rockwall,6.65,-7.78,5,1,6,23.2,c5502889
+440,145,,Round Rock Westwood,Austin,6A,25-6A,IV,,Travis,6.62,5.84,4,4,8,0.8,76679987
+441,87,75,Ball,Galveston,5A,20-5A,III,Houston,Galveston,6.59,11.02,3,5,8,-4.2,4e548a7b
+442,56,,Manor New Tech,Manor,4A,26-4A,IV,,Travis,6.51,-1.18,8,5,13,19.4,4908fe37
+443,88,97,Cleburne,Cleburne,5A,8-5A,I,DFW,Johnson,6.51,8.36,6,5,11,0.1,77dbddc0
+444,42,98,Parker-Tarrant HomeSchool,Fort Worth,Private (unverified),,,DFW,Tarrant,6.51,-4.62,5,3,8,16.9,7f2b9540
+445,89,99,Turner,Carrollton,5A,12-5A,II,DFW,Dallas,6.46,-3.9,8,2,10,11.9,362898a4
+446,90,,Denison,Denison,5A,9-5A,II,,Grayson,6.42,9.72,4,3,7,-3.0,67a99499
+447,43,100,Dallas Thunder,Dallas,Private (unverified),,,DFW,Dallas,6.41,2.28,2,2,4,9.2,61b89839
+448,91,76,Freeman,Katy,5A,22-5A,III,Houston,Harris,6.39,2.91,6,6,12,3.9,14f65c67
+449,42,,Farwell,Farwell,2A,3-2A,I,,Parmer,6.37,0.12,5,1,6,8.5,54d402cb
+450,57,77,The Awty International,Houston,4A,none (no varsity basketball listed),,Houston,Harris,6.35,-9.46,1,0,1,41.0,31d78fa7
+451,51,,Compass Academy,Odessa,3A,3-3A,I,,Ector,6.3,-6.51,5,1,6,23.2,c90b9ec1
+452,146,78,Stratford,Houston,6A,20-6A,III,Houston,Harris,6.3,9.66,3,5,8,-5.6,db922f92
+453,43,,Banquete,Banquete,2A,31-2A,IV,,Nueces,6.29,-9.12,1,0,1,32.0,27b6155e
+454,58,,Plainview,Plainview,4A,5-4A,I,,Hale,6.27,7.26,3,3,6,2.2,36acc361
+455,52,,Arp,Arp,3A,13-3A,II,,Smith,6.27,-4.3,8,2,10,13.0,929d283d
+456,44,101,First Baptist,Dallas,Private (unverified),,,DFW,Dallas,6.23,-0.04,3,1,4,16.8,76a5f286
+457,59,,Canyon,Canyon,4A,4-4A,I,,Randall,6.23,4.98,2,2,4,4.0,f245a6bc
+458,15,,Rising Star,Rising Star,1A,21-1A,III,,Eastland,6.22,-10.15,2,0,2,29.0,4bf1a13b
+459,16,,Eula,Clyde,1A,13-1A,II,,Callahan,6.22,0.82,5,4,9,7.3,c2f0d976
+460,147,79,Klein Oak,Spring,6A,15-6A,II,Houston,Harris,6.2,11.89,3,7,10,-5.8,0a108304
+461,44,,Coleman,Coleman,2A,9-2A,II,,Coleman,6.19,-5.24,6,1,7,13.9,846552d8
+462,92,80,Terry,Rosenberg,5A,22-5A,III,Houston,Fort Bend,6.16,2.21,5,2,7,7.6,e8e31b3e
+463,93,102,Mansfield Timberview,Arlington,5A,8-5A,I,DFW,Tarrant,6.16,1.7,6,4,10,6.2,ea5d461e
+464,94,,Pace,Brownsville,5A,32-5A,IV,,Cameron,6.11,2.56,5,3,8,5.4,20bda3c3
+465,45,103,Westlake Academy,Westlake,Private (unverified),,,DFW,Denton,6.1,-4.88,4,1,5,14.8,0cc2efc8
+466,95,,Belton,Belton,5A,16-5A,II,,Bell,6.09,5.14,5,6,11,4.0,24c7e91a
+467,46,104,Oak Cliff Faith Family Academy,Dallas,Private (unverified),,,DFW,Dallas,6.09,5.46,1,1,2,13.5,76f9f256
+468,96,,McCallum,Austin,5A,24-5A,III,,Travis,6.08,-3.06,7,2,9,14.4,2c5edbe3
+469,47,105,Liberty Christian,Argyle,Private (unverified),,,DFW,Denton,6.07,1.05,6,4,10,12.1,d0268f8e
+470,45,106,Chico,Chico,2A,12-2A,II,DFW,Wise,6.01,-3.24,6,1,7,13.6,b12af79d
+471,97,,A&M Consolidated,College Station,5A,17-5A,III,,Brazos,5.99,7.55,3,4,7,-0.3,27d249f0
+472,53,107,Rio Vista,Rio Vista,3A,16-3A,II,DFW,Johnson,5.93,-0.29,5,3,8,10.0,78a8c70e
+473,54,,Warren,Warren,3A,22-3A,III,,Tyler,5.93,-2.98,6,3,9,12.2,89db03bc
+474,148,108,Lakeview Centennial,Garland,6A,9-6A,II,DFW,Dallas,5.93,5.19,3,5,8,1.4,f4cb84a3
+475,55,,Diboll,Diboll,3A,21-3A,III,,Angelina,5.89,0.69,6,2,8,7.6,1b88ec6d
+476,60,,Gilmer,Gilmer,4A,16-4A,II,,Upshur,5.87,4.7,5,4,9,3.6,0c39e7b7
+477,149,109,North Crowley,Fort Worth,6A,11-6A,II,DFW,Tarrant,5.86,12.64,2,6,8,-11.5,f2548e90
+478,56,,Mineola,Mineola,3A,14-3A,II,,Wood,5.85,4.71,3,2,5,3.6,1a2f22a3
+479,61,110,Pinkston,Dallas,4A,11-4A,II,DFW,Dallas,5.8,-2.98,4,1,5,11.6,2ca3712c
+480,150,111,Northwest,Justin,6A,4-6A,I,DFW,Denton,5.8,7.56,6,5,11,-1.4,cf3d4d2d
+481,57,,Schulenburg,Schulenburg,3A,23-3A,III,,Fayette,5.79,1.76,4,1,5,5.8,17b9da73
+482,98,,Killeen,Killeen,5A,16-5A,II,,Bell,5.78,2.16,5,3,8,5.0,892b2a06
+483,151,,Copperas Cove,Copperas Cove,6A,12-6A,II,,Coryell,5.78,7.24,4,5,9,-2.2,caaa42e0
+484,58,,Devine,Devine,3A,28-3A,IV,,Medina,5.75,2.36,3,1,4,6.8,715d688c
+485,99,112,Wilson,Dallas,5A,13-5A,II,DFW,Dallas,5.74,1.37,8,5,13,8.9,36c0cace
+486,46,,Kerens,Kerens,2A,19-2A,III,,Navarro,5.74,-11.7,5,0,5,23.4,f4ff66fb
+487,62,,Lumberton,Lumberton,4A,18-4A,III,,Hardin,5.7,-0.63,5,2,7,7.3,1b439bbd
+488,47,,Weimar,Weimar,2A,28-2A,IV,,Colorado,5.7,-5.32,6,1,7,12.9,87e755bf
+489,63,113,Ranchview,Irving,4A,10-4A,II,DFW,Dallas,5.67,-4.56,9,2,11,19.4,8d1b6371
+490,17,,Nazareth,Nazareth,1A,4-1A,I,,Castro,5.66,5.72,3,2,5,4.8,be4e404c
+491,59,,Comanche,Comanche,3A,7-3A,I,,Comanche,5.63,6.99,2,5,7,1.7,f2f76b6d
+492,100,114,White,Dallas,5A,13-5A,II,DFW,Dallas,5.6,0.22,7,4,11,5.4,ccab0eca
+493,48,,Kaufer,Riviera,2A,32-2A,IV,,Kleberg,5.53,-11.23,1,0,1,35.0,b676e5b5
+494,49,,Bartlett,Bartlett,2A,27-2A,IV,,Bell,5.5,-4.93,7,2,9,16.8,62c81f00
+495,60,,Chapel Hill,Mount Pleasant,3A,14-3A,II,,Titus,5.48,0.67,4,2,6,6.7,2aaba579
+496,50,,Sudan,Sudan,2A,3-2A,I,,Lamb,5.48,-4.74,5,1,6,15.0,5428ff75
+497,101,115,Lovejoy,Lucas,5A,9-5A,II,DFW,Collin,5.46,11.47,3,6,9,-7.4,761e1afd
+498,51,,Bosqueville,Waco,2A,17-2A,III,,Mclennan,5.44,6.51,2,4,6,-0.2,471f1af1
+499,52,,Axtell,Axtell,2A,17-2A,III,,Mclennan,5.44,-8.29,4,1,5,20.8,5763edbd
+500,61,,Atlanta,Atlanta,3A,11-3A,II,,Cass,5.41,6.37,2,2,4,1.5,25f464bb
+501,152,,Del Rio,Del Rio,6A,30-6A,IV,,Val Verde,5.39,5.57,5,5,10,-0.2,7d7af44a
+502,48,116,Bethesda Christian,Fort Worth,Private (unverified),,,DFW,Tarrant,5.37,-2.92,3,1,4,16.2,bfcdb0f3
+503,102,,Texas,Texarkana,5A,10-5A,II,,Bowie,5.36,5.2,3,4,7,5.1,8c113220
+504,153,81,Brazoswood,Clute,6A,19-6A,III,Houston,Brazoria,5.36,-3.14,7,4,11,13.1,eda87dad
+505,103,,El Paso,El Paso,5A,1-5A,I,,El Paso,5.35,4.44,4,3,7,-0.9,304c9f0c
+506,154,117,Coppell,Coppell,6A,7-6A,I,DFW,Dallas,5.34,14.86,2,7,9,-10.4,4be0fbea
+507,155,82,Crosby,Crosby,6A,17-6A,III,Houston,Harris,5.33,3.78,6,3,9,1.3,eda24f7a
+508,156,83,Channelview,Channelview,6A,17-6A,III,Houston,Harris,5.32,0.96,2,3,5,6.8,59afadf6
+509,104,,Carroll,Corpus Christi,5A,29-5A,IV,,Nueces,5.31,4.58,5,4,9,0.0,d3f38edd
+510,64,,Hereford,Hereford,4A,4-4A,I,,Deaf Smith,5.31,-0.68,2,2,4,10.5,fc403b0b
+511,65,84,Yates,Houston,4A,21-4A,III,Houston,Harris,5.26,5.62,2,4,6,9.2,256b8260
+512,105,,Victoria West,Victoria,5A,29-5A,IV,,Victoria,5.19,3.39,3,4,7,1.7,c2500760
+513,157,,Economedes,Edinburg,6A,31-6A,IV,,Hidalgo,5.18,-5.32,3,2,5,11.8,eae74343
+514,62,,Sinton,Sinton,3A,29-3A,IV,,San Patricio,5.14,-4.39,4,0,4,13.5,b5e8b58b
+515,66,,Bonham,Bonham,4A,14-4A,II,,Fannin,5.11,-4.01,4,1,5,10.0,722f85a0
+516,67,118,Carter,Dallas,4A,11-4A,II,DFW,Dallas,5.07,-2.61,3,2,5,13.0,eda0805e
+517,18,,Roby,Roby,1A,15-1A,II,,Fisher,5.06,-7.94,4,1,5,27.8,1139dfe0
+518,158,85,Alief Taylor,Houston,6A,20-6A,III,Houston,Harris,5.06,9.2,5,6,11,-4.3,32870375
+519,159,,Harker Heights,Harker Heights,6A,12-6A,II,,Bell,5.02,11.47,3,8,11,-8.9,b7b7af93
+520,68,,Salado,Salado,4A,24-4A,III,,Bell,5.01,6.61,5,4,9,-2.2,bd4dd10c
+521,69,,Somerset,Somerset,4A,28-4A,IV,,Bexar,5.0,1.21,4,5,9,8.9,aefa113f
+522,49,,Grace Christian Academy,Perrin,Private (unverified),,,,Jack,4.93,-10.67,1,0,1,28.0,675c8145
+523,19,,Robert Lee,Robert Lee,1A,11-1A,II,,Coke,4.92,-2.33,5,1,6,14.0,f547fd9b
+524,160,119,Forney,Forney,6A,10-6A,II,DFW,Kaufman,4.9,8.73,3,8,11,-2.7,638a88ef
+525,63,,Buna,Buna,3A,22-3A,III,,Jasper,4.89,0.98,9,6,15,6.0,4c6f1c10
+526,106,,Smithson Valley,Spring Branch,5A,25-5A,IV,,Comal,4.88,12.83,2,6,8,-8.8,9c4be553
+527,53,,Skidmore-Tynan,Skidmore,2A,31-2A,IV,,Bee,4.88,1.34,5,1,6,4.7,fffe1bd3
+528,20,,Midway,Henrietta,1A,18-1A,III,,Clay,4.87,-8.04,4,0,4,26.2,405e39bb
+529,54,,Vega,Vega,2A,1-2A,I,,Oldham,4.86,4.91,4,1,5,1.2,7964636a
+530,55,,West Sabine,Pineland,2A,24-2A,III,,Sabine,4.82,5.91,1,1,2,5.5,296537bb
+531,161,86,Pasadena Memorial,Pasadena,6A,19-6A,III,Houston,Harris,4.77,11.24,3,6,9,-10.8,2811d268
+532,50,120,Fort Worth Country Day,Fort Worth,Private (unverified),,,DFW,Tarrant,4.72,-3.87,4,1,5,12.6,06cee289
+533,21,,Austwell-Tivoli,Tivoli,1A,30-1A,IV,,Refugio,4.72,-6.69,6,1,7,35.7,7957218b
+534,107,121,Everman,Everman,5A,7-5A,I,DFW,Tarrant,4.66,5.93,3,3,6,-2.2,358dec34
+535,162,87,Morton Ranch,Katy,6A,22-6A,III,Houston,Harris,4.65,7.91,3,6,9,-4.1,fcd95d37
+536,70,,Navasota,Navasota,4A,23-4A,III,,Grimes,4.63,-2.03,7,4,11,13.3,3e1efaed
+537,108,122,Birdville,North Richland Hills,5A,12-5A,II,DFW,Tarrant,4.57,11.57,3,5,8,-7.1,4c43f932
+538,163,,Rouse,Leander,6A,24-6A,III,,Williamson,4.5,6.82,5,5,10,-3.5,39364f8f
+539,164,,Permian,Odessa,6A,2-6A,I,,Ector,4.5,9.82,3,5,8,-7.0,e7143c77
+540,165,123,Byron Nelson,Trophy Club,6A,4-6A,I,DFW,Denton,4.49,8.88,3,6,9,-5.0,2f197e09
+541,71,,Van,Van,4A,15-4A,II,,Van Zandt,4.47,6.98,2,4,6,-0.3,991e7a51
+542,109,,Rudder,Bryan,5A,17-5A,III,,Brazos,4.46,5.42,4,5,9,-2.0,0040b9eb
+543,166,,San Angelo Central,San Angelo,6A,2-6A,I,,Tom Green,4.46,-0.66,3,3,6,5.3,b6109570
+544,64,124,Grandview,Grandview,3A,16-3A,II,DFW,Johnson,4.44,4.45,5,5,10,2.1,9e5b42bb
+545,65,,Hooks,Hooks,3A,11-3A,II,,Bowie,4.4,1.48,5,4,9,3.9,9efb114d
+546,56,,Mart,Mart,2A,18-2A,III,,Mclennan,4.38,-5.25,3,0,3,14.0,43b9ecdd
+547,66,,Teague,Teague,3A,17-3A,III,,Freestone,4.32,0.74,5,4,9,9.8,9c96e151
+548,51,125,Dallas Christian,Mesquite,Private (unverified),,,DFW,Dallas,4.31,-3.76,3,1,4,17.5,1ce2d72b
+549,167,,Holmes,San Antonio,6A,29-6A,IV,,Bexar,4.3,6.69,4,6,10,-3.2,c828280b
+550,72,88,Northside,Houston,4A,20-4A,III,Houston,Harris,4.27,-5.91,1,0,1,17.0,6d07ee0f
+551,73,126,Aubrey,Aubrey,4A,9-4A,II,DFW,Denton,4.24,-4.38,6,2,8,10.1,a4007d35
+552,110,89,South Houston,South Houston,5A,20-5A,III,Houston,Harris,4.23,5.62,3,3,6,-3.7,f9ff48d2
+553,168,90,Langham Creek,Houston,6A,16-6A,II,Houston,Harris,4.22,10.33,2,7,9,-6.9,d8af3744
+554,22,,Iraan,Iraan,1A,10-1A,II,,Pecos,4.18,1.27,1,2,3,9.3,2a7a01ca
+555,74,,Tuloso-Midway,Corpus Christi,4A,31-4A,IV,,Nueces,4.16,-1.71,5,2,7,7.3,f4d5b89b
+556,169,127,Waxahachie,Waxahachie,6A,11-6A,II,DFW,Ellis,4.13,12.36,2,7,9,-13.8,ee4981b9
+557,75,128,Ford,Quinlan,4A,13-4A,II,DFW,Hunt,4.12,-1.98,7,1,8,9.1,85895d85
+558,76,,Andress,El Paso,4A,1-4A,I,,El Paso,4.08,1.19,2,2,4,6.2,7b42da43
+559,23,,Dawson,Welch,1A,6-1A,I,,Dawson,4.07,-15.49,2,0,2,32.0,4eedaac9
+560,111,129,Panther Creek,Frisco,5A,6-5A,I,DFW,Collin,4.06,6.89,4,5,9,-3.4,ba4ec0a4
+561,52,,St. Andrew's,Austin,Private (unverified),,,,Travis,4.05,0.01,2,1,3,9.0,10dfc2f0
+562,67,,Alpine,Alpine,3A,4-3A,I,,Brewster,4.05,-7.26,5,1,6,17.8,fe87bfbf
+563,53,91,The Woodlands Christian Academy,The Woodlands,Private (unverified),,,Houston,Montgomery,4.03,-6.18,4,1,5,16.0,0640407f
+564,77,,Kilgore,Kilgore,4A,16-4A,II,,Gregg,4.03,6.85,4,5,9,-1.0,965a2449
+565,78,,Corpus Christi Moody,Corpus Christi,4A,30-4A,IV,,Nueces,4.03,5.52,5,6,11,-2.2,f423dd09
+566,79,,Wills Point,Wills Point,4A,13-4A,II,,Van Zandt,3.99,1.17,3,3,6,8.3,3e4f3d68
+567,68,,Rio Hondo,Rio Hondo,3A,32-3A,IV,,Cameron,3.96,-5.6,3,2,5,12.4,3a0687f6
+568,69,,Blanco,Blanco,3A,25-3A,IV,,Blanco,3.89,-0.57,3,3,6,5.5,38302490
+569,80,130,Roosevelt,Dallas,4A,11-4A,II,DFW,Dallas,3.88,1.96,6,3,9,-1.7,ab5c531b
+570,24,,Slocum,Elkhart,1A,24-1A,III,,Anderson,3.86,-6.22,6,3,9,17.7,26f87451
+571,170,,Brandeis,San Antonio,6A,28-6A,IV,,Bexar,3.85,10.2,2,6,8,-9.4,0797bfcd
+572,25,,Garden City,Garden City,1A,11-1A,II,,Glasscock,3.85,2.46,2,2,4,5.5,09f1753f
+573,26,,Claude,Claude,1A,2-1A,I,,Armstrong,3.76,3.23,2,1,3,8.3,e538c3a4
+574,112,,Nederland,Nederland,5A,19-5A,III,,Jefferson,3.74,-0.83,8,5,13,8.2,4a31a92c
+575,54,131,Fort Worth Christian,North Richland Hills,Private (unverified),,,DFW,Tarrant,3.74,2.21,3,2,5,-5.0,4b846568
+576,113,,Jay,San Antonio,5A,26-5A,IV,,Bexar,3.74,4.36,7,4,11,-1.5,9f0439a3
+577,27,,Martinsville,Martinsville,1A,27-1A,IV,,Nacogdoches,3.71,-2.75,6,2,8,12.8,5ee9b8b8
+578,70,132,Commerce,Commerce,3A,15-3A,II,DFW,Hunt,3.71,-3.37,1,1,2,12.0,aca6e0de
+579,55,,Tyler HEAT,Tyler,Private (unverified),,,,Smith,3.68,3.07,5,4,9,2.8,b8973f6f
+580,114,92,Fort Bend Kempner,Sugar Land,5A,22-5A,III,Houston,Fort Bend,3.67,3.62,7,6,13,-2.0,49287265
+581,171,,Midland,Midland,6A,2-6A,I,,Midland,3.67,6.82,4,5,9,-4.1,577f6b3c
+582,57,,Eldorado,Eldorado,2A,7-2A,I,,Schleicher,3.65,-4.99,4,1,5,25.2,4364da37
+583,56,,Providence Prep,Belton,Private (unverified),,,,Bell,3.65,-5.98,3,1,4,11.8,7e8a1e39
+584,81,,Jacksonville,Jacksonville,4A,17-4A,III,,Cherokee,3.64,2.82,4,5,9,1.6,57767bc9
+585,71,,Henrietta,Henrietta,3A,6-3A,I,,Clay,3.63,3.43,2,1,3,3.7,9c7e823e
+586,57,,KIPP Somos Collegiate,San Antonio,Private (unverified),,,,Bexar,3.62,-5.01,3,1,4,18.8,534331f8
+587,58,,Taft,Taft,2A,31-2A,IV,,San Patricio,3.62,2.63,3,3,6,6.5,57cd156b
+588,72,,Jim Ned,Tuscola,3A,5-3A,I,,Taylor,3.57,2.03,6,4,10,6.7,7d5af367
+589,73,,Roosevelt,Lubbock,3A,2-3A,I,,Lubbock,3.57,-6.61,3,1,4,16.0,9fe98972
+590,82,,Tivy,Kerrville,4A,27-4A,IV,,Kerr,3.49,10.49,2,4,6,-5.7,2702ded0
+591,172,133,Little Elm,Little Elm,6A,5-6A,I,DFW,Denton,3.48,9.21,2,8,10,-8.1,fce7a00a
+592,74,93,East Chambers,Winnie,3A,22-3A,III,Houston,Chambers,3.47,-1.51,2,2,4,8.2,d1dbaa6b
+593,58,134,Chisholm Trail Academy,Keene,Private (unverified),,,DFW,Johnson,3.46,-2.27,2,1,3,11.3,d94c0f1d
+594,75,,Pollok Central,Pollok,3A,21-3A,III,,Angelina,3.39,10.34,2,4,6,-7.3,807577df
+595,59,,San Saba,San Saba,2A,9-2A,II,,San Saba,3.38,-3.08,6,1,7,10.9,4bdf577a
+596,60,,Hubbard,Hubbard,2A,19-2A,III,,Hill,3.37,-9.86,3,0,3,16.7,6c973f1f
+597,115,,Marshall,Marshall,5A,10-5A,II,,Harrison,3.36,2.59,4,3,7,1.0,3732ac29
+598,61,,Wink,Wink,2A,6-2A,I,,Winkler,3.34,0.18,1,1,2,4.5,40ca89fe
+599,173,135,Richardson,Richardson,6A,7-6A,I,DFW,Dallas,3.34,5.92,3,5,8,-3.5,8493540b
+600,174,94,Lamar,Houston,6A,20-6A,III,Houston,Harris,3.32,8.36,1,4,5,-7.8,faa7802b
+601,76,95,Hardin,Hardin,3A,22-3A,III,Houston,Liberty,3.28,1.16,2,1,3,8.7,5aa06945
+602,59,,Faith Academy,Marble Falls,Private (unverified),,,,Burnet,3.27,-4.97,3,2,5,14.8,9a1e401e
+603,28,,Centerville,Groveton,1A,27-1A,IV,,Trinity,3.27,-7.17,7,1,8,15.0,de9f918a
+604,62,,Sonora,Sonora,2A,7-2A,I,,Sutton,3.26,0.3,4,1,5,1.0,e2352974
+605,175,136,MacArthur,Irving,6A,8-6A,I,DFW,Dallas,3.23,2.73,4,6,10,1.5,22e4ea77
+606,63,,Rosebud-Lott,Rosebud,2A,18-2A,III,,Falls,3.19,-3.78,6,3,9,8.7,74d0674a
+607,176,137,Trinity,Euless,6A,8-6A,I,DFW,Tarrant,3.19,9.62,2,5,7,-12.4,764ab384
+608,64,,Trenton,Trenton,2A,14-2A,II,,Fannin,3.18,-1.47,4,3,7,5.1,3275e086
+609,83,,Calallen,Corpus Christi,4A,31-4A,IV,,Nueces,3.18,-0.62,5,2,7,5.7,33698666
+610,84,,Clint,Clint,4A,2-4A,I,,El Paso,3.16,-4.97,9,3,12,10.3,314733b0
+611,29,,Meadow,Meadow,1A,5-1A,I,,Terry,3.16,-7.31,4,0,4,15.0,88045c1b
+612,177,,Laredo LBJ,Laredo,6A,30-6A,IV,,Webb,3.16,-3.2,6,4,10,13.7,a61b2bf5
+613,77,,Orange Grove,Orange Grove,3A,30-3A,IV,,Jim Wells,3.06,-2.93,2,1,3,22.7,a7e4ffd1
+614,116,,Porter,Brownsville,5A,32-5A,IV,,Cameron,3.05,-1.04,4,1,5,1.8,3ecc271b
+615,30,,Crowell,Crowell,1A,16-1A,II,,Foard,3.04,-8.29,2,0,2,19.5,0664c05c
+616,78,,Idalou,Idalou,3A,2-3A,I,,Lubbock,3.04,11.79,2,5,7,-7.1,cb1602f1
+617,65,,Woodsboro,Woodsboro,2A,31-2A,IV,,Refugio,3.0,-6.48,3,2,5,22.4,66a836d5
+618,85,96,Needville,Needville,4A,22-4A,III,Houston,Fort Bend,3.0,-4.37,4,2,6,10.0,887d4d78
+619,117,138,Colleyville Heritage,Colleyville,5A,12-5A,II,DFW,Tarrant,3.0,8.62,4,4,8,-2.9,cd55b9aa
+620,86,,Andrews,Andrews,4A,3-4A,I,,Andrews,2.96,-3.73,4,2,6,8.8,5cba51b5
+621,31,,Whitharral,Whitharral,1A,5-1A,I,,Hockley,2.96,2.75,4,3,7,3.7,916905e5
+622,32,,Brookeland,Brookeland,1A,28-1A,IV,,Jasper,2.95,14.93,1,4,5,-9.8,e7ec1db7
+623,178,,Coronado,El Paso,6A,1-6A,I,,El Paso,2.91,4.79,4,7,11,-6.3,2d3f85ce
+624,118,139,Fossil Ridge,Keller,5A,5-5A,I,DFW,Tarrant,2.89,-1.32,4,2,6,4.7,3642dac0
+625,33,,Huckabay,Stephenville,1A,22-1A,III,,Erath,2.88,3.22,5,4,9,1.9,653aff15
+626,60,,Idea Pflugerville,Pflugerville,Private (unverified),,,,Travis,2.87,-5.89,3,1,4,12.0,f61da986
+627,87,97,Hargrave,Huffman,4A,19-4A,III,Houston,Harris,2.84,1.29,5,3,8,2.4,49ea89c0
+628,179,98,Cypress Ranch,Houston,6A,23-6A,III,Houston,Harris,2.77,11.55,2,8,10,-10.9,926c1b16
+629,180,140,Princeton,Princeton,6A,6-6A,I,DFW,Collin,2.75,5.49,3,7,10,-3.2,e268a588
+630,79,,Natalia,Natalia,3A,28-3A,IV,,Medina,2.74,-1.39,6,3,9,5.7,ba9beba1
+631,66,141,Italy,Italy,2A,19-2A,III,DFW,Ellis,2.7,-9.14,5,3,8,17.8,92bcfa86
+632,88,99,Stafford,Stafford,4A,22-4A,III,Houston,Fort Bend,2.65,2.16,3,2,5,1.8,ca1c2e5b
+633,61,,St. Stephen's Episcopal,Austin,Private (unverified),,,,Travis,2.64,9.19,1,2,3,-3.0,f73107bd
+634,89,,Sulphur Springs,Sulphur Springs,4A,14-4A,II,,Hopkins,2.63,5.75,5,6,11,-0.7,016461cc
+635,67,,Hamlin,Hamlin,2A,10-2A,II,,Jones,2.63,-4.03,2,1,3,11.3,3b2f6b6c
+636,80,,Sweetwater,Sweetwater,3A,5-3A,I,,Nolan,2.62,2.78,4,3,7,0.1,1a9fd993
+637,68,,Lovelady,Lovelady,2A,25-2A,IV,,Houston,2.6,-4.51,2,0,2,13.0,0e55ebfd
+638,62,,Meridian,Round Rock,Private (unverified),,,,Williamson,2.6,-6.83,3,1,4,13.8,e76c32b9
+639,1,,Grace Academy,Georgetown,TCAF,,,,Williamson,2.58,-4.36,6,3,9,8.8,7b29342d
+640,34,,Dodd City,Dodd City,1A,19-1A,III,,Fannin,2.58,-7.2,2,0,2,16.0,d88fdea4
+641,69,,Agua Dulce,Agua Dulce,2A,31-2A,IV,,Nueces,2.57,-5.64,2,1,3,15.3,f6285e09
+642,181,,Bryan,Bryan,6A,12-6A,II,,Brazos,2.57,5.52,2,4,6,-6.2,fb4af2f0
+643,81,,C.H. Yoe,Cameron,3A,19-3A,III,,Milam,2.55,-2.29,3,0,3,7.3,dabc955c
+644,182,,Midland Lee,Midland,6A,2-6A,I,,Midland,2.54,7.93,3,4,7,-7.7,c6ccda89
+645,70,,Shelbyville,Shelbyville,2A,23-2A,III,,Shelby,2.53,-3.84,2,3,5,7.0,c12d56d0
+646,71,,Como-Pickton,Como,2A,15-2A,II,,Hopkins,2.53,5.89,2,2,4,-0.5,cf302cba
+647,63,,Alpha Omega Academy,Huntsville,Private (unverified),,,,Walker,2.52,-1.44,1,0,1,14.0,6907e825
+648,64,,St. Joseph,Victoria,Private (unverified),,,,Victoria,2.49,1.88,2,0,2,3.5,a0623466
+649,90,142,Sanger,Sanger,4A,9-4A,II,DFW,Denton,2.46,-2.98,4,4,8,11.1,24c5d4d2
+650,119,,Roma,Roma,5A,30-5A,IV,,Starr,2.45,-6.71,3,2,5,9.0,79449fe6
+651,183,,East View,Georgetown,6A,24-6A,III,,Williamson,2.41,4.21,3,6,9,-3.3,fc546d62
+652,65,,Brentwood Christian,Austin,Private (unverified),,,,Travis,2.4,-3.85,5,1,6,8.2,836a0cd1
+653,120,,Palmview,La Joya,5A,30-5A,IV,,Hidalgo,2.37,9.71,3,4,7,-17.6,61345212
+654,121,143,West Mesquite,Mesquite,5A,14-5A,II,DFW,Dallas,2.37,-5.97,7,4,11,11.5,77188e18
+655,184,,Hutto,Hutto,6A,24-6A,III,,Williamson,2.36,9.71,3,7,10,-10.9,78b3b0c6
+656,72,,Crawford,Crawford,2A,17-2A,III,,Mclennan,2.33,-0.37,1,1,2,13.5,80e96d57
+657,185,144,Haltom,Haltom City,6A,8-6A,I,DFW,Tarrant,2.32,7.27,2,3,5,-4.4,ffa488aa
+658,66,100,Second Baptist University-Model,Houston,Private (unverified),,,Houston,Harris,2.28,-12.8,1,0,1,25.0,ac4d6a68
+659,91,101,Hitchcock,Hitchcock,4A,21-4A,III,Houston,Galveston,2.27,6.33,5,5,10,-2.1,0266834d
+660,92,,Dumas,Dumas,4A,4-4A,I,,Moore,2.21,2.61,3,3,6,-1.3,3a07b229
+661,93,,Valley View,Pharr,4A,32-4A,IV,,Hidalgo,2.19,-9.96,2,0,2,13.0,4dc9e75d
+662,67,,East Texas Homeschool Sports,Longview,Private (unverified),,,,Gregg,2.17,-10.11,1,0,1,23.0,d41c2bf4
+663,68,,Longview Christian,Longview,Private (unverified),,,,Gregg,2.14,-8.06,5,1,6,17.0,d46425fe
+664,82,,Bells,Bells,3A,10-3A,II,,Grayson,2.1,-9.48,5,2,7,13.6,81915803
+665,186,,Eastlake,El Paso,6A,1-6A,I,,El Paso,2.08,6.19,4,4,8,-7.2,232db70e
+666,94,,Randall,Amarillo,4A,4-4A,I,,Potter,2.08,5.31,3,4,7,0.0,3f856a70
+667,73,,Cross Plains,Cross Plains,2A,9-2A,II,,Callahan,2.08,-2.12,6,2,8,10.8,a124a966
+668,35,,Kelton,Wheeler,1A,1-1A,I,,Wheeler,2.07,-18.88,2,0,2,31.0,156381f1
+669,83,,Westwood,Palestine,3A,17-3A,III,,Anderson,2.07,7.34,1,2,3,-3.7,2f161f84
+670,84,,Crane,Crane,3A,3-3A,I,,Crane,2.01,-9.21,4,2,6,12.8,46fbf069
+671,69,102,Village,Houston,Private (unverified),,,Houston,Harris,1.99,2.77,3,3,6,2.2,33e7d954
+672,36,,Walnut Springs,Walnut Springs,1A,22-1A,III,,Bosque,1.98,-10.44,2,1,3,21.7,71de10da
+673,85,,Jefferson,Jefferson,3A,12-3A,II,,Marion,1.97,1.84,8,4,12,0.3,93ba4964
+674,122,145,Mansfield Legacy,Mansfield,5A,8-5A,I,DFW,Tarrant,1.97,5.64,5,5,10,-4.5,bd8a8def
+675,95,,Ysleta,El Paso,4A,2-4A,I,,El Paso,1.96,-1.99,5,1,6,6.3,d0b50e14
+676,123,146,Liberty,Frisco,5A,11-5A,II,DFW,Collin,1.89,5.71,4,8,12,-3.3,a8d510cb
+677,70,,TMI-Episcopal,San Antonio,Private (unverified),,,,Bexar,1.89,2.08,3,2,5,3.6,af192c07
+678,74,,Kenedy,Kenedy,2A,30-2A,IV,,Karnes,1.86,-23.54,2,0,2,39.0,31d9790a
+679,75,,McLeod,Mcleod,2A,21-2A,III,,Cass,1.82,-4.73,7,5,12,10.4,b5ff9109
+680,124,147,Poteet,Mesquite,5A,14-5A,II,DFW,Dallas,1.81,4.43,3,5,8,-5.6,5dd60dfc
+681,86,,IDEA Bluff Springs,Austin,3A,none (no varsity basketball listed),,,Travis,1.78,-1.35,2,0,2,7.0,06fde935
+682,76,,Gary,Gary,2A,21-2A,III,,Panola,1.73,0.78,1,1,2,4.0,e62f86e8
+683,187,,San Benito,San Benito,6A,32-6A,IV,,Cameron,1.72,3.1,3,4,7,-3.0,5e4edbf6
+684,77,,Haskell,Haskell,2A,10-2A,II,,Haskell,1.71,-10.2,3,2,5,24.2,87fe7765
+685,125,,Del Valle,El Paso,5A,2-5A,I,,El Paso,1.68,-4.48,3,2,5,4.0,edfaac0b
+686,71,,Faith Academy,Victoria,Private (unverified),,,,Victoria,1.67,-22.03,1,0,1,37.0,68359232
+687,72,,Sacred Heart,Hallettsville,Private (unverified),,,,Lavaca,1.65,-17.69,1,0,1,25.0,62d60a0e
+688,73,,Texoma Christian,Sherman,Private (unverified),,,,Grayson,1.58,-6.2,1,0,1,17.0,1e65eb7f
+689,78,,Chilton,Chilton,2A,18-2A,III,,Falls,1.57,-8.12,3,1,4,10.2,99ecac44
+690,188,148,Sam Houston,Arlington,6A,3-6A,I,DFW,Tarrant,1.56,-3.63,4,4,8,3.2,aaf47641
+691,96,,La Grange,La Grange,4A,23-4A,III,,Fayette,1.56,11.34,4,5,9,-13.4,c683ffae
+692,79,149,Bland,Merit,2A,15-2A,II,DFW,Hunt,1.44,6.86,3,5,8,-6.8,c697f5b4
+693,189,103,Cy-Fair,Cypress,6A,16-6A,II,Houston,Harris,1.41,6.65,3,7,10,-7.8,e4b144de
+694,97,,Navarro,Geronimo,4A,29-4A,IV,,Guadalupe,1.32,-5.17,4,3,7,7.1,fa488e7a
+695,74,104,Faith Christian,Pasadena,Private (unverified),,,Houston,Harris,1.32,-6.5,1,1,2,17.0,ff819d7d
+696,190,150,South Garland,Garland,6A,9-6A,II,DFW,Dallas,1.31,-7.25,4,2,6,9.0,8530c815
+697,126,,Manor,Manor,5A,23-5A,III,,Travis,1.31,0.96,6,6,12,0.8,a1140fe0
+698,191,105,Clear Brook,Friendswood,6A,18-6A,III,Houston,Galveston,1.24,8.84,3,6,9,-14.9,fa03ec47
+699,80,151,Boles,Quinlan,2A,15-2A,II,DFW,Hunt,1.22,-8.92,8,2,10,15.2,0c2c1fc4
+700,98,,West Plains,Amarillo,4A,4-4A,I,,Potter,1.19,3.76,2,4,6,-1.2,fa11b3de
+701,81,,Dawson,Dawson,2A,19-2A,III,,Navarro,1.04,-6.79,5,2,7,10.0,6caf1d5c
+702,82,,Hawley,Hawley,2A,10-2A,II,,Jones,1.03,11.07,2,5,7,-12.6,068507fc
+703,83,,Albany,Albany,2A,10-2A,II,,Shackelford,1.03,-7.22,5,2,7,8.4,cdb86ff0
+704,87,,Columbus,Columbus,3A,23-3A,III,,Colorado,1.01,-0.55,3,3,6,1.8,8c78f1c3
+705,75,,Regents,Austin,Private (unverified),,,,Travis,1.0,7.23,1,2,3,-5.7,9e128bdc
+706,88,152,Scurry-Rosser,Scurry,3A,15-3A,II,DFW,Kaufman,0.97,3.22,2,3,5,-3.2,bfec43b0
+707,89,,Santa Rosa,Santa Rosa,3A,32-3A,IV,,Cameron,0.96,-3.38,7,2,9,6.4,68bf4b0f
+708,84,,Port Aransas,Port Aransas,2A,31-2A,IV,,Nueces,0.95,0.5,3,4,7,1.9,6d8b1965
+709,76,153,Hockaday,Dallas,Private (unverified),,,DFW,Dallas,0.94,7.3,1,0,1,1.0,6ec7ad4d
+710,85,,Normangee,Normangee,2A,26-2A,IV,,Leon,0.94,-1.38,4,3,7,2.6,de80ccc0
+711,90,,Luling,Luling,3A,26-3A,IV,,Caldwell,0.93,-0.83,4,1,5,6.2,7bac5338
+712,77,106,The Covenant Preparatory School,Kingwood,Private (unverified),,,Houston,Harris,0.93,-8.72,1,0,1,17.0,9d3e5490
+713,91,,West,West,3A,18-3A,III,,Mclennan,0.91,1.38,3,3,6,0.7,28a2a5f3
+714,192,154,Irving,Irving,6A,8-6A,I,DFW,Dallas,0.9,-1.05,5,5,10,0.9,63a2bbb8
+715,92,,Clifton,Clifton,3A,18-3A,III,,Bosque,0.86,3.24,1,1,2,-2.0,09816b0e
+716,78,,Victoria Gators HomeSchool,Victoria,Private (unverified),,,,Victoria,0.86,-9.49,1,0,1,15.0,6a47b584
+717,37,,Grady,Lenorah,1A,6-1A,I,,Martin,0.83,2.89,1,2,3,1.7,125bdbe3
+718,99,107,Austin,Houston,4A,20-4A,III,Houston,Harris,0.82,0.15,4,3,7,2.4,3adca98f
+719,79,,Bracken Christian,Bulverde,Private (unverified),,,,Comal,0.75,-2.58,3,2,5,3.0,9ef6ddba
+720,86,,Ropes,Ropesville,2A,5-2A,I,,Hockley,0.74,-4.07,3,0,3,7.7,50694b54
+721,87,,Mt. Enterprise,Mt Enterprise,2A,22-2A,III,,Rusk,0.74,-4.33,4,5,9,6.0,f29f18b8
+722,38,,Brookesmith,Brookesmith,1A,25-1A,IV,,Brown,0.73,-12.85,4,0,4,17.5,e21848cf
+723,80,,Providence Catholic,San Antonio,Private (unverified),,,,Bexar,0.72,-6.51,6,3,9,7.9,5840d99e
+724,127,108,Kingwood Park,Kingwood,5A,18-5A,III,Houston,Harris,0.71,14.43,2,6,8,-21.1,4e0f41d4
+725,39,,Spurger,Spurger,1A,28-1A,IV,,Tyler,0.7,-10.54,2,0,2,21.5,027e58dc
+726,93,,Hamilton,Hamilton,3A,7-3A,I,,Hamilton,0.7,5.83,2,4,6,-4.5,fba131c9
+727,128,,Chapin,El Paso,5A,1-5A,I,,El Paso,0.66,12.41,1,4,5,-12.8,b53ed77b
+728,94,,Merkel,Merkel,3A,5-3A,I,,Taylor,0.57,-4.48,3,3,6,5.3,112bce90
+729,193,155,Martin,Arlington,6A,3-6A,I,DFW,Tarrant,0.57,15.27,2,5,7,-19.7,e148873a
+730,100,,Connally,Waco,4A,24-4A,III,,Mclennan,0.49,-17.22,1,0,1,18.0,3b201cd7
+731,194,,McNeil,Austin,6A,25-6A,IV,,Travis,0.48,3.46,4,9,13,-3.4,2af99086
+732,81,156,Highlands,Irving,Private (unverified),,,DFW,Dallas,0.47,-12.09,2,0,2,15.0,36f1ca8a
+733,95,,S & S Consolidated,Sadler,3A,8-3A,I,,Grayson,0.47,-7.4,9,2,11,10.5,7d335337
+734,88,,Olney,Olney,2A,11-2A,II,,Young,0.45,-7.13,3,1,4,9.5,44c5ec75
+735,40,,Zephyr,Zephyr,1A,25-1A,IV,,Brown,0.45,-1.34,4,5,9,3.3,637a439c
+736,82,,Accelerate Christian,Amarillo,Private (unverified),,,,Potter,0.45,-18.96,1,0,1,23.0,f83d73a2
+737,129,157,Anna,Anna,5A,9-5A,II,DFW,Collin,0.43,8.29,3,9,12,-9.2,eb6bb436
+738,130,158,Azle,Azle,5A,5-5A,I,DFW,Tarrant,0.42,2.85,3,6,9,-3.2,b8f94f70
+739,83,,New Braunfels Thunder,New Braunfels,Private (unverified),,,,Comal,0.42,-0.27,1,0,1,4.0,cc925715
+740,195,109,Klein Forest,Houston,6A,15-6A,II,Houston,Harris,0.4,5.98,3,9,12,-8.2,5fabc01f
+741,41,,Sterling City,Sterling City,1A,11-1A,II,,Sterling,0.35,-15.76,1,0,1,30.0,220976e9
+742,84,,Christian Heritage,Longview,Private (unverified),,,,Gregg,0.26,-8.57,5,1,6,9.2,9785559a
+743,96,,De Kalb,De Kalb,3A,11-3A,II,,Bowie,0.19,3.83,1,3,4,0.5,3107a77e
+744,196,,Granbury,Granbury,6A,3-6A,I,,Hood,0.19,11.8,1,5,6,-16.2,8d721187
+745,42,,Jonesboro,Jonesboro,1A,26-1A,IV,,Coryell,0.18,-11.31,3,1,4,20.8,c49a0b98
+746,197,,Odessa,Odessa,6A,2-6A,I,,Ector,0.17,6.11,3,7,10,-7.9,0c62fe3a
+747,89,,Boys Ranch,Boys Ranch,2A,1-2A,I,,Oldham,0.16,-11.54,2,0,2,13.5,292e191e
+748,90,,Carlisle,Price,2A,22-2A,III,,Rusk,0.15,-8.31,8,2,10,9.5,453ef2ca
+749,91,,Bremond,Bremond,2A,18-2A,III,,Robertson,0.12,-1.28,3,4,7,1.9,b1656961
+750,198,110,Bellaire,Bellaire,6A,20-6A,III,Houston,Harris,0.11,16.3,0,3,3,-39.0,4ff33aa0
+751,92,,North Hopkins,Sulphur Springs,2A,14-2A,II,,Hopkins,0.11,-3.2,2,1,3,10.3,a21cddc5
+752,101,,Pleasanton,Pleasanton,4A,28-4A,IV,,Atascosa,0.09,-1.23,7,5,12,3.6,12da6da1
+753,85,159,Lucas Christian Academy,Lucas,Private (unverified),,,DFW,Collin,0.08,-4.45,3,1,4,3.5,925bbc22
+754,199,111,Benjamin Davis,Houston,6A,14-6A,II,Houston,Harris,0.07,2.55,5,4,9,-4.1,674e9e61
+755,200,112,Alief Elsik,Houston,6A,20-6A,III,Houston,Harris,0.04,11.02,2,7,9,-13.9,34adeb88
+756,102,,Zapata,Zapata,4A,32-4A,IV,,Zapata,0.0,-3.17,4,1,5,5.2,53ead7c1
+757,97,,Blooming Grove,Blooming Grove,3A,16-3A,II,,Navarro,-0.02,-8.08,3,2,5,14.0,4af25aad
+758,86,,Valor North Austin,Austin,Private (unverified),,,,Travis,-0.03,-1.12,6,4,10,1.7,f7a32595
+759,87,113,St. Francis Episcopal,Houston,Private (unverified),,,Houston,Harris,-0.04,1.89,1,1,2,10.0,07d6dbed
+760,93,,Snook,Snook,2A,26-2A,IV,,Burleson,-0.04,-0.69,4,4,8,1.2,2cbe7421
+761,88,114,Rosehill Christian,Tomball,Private (unverified),,,Houston,Harris,-0.1,-6.19,2,1,3,9.3,c49e5671
+762,131,,Nacogdoches,Nacogdoches,5A,10-5A,II,,Nacogdoches,-0.12,7.41,1,4,5,-8.8,d88cc713
+763,201,160,Lamar,Arlington,6A,3-6A,I,DFW,Tarrant,-0.17,8.37,2,8,10,-12.2,40bbee4e
+764,202,161,Garland,Garland,6A,9-6A,II,DFW,Dallas,-0.17,3.5,4,6,10,-3.4,763e4bed
+765,132,,Jefferson,El Paso,5A,1-5A,I,,El Paso,-0.21,-7.68,7,5,12,6.3,3461bb7c
+766,43,,Zavalla,Zavalla,1A,27-1A,IV,,Angelina,-0.22,0.29,3,4,7,1.4,60bd5c53
+767,94,,Groveton,Groveton,2A,25-2A,IV,,Trinity,-0.25,-5.32,4,2,6,6.7,0b122a86
+768,98,,Hallettsville,Hallettsville,3A,26-3A,IV,,Lavaca,-0.25,-0.73,4,1,5,0.6,328556e0
+769,133,162,Burleson,Burleson,5A,8-5A,I,DFW,Johnson,-0.26,3.17,5,6,11,-4.5,e21a2b35
+770,99,,Lexington,Lexington,3A,19-3A,III,,Lee,-0.27,-7.95,4,3,7,9.4,279401a0
+771,203,,Churchill,San Antonio,6A,28-6A,IV,,Bexar,-0.28,6.58,3,6,9,-7.8,0f51b0ba
+772,89,,St. Anthony,San Antonio,Private (unverified),,,,Bexar,-0.28,-7.44,5,1,6,6.5,27a69e2f
+773,204,115,Fort Bend Clements,Sugar Land,6A,21-6A,III,Houston,Fort Bend,-0.28,8.35,2,3,5,-16.0,841642a7
+774,103,,Cuero,Cuero,4A,29-4A,IV,,Dewitt,-0.29,4.89,3,4,7,-8.6,4a2ccf17
+775,100,,Santa Gertrudis Academy,Kingsville,3A,30-3A,IV,,Kleberg,-0.29,-1.16,3,3,6,1.7,53db58cd
+776,44,,Forestburg,Forestburg,1A,18-1A,III,,Montague,-0.31,-7.79,2,0,2,14.0,675bd2c2
+777,101,163,Millsap,Millsap,3A,7-3A,I,DFW,Parker,-0.31,2.14,4,3,7,-2.6,b5368a33
+778,134,116,Westbury,Houston,5A,21-5A,III,Houston,Harris,-0.32,-6.73,1,0,1,1.0,511d8363
+779,90,164,St. Paul's Prep,Arlington,Private (unverified),,,DFW,Tarrant,-0.32,10.11,0,1,1,-8.0,9f4807d3
+780,135,,Bel Air,El Paso,5A,2-5A,I,,El Paso,-0.32,-0.91,6,5,11,-2.0,cf95a7b7
+781,95,,Freer,Freer,2A,30-2A,IV,,Duval,-0.33,4.72,0,1,1,-1.0,596dc8e2
+782,205,,Leander,Leander,6A,24-6A,III,,Williamson,-0.35,4.08,5,4,9,-5.6,eee2fbed
+783,45,,May,May,1A,21-1A,III,,Brown,-0.38,-3.01,5,4,9,4.7,a48a5647
+784,102,165,Blue Ridge,Blue Ridge,3A,10-3A,II,DFW,Collin,-0.4,-3.83,6,3,9,4.9,5b5dd47f
+785,96,,Alto,Alto,2A,22-2A,III,,Cherokee,-0.41,-11.02,3,1,4,8.0,146a3269
+786,136,,Gregory-Portland,Portland,5A,29-5A,IV,,San Patricio,-0.43,-1.96,3,4,7,1.6,2a824672
+787,103,,Smithville,Smithville,3A,23-3A,III,,Bastrop,-0.49,-0.96,6,4,10,1.9,4cdba2a9
+788,91,,Valor Preparatory Academy,Waco,Private (unverified),,,,Mclennan,-0.49,-7.76,2,1,3,12.7,fde8af61
+789,97,,Evadale,Evadale,2A,24-2A,III,,Jasper,-0.5,-0.65,2,5,7,1.6,4a8d1ca4
+790,206,117,Ridge Point,Missouri City,6A,21-6A,III,Houston,Fort Bend,-0.5,12.51,2,8,10,-11.9,6c52102d
+791,137,166,Seagoville,Dallas,5A,13-5A,II,DFW,Dallas,-0.53,5.88,2,4,6,-7.7,d6c085b5
+792,92,167,Azle Christian,Azle,Private (unverified),,,DFW,Tarrant,-0.54,-5.45,1,0,1,7.0,19b316ea
+793,93,,San Antonio Patriots HomeSchool,San Antonio,Private (unverified),,,,Bexar,-0.56,-2.67,1,0,1,4.0,060d403a
+794,98,,Beckville,Beckville,2A,21-2A,III,,Panola,-0.6,-0.11,7,5,12,0.4,d9b92df6
+795,104,,Goliad,Goliad,3A,26-3A,IV,,Goliad,-0.61,-3.63,3,1,4,3.8,381e0e37
+796,46,,Groom,Groom,1A,2-1A,I,,Carson,-0.63,-6.01,3,1,4,9.0,5555501f
+797,47,,Priddy,Priddy,1A,25-1A,IV,,Mills,-0.63,-1.58,3,2,5,-0.8,a8bfb2a0
+798,138,168,Mansfield Summit,Arlington,5A,8-5A,I,DFW,Tarrant,-0.64,9.28,2,4,6,-12.5,d6986ef1
+799,139,,Rio Grande City,Rio Grande City,5A,30-5A,IV,,Starr,-0.68,3.54,2,4,6,-5.3,5224518e
+800,99,,Clarendon,Clarendon,2A,2-2A,I,,Donley,-0.68,-4.95,2,2,4,14.2,899e1a48
+801,105,,Littlefield,Littlefield,3A,2-3A,I,,Lamb,-0.68,9.61,2,3,5,-10.0,bfc4a6a7
+802,140,,New Braunfels,New Braunfels,5A,25-5A,IV,,Comal,-0.75,5.45,3,6,9,-9.2,1acb5a0e
+803,48,,Coolidge,Coolidge,1A,24-1A,III,,Limestone,-0.77,-7.31,4,1,5,8.4,1ac86f83
+804,141,118,West Fork,Kingwood,5A,18-5A,III,Houston,Harris,-0.77,0.5,4,3,7,-0.9,53835be8
+805,142,,Lockhart,Lockhart,5A,25-5A,IV,,Caldwell,-0.77,2.92,3,3,6,-4.0,5e4df5fb
+806,106,,Leonard,Leonard,3A,10-3A,II,,Fannin,-0.77,-1.57,3,4,7,2.3,e8c4a24a
+807,143,119,Sterling,Baytown,5A,19-5A,III,Houston,Harris,-0.79,6.99,1,4,5,-9.0,63c0c7fd
+808,100,,Miles,Miles,2A,8-2A,I,,Runnels,-0.9,0.03,1,2,3,0.3,d60196bd
+809,107,,Vanguard Academy Rembrandt,Pharr,3A,31-3A,IV,,Hidalgo,-0.91,-13.19,2,0,2,12.5,2d1780d7
+810,94,120,FBCHA,Richmond,Private (unverified),,,Houston,Fort Bend,-0.91,18.16,1,4,5,-23.8,c1d56df6
+811,104,,Pine Tree,Longview,4A,16-4A,II,,Gregg,-0.95,6.72,0,2,2,-9.5,e9327a8f
+812,108,,Crockett,Crockett,3A,20-3A,III,,Houston,-0.99,-8.41,4,3,7,12.6,4ac83942
+813,207,,Cedar Park,Cedar Park,6A,24-6A,III,,Williamson,-0.99,12.33,2,8,10,-17.2,874602c4
+814,105,,King,Corpus Christi,4A,30-4A,IV,,Nueces,-0.99,1.63,3,4,7,-6.3,9f4e6bb4
+815,3,,Lifegate Christian,Seguin,TCAL,,,,Guadalupe,-1.06,-7.82,3,0,3,6.7,2b6ee0d1
+816,109,,Caldwell,Caldwell,3A,19-3A,III,,Burleson,-1.14,-4.03,6,5,11,4.0,f981ea7c
+817,144,169,Lebanon Trail,Frisco,5A,11-5A,II,DFW,Collin,-1.15,8.49,2,4,6,-20.5,e35373c7
+818,106,,Bay City,Bay City,4A,22-4A,III,,Matagorda,-1.17,-2.89,5,5,10,6.7,4857189a
+819,145,,Liberal Arts & Science Academy - Austin,Austin,5A,24-5A,III,,Travis,-1.17,5.89,2,6,8,-10.0,f52d232a
+820,95,,Loretto,El Paso,Private (unverified),,,,El Paso,-1.19,-2.24,5,4,9,6.3,e1b5747f
+821,107,,Athens,Athens,4A,15-4A,II,,Henderson,-1.22,4.85,2,3,5,-6.8,ffe8f067
+822,101,,Honey Grove,Honey Grove,2A,14-2A,II,,Fannin,-1.25,0.32,2,3,5,-3.4,7146534a
+823,146,,Hallsville,Hallsville,5A,10-5A,II,,Harrison,-1.26,8.75,1,5,6,-14.8,33cebbc7
+824,108,170,Benbrook,Benbrook,4A,8-4A,I,DFW,Tarrant,-1.28,4.29,1,4,5,-5.6,e16c086a
+825,208,,Madison,San Antonio,6A,28-6A,IV,,Bexar,-1.31,3.01,4,7,11,-5.8,9e49511f
+826,96,,Texas School for the Deaf,Austin,Private (unverified),,,,Travis,-1.32,-6.37,4,3,7,7.0,eacbda92
+827,147,,Long Creek,New Braunfels,5A,25-5A,IV,,Comal,-1.36,-2.37,4,3,7,1.9,29232257
+828,97,171,Garland Christian Academy,Garland,Private (unverified),,,DFW,Dallas,-1.43,-7.94,1,1,2,5.0,686fabb3
+829,98,121,Humble Christian,Humble,Private (unverified),,,Houston,Harris,-1.44,-6.72,4,2,6,9.2,ca943d19
+830,102,,Falls City,Falls City,2A,30-2A,IV,,Karnes,-1.45,0.36,3,4,7,-2.9,b27ae76c
+831,49,,Rocksprings,Rocksprings,1A,31-1A,IV,,Edwards,-1.58,4.73,2,3,5,-7.2,5c18d170
+832,103,,Charlotte,Charlotte,2A,30-2A,IV,,Atascosa,-1.59,-3.12,5,2,7,1.4,aadeac68
+833,99,,Incarnate Word,San Antonio,Private (unverified),,,,Bexar,-1.61,4.84,2,5,7,-9.3,4b454b07
+834,209,172,Grand Prairie,Grand Prairie,6A,8-6A,I,DFW,Dallas,-1.65,-0.8,6,6,12,-4.0,56bb1a96
+835,210,173,Lewisville,Lewisville,6A,5-6A,I,DFW,Denton,-1.66,5.7,2,8,10,-9.0,929dcb6e
+836,211,122,Caney Creek,Conroe,6A,13-6A,II,Houston,Montgomery,-1.69,6.6,2,6,8,-11.0,19103445
+837,148,174,Wyatt,Fort Worth,5A,7-5A,I,DFW,Tarrant,-1.69,-0.98,4,5,9,-3.6,4cabb235
+838,100,123,Founders Christian,Spring,Private (unverified),,,Houston,Harris,-1.7,2.08,1,1,2,-8.0,90501aa5
+839,50,,Benjamin,Benjamin,1A,16-1A,II,,Knox,-1.7,-3.9,1,1,2,13.5,e3a96e72
+840,149,,Parkland,El Paso,5A,2-5A,I,,El Paso,-1.71,9.84,2,4,6,-12.0,9d522901
+841,104,,Iola,Iola,2A,26-2A,IV,,Grimes,-1.72,-6.63,2,0,2,5.0,69a9020f
+842,105,,Archer City,Archer City,2A,11-2A,II,,Archer,-1.73,-5.29,2,2,4,2.5,60f6eb5b
+843,212,124,College Park,The Woodlands,6A,13-6A,II,Houston,Montgomery,-1.74,9.62,3,7,10,-14.1,06029cb1
+844,110,,Somerset Academy Collegiate,San Antonio,3A,none (no varsity basketball listed),,,Bexar,-1.81,-1.81,2,2,4,-0.2,44c297f9
+845,109,,Robinson,Robinson,4A,24-4A,III,,Mclennan,-1.82,8.71,1,3,4,-12.0,af2e9277
+846,110,,Grulla,Rio Grande City,4A,32-4A,IV,,Starr,-1.84,-0.25,1,2,3,6.0,6313d3c3
+847,111,,Hardin-Jefferson,Sour Lake,4A,19-4A,III,,Hardin,-1.84,5.81,2,6,8,-12.0,8a8898e5
+848,106,,Johnson City,Johnson City,2A,29-2A,IV,,Blanco,-1.85,-1.58,1,2,3,-2.0,d67b0711
+849,107,,Timpson,Timpson,2A,23-2A,III,,Shelby,-1.88,2.76,2,4,6,-4.7,0ec1fe63
+850,112,,Canyon Lake,Fischer,4A,27-4A,IV,,Comal,-1.9,-1.19,1,1,2,1.5,2ac01e9f
+851,111,,Jourdanton,Jourdanton,3A,27-3A,IV,,Atascosa,-1.91,1.56,3,4,7,-3.6,25291a3b
+852,150,175,Ennis,Ennis,5A,15-5A,II,DFW,Ellis,-1.94,3.88,4,9,13,-7.2,916f5473
+853,112,,Comfort,Comfort,3A,25-3A,IV,,Kendall,-1.94,-3.89,2,3,5,1.2,dc283e90
+854,101,176,Nazarene Christian Academy,Crowley,Private (unverified),,,DFW,Tarrant,-1.95,-5.52,1,1,2,10.0,472e5d50
+855,51,,Lometa,Lometa,1A,25-1A,IV,,Lampasas,-1.98,-2.74,1,0,1,10.0,be305967
+856,113,,Rockport-Fulton,Rockport,4A,30-4A,IV,,Aransas,-1.99,-2.12,1,4,5,0.2,288d4cda
+857,52,,Valley,Turkey,1A,8-1A,I,,Hall,-2.03,-1.95,3,3,6,-0.2,838c10d3
+858,151,177,Memorial,Frisco,5A,11-5A,II,DFW,Collin,-2.04,12.3,1,10,11,-16.3,c280124c
+859,108,,Cushing,Cushing,2A,22-2A,III,,Nacogdoches,-2.06,1.14,2,4,6,-3.8,a4820d85
+860,53,,Guthrie,Guthrie,1A,8-1A,I,,King,-2.08,1.62,1,2,3,-1.7,787a2cb1
+861,109,,Lindsay,Lindsay,2A,13-2A,II,,Cooke,-2.11,-8.89,4,2,6,7.8,43c8d17a
+862,110,,Tom Bean,Tom Bean,2A,13-2A,II,,Grayson,-2.11,-9.98,5,3,8,9.5,c5798446
+863,102,,Immanuel Christian,El Paso,Private (unverified),,,,El Paso,-2.14,-6.93,1,0,1,7.0,84eecf69
+864,111,,Detroit,Detroit,2A,16-2A,II,,Red River,-2.16,-9.96,7,2,9,7.9,7949104d
+865,152,,Pioneer,Mission,5A,30-5A,IV,,Hidalgo,-2.18,-2.48,5,6,11,-1.4,90b59be3
+866,112,,Deweyville,Deweyville,2A,24-2A,III,,Newton,-2.19,-22.28,2,0,2,24.0,8b308d92
+867,153,178,Denton,Denton,5A,6-5A,I,DFW,Denton,-2.22,-4.54,6,3,9,1.1,4e1fe669
+868,54,,Nueces Canyon,Barksdale,1A,31-1A,IV,,Edwards,-2.25,-2.14,2,2,4,3.0,5553b25f
+869,113,,Groesbeck,Groesbeck,3A,17-3A,III,,Limestone,-2.28,-2.69,3,4,7,3.0,b57622bb
+870,114,,Aransas Pass,Aransas Pass,3A,29-3A,IV,,San Patricio,-2.28,13.45,0,2,2,-16.5,ed6ae34a
+871,115,125,Brazos,Wallis,3A,23-3A,III,Houston,Austin,-2.31,-5.5,2,2,4,-3.0,a1f60043
+872,114,,Giddings,Giddings,4A,23-4A,III,,Lee,-2.34,0.84,1,4,5,-5.4,987a8773
+873,116,,Friona,Friona,3A,2-3A,I,,Parmer,-2.4,3.9,2,4,6,-6.5,a4bd3575
+874,117,179,Maypearl,Maypearl,3A,16-3A,II,DFW,Ellis,-2.42,6.51,4,5,9,-15.2,465d5384
+875,115,,San Elizario,San Elizario,4A,2-4A,I,,El Paso,-2.44,-0.58,2,3,5,-4.2,9b3f9d35
+876,154,180,Polytechnic,Fort Worth,5A,7-5A,I,DFW,Tarrant,-2.44,-3.35,2,2,4,2.0,a8084293
+877,103,181,Brighter Horizons Academy,Garland,Private (unverified),,,DFW,Dallas,-2.44,-6.35,2,1,3,2.7,c3222e4d
+878,155,126,Porter,Porter,5A,18-5A,III,Houston,Montgomery,-2.45,9.67,2,7,9,-12.1,a15a8e1f
+879,113,,Sundown,Sundown,2A,5-2A,I,,Hockley,-2.48,3.45,3,3,6,-5.3,41a01d6a
+880,116,127,Sealy,Sealy,4A,23-4A,III,Houston,Austin,-2.53,3.14,2,3,5,-5.6,b0ace9f8
+881,104,182,Pantego Christian,Arlington,Private (unverified),,,DFW,Tarrant,-2.56,-4.3,2,2,4,-2.0,13a06156
+882,117,,Silsbee,Silsbee,4A,18-4A,III,,Hardin,-2.56,2.94,2,3,5,-5.0,7aef9350
+883,213,128,Westside,Houston,6A,20-6A,III,Houston,Harris,-2.57,4.95,4,7,11,-13.8,05364ca0
+884,114,,Ganado,Ganado,2A,28-2A,IV,,Jackson,-2.57,2.52,2,4,6,-5.2,5bc17844
+885,118,,Uvalde,Uvalde,4A,28-4A,IV,,Uvalde,-2.57,-4.82,6,2,8,1.8,e53e917c
+886,115,,Itasca,Itasca,2A,19-2A,III,,Hill,-2.6,-6.98,6,6,12,6.8,d09f92df
+887,156,,Monterey,Lubbock,5A,3-5A,I,,Lubbock,-2.6,16.21,0,3,3,-23.0,eb0a7251
+888,105,,Gloria Deo Academy,Bulverde,Private (unverified),,,,Comal,-2.66,-7.99,1,2,3,3.7,2afeed59
+889,106,,The Christian School at Castle Hills,San Antonio,Private (unverified),,,,Bexar,-2.67,-2.27,6,4,10,0.6,197f14c5
+890,55,,Bellevue,Bellevue,1A,18-1A,III,,Clay,-2.69,-3.84,4,2,6,2.8,0a6694e9
+891,119,183,Castleberry,Fort Worth,4A,7-4A,I,DFW,Tarrant,-2.69,-6.86,3,6,9,6.3,54b8cd69
+892,157,,Port Neches-Groves,Port Neches,5A,19-5A,III,,Jefferson,-2.7,-1.38,3,5,8,-5.0,d45fe67b
+893,116,,Ballinger,Ballinger,2A,8-2A,I,,Runnels,-2.75,-9.75,2,1,3,9.3,eb88bc23
+894,117,,New Deal,New Deal,2A,4-2A,I,,Lubbock,-2.77,1.45,2,5,7,-5.3,1e606bbf
+895,118,,Bangs,Bangs,2A,9-2A,II,,Brown,-2.84,-5.52,1,2,3,2.3,28ca721b
+896,158,129,Tomas,Richmond,5A,22-5A,III,Houston,Fort Bend,-2.97,3.9,5,7,12,-8.2,36804062
+897,159,,South San Antonio,San Antonio,5A,26-5A,IV,,Bexar,-2.98,2.95,3,5,8,-12.8,912dd3ea
+898,119,,Stratford,Stratford,2A,1-2A,I,,Sherman,-3.02,0.21,1,5,6,-4.0,90d1ed2a
+899,56,,Dime Box,Dime Box,1A,29-1A,IV,,Lee,-3.02,-9.98,1,1,2,9.0,a2e46972
+900,107,,Austin Classical,Austin,Private (unverified),,,,Travis,-3.03,2.6,0,1,1,-8.0,497f2f87
+901,57,,Sanderson,Sanderson,1A,10-1A,II,,Terrell,-3.05,-6.75,2,1,3,6.0,b24e950f
+902,118,,Fairfield,Fairfield,3A,17-3A,III,,Freestone,-3.07,10.34,1,3,4,-19.5,8d22d4e0
+903,2,,St. Michael's,Austin,TAPPS 6A,,,,Travis,-3.08,-1.96,2,4,6,-1.2,d8909397
+904,160,184,Arlington Heights,Fort Worth,5A,7-5A,I,DFW,Tarrant,-3.08,4.01,1,4,5,-14.8,dae28d52
+905,161,,Memorial,Wichita Falls,5A,4-5A,I,,Wichita,-3.09,3.3,3,6,9,-12.3,77bbf87a
+906,119,,Stockdale,Stockdale,3A,27-3A,IV,,Wilson,-3.1,4.24,0,2,2,-9.0,13098acc
+907,120,,Troy,Troy,3A,18-3A,III,,Bell,-3.1,3.44,4,5,9,-10.0,160157e8
+908,58,,Crosbyton,Crosbyton,1A,7-1A,I,,Crosby,-3.12,-7.13,4,2,6,3.5,16892cf3
+909,121,,Meyer,Waco,3A,18-3A,III,,Mclennan,-3.13,-7.8,3,3,6,5.2,88e9152e
+910,59,,Miami,Miami,1A,1-1A,I,,Roberts,-3.14,-5.67,1,0,1,10.0,b3e1b1c5
+911,120,,Junction,Junction,2A,7-2A,I,,Kimble,-3.19,-11.66,3,1,4,9.0,7c2fb454
+912,120,185,Alvarado,Alvarado,4A,12-4A,II,DFW,Johnson,-3.19,-2.27,3,3,6,3.2,fa3c2f49
+913,214,,Pharr-San Juan-Alamo,San Juan,6A,32-6A,IV,,Hidalgo,-3.2,-0.25,4,4,8,-9.6,2f14d19e
+914,121,,Sunray,Sunray,2A,1-2A,I,,Moore,-3.23,2.62,1,1,2,-27.5,0b560fad
+915,108,,Valor Kyle,Kyle,Private (unverified),,,,Hays,-3.23,-7.99,1,0,1,5.0,28399bff
+916,121,,Creek View,,4A,28-4A,IV,,Medina,-3.23,2.97,4,6,10,-7.6,7bad2a6f
+917,109,,Austin Waldorf,Austin,Private (unverified),,,,Travis,-3.23,-11.98,1,0,1,9.0,bb900916
+918,122,,Whitesboro,Whitesboro,3A,8-3A,I,,Grayson,-3.25,-0.03,3,6,9,-5.0,d311ad59
+919,60,,Baird,Baird,1A,13-1A,II,,Callahan,-3.26,-5.69,3,4,7,4.6,4b3ff685
+920,110,130,Frassati Catholic,Spring,Private (unverified),,,Houston,Harris,-3.31,-4.18,1,1,2,-10.0,c00b5b3d
+921,111,186,International Leadership of Texas Keller,Fort Worth,Private (unverified),,,DFW,Tarrant,-3.32,-1.71,1,1,2,-2.0,8fa1635f
+922,162,187,Eagle Mountain,Fort Worth,5A,5-5A,I,DFW,Tarrant,-3.34,11.21,1,7,8,-21.1,31013dd3
+923,112,131,Empowering Others Prep,Cypress,Private (unverified),,,Houston,Harris,-3.34,18.25,0,2,2,-24.0,b1209c81
+924,163,,Alamo Heights,San Antonio,5A,26-5A,IV,,Bexar,-3.38,6.51,2,7,9,-13.7,e41933ef
+925,164,,Seguin,Seguin,5A,25-5A,IV,,Guadalupe,-3.39,10.38,3,9,12,-16.2,a87504cc
+926,113,132,Houston Adventist Academy,Cypress,Private (unverified),,,Houston,Harris,-3.41,-5.62,1,0,1,2.0,5656a487
+927,122,,Pampa,Pampa,4A,4-4A,I,,Gray,-3.42,4.42,3,5,8,-7.5,1beebb73
+928,215,133,Paetow,Katy,6A,22-6A,III,Houston,Harris,-3.47,6.49,2,7,9,-13.2,5139deb1
+929,122,,Bovina,Bovina,2A,3-2A,I,,Parmer,-3.47,-5.81,2,2,4,5.0,87811f31
+930,123,,Wheeler,Wheeler,2A,2-2A,I,,Wheeler,-3.48,-8.79,2,1,3,4.0,73cb276b
+931,123,188,Kimball,Dallas,4A,11-4A,II,DFW,Dallas,-3.52,-5.52,5,4,9,2.1,fb32d076
+932,61,,Lasara,Lasara,1A,32-1A,IV,,Willacy,-3.55,-5.34,3,2,5,4.4,244a0ff0
+933,114,189,Faustina Academy,Irving,Private (unverified),,,DFW,Dallas,-3.57,-4.07,0,1,1,-3.0,3dc8a89d
+934,62,,Santa Anna,Santa Anna,1A,21-1A,III,,Coleman,-3.6,-5.05,2,3,5,7.4,21cf4b25
+935,123,,New Diana,Diana,3A,12-3A,II,,Upshur,-3.61,-14.94,5,4,9,17.1,75b83cd6
+936,124,,Mountain View,El Paso,4A,2-4A,I,,El Paso,-3.64,-2.73,5,5,10,-0.7,3760fb7b
+937,115,190,Parish Episcopal,Dallas,Private (unverified),,,DFW,Dallas,-3.65,-3.15,1,1,2,-1.5,e10f1a67
+938,116,,Bishop Gorman,Tyler,Private (unverified),,,,Smith,-3.67,8.46,1,4,5,-13.0,9ea2b8bd
+939,125,,Gainesville,Gainesville,4A,9-4A,II,,Cooke,-3.67,-5.58,3,2,5,2.6,e2461031
+940,124,,Huntington,Huntington,3A,21-3A,III,,Angelina,-3.68,3.58,2,4,6,-10.3,2cef3090
+941,125,,Presidio,Presidio,3A,4-3A,I,,Presidio,-3.68,-7.64,2,2,4,4.2,7d9493fa
+942,216,,Socorro,El Paso,6A,1-6A,I,,El Paso,-3.68,5.25,2,6,8,-15.4,c342f063
+943,124,,Tahoka,Tahoka,2A,4-2A,I,,Lynn,-3.69,-5.73,3,4,7,3.7,502e62c9
+944,217,191,Rockwall-Heath,Rockwall,6A,10-6A,II,DFW,Rockwall,-3.69,5.59,1,6,7,-13.7,67a5c354
+945,63,,Knippa,Knippa,1A,31-1A,IV,,Uvalde,-3.75,-9.35,1,0,1,9.0,61e648c1
+946,165,,Mission Veterans Memorial,Mission,5A,30-5A,IV,,Hidalgo,-3.76,5.5,2,3,5,-15.4,c8567519
+947,126,134,Sweeny,Sweeny,3A,24-3A,III,Houston,Brazoria,-3.79,-3.34,2,3,5,-2.0,e66503ab
+948,127,,Vanguard Academy Beethoven,Edinburg,3A,31-3A,IV,,Hidalgo,-3.8,-6.38,5,3,8,2.0,5eed7c82
+949,128,,Ingram Moore,Ingram,3A,25-3A,IV,,Kerr,-3.81,6.12,0,3,3,-10.7,aadc12d0
+950,166,,Lopez,Brownsville,5A,32-5A,IV,,Cameron,-3.81,0.99,2,4,6,-9.8,da02fadb
+951,167,135,Waltrip,Houston,5A,21-5A,III,Houston,Harris,-3.82,-9.45,1,1,2,1.0,a221d051
+952,126,,Jarrell,Jarrell,4A,25-4A,IV,,Williamson,-3.83,1.21,4,5,9,-6.1,2a4e4517
+953,125,,Granger,Granger,2A,27-2A,IV,,Williamson,-3.85,-3.2,1,4,5,1.0,66af101a
+954,117,,Lubbock Titans,Lubbock,Private (unverified),,,,Lubbock,-3.85,4.35,0,2,2,-9.5,a6ca6b6c
+955,118,192,Burton Adventist Academy,Arlington,Private (unverified),,,DFW,Tarrant,-3.86,-0.46,1,2,3,-4.3,05c4103a
+956,168,,Horizon,El Paso,5A,1-5A,I,,El Paso,-3.87,-4.39,3,2,5,-1.0,43b369c4
+957,119,193,Calvary Academy,Denton,Private (unverified),,,DFW,Denton,-3.89,-6.54,1,0,1,2.0,7fd74242
+958,64,,Kress,Kress,1A,4-1A,I,,Swisher,-3.96,-4.81,3,2,5,1.6,7cf03708
+959,169,194,Hillcrest,Dallas,5A,13-5A,II,DFW,Dallas,-4.0,0.63,5,7,12,-7.4,a3bd01c9
+960,3,136,Concordia Lutheran,Tomball,TAPPS 6A,,,Houston,Harris,-4.0,0.43,3,6,9,-9.8,ad88b6bc
+961,120,137,St. John's,Houston,Private (unverified),,,Houston,Harris,-4.0,5.23,3,5,8,-17.5,f0f64269
+962,127,,Fabens,Fabens,4A,2-4A,I,,El Paso,-4.01,-7.3,4,3,7,2.7,d458481b
+963,170,,Veterans Memorial,San Antonio,5A,25-5A,IV,,Bexar,-4.02,9.7,1,8,9,-19.0,5987f6d0
+964,128,,El Campo,El Campo,4A,22-4A,III,,Wharton,-4.02,2.39,2,8,10,-8.8,67c4d01d
+965,129,,Alice,Alice,4A,31-4A,IV,,Jim Wells,-4.03,5.96,2,5,7,-12.4,23df4593
+966,121,195,Cornerstone Christian Academy,Mckinney,Private (unverified),,,DFW,Collin,-4.07,-5.11,1,1,2,1.0,9b0575d8
+967,129,196,Life Oak Cliff,Dallas,3A,9-3A,II,DFW,Dallas,-4.08,-3.98,2,3,5,0.4,d815ea88
+968,65,,Spur,Spur,1A,8-1A,I,,Dickens,-4.1,-2.2,5,3,8,-1.4,2f343f54
+969,122,,Lutheran,San Antonio,Private (unverified),,,,Bexar,-4.11,-5.41,2,2,4,3.0,5096bfd1
+970,66,,Texline,Texline,1A,3-1A,I,,Dallam,-4.11,1.87,2,3,5,-5.8,b99aa039
+971,67,,Hartley,Hartley,1A,3-1A,I,,Hartley,-4.12,-6.3,1,1,2,6.0,7a0e9a8d
+972,123,138,St. Pius X,Houston,Private (unverified),,,Houston,Harris,-4.12,-0.07,1,2,3,-4.0,fa8fbda2
+973,218,,Southwest Legacy,Von Ormy,6A,30-6A,IV,,Bexar,-4.14,4.92,2,8,10,-11.3,92239831
+974,219,139,Fort Bend Bush,Richmond,6A,21-6A,III,Houston,Fort Bend,-4.19,7.35,1,8,9,-18.3,9512ac6f
+975,126,,Seagraves,Seagraves,2A,5-2A,I,,Gaines,-4.19,-6.38,2,1,3,-11.3,ca5d2b51
+976,124,,IDEA Round Rock Tech,Round Rock,Private (unverified),,,,Williamson,-4.2,1.25,0,1,1,-10.0,320de46f
+977,130,,Bowie,Bowie,3A,6-3A,I,,Montague,-4.2,-2.05,5,3,8,-1.2,d0d412a5
+978,125,197,McKinney Christian Academy,Mckinney,Private (unverified),,,DFW,Collin,-4.22,0.11,3,3,6,-8.0,17439ec8
+979,68,,Perrin-Whitt,Perrin,1A,17-1A,III,,Jack,-4.24,-7.99,2,2,4,7.8,c4e02e35
+980,131,140,Coldspring-Oakhurst,Coldspring,3A,20-3A,III,Houston,San Jacinto,-4.26,-2.24,2,3,5,-3.8,ba356691
+981,127,,Douglass,Douglass,2A,22-2A,III,,Nacogdoches,-4.34,6.07,2,7,9,-12.3,c9cc3acb
+982,132,198,UME Preparatory Academy,Dallas,3A,9-3A,II,DFW,Dallas,-4.36,0.16,1,1,2,-5.5,7ed36113
+983,220,141,Mayde Creek,Houston,6A,22-6A,III,Houston,Harris,-4.47,7.54,1,6,7,-21.6,6f5880cb
+984,69,,Silverton,Silverton,1A,4-1A,I,,Briscoe,-4.48,-2.16,2,2,4,3.2,aeed0f27
+985,2,,Grace Community,Tyler,TAPPS 5A,,,,Smith,-4.52,1.31,2,3,5,-9.4,e1fecb4d
+986,133,,Edna,Edna,3A,24-3A,III,,Jackson,-4.54,2.83,1,4,5,-15.0,e3a797fa
+987,128,,Quanah,Quanah,2A,2-2A,I,,Hardeman,-4.57,-1.24,2,4,6,-4.5,22cebb58
+988,171,,Hanna,Brownsville,5A,32-5A,IV,,Cameron,-4.57,-1.9,3,5,8,-6.8,d4d55598
+989,126,,Grayson Christian,Sherman,Private (unverified),,,,Grayson,-4.58,-6.98,1,1,2,8.0,15543921
+990,172,199,Emerson,Mckinney,5A,11-5A,II,DFW,Collin,-4.61,10.89,1,8,9,-19.4,9feebc51
+991,173,200,Celina,Celina,5A,9-5A,II,DFW,Collin,-4.61,4.33,2,7,9,-11.0,a779a2c9
+992,134,,Clyde,Clyde,3A,5-3A,I,,Callahan,-4.63,1.06,5,4,9,-8.8,5a8481e8
+993,221,142,Aldine,Houston,6A,14-6A,II,Houston,Harris,-4.64,5.86,2,7,9,-17.1,48542933
+994,127,201,Fellowship Academy,Kennedale,Private (unverified),,,DFW,Tarrant,-4.66,-11.12,1,0,1,4.0,1039c12c
+995,70,,Sidney,Sidney,1A,21-1A,III,,Comanche,-4.68,1.68,2,3,5,-4.4,9bef1695
+996,174,202,Terrell,Terrell,5A,14-5A,II,DFW,Kaufman,-4.69,3.91,3,6,9,-10.7,b1970802
+997,128,203,Covenant,Dallas,Private (unverified),,,DFW,Dallas,-4.73,-8.42,2,1,3,1.3,3aabfe7c
+998,71,,Rotan,Rotan,1A,15-1A,II,,Fisher,-4.76,-1.54,1,2,3,0.0,fcbcbc54
+999,130,204,Ferris,Ferris,4A,12-4A,II,DFW,Ellis,-4.79,-5.4,6,6,12,1.9,83059ad9
+1000,175,205,Mesquite,Mesquite,5A,14-5A,II,DFW,Dallas,-4.8,9.88,1,4,5,-17.4,49748ca3
+1001,131,,La Feria,La Feria,4A,32-4A,IV,,Cameron,-4.81,0.8,1,3,4,-8.0,e8aaefe8
+1002,135,,Lytle,Lytle,3A,28-3A,IV,,Atascosa,-4.82,-4.79,3,4,7,-2.7,9f141ff5
+1003,136,,San Diego,San Diego,3A,30-3A,IV,,Duval,-4.84,-4.78,4,3,7,-0.9,55e71a00
+1004,222,,Temple,Temple,6A,12-6A,II,,Bell,-4.88,5.56,1,9,10,-17.3,83332060
+1005,132,206,Kennedale,Kennedale,4A,12-4A,II,DFW,Tarrant,-4.91,1.87,1,8,9,-9.0,094645c9
+1006,72,,Hermleigh,Hermleigh,1A,14-1A,II,,Scurry,-4.93,-2.9,3,4,7,-2.4,8948d7ec
+1007,73,,Miller Grove,Cumby,1A,19-1A,III,,Hopkins,-4.98,-7.27,2,3,5,4.0,8b5b23e8
+1008,223,143,Klein,Klein,6A,15-6A,II,Houston,Harris,-5.02,2.05,2,6,8,-11.8,84c0a8bb
+1009,129,,First Baptist Academy,Universal City,Private (unverified),,,,Bexar,-5.02,-1.06,0,1,1,-10.0,cec12460
+1010,133,207,Kaufman,Kaufman,4A,13-4A,II,DFW,Kaufman,-5.03,-7.73,2,3,5,2.4,5b5c9c50
+1011,134,208,Godley,Godley,4A,12-4A,II,DFW,Johnson,-5.03,9.54,0,8,8,-15.5,fdf9f6b0
+1012,135,,Iowa Park,Iowa Park,4A,7-4A,I,,Wichita,-5.05,1.49,1,5,6,-8.5,d77ce962
+1013,129,209,Poolville,Poolville,2A,12-2A,II,DFW,Parker,-5.06,-0.15,2,5,7,-7.3,1fbaea09
+1014,130,210,Mercy Prep Academy,Waxahachie,Private (unverified),,,DFW,Ellis,-5.07,6.65,0,1,1,-18.0,71aec2fb
+1015,137,,Nixon-Smiley,Nixon,3A,26-3A,IV,,Gonzales,-5.11,-1.54,2,3,5,-7.8,630c7f7d
+1016,136,,Burkburnett,Burkburnett,4A,7-4A,I,,Wichita,-5.12,10.24,0,5,5,-20.8,2c32385f
+1017,138,,Canadian,Canadian,3A,1-3A,I,,Hemphill,-5.12,2.54,2,5,7,-8.7,3c787125
+1018,130,,Spearman,Spearman,2A,1-2A,I,,Hansford,-5.13,-5.4,1,2,3,-3.3,926cbc9b
+1019,74,,White Deer,White Deer,1A,2-1A,I,,Carson,-5.15,-0.52,3,5,8,-4.5,5accade2
+1020,131,,McCamey,Mccamey,2A,6-2A,I,,Upton,-5.17,-3.8,2,1,3,-3.3,65589a3d
+1021,75,,Savoy,Savoy,1A,19-1A,III,,Fannin,-5.2,-11.29,5,2,7,7.6,ef2e3181
+1022,224,211,Pearce,Richardson,6A,7-6A,I,DFW,Dallas,-5.21,6.38,1,6,7,-16.9,d81fbe77
+1023,225,,Eagle Pass,Eagle Pass,6A,30-6A,IV,,Maverick,-5.22,2.62,2,6,8,-12.4,52047b67
+1024,226,144,Willis,Willis,6A,13-6A,II,Houston,Montgomery,-5.24,6.35,2,7,9,-17.7,be659aa5
+1025,176,,Martin,Laredo,5A,28-5A,IV,,Webb,-5.25,0.31,4,6,10,-7.1,4a1308a1
+1026,137,,Carthage,Carthage,4A,16-4A,II,,Panola,-5.25,1.71,4,7,11,-8.8,e59c57a1
+1027,138,,La Vega,Waco,4A,24-4A,III,,Mclennan,-5.26,9.86,1,11,12,-14.8,9e440b81
+1028,76,,Springlake-Earth,Earth,1A,5-1A,I,,Lamb,-5.26,-1.92,1,2,3,-8.0,eef9aacc
+1029,132,212,Wolfe City,Wolfe City,2A,14-2A,II,DFW,Hunt,-5.27,-0.54,2,2,4,-6.0,1aa55529
+1030,131,145,Fort Bend Christian Academy,Sugar Land,Private (unverified),,,Houston,Fort Bend,-5.3,-7.71,1,1,2,-1.0,2c6be654
+1031,132,213,Johnson County Sports Association,Cleburne,Private (unverified),,,DFW,Johnson,-5.31,-0.13,1,1,2,-7.5,e13b160e
+1032,133,,Era,Era,2A,13-2A,II,,Cooke,-5.35,-3.39,4,4,8,-2.9,69247331
+1033,77,,Wildorado,Wildorado,1A,3-1A,I,,Oldham,-5.35,-5.26,1,0,1,4.0,c45dad56
+1034,139,,George West,George West,3A,29-3A,IV,,Live Oak,-5.37,2.74,0,1,1,-14.0,3ef1ef4e
+1035,133,214,Waxahachie Prep,Waxahachie,Private (unverified),,,DFW,Ellis,-5.45,-1.45,1,3,4,-6.5,90bd5e11
+1036,140,,Early,Early,3A,7-3A,I,,Brown,-5.47,8.46,1,4,5,-16.0,437befd3
+1037,227,215,Sachse,Sachse,6A,9-6A,II,DFW,Dallas,-5.47,6.74,0,7,7,-17.7,aa80daaa
+1038,141,,Mathis,Mathis,3A,29-3A,IV,,San Patricio,-5.47,-5.98,2,5,7,-0.6,d89980d7
+1039,134,,Grapeland,Grapeland,2A,25-2A,IV,,Houston,-5.5,3.63,1,3,4,-11.5,7ae4cfc2
+1040,134,,Founders Classical Academy,Leander,Private (unverified),,,,Williamson,-5.51,7.06,1,2,3,-26.3,0d9e3131
+1041,139,,Fort Stockton,Fort Stockton,4A,3-4A,I,,Pecos,-5.51,1.6,2,3,5,-13.0,cf9cf3c3
+1042,135,,Waskom,Waskom,2A,21-2A,III,,Harrison,-5.51,11.62,0,1,1,-25.0,feb49ca4
+1043,78,216,Garner,Weatherford,1A,17-1A,III,DFW,Parker,-5.54,-10.24,5,3,8,3.8,bb5d34b9
+1044,177,146,Fort Bend Dulles,Sugar Land,5A,22-5A,III,Houston,Fort Bend,-5.55,6.92,1,6,7,-19.0,be81d4a8
+1045,135,,West Texas Tornadoes,Slaton,Private (unverified),,,,Lubbock,-5.56,7.81,0,1,1,-20.0,058f7826
+1046,228,147,Fort Bend Austin,Sugar Land,6A,21-6A,III,Houston,Fort Bend,-5.56,4.9,2,7,9,-14.6,e70911ac
+1047,178,217,DeSoto,Desoto,5A,15-5A,II,DFW,Dallas,-5.57,9.31,2,7,9,-18.0,9a075e03
+1048,142,,Llano,Llano,3A,25-3A,IV,,Llano,-5.58,-1.82,1,2,3,-6.3,0be14d71
+1049,143,,Marion,Marion,3A,27-3A,IV,,Guadalupe,-5.58,-4.14,2,5,7,-2.1,6747ad4a
+1050,136,,Harmony Science Academy,Pflugerville,Private (unverified),,,,Travis,-5.58,-2.57,3,4,7,-11.0,cc926ee0
+1051,136,,West Hardin,Saratoga,2A,24-2A,III,,Hardin,-5.61,0.03,3,3,6,-9.0,f2220563
+1052,137,,Legacy Christian Academy,Beaumont,Private (unverified),,,,Jefferson,-5.62,-9.92,1,2,3,7.0,e8d3cf93
+1053,144,,New Boston,New Boston,3A,11-3A,II,,Bowie,-5.63,-6.29,5,5,10,1.1,112e8e93
+1054,179,218,Samuell,Dallas,5A,14-5A,II,DFW,Dallas,-5.63,-6.95,2,3,5,-3.6,1e54cc6b
+1055,137,,West Texas,Stinnett,2A,1-2A,I,,Hutchinson,-5.67,-5.46,3,3,6,3.3,63db2671
+1056,140,,Hamshire-Fannett,Hamshire,4A,19-4A,III,,Jefferson,-5.67,8.29,2,6,8,-16.0,afe91e8d
+1057,145,,Chisum,Paris,3A,10-3A,II,,Lamar,-5.71,3.79,3,10,13,-8.6,456d3eeb
+1058,180,,Burbank,San Antonio,5A,27-5A,IV,,Bexar,-5.74,4.77,1,7,8,-14.9,eadbdf2f
+1059,79,,Fort Davis,Fort Davis,1A,9-1A,II,,Jeff Davis,-5.75,-9.13,3,1,4,6.2,88c74f36
+1060,146,,Boling,Boling,3A,24-3A,III,,Wharton,-5.76,2.03,2,5,7,-9.0,531ba8c8
+1061,138,219,Nolan Catholic,Fort Worth,Private (unverified),,,DFW,Tarrant,-5.78,7.1,0,2,2,-19.0,a32ceff1
+1062,138,,Floydada,Floydada,2A,4-2A,I,,Floyd,-5.79,-2.09,2,4,6,-5.2,21763f59
+1063,139,148,Lake Houston HomeSchool,Houston,Private (unverified),,,Houston,Harris,-5.79,-1.44,0,1,1,-12.0,e1e03b1c
+1064,80,,Ector,Ector,1A,19-1A,III,,Fannin,-5.79,-7.81,3,2,5,3.8,e2722ccc
+1065,140,220,Trinity Christian,Willow Park,Private (unverified),,,DFW,Parker,-5.8,-10.08,1,2,3,1.0,1a9c8239
+1066,141,221,BigTyme Prep Academy,Rockwall,Private (unverified),,,DFW,Rockwall,-5.82,17.93,0,2,2,-37.0,511ac99f
+1067,181,,Brackenridge,San Antonio,5A,27-5A,IV,,Bexar,-5.83,0.64,3,4,7,-9.7,db2da669
+1068,139,,Big Sandy,Dallardsville,2A,24-2A,III,,Polk,-5.85,4.33,0,5,5,-12.8,9d141ebb
+1069,142,,Trinity,Midland,Private (unverified),,,,Midland,-5.9,-8.73,0,1,1,-5.0,1e166fb4
+1070,147,,Dublin,Dublin,3A,7-3A,I,,Erath,-5.9,-2.64,4,4,8,-10.2,6e957d3d
+1071,141,149,Sterling,Houston,4A,21-4A,III,Houston,Harris,-5.91,-4.85,2,2,4,-1.5,63111a5a
+1072,182,,Ellison,Killeen,5A,16-5A,II,,Bell,-5.94,8.86,2,9,11,-19.0,33b9aee3
+1073,183,,El Dorado,El Paso,5A,2-5A,I,,El Paso,-5.99,-3.87,2,5,7,-2.0,74f40ac5
+1074,184,,Lanier,San Antonio,5A,27-5A,IV,,Bexar,-6.01,-2.62,3,5,8,-6.1,c4f245fc
+1075,185,,Victoria East,Victoria,5A,29-5A,IV,,Victoria,-6.05,11.99,0,7,7,-23.4,042a4242
+1076,142,,Paris,Paris,4A,14-4A,II,,Lamar,-6.12,1.02,3,5,8,-9.6,440124c0
+1077,148,,Cotulla,Cotulla,3A,28-3A,IV,,La Salle,-6.12,-6.42,1,3,4,6.5,4b26f504
+1078,143,222,Life Waxahachie,Waxahachie,4A,12-4A,II,DFW,Ellis,-6.14,1.67,1,5,6,-13.7,45718c90
+1079,186,223,Seguin,Arlington,5A,8-5A,I,DFW,Tarrant,-6.16,7.57,1,2,3,-21.0,ec178cdb
+1080,2,,Trinity Christian Academy,Paris,TCAF,,,,Lamar,-6.2,-4.88,4,3,7,-4.9,ccc417f2
+1081,187,150,Goose Creek Memorial,Baytown,5A,19-5A,III,Houston,Harris,-6.22,5.97,3,6,9,-17.0,a1dd48c4
+1082,229,,Bowie,Austin,6A,26-6A,IV,,Travis,-6.23,8.85,2,7,9,-25.1,5e20feac
+1083,188,,Cigarroa,Laredo,5A,28-5A,IV,,Webb,-6.23,7.35,1,6,7,-21.4,7cc2d2e1
+1084,189,,Pharr-San Juan-Alamo Memorial,Alamo,5A,31-5A,IV,,Hidalgo,-6.25,2.39,3,7,10,-14.7,96e31ae8
+1085,144,224,Young Women's Leadership Academy,Fort Worth,4A,8-4A,I,DFW,Tarrant,-6.26,-4.42,3,4,7,-1.9,d1097da5
+1086,81,,Menard,Menard,1A,12-1A,II,,Menard,-6.27,0.7,2,5,7,-10.4,b967a52c
+1087,82,,Cranfills Gap,Cranfills Gap,1A,26-1A,IV,,Bosque,-6.3,-15.76,1,0,1,12.0,877bb13a
+1088,190,,Pflugerville,Pflugerville,5A,23-5A,III,,Travis,-6.31,4.74,3,7,10,-11.9,47648dd4
+1089,83,,Sands,Ackerly,1A,6-1A,I,,Dawson,-6.33,1.24,4,6,10,-8.4,a106980c
+1090,145,151,Wheatley,Houston,4A,21-4A,III,Houston,Harris,-6.42,16.6,0,2,2,-45.0,2025e9f9
+1091,230,152,Cypress Creek,Houston,6A,16-6A,II,Houston,Harris,-6.44,5.34,3,10,13,-15.8,12c37b93
+1092,143,,Hill Country Christian,San Marcos,Private (unverified),,,,Hays,-6.45,2.4,0,1,1,-17.0,c7bd91eb
+1093,144,,CHAAMP HomeSchool,Mt Pleasant,Private (unverified),,,,Titus,-6.47,-17.95,1,1,2,9.0,6712f4de
+1094,140,,Marlin,Marlin,2A,18-2A,III,,Falls,-6.48,-1.53,4,4,8,-5.4,b88319a9
+1095,3,,Kelly Catholic,Beaumont,TAPPS 5A,,,,Jefferson,-6.49,-0.23,2,5,7,-6.0,9ceca5c9
+1096,141,,Frost,Frost,2A,19-2A,III,,Navarro,-6.51,-5.34,4,2,6,-3.7,044a057b
+1097,149,,Denver City,Denver City,3A,3-3A,I,,Yoakum,-6.51,2.45,2,3,5,-11.6,8b7a99b2
+1098,84,,Highland,Roscoe,1A,14-1A,II,,Nolan,-6.51,-6.33,2,3,5,0.6,e0cef0c4
+1099,191,,Richards School for Young Women Leaders,Austin,5A,24-5A,III,,Travis,-6.56,-9.54,3,2,5,-3.4,c632b322
+1100,145,,Harmony School Of Excellence-Austin,Austin,Private (unverified),,,,Travis,-6.57,7.64,0,2,2,-42.5,b08cf051
+1101,146,,Bob Hope,Port Arthur,Private (unverified),,,,Jefferson,-6.58,7.23,0,1,1,-23.0,9d756e68
+1102,147,,Abilene Christian,Abilene,Private (unverified),,,,Taylor,-6.6,-6.05,1,2,3,-2.3,99559398
+1103,146,,Perryton,Perryton,4A,4-4A,I,,Ochiltree,-6.61,1.59,1,4,5,-9.8,dafda91e
+1104,148,225,Grapevine Faith Christian,Grapevine,Private (unverified),,,DFW,Tarrant,-6.62,3.22,1,4,5,-11.2,2c505ced
+1105,85,,Throckmorton,Throckmorton,1A,17-1A,III,,Throckmorton,-6.65,-12.27,2,1,3,6.3,0361f969
+1106,149,226,DasCHE,Cedar Hill,Private (unverified),,,DFW,Dallas,-6.65,-13.28,1,2,3,5.3,28a16c58
+1107,150,227,Coram Deo Academy,Plano,Private (unverified),,,DFW,Collin,-6.65,-5.52,4,6,10,-2.8,b83fcfeb
+1108,151,153,Lutheran South Academy,Houston,Private (unverified),,,Houston,Harris,-6.69,-4.81,3,4,7,-3.7,b118f000
+1109,231,,Edinburg North,Edinburg,6A,31-6A,IV,,Hidalgo,-6.71,-0.26,3,7,10,-14.8,565a907e
+1110,192,,Cedar Creek,Cedar Creek,5A,24-5A,III,,Bastrop,-6.71,-6.8,2,5,7,2.3,e45e582f
+1111,150,,Harmony,Big Sandy,3A,14-3A,II,,Upshur,-6.72,-1.49,3,6,9,-5.7,8b7ec824
+1112,142,,Riesel,Riesel,2A,18-2A,III,,Mclennan,-6.73,12.86,0,2,2,-39.5,3be6a418
+1113,193,154,Cesar E. Chavez,Houston,5A,21-5A,III,Houston,Harris,-6.73,-8.83,1,2,3,-4.0,7ce78471
+1114,152,,Christ the King Cathedral,Lubbock,Private (unverified),,,,Lubbock,-6.74,-1.88,0,2,2,-10.0,65eef000
+1115,143,,Three Rivers,Three Rivers,2A,30-2A,IV,,Live Oak,-6.76,-2.14,3,4,7,-14.7,affb3d4b
+1116,153,228,Prince of Peace,Carrollton,Private (unverified),,,DFW,Dallas,-6.77,-12.42,1,2,3,2.3,98cd3931
+1117,144,,Linden-Kildare,Linden,2A,21-2A,III,,Cass,-6.83,-3.9,4,4,8,-5.8,5ba66491
+1118,151,229,A Plus Academy,Dallas,3A,9-3A,II,DFW,Dallas,-6.88,-11.16,0,1,1,-8.0,fcdad7db
+1119,147,,Greenwood,Midland,4A,3-4A,I,,Midland,-6.9,2.38,1,4,5,-7.6,9e9672fd
+1120,148,155,Fort Bend Willowridge,Houston,4A,22-4A,III,Houston,Harris,-6.91,5.69,2,6,8,-18.5,6162d4cc
+1121,149,,Gatesville,Gatesville,4A,24-4A,III,,Coryell,-6.92,4.66,0,6,6,-14.8,ecccd38a
+1122,86,,Klondike,Lamesa,1A,6-1A,I,,Dawson,-6.93,0.21,1,1,2,-7.0,782a44f1
+1123,154,,El Paso HomeSchool,El Paso,Private (unverified),,,,El Paso,-6.93,-8.55,1,2,3,-1.0,8a95a9a1
+1124,152,,City View,Wichita Falls,3A,6-3A,I,,Wichita,-6.94,8.12,2,7,9,-22.9,edfe3e07
+1125,145,,Electra,Electra,2A,11-2A,II,,Wichita,-6.96,-4.57,0,1,1,-9.0,9e324432
+1126,155,,Bishop Reicher Catholic,Waco,Private (unverified),,,,Mclennan,-6.99,2.4,0,1,1,-16.0,f9a886ea
+1127,146,,Holland,Holland,2A,27-2A,IV,,Bell,-7.01,-0.66,1,2,3,-9.3,1eb7e579
+1128,232,,Veterans Memorial,Brownsville,6A,32-6A,IV,,Cameron,-7.02,4.11,3,5,8,-23.1,5ca991db
+1129,147,,Roscoe,Roscoe,2A,8-2A,I,,Nolan,-7.03,4.1,1,3,4,-13.5,50339793
+1130,194,156,Fort Bend Marshall,Missouri City,5A,22-5A,III,Houston,Fort Bend,-7.04,5.26,0,1,1,-35.0,d4c6bc64
+1131,87,,Booker,Booker,1A,1-1A,I,,Lipscomb,-7.07,-7.39,2,3,5,-2.4,89883aab
+1132,88,,Follett,Follett,1A,1-1A,I,,Lipscomb,-7.08,-8.53,1,1,2,1.0,9201e0b1
+1133,150,,Northeast Early College,Austin,4A,26-4A,IV,,Travis,-7.09,-0.26,1,2,3,-12.0,28b42f49
+1134,156,,New Braunfels Christian Academy,New Braunfels,Private (unverified),,,,Comal,-7.12,-3.83,1,2,3,-4.7,a96a2141
+1135,157,230,Trinity Christian,Addison,Private (unverified),,,DFW,Dallas,-7.12,-4.58,3,3,6,-2.5,fdebedfd
+1136,233,,Akins,Austin,6A,26-6A,IV,,Travis,-7.13,8.04,0,2,2,-53.5,d78b8334
+1137,148,,Premont,Premont,2A,32-2A,IV,,Jim Wells,-7.14,2.57,0,1,1,-20.0,a71a33e1
+1138,153,,IDEA Riverview,Brownsville,3A,32-3A,IV,,Cameron,-7.15,3.05,0,1,1,-23.0,1b0365b9
+1139,149,,Forsan,Forsan,2A,8-2A,I,,Howard,-7.15,2.49,0,3,3,-12.0,d8716d93
+1140,234,157,Cypress Ridge,Houston,6A,16-6A,II,Houston,Harris,-7.16,10.86,2,6,8,-26.5,1fca1ef4
+1141,158,231,Uplift Elevate Prep,Fort Worth,Private (unverified),,,DFW,Tarrant,-7.22,-11.12,0,1,1,-5.0,4e277736
+1142,235,232,Bowie,Arlington,6A,3-6A,I,DFW,Tarrant,-7.23,9.37,0,6,6,-27.2,110b97ab
+1143,150,,Cayuga,Cayuga,2A,20-2A,III,,Anderson,-7.24,0.64,1,3,4,-11.8,a3d972a2
+1144,151,,Milano,Milano,2A,27-2A,IV,,Milam,-7.26,3.58,0,2,2,-15.0,372aa92e
+1145,152,,Reagan County,Big Lake,2A,6-2A,I,,Reagan,-7.27,-8.4,2,3,5,-2.0,20bd10d9
+1146,89,,Strawn,Strawn,1A,13-1A,II,,Palo Pinto,-7.38,3.34,0,3,3,-11.7,9f85316d
+1147,154,,Whitney,Whitney,3A,18-3A,III,,Hill,-7.4,-1.42,3,6,9,-10.0,670c480b
+1148,159,158,Duchesne Academy of the Sacred Heart,Houston,Private (unverified),,,Houston,Harris,-7.41,9.17,1,5,6,-25.5,374962f8
+1149,160,233,Cambridge,Dallas,Private (unverified),,,DFW,Dallas,-7.42,-18.02,1,0,1,1.0,c8215255
+1150,195,234,North Mesquite,Mesquite,5A,14-5A,II,DFW,Dallas,-7.43,10.72,0,6,6,-36.5,855950c6
+1151,90,,Lorenzo,Lorenzo,1A,7-1A,I,,Crosby,-7.43,-1.59,2,2,4,-7.0,bb3bf39c
+1152,91,,Blackwell,Blackwell,1A,14-1A,II,,Nolan,-7.44,-4.25,2,4,6,-3.0,86877c0e
+1153,153,,Dilley,Dilley,2A,30-2A,IV,,Frio,-7.45,-0.84,1,3,4,-14.0,92abb0cd
+1154,92,,Blanket,Blanket,1A,21-1A,III,,Brown,-7.45,-14.03,1,1,2,12.0,ce849043
+1155,154,,Harleton,Harleton,2A,21-2A,III,,Harrison,-7.47,-4.82,5,6,11,-3.9,62485e59
+1156,151,235,Williams Prep,Dallas,4A,10-4A,II,DFW,Dallas,-7.53,11.45,0,1,1,-42.0,229668b6
+1157,196,236,Sunset,Dallas,5A,13-5A,II,DFW,Dallas,-7.56,6.34,2,6,8,-18.6,9b471dd2
+1158,155,237,Slidell,Slidell,2A,12-2A,II,DFW,Wise,-7.64,5.43,1,7,8,-19.8,15e9f526
+1159,161,159,Covenant Christian,Conroe,Private (unverified),,,Houston,Montgomery,-7.7,1.53,1,2,3,-15.0,626b31ef
+1160,162,,New Way Christian Academy,Odessa,Private (unverified),,,,Ector,-7.7,8.0,0,2,2,-27.5,7b408b05
+1161,155,,Childress,Childress,3A,1-3A,I,,Childress,-7.73,-4.22,1,2,3,-6.3,8563cd02
+1162,152,238,Hampton Prep,Dallas,4A,10-4A,II,DFW,Dallas,-7.73,0.97,0,2,2,-19.0,9b751eeb
+1163,163,,Stephenville FAITH,Stephenville,Private (unverified),,,,Erath,-7.74,10.4,0,1,1,-32.0,846ed0cb
+1164,156,,Hemphill,Hemphill,2A,24-2A,III,,Sabine,-7.75,-3.38,0,4,4,-7.8,1970c8f2
+1165,197,239,Brewer,Fort Worth,5A,5-5A,I,DFW,Tarrant,-7.78,12.17,1,5,6,-29.0,d4bb483e
+1166,236,160,Sam Rayburn,Pasadena,6A,19-6A,III,Houston,Harris,-7.79,0.88,2,5,7,-14.1,3704f627
+1167,164,,St. Augustine,Laredo,Private (unverified),,,,Webb,-7.91,-0.05,3,6,9,-10.9,8c096e8f
+1168,153,240,Farmersville,Farmersville,4A,13-4A,II,DFW,Collin,-7.93,4.54,1,4,5,-15.0,18d95aa7
+1169,156,,Brownfield,Brownfield,3A,3-3A,I,,Terry,-7.95,2.27,0,7,7,-12.6,6a07e112
+1170,157,,Lyford,Lyford,3A,32-3A,IV,,Willacy,-7.97,-6.94,1,1,2,-6.0,1c4264cd
+1171,158,,West Rusk,New London,3A,13-3A,II,,Rusk,-7.98,-0.26,3,4,7,-15.0,dd190b7b
+1172,198,,Abilene,Abilene,5A,4-5A,I,,Taylor,-8.01,2.61,0,4,4,-17.5,3a38912a
+1173,93,,Petersburg,Petersburg,1A,7-1A,I,,Hale,-8.01,-4.66,2,2,4,-8.2,935bd1e1
+1174,165,,John Paul II,New Braunfels,Private (unverified),,,,Comal,-8.05,-2.41,1,1,2,-26.5,35ad9fb9
+1175,157,,Colmesneil,Colmesneil,2A,24-2A,III,,Tyler,-8.05,-1.01,1,2,3,-11.0,f1d55a57
+1176,166,,All Saints Episcopal,Tyler,Private (unverified),,,,Smith,-8.07,1.67,1,3,4,-11.8,5777d7b8
+1177,158,,New Summerfield,New Summerfield,2A,22-2A,III,,Cherokee,-8.1,-9.1,1,2,3,-1.0,e69ee923
+1178,167,,San Angelo HomeSchool,San Angelo,Private (unverified),,,,Tom Green,-8.12,-6.26,4,3,7,-2.1,cd796baa
+1179,168,,XDOT Academy,Merkel,Private (unverified),,,,Taylor,-8.16,7.88,0,3,3,-29.0,5437577b
+1180,199,,Mercedes,Mercedes,5A,32-5A,IV,,Cameron,-8.16,-3.61,3,5,8,-8.6,ccd24da9
+1181,154,161,North Forest,Houston,4A,20-4A,III,Houston,Harris,-8.16,3.04,1,3,4,-20.8,e117ce43
+1182,159,,Moody,Moody,2A,18-2A,III,,Mclennan,-8.19,-6.72,2,2,4,-3.5,76d4ae1a
+1183,237,241,Nimitz,Irving,6A,8-6A,I,DFW,Dallas,-8.24,5.06,2,8,10,-18.4,9f4777ec
+1184,169,,Vanguard College Prep,Waco,Private (unverified),,,,Mclennan,-8.25,6.56,0,2,2,-28.5,0c22c784
+1185,159,,Bishop,Bishop,3A,30-3A,IV,,Nueces,-8.26,6.12,0,5,5,-20.4,e57648f2
+1186,155,,Marble Falls,Marble Falls,4A,25-4A,IV,,Burnet,-8.27,4.81,1,5,6,-15.7,b2725a12
+1187,170,162,Brazosport Christian,Lake Jackson,Private (unverified),,,Houston,Brazoria,-8.3,-13.69,1,1,2,0.5,b23080a2
+1188,238,163,Alvin,Alvin,6A,19-6A,III,Houston,Brazoria,-8.39,7.76,0,8,8,-34.8,b77331da
+1189,94,,Aspermont,Aspermont,1A,15-1A,II,,Stonewall,-8.39,-3.15,1,2,3,-7.7,cd9c0147
+1190,95,,Fort Elliott,Briscoe,1A,1-1A,I,,Wheeler,-8.42,-0.63,0,1,1,-9.0,2616be81
+1191,156,,Great Hearts Northern Oaks,San Antonio,4A,29-4A,IV,,Bexar,-8.46,1.27,1,4,5,-17.4,4b37a09f
+1192,160,,Hale Center,Hale Center,2A,3-2A,I,,Hale,-8.47,1.55,2,3,5,-16.4,910c8454
+1193,157,,Lake View,San Angelo,4A,5-4A,I,,Tom Green,-8.51,-0.23,1,3,4,-14.8,1bacfc47
+1194,158,,Vidor,Vidor,4A,18-4A,III,,Orange,-8.52,0.81,1,3,4,-16.5,6128279b
+1195,161,,Harper,Harper,2A,29-2A,IV,,Gillespie,-8.55,-6.41,3,4,7,-2.0,f0d9668a
+1196,96,,Chillicothe,Chillicothe,1A,16-1A,II,,Hardeman,-8.56,-3.1,1,1,2,-9.0,6c3f2ea6
+1197,159,242,North Dallas,Dallas,4A,11-4A,II,DFW,Dallas,-8.59,-5.76,4,4,8,-3.4,581b20ea
+1198,171,,Wichita Christian,Wichita Falls,Private (unverified),,,,Wichita,-8.59,-8.27,0,2,2,-6.0,c45e2811
+1199,200,,Edison,San Antonio,5A,27-5A,IV,,Bexar,-8.64,0.61,1,7,8,-17.6,85ffe074
+1200,97,,Fort Hancock,Fort Hancock,1A,9-1A,II,,Hudspeth,-8.7,-10.0,3,3,6,1.3,71d68328
+1201,98,,Fruitvale,Fruitvale,1A,19-1A,III,,Van Zandt,-8.7,-2.79,2,6,8,-6.8,aa070480
+1202,160,,Lago Vista,Lago Vista,4A,25-4A,IV,,Travis,-8.71,9.51,0,3,3,-28.0,b8d7c027
+1203,172,164,First Baptist Christian,Pasadena,Private (unverified),,,Houston,Harris,-8.72,-2.18,0,2,2,-12.0,00038126
+1204,173,,Midland Texas Leadership Charter Academy,Midland,Private (unverified),,,,Midland,-8.73,0.2,1,1,2,-30.5,b8a0e51c
+1205,161,,Bandera,Bandera,4A,27-4A,IV,,Bandera,-8.76,7.94,0,3,3,-32.0,c13df5f7
+1206,99,,Wilson,Wilson,1A,7-1A,I,,Lynn,-8.77,-10.89,2,1,3,-9.7,655660f8
+1207,239,165,Dekaney,Houston,6A,14-6A,II,Houston,Harris,-8.8,9.6,0,7,7,-41.1,315394e9
+1208,162,,Pearsall,Pearsall,4A,28-4A,IV,,Frio,-8.8,-4.78,1,3,4,-8.2,d5f522b2
+1209,162,,Anson,Anson,2A,10-2A,II,,Jones,-8.81,-0.99,1,6,7,-12.6,f3d1287a
+1210,174,166,Cristo Rey Jesuit,Houston,Private (unverified),,,Houston,Harris,-8.85,6.64,0,1,1,-30.0,1449efc9
+1211,100,,Newcastle,Newcastle,1A,17-1A,III,,Young,-8.86,-4.66,3,3,6,-5.0,1855ceb8
+1212,160,,Rogers,Rogers,3A,19-3A,III,,Bell,-8.86,1.99,1,4,5,-13.8,8dee9b95
+1213,161,243,Palmer,Palmer,3A,16-3A,II,DFW,Ellis,-9.0,-3.55,3,5,8,-11.8,f93e2223
+1214,163,,Harts Bluff,Mt Pleasant,2A,16-2A,II,,Titus,-9.02,-1.78,2,5,7,-10.4,e1cb56bf
+1215,164,,Wortham,Wortham,2A,19-2A,III,,Freestone,-9.05,-9.36,3,2,5,-2.4,430b5b93
+1216,101,,Ralls,Ralls,1A,7-1A,I,,Crosby,-9.07,2.78,1,1,2,-20.0,08a79b1f
+1217,102,,Saint Jo,Saint Jo,1A,18-1A,III,,Montague,-9.07,-2.11,0,1,1,-9.0,19f276da
+1218,103,,Penelope,Penelope,1A,24-1A,III,,Hill,-9.08,-8.43,2,2,4,-1.2,a2c0ab1d
+1219,201,167,Sharpstown,Houston,5A,21-5A,III,Houston,Harris,-9.11,-16.08,2,2,4,7.8,746dda3f
+1220,162,,Odem,Odem,3A,29-3A,IV,,San Patricio,-9.12,0.73,0,2,2,-17.0,663fb6fa
+1221,175,,Harmony Science Academy,Beaumont,Private (unverified),,,,Jefferson,-9.15,7.23,0,1,1,-55.0,1cc726a9
+1222,163,,Sabine,Gladewater,3A,13-3A,II,,Gregg,-9.18,4.0,0,3,3,-19.0,2905abce
+1223,164,,Little River Academy,Little River Academy,3A,19-3A,III,,Bell,-9.3,-0.07,2,7,9,-10.9,9d2d300e
+1224,165,,Centerville,Centerville,2A,25-2A,IV,,Leon,-9.32,1.19,1,3,4,-16.0,c5bfd0a5
+1225,163,,Little Cypress-Mauriceville,Orange,4A,18-4A,III,,Orange,-9.32,1.64,1,4,5,-16.2,e6cb1374
+1226,104,,Buena Vista,Imperial,1A,10-1A,II,,Pecos,-9.34,18.17,0,1,1,-40.0,8835e5a5
+1227,166,,La Pryor,La Pryor,2A,29-2A,IV,,Zavala,-9.35,-1.53,2,5,7,-6.6,925fa8e8
+1228,176,168,Founders Classical Academy,Conroe,Private (unverified),,,Houston,Montgomery,-9.36,1.73,0,1,1,-24.0,c3fa9385
+1229,177,244,Lakehill Prep,Dallas,Private (unverified),,,DFW,Dallas,-9.37,-2.44,0,1,1,-20.0,8109dbc0
+1230,240,169,Eisenhower,Houston,6A,14-6A,II,Houston,Harris,-9.39,6.24,2,6,8,-29.1,d111888b
+1231,164,170,Bellville,Bellville,4A,23-4A,III,Houston,Austin,-9.4,1.99,0,2,2,-19.0,fb1011a8
+1232,178,,St. Joseph Catholic,Bryan,Private (unverified),,,,Brazos,-9.45,7.38,0,5,5,-25.4,9702c225
+1233,202,245,The Colony,The Colony,5A,6-5A,I,DFW,Denton,-9.46,7.61,1,10,11,-23.9,15f74e18
+1234,179,171,Yes Prep Southeast,Houston,Private (unverified),,,Houston,Harris,-9.46,6.35,0,1,1,-41.0,761d7b72
+1235,203,,Donna North,Donna,5A,31-5A,IV,,Hidalgo,-9.47,0.96,1,3,4,-23.2,dacf9ced
+1236,180,,WINGS Homeschool Athletics,Corpus Christi,Private (unverified),,,,Nueces,-9.49,-3.31,2,3,5,-10.6,dc99a26c
+1237,167,,Ben Bolt,Ben Bolt,2A,31-2A,IV,,Jim Wells,-9.5,-5.65,0,2,2,-10.0,ffc537e8
+1238,165,246,Conrad,Dallas,4A,11-4A,II,DFW,Dallas,-9.51,-7.28,3,3,6,-3.2,cad40472
+1239,166,247,Diamond Hill-Jarvis,Fort Worth,4A,8-4A,I,DFW,Tarrant,-9.52,-6.95,1,2,3,-2.7,8e9ef470
+1240,105,,Kopperl,Kopperl,1A,23-1A,III,,Bosque,-9.54,-9.76,1,2,3,0.3,85b15933
+1241,168,,Pewitt,Omaha,2A,16-2A,II,,Morris,-9.54,6.51,0,1,1,-34.0,924adaf4
+1242,169,,Overton,Overton,2A,22-2A,III,,Rusk,-9.55,-8.05,2,4,6,-8.2,f74ad552
+1243,167,,Spring Hill,Longview,4A,16-4A,II,,Gregg,-9.56,5.84,1,4,5,-27.0,fa7a6c61
+1244,170,,Ore City,Ore City,2A,21-2A,III,,Upshur,-9.59,-9.37,3,4,7,-0.6,0d3b9eee
+1245,165,,Winona,Winona,3A,13-3A,II,,Smith,-9.62,-3.26,1,3,4,-13.5,4ce9cd12
+1246,166,,Rockdale,Rockdale,3A,19-3A,III,,Milam,-9.63,1.77,1,7,8,-15.0,2fe24182
+1247,106,,Abbott,Abbott,1A,26-1A,IV,,Hill,-9.63,2.71,0,2,2,-16.0,9d704db1
+1248,204,,Rivera,Brownsville,5A,32-5A,IV,,Cameron,-9.64,-3.51,0,3,3,-13.3,11c3dde9
+1249,205,248,South Oak Cliff,Dallas,5A,13-5A,II,DFW,Dallas,-9.64,9.56,0,4,4,-38.5,7cb7e6a9
+1250,206,249,North Side,Fort Worth,5A,7-5A,I,DFW,Tarrant,-9.65,-7.67,2,3,5,-5.2,fc4f1466
+1251,171,,Memphis,Memphis,2A,2-2A,I,,Hall,-9.67,-4.72,2,4,6,-3.3,4b415aa7
+1252,167,,Woodville,Woodville,3A,21-3A,III,,Tyler,-9.67,-3.23,2,3,5,-13.8,c3a36505
+1253,181,250,Trinity Valley,Fort Worth,Private (unverified),,,DFW,Tarrant,-9.67,7.3,0,1,1,-43.0,db3bf5da
+1254,172,,Pettus,Pettus,2A,30-2A,IV,,Bee,-9.68,3.13,1,4,5,-21.4,247833f1
+1255,207,251,Richland,North Richland Hills,5A,12-5A,II,DFW,Tarrant,-9.71,2.75,2,6,8,-32.0,b157e873
+1256,107,,McMullen County,Tilden,1A,32-1A,IV,,Mcmullen,-9.72,-14.98,3,3,6,6.8,911b66e7
+1257,182,,Central Texas Christian,Temple,Private (unverified),,,,Bell,-9.76,5.5,0,1,1,-43.0,1fb9606e
+1258,183,,Arlington Heights Christian,Corpus Christi,Private (unverified),,,,Nueces,-9.76,-9.49,0,1,1,-14.0,6038f8ce
+1259,168,,Borger,Borger,4A,4-4A,I,,Hutchinson,-9.76,-0.36,1,5,6,-16.2,fedfb430
+1260,169,,Snyder,Snyder,4A,5-4A,I,,Scurry,-9.77,0.12,0,6,6,-12.3,70639939
+1261,108,,Leggett,Leggett,1A,28-1A,IV,,Polk,-9.78,-4.63,3,3,6,-6.3,83d5b723
+1262,208,,Mission,Mission,5A,30-5A,IV,,Hidalgo,-9.79,4.58,2,6,8,-19.8,353d6d32
+1263,184,252,Wylie Prep Academy,Wylie,Private (unverified),,,DFW,Collin,-9.8,6.41,0,1,1,-43.0,3fe3d3d0
+1264,185,253,Legacy Christian Academy,Frisco,Private (unverified),,,DFW,Collin,-9.88,3.76,0,4,4,-24.0,6e4d8c1c
+1265,109,,O'Donnell,Odonnell,1A,6-1A,I,,Lynn,-9.95,7.81,0,2,2,-24.5,351e2427
+1266,168,,Elkhart,Elkhart,3A,17-3A,III,,Anderson,-9.96,3.91,0,4,4,-23.2,1b2384a5
+1267,170,,Bowie,El Paso,4A,1-4A,I,,El Paso,-9.96,-2.64,0,5,5,-11.0,753b4cdb
+1268,186,,Macedonian Christian,Alamo,Private (unverified),,,,Hidalgo,-9.96,-1.24,0,3,3,-13.7,d3ebefce
+1269,187,254,Harvest Christian Academy,Keller,Private (unverified),,,DFW,Tarrant,-9.96,1.77,0,2,2,-20.0,e66c26a2
+1270,188,,Patterson Institute,El Paso,Private (unverified),,,,El Paso,-9.97,-8.16,2,4,6,-7.3,4d1cfbc7
+1271,110,,Eden,Eden,1A,12-1A,II,,Concho,-9.97,-4.32,1,2,3,-8.7,b14f27b8
+1272,241,172,George Ranch,Richmond,6A,23-6A,III,Houston,Fort Bend,-9.98,1.91,3,9,12,-16.6,5d10452b
+1273,173,,Corrigan-Camden,Corrigan,2A,25-2A,IV,,Polk,-9.99,-6.22,1,3,4,-7.2,fafabf5a
+1274,169,,Florence,Florence,3A,25-3A,IV,,Williamson,-10.0,-5.19,2,5,7,-6.9,aaf46c53
+1275,189,255,Cristo Rey Dallas College Prep,Dallas,Private (unverified),,,DFW,Dallas,-10.07,4.31,0,1,1,-47.0,90c11ac1
+1276,190,256,Cristo Rey Fort Worth,Fort Worth,Private (unverified),,,DFW,Tarrant,-10.08,5.37,0,1,1,-49.0,2501c4c5
+1277,191,,Christian Home Educators,Sulphur Springs,Private (unverified),,,,Hopkins,-10.11,-6.38,3,5,8,-6.6,aea8925c
+1278,192,,Midessa,Odessa,Private (unverified),,,,Ector,-10.15,4.07,0,1,1,-35.0,4ee61939
+1279,174,,Munday,Munday,2A,10-2A,II,,Knox,-10.16,-1.68,1,2,3,-25.7,a950501a
+1280,193,257,Temple Christian,Fort Worth,Private (unverified),,,DFW,Tarrant,-10.2,6.07,0,1,1,-47.0,cc57c665
+1281,170,,White Oak,White Oak,3A,12-3A,II,,Gregg,-10.25,-0.12,2,5,7,-16.4,8a9d6afe
+1282,111,,Oglesby,Oglesby,1A,26-1A,IV,,Coryell,-10.31,-8.18,1,3,4,-0.2,2fbcd826
+1283,194,,Coastal Christian HomeSchool,Corpus Christi,Private (unverified),,,,Nueces,-10.32,4.72,0,1,1,-87.0,4af0a632
+1284,209,258,Creekview,Carrollton,5A,12-5A,II,DFW,Dallas,-10.33,5.9,1,4,5,-24.8,e0857736
+1285,112,,Chester,Chester,1A,28-1A,IV,,Tyler,-10.36,-2.93,0,2,2,-10.5,07bc2eff
+1286,210,,Caprock,Amarillo,5A,3-5A,I,,Potter,-10.41,8.9,0,4,4,-38.2,27fd61e9
+1287,113,,Borden County,Gail,1A,6-1A,I,,Borden,-10.42,-2.98,1,2,3,-10.7,068d65cb
+1288,171,,IDEA Quest College Prep,Edinburg,3A,31-3A,IV,,Hidalgo,-10.43,0.96,0,1,1,-55.0,7277b740
+1289,195,259,All Saints,Fort Worth,Private (unverified),,,DFW,Tarrant,-10.43,4.72,0,1,1,-33.0,776e1b74
+1290,171,,Madisonville,Madisonville,4A,17-4A,III,,Madison,-10.43,8.41,0,4,4,-33.0,a25356b9
+1291,114,,San Isidro,San Isidro,1A,32-1A,IV,,Starr,-10.43,-3.57,1,4,5,-6.8,a80b778b
+1292,175,,Petrolia,Petrolia,2A,11-2A,II,,Clay,-10.44,-1.2,3,6,9,-11.6,c1746454
+1293,172,,Progreso,Progreso,3A,32-3A,IV,,Hidalgo,-10.45,-5.5,1,4,5,-9.4,e13b4f56
+1294,176,,Van Horn,Van Horn,2A,6-2A,I,,Culberson,-10.47,-4.47,1,2,3,-11.7,5ce3c70f
+1295,177,,Shiner,Shiner,2A,28-2A,IV,,Lavaca,-10.49,-0.38,0,3,3,-15.7,e179cae5
+1296,211,,Lubbock,Lubbock,5A,3-5A,I,,Lubbock,-10.59,9.64,0,7,7,-29.6,8b20ab8e
+1297,212,173,Northbrook,Houston,5A,18-5A,III,Houston,Harris,-10.61,-2.38,2,6,8,-12.8,abf217f7
+1298,213,260,Frisco,Frisco,5A,11-5A,II,DFW,Collin,-10.64,5.11,0,9,9,-19.3,8d12a56a
+1299,178,,Garrison,Garrison,2A,23-2A,III,,Nacogdoches,-10.64,-2.69,3,5,8,-11.8,f2b27cb9
+1300,196,261,Joshua Christian,Joshua,Private (unverified),,,DFW,Johnson,-10.67,-0.19,0,2,2,-16.5,8d9b43fa
+1301,179,,Bloomington,Bloomington,2A,28-2A,IV,,Victoria,-10.67,-2.38,0,2,2,-47.0,bbb8b0d3
+1302,242,,LEE,San Antonio,6A,28-6A,IV,,Bexar,-10.69,5.12,1,8,9,-24.4,cecec3d4
+1303,180,,Valley Mills,Valley Mills,2A,17-2A,III,,Bosque,-10.7,0.59,1,4,5,-17.2,548d3823
+1304,172,174,Kashmere,Houston,4A,20-4A,III,Houston,Harris,-10.7,-8.74,1,2,3,-9.3,cb5cf02e
+1305,214,175,Houston Math Science & Tech,Houston,5A,21-5A,III,Houston,Harris,-10.74,1.57,0,2,2,-27.0,df0f175f
+1306,173,262,Madison,Dallas,3A,9-3A,II,DFW,Dallas,-10.75,1.62,2,7,9,-17.6,d03e1aaf
+1307,197,,IDEA Parmer Park,Austin,Private (unverified),,,,Travis,-10.86,-5.58,0,1,1,-21.0,2b014738
+1308,198,,Cornerstone Christian,San Angelo,Private (unverified),,,,Tom Green,-10.93,4.92,0,1,1,-49.0,bf2ee8d1
+1309,173,176,Columbia,West Columbia,4A,22-4A,III,Houston,Brazoria,-10.94,2.11,1,5,6,-18.5,924bd0f7
+1310,115,,Mount Calm,Mount Calm,1A,24-1A,III,,Hill,-10.96,3.37,0,1,1,-23.0,53a797b5
+1311,116,,Bryson,Bryson,1A,17-1A,III,,Jack,-10.99,0.68,1,3,4,-17.0,b6091301
+1312,215,263,Adams,Dallas,5A,14-5A,II,DFW,Dallas,-11.0,-1.01,0,5,5,-18.8,9b4e9869
+1313,181,,Tulia,Tulia,2A,3-2A,I,,Swisher,-11.03,-1.57,1,2,3,-21.0,6ef99d4d
+1314,182,,Tenaha,Tenaha,2A,23-2A,III,,Shelby,-11.05,-1.27,3,7,10,-12.4,c708e4cf
+1315,183,,Sabine Pass,Sabine Pass,2A,24-2A,III,,Jefferson,-11.08,0.7,0,1,1,-34.0,073547c6
+1316,174,,King,Kingsville,4A,31-4A,IV,,Kleberg,-11.1,5.02,0,3,3,-26.7,0fe067e2
+1317,174,,Dimmitt,Dimmitt,3A,1-3A,I,,Castro,-11.1,5.52,0,5,5,-25.0,98e34ba4
+1318,199,264,Greenville Christian,Greenville,Private (unverified),,,DFW,Hunt,-11.11,-0.58,1,3,4,-19.0,b2cec86d
+1319,200,265,Heritage Christian Athletics,Cleburne,Private (unverified),,,DFW,Johnson,-11.12,-4.95,2,5,7,-11.4,de8433ff
+1320,175,266,Dunbar,Fort Worth,4A,8-4A,I,DFW,Tarrant,-11.16,-6.31,4,7,11,-6.9,d470a1c8
+1321,216,177,Madison,Houston,5A,21-5A,III,Houston,Harris,-11.18,-3.19,1,4,5,-13.4,dbd78f6f
+1322,176,,Robstown,Robstown,4A,31-4A,IV,,Nueces,-11.23,-9.26,1,1,2,-13.5,e54c2e64
+1323,201,267,Poetry Community Christian,Poetry,Private (unverified),,,DFW,Kaufman,-11.31,-7.4,0,2,2,-10.5,b42b9786
+1324,117,,Hart,Hart,1A,4-1A,I,,Castro,-11.31,-7.43,0,1,1,-11.0,d297e2af
+1325,177,,Monahans,Monahans,4A,3-4A,I,,Ward,-11.32,-2.85,1,2,3,-18.0,7995b72f
+1326,175,,Falfurrias,Falfurrias,3A,30-3A,IV,,Brooks,-11.32,-6.69,0,2,2,-13.5,aa387743
+1327,178,,Travis,Austin,4A,26-4A,IV,,Travis,-11.36,-0.42,0,2,2,-28.5,60f817c9
+1328,118,,Water Valley,Water Valley,1A,11-1A,II,,Tom Green,-11.36,-9.77,1,2,3,1.7,e83682d5
+1329,119,,North Zulch,North Zulch,1A,29-1A,IV,,Madison,-11.4,-0.02,0,3,3,-15.7,9d42916b
+1330,217,,Legacy Ranch,Liberty Hill,5A,16-5A,II,,Williamson,-11.42,8.61,1,12,13,-22.2,f169e2e1
+1331,218,,Waco,Waco,5A,16-5A,II,,Mclennan,-11.46,7.95,0,4,4,-29.0,447ed459
+1332,219,268,Naaman Forest,Garland,5A,14-5A,II,DFW,Dallas,-11.48,-3.98,1,5,6,-13.5,f1d2cc0b
+1333,184,,Winters,Winters,2A,8-2A,I,,Runnels,-11.51,-5.94,1,5,6,-7.5,35448419
+1334,202,269,Newman International Academy,Cedar Hill,Private (unverified),,,DFW,Dallas,-11.57,8.84,0,2,2,-51.5,19f27531
+1335,203,178,Baytown Christian,Baytown,Private (unverified),,,Houston,Harris,-11.57,1.32,0,1,1,-40.0,3acd7115
+1336,179,179,Shepherd,Shepherd,4A,19-4A,III,Houston,San Jacinto,-11.57,0.79,0,5,5,-17.4,66185f95
+1337,204,,Texas Wind,Waco,Private (unverified),,,,Mclennan,-11.58,2.33,0,1,1,-42.0,428595e4
+1338,176,,Raymondville,Raymondville,3A,32-3A,IV,,Willacy,-11.66,7.57,0,2,2,-48.5,5351023e
+1339,243,,Stevens,San Antonio,6A,29-6A,IV,,Bexar,-11.66,-0.6,2,9,11,-17.4,934fa0e4
+1340,180,,Burnet,Burnet,4A,25-4A,IV,,Burnet,-11.69,4.27,1,9,10,-27.4,abc76ec6
+1341,177,,Mildred,Corsicana,3A,16-3A,II,,Navarro,-11.75,-3.46,2,7,9,-11.9,c961bf15
+1342,120,,Lueders-Avoca,Avoca,1A,15-1A,II,,Jones,-11.81,-6.65,0,1,1,-15.0,da124586
+1343,185,,Elysian Fields,Elysian Fields,2A,21-2A,III,,Harrison,-11.82,-3.02,2,3,5,-13.4,6d1a9a0a
+1344,181,180,Brazosport,Freeport,4A,22-4A,III,Houston,Brazoria,-11.86,4.7,1,5,6,-26.5,52172acd
+1345,182,181,La Marque,La Marque,4A,21-4A,III,Houston,Galveston,-11.89,-1.91,2,8,10,-16.3,f88147c7
+1346,205,,Victoria Cobra HomeSchool,Victoria,Private (unverified),,,,Victoria,-11.9,2.79,0,3,3,-35.3,1577c291
+1347,121,,D'Hanis,Dhanis,1A,31-1A,IV,,Medina,-11.93,-5.58,0,1,1,-17.0,d59d5e4a
+1348,178,,Palacios,Palacios,3A,24-3A,III,,Matagorda,-11.97,0.32,0,6,6,-15.8,178ee878
+1349,206,,Round Rock Christian Academy,Round Rock,Private (unverified),,,,Williamson,-11.98,-0.32,0,4,4,-20.5,52c6c512
+1350,122,,Motley County,Matador,1A,8-1A,I,,Motley,-12.0,-8.23,1,3,4,-5.0,da522797
+1351,220,,Ray,Corpus Christi,5A,29-5A,IV,,Nueces,-12.02,1.4,3,7,10,-21.3,e74bd9fa
+1352,207,270,Yavneh Academy,Dallas,Private (unverified),,,DFW,Dallas,-12.11,-1.18,2,4,6,-16.0,eb2ac5c9
+1353,221,182,Lake Creek,Montgomery,5A,17-5A,III,Houston,Montgomery,-12.12,2.96,2,7,9,-22.7,49cc3751
+1354,186,,Stamford,Stamford,2A,10-2A,II,,Jones,-12.15,3.42,0,5,5,-20.0,1cc8bdfd
+1355,208,,Valor South Austin,Austin,Private (unverified),,,,Travis,-12.21,-0.16,0,3,3,-22.3,7dfe1006
+1356,179,271,Pilot Point,Pilot Point,3A,8-3A,I,DFW,Denton,-12.24,1.53,1,8,9,-17.1,1f1564ab
+1357,209,,Excel Christian Academy,Powderly,Private (unverified),,,,Lamar,-12.25,-13.95,0,1,1,-18.0,113f4e42
+1358,123,,Paint Rock,Paint Rock,1A,12-1A,II,,Concho,-12.26,-3.36,1,1,2,-14.5,3c297b83
+1359,187,,De Leon,De Leon,2A,9-2A,II,,Comanche,-12.27,-6.67,4,4,8,-10.8,3a89cc21
+1360,124,,Aquilla,Aquilla,1A,26-1A,IV,,Hill,-12.27,-5.4,1,2,3,-11.0,7d617fa3
+1361,125,,Sierra Blanca,Sierra Blanca,1A,9-1A,II,,Hudspeth,-12.37,-10.47,0,1,1,-13.0,51dfbd8a
+1362,210,,Cornerstone Christian Academy,Granbury,Private (unverified),,,,Hood,-12.37,-0.49,0,1,1,-36.0,a7479109
+1363,222,183,Pasadena,Pasadena,5A,20-5A,III,Houston,Harris,-12.38,-2.34,5,8,13,-16.6,c0d7a212
+1364,126,184,Hull-Daisetta,Daisetta,1A,28-1A,IV,Houston,Liberty,-12.43,5.93,0,1,1,-41.0,1f0ac32e
+1365,127,,Trinidad,Trinidad,1A,24-1A,III,,Henderson,-12.44,5.74,0,1,1,-26.0,86f48ce3
+1366,128,,Ranger,Ranger,1A,13-1A,II,,Eastland,-12.49,6.22,0,1,1,-30.0,5bf81819
+1367,180,,Tornillo,Tornillo,3A,4-3A,I,,El Paso,-12.49,-5.41,3,5,8,-11.2,8375d0e7
+1368,211,185,Faith Academy,Bellville,Private (unverified),,,Houston,Austin,-12.53,-2.31,0,1,1,-29.0,5aa1649f
+1369,212,186,Cypress Christian,Houston,Private (unverified),,,Houston,Harris,-12.56,3.44,1,4,5,-28.4,8f3c03df
+1370,213,,Juan Diego Academy,Mission,Private (unverified),,,,Hidalgo,-12.59,-3.8,0,1,1,-32.0,14bd02cf
+1371,129,,Woodson,Woodson,1A,17-1A,III,,Throckmorton,-12.6,5.06,0,1,1,-35.0,ead963ab
+1372,181,,Kountze,Kountze,3A,22-3A,III,,Hardin,-12.67,1.9,1,5,6,-22.0,06829c18
+1373,223,187,Wisdom,Houston,5A,21-5A,III,Houston,Harris,-12.7,4.1,0,2,2,-48.5,f6b7b43f
+1374,224,,Young Women's Leadership Academy,San Antonio,5A,27-5A,IV,,Bexar,-12.78,3.78,0,4,4,-29.0,243362e7
+1375,214,188,Second Baptist University-Model,Cypress,Private (unverified),,,Houston,Harris,-12.8,-4.19,1,2,3,-17.0,818cb585
+1376,225,272,Greenville,Greenville,5A,9-5A,II,DFW,Hunt,-12.84,6.7,1,7,8,-37.0,6666d86f
+1377,215,273,Shelton,Dallas,Private (unverified),,,DFW,Dallas,-12.86,-2.07,1,2,3,-16.3,a200d015
+1378,183,,Ingleside,Ingleside,4A,30-4A,IV,,San Patricio,-12.87,2.3,0,3,3,-23.0,4b9fcf10
+1379,130,,Leakey,Leakey,1A,31-1A,IV,,Real,-12.89,-7.78,1,2,3,-9.0,09ade61e
+1380,226,189,Galena Park,Galena Park,5A,21-5A,III,Houston,Harris,-12.92,-1.69,1,6,7,-24.6,96a7ae1b
+1381,131,,Yantis,Yantis,1A,20-1A,III,,Wood,-12.93,-2.74,1,2,3,-13.0,c149e3e8
+1382,227,274,Newman Smith,Carrollton,5A,12-5A,II,DFW,Dallas,-13.05,-1.97,0,3,3,-24.0,df6a18a1
+1383,182,,Hughes Springs,Hughes Springs,3A,12-3A,II,,Cass,-13.13,-0.5,0,6,6,-16.3,cf398af9
+1384,216,275,Christian Life Preparatory,Fort Worth,Private (unverified),,,DFW,Tarrant,-13.16,-11.12,0,1,1,-23.0,b9a858f5
+1385,184,276,Wilmer-Hutchins,Dallas,4A,11-4A,II,DFW,Dallas,-13.19,11.07,0,5,5,-47.0,480a3ca5
+1386,183,,Talkington School for Young Women Leaders,Lubbock,3A,2-3A,I,,Lubbock,-13.2,-6.13,1,3,4,-12.2,6103edb9
+1387,184,,McGregor,Mcgregor,3A,18-3A,III,,Mclennan,-13.2,-4.49,1,7,8,-9.6,7a6c6f1b
+1388,185,,Callisburg,Gainesville,3A,8-3A,I,,Cooke,-13.22,-3.86,1,5,6,-15.3,c8494ffc
+1389,186,,Troup,Troup,3A,13-3A,II,,Smith,-13.24,4.42,0,4,4,-28.5,0d10bc31
+1390,217,277,Episcopal School of Dallas,Dallas,Private (unverified),,,DFW,Dallas,-13.34,-1.43,0,3,3,-23.7,82079ff8
+1391,132,,Bluff Dale,Bluff Dale,1A,22-1A,III,,Erath,-13.37,1.57,1,2,3,-29.0,04857524
+1392,244,190,Heights,Houston,6A,20-6A,III,Houston,Harris,-13.39,3.24,0,3,3,-58.3,6d023138
+1393,133,,Cherokee,Cherokee,1A,25-1A,IV,,San Saba,-13.46,2.58,0,4,4,-25.8,ce3928dc
+1394,228,278,Adamson,Dallas,5A,13-5A,II,DFW,Dallas,-13.55,-6.96,0,4,4,-14.5,d001f84c
+1395,187,,River Road,Amarillo,3A,1-3A,I,,Potter,-13.57,-4.74,0,2,2,-21.0,ba0cf114
+1396,185,279,Western Hills,Fort Worth,4A,8-4A,I,DFW,Tarrant,-13.58,-2.28,1,3,4,-18.8,672d137c
+1397,186,,Rusk,Rusk,4A,17-4A,III,,Cherokee,-13.61,-2.95,1,5,6,-14.2,c1965da4
+1398,218,280,Lake Country Christian,Fort Worth,Private (unverified),,,DFW,Tarrant,-13.62,2.88,0,4,4,-24.0,5848b61f
+1399,229,191,New Caney,New Caney,5A,18-5A,III,Houston,Montgomery,-13.62,2.96,3,8,11,-26.3,67de1d3e
+1400,219,281,Lakeland Christian Academy,Lewisville,Private (unverified),,,DFW,Denton,-13.65,-4.58,0,1,1,-43.0,4ab4b02b
+1401,188,,Onalaska,Onalaska,3A,20-3A,III,,Polk,-13.66,8.75,0,3,3,-48.0,b3d530ff
+1402,189,,Queen City,Queen City,3A,11-3A,II,,Cass,-13.77,-6.48,2,5,7,-12.1,921999b5
+1403,134,,Bruni,Bruni,1A,32-1A,IV,,Webb,-13.77,3.0,0,1,1,-70.0,933013df
+1404,187,192,Washington,Houston,4A,20-4A,III,Houston,Harris,-13.79,-7.01,1,4,5,-23.2,5c916530
+1405,188,,Big Spring,Big Spring,4A,5-4A,I,,Howard,-13.82,-5.69,1,3,4,-20.2,ac06785e
+1406,245,282,Berkner,Richardson,6A,7-6A,I,DFW,Dallas,-13.82,-4.4,2,5,7,-16.1,c291f9e5
+1407,220,,Panhandle Christian Home Educators,Amarillo,Private (unverified),,,,Potter,-13.87,-12.14,0,2,2,-12.5,1241f4dd
+1408,189,,Taylor,Taylor,4A,26-4A,IV,,Williamson,-13.91,-2.14,1,8,9,-20.1,bc408fba
+1409,230,,Winn,Eagle Pass,5A,28-5A,IV,,Maverick,-13.92,5.35,0,7,7,-30.4,4757941c
+1410,135,,Happy,Happy,1A,4-1A,I,,Swisher,-13.93,-1.93,0,3,3,-17.7,f7cc388c
+1411,188,,Cumby,Cumby,2A,15-2A,II,,Hopkins,-13.95,-1.88,1,4,5,-18.8,78ecb221
+1412,221,,San Antonio Christian,San Antonio,Private (unverified),,,,Bexar,-13.99,0.07,1,6,7,-19.6,4f1b40ba
+1413,222,283,Lakewood Presbyterian,Dallas,Private (unverified),,,DFW,Dallas,-14.01,-6.29,0,2,2,-16.5,733d9552
+1414,231,,Elgin,Elgin,5A,23-5A,III,,Bastrop,-14.03,3.32,2,9,11,-26.0,86d83ae5
+1415,136,,Gholson,Waco,1A,26-1A,IV,,Mclennan,-14.04,1.98,0,1,1,-45.0,7d3955b7
+1416,137,,Southland,Southland,1A,7-1A,I,,Garza,-14.04,5.06,0,1,1,-48.0,d9f9983d
+1417,232,193,Lamar Consolidated,Rosenberg,5A,22-5A,III,Houston,Fort Bend,-14.08,-5.04,0,4,4,-39.0,ff4a0d6c
+1418,223,,Amarillo Collegiate Academy,Amarillo,Private (unverified),,,,Potter,-14.16,-1.93,0,4,4,-20.0,b03dfd3a
+1419,190,,Poteet,Poteet,3A,27-3A,IV,,Atascosa,-14.2,-7.81,1,3,4,-11.8,00675b34
+1420,190,,Center,Center,4A,17-4A,III,,Shelby,-14.35,8.25,0,4,4,-41.5,4f67c703
+1421,233,,Corsicana,Corsicana,5A,15-5A,II,,Navarro,-14.38,0.95,0,6,6,-28.3,3d02f783
+1422,191,,Port Isabel,Port Isabel,4A,32-4A,IV,,Cameron,-14.39,3.87,0,6,6,-38.2,293e3cd1
+1423,191,194,Anahuac,Anahuac,3A,22-3A,III,Houston,Chambers,-14.45,-6.49,0,1,1,-50.0,f58d45d7
+1424,138,,Wells,Wells,1A,27-1A,IV,,Cherokee,-14.48,7.32,0,3,3,-32.3,7949201a
+1425,224,,Sacred Heart,Muenster,Private (unverified),,,,Cooke,-14.5,-2.15,1,3,4,-25.0,e73f31cb
+1426,192,,San Angelo Texas Leadership Charter Academy,San Angelo,3A,5-3A,I,,Tom Green,-14.54,-3.1,1,6,7,-14.6,139a82b3
+1427,139,284,Avalon,Avalon,1A,23-1A,III,DFW,Ellis,-14.56,1.04,0,1,1,-43.0,51c69dbf
+1428,225,195,Bay Area Christian,League City,Private (unverified),,,Houston,Galveston,-14.57,-6.15,0,2,2,-19.0,a9332364
+1429,189,,Whitewright,Whitewright,2A,13-2A,II,,Grayson,-14.64,0.05,0,6,6,-19.5,144b3d5f
+1430,190,,Maud,Maud,2A,16-2A,II,,Bowie,-14.67,-7.6,1,2,3,-19.0,4adb148f
+1431,140,,Comstock,Comstock,1A,31-1A,IV,,Val Verde,-14.69,-7.55,0,2,2,-14.0,24538cc9
+1432,141,,Marfa,Marfa,1A,9-1A,II,,Presidio,-14.81,-9.71,1,1,2,-15.5,841e00cf
+1433,193,285,Inspired Vision,Dallas,3A,9-3A,II,DFW,Dallas,-14.83,-9.52,0,1,1,-64.0,75c20a69
+1434,142,,Balmorhea,Balmorhea,1A,9-1A,II,,Reeves,-14.85,4.32,0,3,3,-33.3,7188d0d0
+1435,143,,Prairie Lea,Prairie Lea,1A,30-1A,IV,,Caldwell,-14.95,-1.32,0,1,1,-38.0,0069ca67
+1436,234,196,Spring Woods,Houston,5A,18-5A,III,Houston,Harris,-14.99,-1.76,1,7,8,-23.2,43e360ae
+1437,144,,Fayetteville,Fayetteville,1A,29-1A,IV,,Fayette,-15.01,7.33,0,4,4,-26.2,179a82b6
+1438,235,,Weslaco East,Weslaco,5A,31-5A,IV,,Hidalgo,-15.11,-3.94,1,6,7,-15.6,0fa7eda8
+1439,145,,Gustine,Gustine,1A,21-1A,III,,Comanche,-15.11,0.18,0,1,1,-36.0,1b6a867e
+1440,191,,Tioga,Tioga,2A,13-2A,II,,Grayson,-15.14,-3.84,2,6,8,-16.8,75d39acf
+1441,146,,Medina,Medina,1A,31-1A,IV,,Bandera,-15.14,-9.27,1,2,3,-4.7,cbd3fab8
+1442,226,,John Paul II,Corpus Christi,Private (unverified),,,,Nueces,-15.16,1.91,0,3,3,-25.0,5e71fcd3
+1443,194,,Prairiland,Pattonville,3A,10-3A,II,,Lamar,-15.2,-4.26,1,5,6,-15.7,1ff12aea
+1444,192,286,Spruce,Dallas,4A,11-4A,II,DFW,Dallas,-15.23,-1.27,0,2,2,-41.0,2e775c25
+1445,227,287,Greenville HomeSchool Athletics,Greenville,Private (unverified),,,DFW,Hunt,-15.26,-2.69,1,4,5,-20.4,b5cabfce
+1446,195,,Grape Creek,San Angelo,3A,5-3A,I,,Tom Green,-15.27,-5.01,0,2,2,-26.5,6d22be78
+1447,196,,Eastland,Eastland,3A,7-3A,I,,Eastland,-15.27,-3.59,0,3,3,-22.0,721a35c2
+1448,147,,Blum,Blum,1A,23-1A,III,,Hill,-15.3,1.98,0,1,1,-30.0,1e746272
+1449,192,,Brady,Brady,2A,7-2A,I,,Mcculloch,-15.4,-6.48,1,3,4,-28.5,1cc2d6e0
+1450,193,,Lockney,Lockney,2A,3-2A,I,,Floyd,-15.4,-5.52,0,2,2,-22.0,88a8307a
+1451,194,,Rivercrest,Bogata,2A,16-2A,II,,Red River,-15.45,-1.58,1,5,6,-25.3,9c043771
+1452,148,,Evant,Evant,1A,26-1A,IV,,Coryell,-15.46,-3.13,0,1,1,-33.0,0a718d53
+1453,246,197,Waller,Waller,6A,23-6A,III,Houston,Waller,-15.47,3.92,0,10,10,-31.2,2c0c2624
+1454,228,,LBJ Austin,Austin,Private (unverified),,,,Travis,-15.47,5.2,0,9,9,-31.9,cc4e57f7
+1455,193,,Cumberland Academy,Tyler,4A,16-4A,II,,Smith,-15.53,-1.95,2,7,9,-17.1,ad8a237b
+1456,236,198,Texas City,Texas City,5A,20-5A,III,Houston,Galveston,-15.58,-5.68,3,5,8,-21.8,850020a1
+1457,149,,Oakwood,Oakwood,1A,24-1A,III,,Leon,-15.61,-5.69,0,2,2,-30.5,54799b3d
+1458,247,199,MacArthur,Houston,6A,14-6A,II,Houston,Harris,-15.65,6.01,0,8,8,-45.2,a83cf91a
+1459,150,,Kennard,Kennard,1A,27-1A,IV,,Houston,-15.69,-6.42,2,3,5,-17.2,26eac6d5
+1460,195,288,Celeste,Celeste,2A,14-2A,II,DFW,Hunt,-15.69,5.09,0,6,6,-32.2,6dd0445b
+1461,196,,Louise,Louise,2A,28-2A,IV,,Wharton,-15.7,0.34,0,2,2,-35.0,9caa33e5
+1462,151,,Paducah,Paducah,1A,8-1A,I,,Cottle,-15.73,-4.48,0,1,1,-44.0,5a956896
+1463,197,,Colorado,Colorado City,2A,8-2A,I,,Mitchell,-15.76,6.51,0,3,3,-38.7,50c71f5d
+1464,198,,Bruceville-Eddy,Eddy,2A,18-2A,III,,Mclennan,-15.76,-6.43,1,4,5,-15.4,bf3dcf75
+1465,197,,Mexia,Mexia,3A,17-3A,III,,Limestone,-15.79,-4.98,2,3,5,-22.2,561df485
+1466,199,,Center Point,Center Point,2A,29-2A,IV,,Kerr,-15.81,-6.33,2,4,6,-15.3,e8b3797e
+1467,152,289,Campbell,Campbell,1A,19-1A,III,DFW,Hunt,-15.82,-10.49,4,4,8,-10.2,60473937
+1468,198,200,Hempstead,Hempstead,3A,23-3A,III,Houston,Waller,-15.85,2.25,0,5,5,-28.2,6e486efd
+1469,194,,West Orange-Stark,Orange,4A,18-4A,III,,Orange,-15.87,-5.14,1,4,5,-19.0,80980c3e
+1470,200,,Morton,Morton,2A,5-2A,I,,Cochran,-15.91,5.52,0,4,4,-42.2,b5e657b1
+1471,201,,Smyer,Smyer,2A,5-2A,I,,Hockley,-15.92,5.2,0,5,5,-37.6,66dd92f0
+1472,4,,Cornerstone Christian Academy,Bryan,TCAL,,,,Brazos,-15.97,0.95,0,4,4,-28.5,6531e480
+1473,237,290,Independence,Frisco,5A,11-5A,II,DFW,Collin,-16.03,-2.21,2,5,7,-21.9,c1d54fa8
+1474,195,291,Venus,Venus,4A,12-4A,II,DFW,Johnson,-16.17,-5.69,3,5,8,-21.6,5a7d7b93
+1475,153,292,Milford,Milford,1A,23-1A,III,DFW,Ellis,-16.2,2.12,0,4,4,-22.5,2de603e7
+1476,229,,DaVinci Academy,San Antonio,Private (unverified),,,,Bexar,-16.21,-9.35,0,1,1,-50.0,9820a607
+1477,230,201,O'Connell,Galveston,Private (unverified),,,Houston,Galveston,-16.22,-6.69,0,1,1,-59.0,f5396522
+1478,154,,Rule,Rule,1A,15-1A,II,,Haskell,-16.36,-3.26,0,1,1,-34.0,95cf8dfa
+1479,231,,Jesus Chapel,El Paso,Private (unverified),,,,El Paso,-16.38,-8.7,0,1,1,-30.0,41a88e02
+1480,232,,Holy Cross,San Antonio,Private (unverified),,,,Bexar,-16.42,5.03,0,5,5,-39.4,ac8b5b94
+1481,238,202,Lee,Baytown,5A,19-5A,III,Houston,Harris,-16.43,-4.78,2,9,11,-19.9,97f20acf
+1482,155,,Knox City,Knox City,1A,16-1A,II,,Knox,-16.44,-4.6,0,3,3,-29.0,c3c29859
+1483,196,203,Royal,Brookshire,4A,23-4A,III,Houston,Waller,-16.5,-7.34,1,3,4,-25.8,d0cb5d07
+1484,239,,Fox Tech,San Antonio,5A,27-5A,IV,,Bexar,-16.57,1.01,0,5,5,-45.2,59289b15
+1485,240,,Cooper,Abilene,5A,4-5A,I,,Taylor,-16.68,3.43,1,10,11,-37.4,55e7ef00
+1486,156,,Iredell,Iredell,1A,22-1A,III,,Bosque,-16.84,-4.68,0,1,1,-35.0,3948d4f8
+1487,241,,Pflugerville Connally,Austin,5A,23-5A,III,,Travis,-16.86,0.52,1,8,9,-34.6,c8e0c678
+1488,157,,Loop,Loop,1A,6-1A,I,,Gaines,-16.92,-8.77,0,1,1,-24.0,3b071670
+1489,199,,Redwater,Redwater,3A,11-3A,II,,Bowie,-17.14,-2.62,1,3,4,-31.8,9f3a5219
+1490,202,,Sanford-Fritch,Fritch,2A,1-2A,I,,Hutchinson,-17.21,-11.9,1,4,5,-13.6,02a9b9d9
+1491,200,293,Keene,Keene,3A,16-3A,II,DFW,Johnson,-17.22,-6.6,1,6,7,-13.3,8a8f0b57
+1492,242,,Navarro,Austin,5A,24-5A,III,,Travis,-17.22,-6.36,3,5,8,-15.8,fb4113c9
+1493,197,294,Southwest,Fort Worth,4A,8-4A,I,DFW,Tarrant,-17.33,-2.8,1,7,8,-19.9,0be43533
+1494,201,,Thrall,Thrall,3A,19-3A,III,,Williamson,-17.35,5.63,1,9,10,-37.1,b8f03fd1
+1495,158,,Gorman,Gorman,1A,22-1A,III,,Eastland,-17.46,-1.14,0,5,5,-25.0,402bccac
+1496,202,,Breckenridge,Breckenridge,3A,6-3A,I,,Stephens,-17.48,2.29,0,4,4,-47.5,b4c45643
+1497,198,,Jubilee Brownsville,Brownsville,4A,32-4A,IV,,Cameron,-17.49,-5.64,0,2,2,-25.0,bd32cf42
+1498,159,,McLean,Mclean,1A,2-1A,I,,Gray,-17.56,-7.3,1,2,3,-29.0,203fb2b4
+1499,160,,Laneville,Laneville,1A,27-1A,IV,,Rusk,-17.66,-9.83,0,3,3,-15.7,478063cd
+1500,203,,Rice Consolidated,Altair,3A,23-3A,III,,Colorado,-17.69,-0.43,1,5,6,-26.5,603b7bcc
+1501,199,,Irvin,El Paso,4A,1-4A,I,,El Paso,-17.78,1.74,0,5,5,-26.8,ad2bc15b
+1502,161,,Bloomburg,Bloomburg,1A,20-1A,III,,Cass,-17.79,-9.02,0,8,8,-13.4,561833e5
+1503,2,,Hill Country Christian School of Austin,Austin,TAPPS 4A,,,,Travis,-17.83,0.85,0,5,5,-33.4,acbbe0e1
+1504,162,,Loraine,Loraine,1A,14-1A,II,,Mitchell,-17.88,0.47,0,2,2,-38.5,8b044db9
+1505,203,,Texas Leadership of Abilene,Abilene,2A,10-2A,II,,Taylor,-17.91,3.15,0,3,3,-55.0,d5777627
+1506,233,,Athens Christian Preparatory Academy,Athens,Private (unverified),,,,Henderson,-18.02,-2.58,0,4,4,-24.0,f2e55ea5
+1507,204,,Cross Roads,Malakoff,2A,19-2A,III,,Henderson,-18.05,-1.28,0,3,3,-26.0,f4cac4ab
+1508,204,,Rice,Rice,3A,16-3A,II,,Navarro,-18.06,-0.34,0,4,4,-32.0,30b4fd76
+1509,243,,Juarez-Lincoln,La Joya,5A,30-5A,IV,,Hidalgo,-18.09,-4.59,0,7,7,-26.0,6eec6813
+1510,163,,Panther Creek,Valera,1A,12-1A,II,,Coleman,-18.09,-3.67,0,3,3,-30.0,913eecca
+1511,200,,Hidalgo Early College,Hidalgo,4A,32-4A,IV,,Hidalgo,-18.1,-0.06,0,6,6,-29.7,5da6dd1c
+1512,244,295,South Hills,Fort Worth,5A,7-5A,I,DFW,Tarrant,-18.27,-3.92,0,5,5,-24.2,57adbc5a
+1513,164,,Anton,Anton,1A,5-1A,I,,Hockley,-18.39,2.02,0,2,2,-36.5,b1569b94
+1514,201,,Pecos,Pecos,4A,3-4A,I,,Reeves,-18.44,-3.72,1,3,4,-36.0,540c26f9
+1515,234,,Geneva,Boerne,Private (unverified),,,,Kendall,-18.63,1.07,0,8,8,-27.1,349a0ad0
+1516,245,296,Jefferson,Dallas,5A,13-5A,II,DFW,Dallas,-18.73,-1.27,0,4,4,-44.8,61d78e67
+1517,246,,Jefferson,San Antonio,5A,27-5A,IV,,Bexar,-18.75,2.4,0,7,7,-38.1,89ef55c1
+1518,165,,Bronte,Bronte,1A,11-1A,II,,Coke,-18.76,-3.03,0,2,2,-27.0,1fa8e929
+1519,166,,Waelder,Waelder,1A,30-1A,IV,,Gonzales,-18.81,4.64,0,3,3,-49.3,73a478d3
+1520,205,,Post,Post,2A,4-2A,I,,Garza,-18.86,-6.67,1,5,6,-23.3,cba50d7c
+1521,205,,Kermit,Kermit,3A,4-3A,I,,Winkler,-18.89,-9.32,0,4,4,-19.2,fe728cb4
+1522,206,297,Boyd,Boyd,3A,8-3A,I,DFW,Wise,-18.91,1.05,0,9,9,-29.0,719ad308
+1523,235,204,Legacy Prep Christian Academy,Magnolia,Private (unverified),,,Houston,Montgomery,-18.94,-2.99,1,4,5,-26.4,d9aa8bcb
+1524,206,,Latexo,Latexo,2A,25-2A,IV,,Houston,-18.95,0.18,0,6,6,-32.0,1c7174d3
+1525,167,,Adrian,Adrian,1A,3-1A,I,,Oldham,-18.96,-1.69,0,3,3,-34.7,e67288c5
+1526,207,,IDEA Edinburg College Prep,Edinburg,3A,31-3A,IV,,Hidalgo,-18.98,-5.17,0,3,3,-26.0,853f8027
+1527,208,,Daingerfield,Daingerfield,3A,12-3A,II,,Morris,-19.05,-6.14,2,10,12,-17.8,01eedba4
+1528,202,205,Liberty,Liberty,4A,19-4A,III,Houston,Liberty,-19.08,0.97,0,9,9,-39.4,d39fe5fa
+1529,236,298,Leadership Prep,Frisco,Private (unverified),,,DFW,Collin,-19.22,-3.05,0,3,3,-34.3,58064169
+1530,168,,Lazbuddie,Lazbuddie,1A,4-1A,I,,Parmer,-19.26,-6.59,0,4,4,-18.0,104c5dd8
+1531,169,,Mullin,Mullin,1A,25-1A,IV,,Mills,-19.28,-0.46,0,5,5,-39.2,b96ae312
+1532,207,,Sam Rayburn,Ivanhoe,2A,14-2A,II,,Fannin,-19.41,2.49,0,6,6,-35.0,ccccec17
+1533,208,,Big Sandy,Big Sandy,2A,20-2A,III,,Upshur,-19.47,-5.61,3,11,14,-17.6,6fd0fee0
+1534,209,,Randolph,Universal City,3A,27-3A,IV,,Bexar,-19.53,-6.14,0,3,3,-24.0,24fe53ee
+1535,237,,Midland Classical Academy,Midland,Private (unverified),,,,Midland,-19.54,-7.93,0,4,4,-21.2,3b2b09f5
+1536,203,,San Antonio Memorial,San Antonio,4A,28-4A,IV,,Bexar,-19.55,-5.36,1,4,5,-25.0,72474c5c
+1537,210,206,Tarkington,Cleveland,3A,20-3A,III,Houston,Liberty,-19.69,0.34,0,6,6,-31.5,eec31149
+1538,204,,Young Women's STEAM Research & Preparatory Academy,El Paso,4A,1-4A,I,,El Paso,-19.89,-2.89,1,7,8,-27.1,1a1fcbb1
+1539,170,207,High Island,High Island,1A,28-1A,IV,Houston,Galveston,-19.91,0.13,0,5,5,-35.0,51e46c1d
+1540,171,,Goodrich,Goodrich,1A,28-1A,IV,,Polk,-19.98,0.98,0,4,4,-34.8,aa72e10f
+1541,172,,Utopia,Utopia,1A,31-1A,IV,,Uvalde,-20.24,-4.52,0,5,5,-29.0,f88dd2c5
+1542,209,299,Alvord,Alvord,2A,12-2A,II,DFW,Wise,-20.26,-5.75,0,9,9,-18.7,f759caf6
+1543,205,,Austin Achieve,Austin,4A,26-4A,IV,,Travis,-20.3,-8.36,0,2,2,-46.0,dba99dab
+1544,206,208,Scarborough,Houston,4A,20-4A,III,Houston,Harris,-20.35,-9.11,0,2,2,-39.0,47b461b3
+1545,207,300,Carter-Riverside,Fort Worth,4A,8-4A,I,DFW,Tarrant,-20.35,-10.02,1,3,4,-24.5,ac624610
+1546,173,,Rankin,Rankin,1A,10-1A,II,,Upton,-20.49,-3.6,0,4,4,-23.5,d1cadbbc
+1547,174,,Sulphur Bluff,Sulphur Bluff,1A,20-1A,III,,Hopkins,-20.52,-6.4,1,5,6,-22.2,2e6d7bd4
+1548,211,,Wharton,Wharton,3A,24-3A,III,,Wharton,-20.53,-1.37,1,7,8,-41.8,ecec0419
+1549,208,,Eastside Early College,Austin,4A,26-4A,IV,,Travis,-20.54,-6.71,0,5,5,-25.6,be4ffcee
+1550,212,,Kirbyville,Kirbyville,3A,22-3A,III,,Jasper,-20.64,-5.61,1,7,8,-22.4,8ede5cf2
+1551,175,,Cotton Center,Cotton Center,1A,5-1A,I,,Hale,-20.83,-7.85,0,3,3,-22.0,6606a160
+1552,210,,Hearne,Hearne,2A,26-2A,IV,,Robertson,-20.91,1.22,0,5,5,-34.6,3ad5fd96
+1553,176,,Neches,Neches,1A,24-1A,III,,Anderson,-21.0,-2.57,0,7,7,-31.9,df56bcdc
+1554,177,,San Perlita,San Perlita,1A,32-1A,IV,,Willacy,-21.05,-6.15,0,2,2,-40.5,742f5069
+1555,1,,Trinity School of Texas,Longview,TAPPS 1A,,,,Gregg,-21.18,-2.98,0,3,3,-58.0,f03dda1f
+1556,211,,Santa Maria,Santa Maria,2A,32-2A,IV,,Cameron,-21.4,-7.82,0,3,3,-30.0,3ebbd1b2
+1557,212,,Stacey,San Antonio,2A,29-2A,IV,,Bexar,-21.43,-10.95,0,2,2,-49.5,53a8e933
+1558,178,,Covington,Covington,1A,23-1A,III,,Hill,-21.49,-3.83,0,3,3,-39.7,de7c2e5c
+1559,213,301,Trinity Leadership,Cedar Hill,3A,9-3A,II,DFW,Dallas,-21.52,-0.38,0,4,4,-47.2,e37fd22c
+1560,179,,Runge,Runge,1A,30-1A,IV,,Karnes,-22.03,-1.08,0,3,3,-37.0,e78a3153
+1561,180,,Lingleville,Lingleville,1A,22-1A,III,,Erath,-22.09,-6.15,0,3,3,-30.7,76bd6c4d
+1562,238,209,Incarnate Word Academy,Houston,Private (unverified),,,Houston,Harris,-22.16,-2.23,0,3,3,-39.3,0e64931a
+1563,214,,Anthony,Anthony,3A,4-3A,I,,El Paso,-22.36,-2.96,0,8,8,-38.8,10db1b87
+1564,209,,Austin,El Paso,4A,1-4A,I,,El Paso,-22.45,-1.62,0,7,7,-41.0,aebc1941
+1565,213,,Meridian,Meridian,2A,17-2A,III,,Bosque,-22.96,-2.32,0,6,6,-32.5,ed84ffea
+1566,247,302,Trimble Tech,Fort Worth,5A,7-5A,I,DFW,Tarrant,-23.14,-1.7,0,7,7,-39.1,59378fc2
+1567,181,,Pringle-Morse,Morse,1A,3-1A,I,,Hansford,-23.6,-4.98,1,4,5,-36.8,cc34bf04
+1568,210,303,Kemp,Kemp,4A,15-4A,II,DFW,Kaufman,-23.65,-4.48,0,6,6,-37.0,e91e9c95
+1569,248,304,Molina,Dallas,5A,13-5A,II,DFW,Dallas,-23.67,-0.3,0,8,8,-57.8,41acd295
+1570,211,,Miller,Corpus Christi,4A,30-4A,IV,,Nueces,-24.05,-1.82,0,9,9,-44.1,8abfc59f
+1571,239,,The Ehrhart School,Beaumont,Private (unverified),,,,Jefferson,-24.65,-4.73,0,4,4,-49.8,a0a54dca
+1572,182,,Nordheim,Nordheim,1A,30-1A,IV,,Dewitt,-25.05,-5.86,0,3,3,-38.7,0fde41c8
+1573,183,,Rochelle,Rochelle,1A,12-1A,II,,Mcculloch,-27.84,-11.4,0,3,3,-38.7,75f0b30d
+1574,184,,Union Hill,Gilmer,1A,20-1A,III,,Upshur,-29.7,-6.05,0,9,9,-33.6,6f544e3b
