@@ -65,9 +65,8 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
 Before step 2, run `git log -1 --format=%cI origin/main`. If the last commit is under 20 minutes old and
 says `Capture in progress`, another run is working: stop and report. Right after planning, push an empty
 commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
-6. **Refresh the two pages.** Both show only what `site/build.py` wrote; after the push, republish their data
-   files and nothing else, with `mcp__claude-artifacts__publish_files`, mode `patch`, `base_version` from
-   `get_artifact`, and `shared_live` set to the artifact's `read` value whenever that is not `owner`:
+6. **Refresh the pages.** They show only what `site/build.py` wrote. After the push, update each page's data
+   files below and nothing else (page layouts are changed by hand, never by this run):
    - **Rankings page** "VYPE Texas Hoops Rankings" (`https://claude.ai/artifact/HrouysAFWqZsiLoCvasfum`,
      slug `88869321-c644-40ec-8eac-f4ebab54310c`): `data/meta.json`, `data/boys.json`, `data/girls.json`,
      `data/games_boys.json`, `data/games_girls.json`, each from `site/data/`.
@@ -75,16 +74,28 @@ commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
      slug `c1dcb2f5-0677-4bc3-975a-2bc31d5e6379`): `data/review.json` from `site/review/data/`.
      TABC data goes only to this page, never to the rankings page.
    - **VYPE Homepage, Rankings tab** (`https://claude.ai/artifact/W8DynE44nf9SniH1TcsZ8K`,
-     slug `ebdb39e1-99bf-49bd-8592-dee392588468`, shared with named people, so `shared_live` is `users`):
-     the same five files, each from `site/data/`, served at `hoops/data/meta.json`, `hoops/data/boys.json`,
-     `hoops/data/girls.json`, `hoops/data/games_boys.json`, `hoops/data/games_girls.json`. Send only those
-     five files to this page, in one `publish_files` call (mode `patch`). Other desks share this page: never
-     send, change or remove any other file of it, and never use the built-in Artifact tool for it (that
-     resends its `index.html`, which this repo doesn't hold). If `publish_files` isn't available, skip
-     this page and put "Homepage Rankings tab not updated" in the report.
-   If those tools aren't available, publish the same files to the same URLs with the built-in Artifact tool.
-   Never republish `index.html` or the logo from a scheduled run (page changes are made by hand) and never use
-   mode `replace`. If publishing fails, the repo is still correct: say so in the report.
+     slug `ebdb39e1-99bf-49bd-8592-dee392588468`, shared with named people): the same five files from
+     `site/data/`, served there as `hoops/data/meta.json`, `hoops/data/boys.json`, `hoops/data/girls.json`,
+     `hoops/data/games_boys.json`, `hoops/data/games_girls.json`. Other desks share this page and publish
+     their own files to it: send only these five, never remove or change anything else.
+
+   **How to publish.** Scheduled runs don't have the `mcp__claude-artifacts__` tools; they have the built-in
+   `Artifact` tool. For each page, one at a time:
+   1. `Artifact` with `action: "read"` and the page's `url`. This is required before any publish to it. The
+      result names the saved file that holds the live page (the page's own `index.html`).
+   2. `Artifact` publish with `url` and `files` mapping each served path above to its local file (for the
+      Homepage: `{"hoops/data/meta.json": "site/data/meta.json", ...}`), and no `file_path`. Files left out
+      are kept. If that publish is refused because it needs the page, publish again with the same `url`
+      and `files` plus `file_path` = the saved file from step 1, exactly as read (never `site/index.html`,
+      never an edited copy). If a publish is refused because the page changed meanwhile, read it again and
+      redo this step once. Never pass `force`, `title`, `icon` or `capabilities`, and never map a path to `null`.
+   3. Check: `Artifact` with `action: "list"`, `scope: "files"` and the page's `url`; every file you sent
+      must be listed, and the page's other files must still be there (for the Homepage, around 80 files,
+      including `index.html`, `thumbs/` and `styles/`).
+   If the `mcp__claude-artifacts__` tools are available instead (an interactive session), use
+   `publish_files` with mode `patch`, `base_version` from `get_artifact` and `shared_live` set to the
+   page's `read` value whenever that is not `owner`. Never use mode `replace`.
+   If publishing fails, the repo is still correct: say which pages weren't updated in the report.
 7. **Report** in 3–5 lines: dates captured per gender, games added and scores changed, games still missing
    a score, how many new dates are still waiting (the planner's last line), and anything that stopped the run.
 
