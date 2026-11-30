@@ -33,8 +33,12 @@
     const summary = clean(doc.querySelector('p.summary')?.textContent || '');
     const m = summary.match(/There (?:were|was|are|is) (\d+) games?/);
     const games = new Map(), teams = new Map();
-    // MaxPreps answers a date with no games by showing the NEXT date that has games: check the page's own date
-    const pageDate = ((doc.title || '').match(/(\d{2}\/\d{2}\/\d{4})/) || [])[1] || null;
+    // MaxPreps answers a date with no games by showing another date's scoreboard (now: today's): check the page's own date.
+    // The summary names it ("... on Sat, 11/28/2026." or "... today."); the title no longer carries a date.
+    const todayCT = new Date().toLocaleDateString('en-US', { timeZone: 'America/Chicago', month: '2-digit', day: '2-digit', year: 'numeric' });
+    const pageDate = (summary.match(/\bon \w+, (\d{2}\/\d{2}\/\d{4})/) || [])[1]
+      || (/\btoday\b/i.test(summary) ? todayCT : null)
+      || ((doc.title || '').match(/(\d{2}\/\d{2}\/\d{4})/) || [])[1] || null;
     if (pageDate && pageDate !== date) return { date, gender, summaryCount: 0, games, teams, redirectedTo: pageDate };
     for (const li of doc.querySelectorAll('li.c[data-contest-id]')) {
       const cid = li.dataset.contestId;
