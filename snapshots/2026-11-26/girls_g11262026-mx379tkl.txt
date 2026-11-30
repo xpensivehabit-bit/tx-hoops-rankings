@@ -1,0 +1,38 @@
+H|g11262026-mx379tkl|11/26/2026|girls|31|31|31|4|1|delta|eff9fb67
+T|15b99622|Newton
+T|6c332af2|Victory Christian Academy
+T|c0580ae6|Somerset Academy Brooks
+T|5a24d50b|Idea Ewing Halsell
+G|a82eefaf3ccc|841dd2cd||54d423c9||?pregame
+G|7eae94ad26af|15b99622||2ed1fb6f||?pregame
+G|6a34327f5aec|4be0fbea||fbce2bd4||?pregame
+G|221d85bca336|5ce3c70f||fe87bfbf||?pregame
+G|983b19fc43c4|18a6be09||36ce375e||?pregame
+G|428e398c3478|eae74343||4dc9e75d||?pregame
+G|8e2958acc545|9512ac6f||f956b89b||?pregame
+G|98c313c72328|eee2fbed||69866610||?pregame
+G|08649a031d67|2af99086||874602c4||?pregame
+G|639f59d06ab5|dd7f6cd3||0797bfcd||?pregame
+G|4e00d00394e0|b7b35422||bb85ebc9||?pregame
+G|239de0d066f7|e73f31cb||c8494ffc||?pregame
+G|2a1eeaf5dd7b|789565ee||9aec9c81||?pregame
+G|31c29428752e|8109dbc0||c5502889||?pregame
+G|d45a75699cdd|23bae8a4||58064169||?pregame
+G|05f8e7dda4c0|584d6af3||6c332af2||?pregame
+G|64077cf4b706|6712f4de||7b7cf448||?pregame
+G|4806ec3611d6|925bbc22||13a06156||?pregame
+G|7d12df03c491|de8433ff||9f4807d3||?pregame
+G|b49eef08f775|5848b61f||d0268f8e||?pregame
+G|09c3d126e5f7|u:Non Varsity Opponent||u:ACPA||?pregame
+U|09c3d126e5f7|f2e55ea5,4fc9dcd1
+G|a6063aabe9ca|b2cec86d||4b846568||?pregame
+G|54324ab6f0e8|3aabfe7c||17439ec8||?pregame
+G|46b02e151fac|4b454b07||349a0ad0||?pregame
+G|1c6f6f70f726|ed6ae34a||3eccfd09||?pregame
+G|67a8ad74cd61|4fc9dcd1||4e1fe669||?pregame
+G|ba87f82d8776|d4bb483e||4e1fe669||?pregame
+G|a97b2b7ba209|e4b144de||4e0f41d4||?pregame
+G|7e2567427b77|4d7f84d4||3a0687f6||?pregame
+G|3a627da8b236|08b14d91||8ad78532||?pregame
+G|5167e3f661ad|c0580ae6||5a24d50b||?pregame
+C|0|36|8feacaf3
