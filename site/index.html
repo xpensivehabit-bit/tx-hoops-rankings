@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Texas Hoops Rankings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a sports desk's agate page: plain, fast, every number findable.
+   IDEA: the printed weekly rankings sheet, with a selector for every list VYPE keeps.
+   PICTURE: the rankings table itself, led by the top three as big ranked cards.
+   COLOUR and TYPE: VYPE purple #692D5D in a full-width masthead, logo black ink, tint #F7F2F6; Barlow Condensed numerals, Inter text.
+   LAYOUT: masthead, sticky tab rail, view header with filters, podium, table; team card slides in from the right. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#140f13);--ink:light-dark(#1b1b1b,#efe8ee);--mute:light-dark(#625b61,#a99fa7);
+--line:light-dark(#e6dfe5,#2f262d);--brand:#692D5D;--brand-ink:light-dark(#692D5D,#d6a3cb);--tint:light-dark(#F7F2F6,#221a20);
+--win:#1A7A3C;--warn:light-dark(#B3261E,#ff8a80);--card:light-dark(#fff,#1b1419)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.num{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;letter-spacing:.01em}
+.mast{background:var(--brand);color:#fff}
+.mast .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between}
+.mast h1{margin:0;font-size:clamp(32px,5vw,52px);line-height:1.05;text-wrap:balance}
+.mast p{margin:6px 0 0;opacity:.88;font-size:15px}
+.seg{display:inline-flex;background:rgba(255,255,255,.14);border-radius:999px;padding:4px}
+.seg button{all:unset;cursor:pointer;padding:10px 22px;border-radius:999px;font-weight:600;color:#fff;min-height:24px}
+.seg button[aria-pressed=true]{background:#fff;color:var(--brand)}
+.seg button:focus-visible,.tabs a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e7b9dd;outline-offset:2px}
+.rail{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 max(4vw,16px);max-width:1288px;margin:0 auto}
+.tabs a{flex:none;padding:14px 14px 12px;color:var(--mute);text-decoration:none;font-weight:600;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a[aria-current=page]{color:var(--brand-ink);border-color:var(--brand-ink)}
+.vh{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.vh h2{margin:0;font-size:clamp(28px,4vw,40px);line-height:1.05}
+.vh .sub{color:var(--mute);font-size:14px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px}
+input,select{font:16px Inter,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+input{width:min(260px,100%)}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.pod{all:unset;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;background:var(--tint);border-radius:14px;padding:16px 18px}
+.pod .rk{grid-row:span 3;font-size:64px;line-height:.9;color:var(--brand-ink)}
+.pod b{font-size:20px;line-height:1.15}.pod span{color:var(--mute);font-size:14px}
+.meter{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.meter i{display:block;height:100%;background:var(--brand-ink)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:13px;color:var(--mute);font-weight:600;text-align:left;padding:8px 10px;border-bottom:2px solid var(--ink);white-space:nowrap}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--tint)}
+.r{text-align:right;white-space:nowrap}.rk2{font-family:"Barlow Condensed",sans-serif;font-size:22px;font-weight:700;width:3.2em}
+.tm b{display:block;font-weight:600}.tm small{color:var(--mute);font-size:13px}
+.rt{display:flex;align-items:center;gap:8px;justify-content:flex-end;white-space:nowrap}.rt .meter{width:64px}
+.l5{display:inline-flex;gap:3px}.l5 i{width:10px;height:10px;border-radius:2px;background:var(--line)}.l5 i.w{background:var(--win)}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--tint);color:var(--brand-ink);white-space:nowrap;margin:1px 2px}
+.chip.warn{color:var(--warn)}
+.more{display:block;margin:18px auto 0;font:600 15px Inter,sans-serif;color:var(--brand-ink);background:none;border:1px solid var(--line);border-radius:999px;padding:12px 26px;cursor:pointer}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+.note{background:var(--tint);border-left:4px solid var(--brand-ink);padding:12px 16px;border-radius:0 10px 10px 0;margin:0 0 18px;font-size:15px}
+.about{max-width:760px}.about h3{font-size:18px;margin:26px 0 6px}.about p,.about li{color:var(--ink)}
+.drawer{position:fixed;inset:0;z-index:20;display:none}.drawer.open{display:block}
+.drawer .bk{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.drawer aside{position:absolute;right:0;top:0;bottom:0;width:min(560px,100%);background:var(--bg);overflow-y:auto;padding:22px max(3vw,16px) 40px;box-shadow:-8px 0 30px rgba(0,0,0,.25)}
+.drawer h2{font-size:34px;margin:0;line-height:1.05}
+.x{float:right;font:600 15px Inter,sans-serif;background:var(--tint);color:var(--ink);border:0;border-radius:999px;padding:10px 16px;cursor:pointer;min-height:44px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.stats div{background:var(--tint);border-radius:10px;padding:10px}.stats .num{font-size:28px;line-height:1;display:block}.stats small{color:var(--mute);font-size:13px}
+.res-w{color:var(--win);font-weight:600}.res-l{color:var(--warn);font-weight:600}
+a.op{color:inherit;text-decoration:underline;text-decoration-color:var(--line)}
+footer{color:var(--mute);font-size:13px}
+.show-s{display:none}@media(max-width:700px){.show-s{display:inline}}
+@media(max-width:700px){.podium{grid-template-columns:minmax(0,1fr)}.pod .rk{font-size:44px}.hide-s,.rt .meter{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){.drawer.open aside{animation:slide .22s ease-out}@keyframes slide{from{transform:translateX(40px);opacity:.4}}}
+</style>
+</head>
+<body>
+<header class="mast band"><div class="wrap">
+ <div><h1>Texas High School Basketball Rankings</h1><p id="asof">Loading the latest ratings…</p></div>
+ <div class="seg" role="group" aria-label="Boys or girls"><button id="g-boys" aria-pressed="true">Boys</button><button id="g-girls" aria-pressed="false">Girls</button></div>
+</div></header>
+<nav class="rail" aria-label="Rankings lists"><div class="tabs" id="tabs"></div></nav>
+<main class="band"><div class="wrap" id="view"><p class="empty">Loading…</p></div></main>
+<footer class="band"><div class="wrap">VYPE internal rankings tool. Computer ratings are the default; TABC is shown only as a check. Manual moves from the master sheet are not applied on this page yet.</div></footer>
+<div class="drawer" id="drawer" aria-hidden="true"><div class="bk" id="bk"></div><aside role="dialog" aria-modal="true" aria-labelledby="dt" id="dpanel"></aside></div>
+<script>
+{
+const UIL=['6A','5A','4A','3A','2A','1A'];
+const VIEWS=[['state','Statewide'],['6a','6A'],['5a','5A'],['4a','4A'],['3a','3A'],['2a','2A'],['1a','1A'],['private','Private'],['houston','Houston'],['dfw','DFW'],['tabc','TABC check'],['about','How it works']];
+const FLAGS={tabc_higher:'TABC has them higher',ours_higher:'We have them higher',not_rated_yet:'No games on MaxPreps yet',order_gap:'Different order',missing_games:'TABC record shows games we lack'};
+const S={g:'boys',v:'state',q:'',f1:'',f2:'',n:50,meta:null,data:{},games:{}};
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt1=x=>x==null?'':(x>0?'+':'')+x.toFixed(1);
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const day=d=>d?MON[+d.slice(5,7)-1]+' '+(+d.slice(8,10)):'';
+const getJSON=p=>fetch(p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(p+' '+r.status);return r.json()});
+
+async function load(g){
+  if(!S.data[g]){
+    const d=await getJSON('data/'+g+'.json');
+    const T=d.teams.map(a=>Object.fromEntries(d.cols.map((c,i)=>[c,a[i]])));
+    S.data[g]={...d,T,byKey:Object.fromEntries(T.map(t=>[t.key,t]))};
+  }
+  return S.data[g];
+}
+async function games(g){if(!S.games[g])S.games[g]=await getJSON('data/games_'+g+'.json');return S.games[g]}
+
+function readHash(){
+  const m=(location.hash||'').match(/^#(boys|girls)-([a-z0-9]+)$/);
+  if(m&&VIEWS.some(v=>v[0]===m[2])){if(m[1]!==S.g||m[2]!==S.v){S.g=m[1];S.v=m[2];S.q='';S.f1='';S.f2='';S.n=50}}
+}
+function go(g,v){location.hash=g+'-'+v}
+
+function tabs(){
+  $('tabs').innerHTML=VIEWS.map(([k,l])=>`<a href="#${S.g}-${k}"${k===S.v?' aria-current="page"':''}>${l}</a>`).join('');
+  for(const g of ['boys','girls'])$('g-'+g).setAttribute('aria-pressed',String(g===S.g));
+  const cur=$('tabs').querySelector('[aria-current]');if(cur)cur.scrollIntoView({block:'nearest',inline:'nearest'});
+}
+
+function listFor(D){
+  const v=S.v;let rows,rk,title,sub;
+  if(v==='state'){rows=D.T;rk='rank_state';title='Statewide';sub='Every ranked team, all classes'}
+  else if(UIL.includes(v.toUpperCase())){const c=v.toUpperCase();rows=D.T.filter(t=>t.class===c);rk='rank_class';title='Class '+c;sub='UIL '+c}
+  else if(v==='private'){rows=D.T.filter(t=>!UIL.includes(t.class));rk=null;title='Private schools';sub='TAPPS, SPC and other leagues, ranked together'}
+  else{const m=v==='dfw'?'DFW':'Houston';rows=D.T.filter(t=>t.metro===m);rk='rank_metro';title=m==='DFW'?'Dallas–Fort Worth':'Houston area';sub=m==='DFW'?'Dallas and Fort Worth metro, all classes':'Full Houston metro, all classes'}
+  rows=rows.map((t,i)=>({...t,vr:rk?t[rk]:i+1}));
+  return {rows,title,sub};
+}
+
+function filters(all){
+  const v=S.v,uil=UIL.includes(v.toUpperCase());
+  let opts=[];
+  if(uil){const ds=[...new Set(all.map(t=>t.district).filter(Boolean))].sort((a,b)=>parseInt(a)-parseInt(b));opts=[['','All districts'],...ds.map(d=>[d,'District '+d])]}
+  else if(v==='private'){const cs=[...new Set(all.map(t=>t.class))].sort();opts=[['','All leagues'],...cs.map(c=>[c,c])]}
+  else{opts=[['','All classes'],...UIL.map(c=>[c,c]),['private','Private']]}
+  return `<div class="ctl"><input id="q" type="search" placeholder="Find a team or city" value="${esc(S.q)}" aria-label="Find a team or city">
+   <select id="f1" aria-label="Filter">${opts.map(([k,l])=>`<option value="${esc(k)}"${k===S.f1?' selected':''}>${esc(l)}</option>`).join('')}</select></div>`;
+}
+function applyF(rows){
+  const q=S.q.trim().toLowerCase(),uil=UIL.includes(S.v.toUpperCase());
+  return rows.filter(t=>{
+    if(q&&!(t.name.toLowerCase().includes(q)||(t.city||'').toLowerCase().includes(q)))return false;
+    if(!S.f1)return true;
+    if(uil)return t.district===S.f1;
+    if(S.v==='private')return t.class===S.f1;
+    return S.f1==='private'?!UIL.includes(t.class):t.class===S.f1;
+  });
+}
+
+function l5(s){return `<span class="l5" aria-label="Last five: ${esc(s)}">${[...(s||'')].map(c=>`<i class="${c==='W'?'w':''}"></i>`).join('')}</span>`}
+
+function rankView(D){
+  const {rows,title,sub}=listFor(D);
+  const shown=applyF(rows),hi=rows.length?Math.max(...rows.map(t=>t.rating)):1,lo=rows.length?Math.min(...rows.map(t=>t.rating)):0;
+  const pct=x=>Math.max(4,Math.round(100*(x-lo)/((hi-lo)||1)));
+  const showCls=!UIL.includes(S.v.toUpperCase());
+  const top=(!S.q&&!S.f1)?shown.slice(0,3):[];
+  const g=S.g==='boys'?'Boys':'Girls';
+  let h=`<div class="vh"><div><h2>${g} · ${esc(title)}</h2><div class="sub">${esc(sub)} · ${shown.length.toLocaleString()} teams</div></div>${filters(rows)}</div>`;
+  if(top.length)h+=`<div class="podium">${top.map(t=>`<button class="pod" data-k="${esc(t.key)}"><span class="rk num">${t.vr}</span><b>${esc(t.name)}</b><span>${esc(t.wins)}-${esc(t.losses)} · ${esc(t.class)}${t.district?' · '+esc(t.district):''} · rating ${esc(t.rating.toFixed(1))}</span><div class="meter"><i style="width:${pct(t.rating)}%"></i></div></button>`).join('')}</div>`;
+  if(!shown.length)return h+`<p class="empty">No teams match that search.</p>`;
+  h+=`<div class="scroll"><table><thead><tr><th class="r">#</th><th>Team</th>${showCls?'<th class="hide-s">Class</th>':''}<th class="r">W-L</th><th class="r">Rating</th><th class="r hide-s">SOS</th><th class="r hide-s">Margin</th><th class="hide-s">Last 5</th><th class="r">TABC</th></tr></thead><tbody>`;
+  h+=shown.slice(0,S.n).map(t=>`<tr data-k="${esc(t.key)}"><td class="r rk2">${t.vr}</td><td class="tm"><b>${esc(t.name)}</b><small>${showCls?'<span class="show-s">'+esc(t.class)+' · </span>':''}${esc(t.city)}${t.district?' · '+esc(t.district):''}${t.metro&&!['houston','dfw'].includes(S.v)?' · '+esc(t.metro):''}</small></td>${showCls?`<td class="hide-s">${esc(t.class)}</td>`:''}<td class="r">${t.wins}-${t.losses}</td><td><div class="rt">${t.rating.toFixed(1)}<div class="meter"><i style="width:${pct(t.rating)}%"></i></div></div></td><td class="r hide-s">${fmt1(t.sos)}</td><td class="r hide-s">${fmt1(t.avg_margin)}</td><td class="hide-s">${l5(t.last5)}</td><td class="r">${t.tabc_rank?`<span class="chip" title="TABC ${esc(t.tabc_class)}">${esc(t.tabc_class)} #${t.tabc_rank}</span>`:''}</td></tr>`).join('');
+  h+=`</tbody></table></div>`;
+  if(shown.length>S.n)h+=`<button class="more" id="more">Show ${Math.min(50,shown.length-S.n)} more (${shown.length-S.n} left)</button>`;
+  return h;
+}
+
+function tabcView(D){
+  const g=S.g==='boys'?'Boys':'Girls',i=D.info;
+  const cls=[...new Set(D.review.map(r=>r.class))];
+  let rows=D.review.filter(r=>(!S.f1||r.class===S.f1)&&(!S.f2||r.flags.includes(S.f2))&&(!S.q||r.team.toLowerCase().includes(S.q.toLowerCase())));
+  const cnt={};for(const r of D.review)for(const f of r.flags)cnt[f]=(cnt[f]||0)+1;
+  let h=`<div class="vh"><div><h2>${g} · TABC check</h2><div class="sub">${D.review.length} teams to review · TABC rankings as of ${esc(i.tabc_asof||'unknown')}</div></div>
+  <div class="ctl"><input id="q" type="search" placeholder="Find a team" value="${esc(S.q)}" aria-label="Find a team">
+  <select id="f1" aria-label="Class"><option value="">All classes</option>${cls.map(c=>`<option${c===S.f1?' selected':''}>${esc(c)}</option>`).join('')}</select>
+  <select id="f2" aria-label="Kind of disagreement"><option value="">Every kind</option>${Object.keys(FLAGS).filter(f=>cnt[f]).map(f=>`<option value="${f}"${f===S.f2?' selected':''}>${esc(FLAGS[f])} (${cnt[f]})</option>`).join('')}</select></div></div>
+  <p class="note">Our ratings are the default. These are the teams where TABC's list and ours disagree most, for VYPE to look at; nothing here changes the rankings. Ranks are within each class.</p>`;
+  if(!rows.length)return h+`<p class="empty">Nothing to review with these filters.</p>`;
+  h+=`<div class="scroll"><table><thead><tr><th>Class</th><th>Team</th><th class="r">TABC #</th><th class="r">Our #</th><th class="r hide-s">TABC W-L</th><th class="r hide-s">Our W-L</th><th class="r hide-s">Rating</th><th>Why it's here</th></tr></thead><tbody>`;
+  h+=rows.slice(0,S.n).map(r=>`<tr data-k="${esc(r.key)}"><td>${esc(r.class)}</td><td class="tm"><b>${esc(r.team)}</b></td><td class="r">${r.tabc_rank??'–'}</td><td class="r">${r.our_rank??'–'}</td><td class="r hide-s">${esc(r.tabc_record)}</td><td class="r hide-s">${esc(r.our_record||'–')}</td><td class="r hide-s">${r.our_rating!=null?r.our_rating.toFixed(1):'–'}</td><td>${r.flags.map(f=>`<span class="chip${f==='not_rated_yet'||f==='missing_games'?' warn':''}">${esc(FLAGS[f]||f)}</span>`).join('')}</td></tr>`).join('');
+  h+=`</tbody></table></div>`;
+  if(rows.length>S.n)h+=`<button class="more" id="more">Show more (${rows.length-S.n} left)</button>`;
+  return h;
+}
+
+function aboutView(){
+  const M=S.meta||{},m=M.model||{},bt=M.backtest||{};
+  const pc=x=>x==null?'–':(x*100).toFixed(1)+'%';
+  const btRow=g=>{const b=bt[g];if(!b)return '';return `<tr><td>${g==='boys'?'Boys':'Girls'}</td><td class="r">${b.model.games.toLocaleString()}</td><td class="r"><b>${pc(b.model.accuracy)}</b></td><td class="r">${pc(b.prior?.accuracy)}</td><td class="r">${pc(b.home?.accuracy)}</td></tr>`};
+  return `<div class="about"><h2 style="font-size:40px;margin:0 0 8px">How it works</h2>
+  <p>Every Texas varsity score MaxPreps posts is captured each morning at 5:40 AM and saved to the VYPE game database. Boys and girls are rated separately.</p>
+  <h3>The ratings</h3>
+  <p>A team's rating is how many points better it is than an average Texas team. Each game's margin counts after allowing for the home edge, with margins capped at ${esc(m.cap??'')} points so running up the score adds nothing. Every team starts near its class average, and that pull fades after about ${esc(m.prior_games??'')} games. Recent games count a little more: a game's weight halves every ${esc(m.half_life??'')} days.</p>
+  <p><b>SOS</b> is the average rating of a team's opponents. <b>Margin</b> is its average scoring margin. <b>Last 5</b> runs oldest to newest, with green for wins.</p>
+  <h3>How well it predicts</h3>
+  <p>To test the ratings, each day's games from ${esc(day(bt.boys?.from||''))} on were predicted from the games before that day only.</p>
+  <div class="scroll"><table><thead><tr><th></th><th class="r">Games</th><th class="r">Our ratings</th><th class="r">Class average only</th><th class="r">Home team wins</th></tr></thead><tbody>${btRow('boys')}${btRow('girls')}</tbody></table></div>
+  <h3>What to keep in mind</h3>
+  <ul><li>Out-of-state opponents are rated about like an average Texas team, so a loss to a national power counts too heavily for now.</li>
+  <li>Teams with only a game or two are still close to their class average.</li>
+  <li>Many private schools don't have a confirmed league or class yet, so the private list is thin.</li>
+  <li>TABC is a check only. Manual moves from the master sheet will override the computer rankings once that sheet is connected.</li></ul></div>`;
+}
+
+async function render(){
+  readHash();tabs();
+  const D=await load(S.g);
+  $('view').innerHTML=S.v==='about'?aboutView():S.v==='tabc'?tabcView(D):rankView(D);
+  const q=$('q');if(q){q.oninput=()=>{S.q=q.value;S.n=50;const p=q.selectionStart;render().then(()=>{const n=$('q');n.focus();n.setSelectionRange(p,p)})}}
+  for(const id of ['f1','f2']){const s=$(id);if(s)s.onchange=()=>{S[id]=s.value;S.n=50;render()}}
+  const mo=$('more');if(mo)mo.onclick=()=>{S.n+=S.v==='tabc'?100:50;render()};
+}
+
+async function openTeam(k){
+  const D=await load(S.g),t=D.byKey[k],p=$('dpanel');
+  if(!t){p.innerHTML=`<button class="x" id="xb">Close</button><p class="empty">This team isn't in the ${S.g} rankings yet (no games against Texas teams on MaxPreps).</p>`;show();return}
+  p.innerHTML=`<button class="x" id="xb">Close</button><h2 id="dt">${esc(t.name)}</h2><div class="sub" style="color:var(--mute)">${esc(t.city)} · ${esc(t.class)}${t.district?' · District '+esc(t.district):''}${t.metro?' · '+esc(t.metro):''}</div>
+  <div class="stats"><div><span class="num">${t.wins}-${t.losses}</span><small>Record</small></div><div><span class="num">${t.rating.toFixed(1)}</span><small>Rating</small></div><div><span class="num">${t.rank_class}</span><small>In ${esc(t.class)}</small></div><div><span class="num">${t.rank_state}</span><small>Statewide</small></div></div>
+  <p>${t.rank_metro?`#${t.rank_metro} in ${esc(t.metro)} · `:''}SOS ${fmt1(t.sos)} · margin ${fmt1(t.avg_margin)}${t.tabc_rank?` · TABC ${esc(t.tabc_class)} #${t.tabc_rank}`:' · not in TABC\'s rankings'}</p>
+  <h3 style="margin:22px 0 6px">Games</h3><div id="glog"><p class="empty">Loading games…</p></div>`;
+  show();
+  const G=(await games(S.g)).filter(x=>x[1]===k||x[4]===k).sort((a,b)=>a[0]<b[0]?1:-1);
+  const rowH=x=>{const home=x[4]===k,[ok,on,ms,os]=home?[x[1],x[2],x[6],x[3]]:[x[4],x[5],x[3],x[6]];const o=D.byKey[ok];
+    const res=x[7]==='F'&&ms!=null&&os!=null?`<span class="${ms>os?'res-w':'res-l'}">${ms>os?'W':ms<os?'L':'T'} ${ms}-${os}</span>`:'<span style="color:var(--mute)">No score posted</span>';
+    return `<tr><td>${esc(day(x[0]))}</td><td>${home?'vs':'at'} ${o?`<a class="op" href="#" data-k="${esc(ok)}">${esc(on)}</a> <small style="color:var(--mute)">#${o.rank_state}</small>`:esc(on||'Unknown opponent')}</td><td class="r">${res}</td></tr>`};
+  $('glog').innerHTML=G.length?`<table><thead><tr><th>Date</th><th>Opponent</th><th class="r">Result</th></tr></thead><tbody>${G.map(rowH).join('')}</tbody></table><p style="color:var(--mute);font-size:13px">"vs" is the team MaxPreps lists as home; neutral sites aren't marked. # is the opponent's statewide rank.</p>`:'<p class="empty">No games found.</p>';
+}
+function show(){const d=$('drawer');d.classList.add('open');d.setAttribute('aria-hidden','false');$('xb').onclick=hide;$('xb').focus()}
+function hide(){const d=$('drawer');d.classList.remove('open');d.setAttribute('aria-hidden','true')}
+
+document.addEventListener('click',e=>{
+  const op=e.target.closest('a.op');if(op){e.preventDefault();openTeam(op.dataset.k);return}
+  const r=e.target.closest('#view [data-k]');if(r)openTeam(r.dataset.k);
+});
+$('bk').onclick=hide;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+$('g-boys').onclick=()=>go('boys',S.v);$('g-girls').onclick=()=>go('girls',S.v);
+window.addEventListener('hashchange',()=>{hide();render()});
+
+(async()=>{
+  try{
+    S.meta=await getJSON('data/meta.json');
+    const tz={timeZone:'America/Chicago',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'};
+    const last=[S.meta.boys?.last_game,S.meta.girls?.last_game].filter(Boolean).sort().pop();
+    const n=(S.meta.boys?.games||0)+(S.meta.girls?.games||0);
+    $('asof').textContent=`VYPE computer ratings · games through ${day(last)} · ${n.toLocaleString()} games · updated ${new Date(S.meta.generated).toLocaleString('en-US',tz)} CT`;
+    await render();
+  }catch(err){$('view').innerHTML=`<p class="empty">The rankings data didn't load (${esc(err.message)}). Try reloading the page.</p>`}
+})();
+}
+</script>
+</body>
+</html>

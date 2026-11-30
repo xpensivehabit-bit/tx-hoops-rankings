@@ -45,8 +45,16 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
    6. **Budget:** keep a running total of `gameRows + teamRows` captured this run. Once it passes
       **2,500**, stop taking jobs whose reason is `new date` (rechecks are small; finish those).
       A header with 0 rows costs nothing toward the budget.
-5. **Export and save.** `python3 capture/export.py data/master_games.sqlite data`, then commit
-   `data/` and `snapshots/` with a message like `Capture 11/28: +612 games, 14 late scores` and push:
+5. **Export, rate and save.** `python3 capture/export.py data/master_games.sqlite data`, then rebuild the
+   ratings and the rankings page's data:
+   ```
+   python3 ratings/model.py boys && python3 ratings/model.py girls
+   python3 benchmarks/tabc.py          # Mondays and Tuesdays only (TABC posts on Mondays)
+   python3 benchmarks/compare.py boys && python3 benchmarks/compare.py girls
+   python3 site/build.py
+   ```
+   If any of these fails, still commit and push the capture, skip step 6, and say so in the report.
+   Commit `data/`, `snapshots/` and `site/data/` with a message like `Capture 11/28: +612 games, 14 late scores` and push:
    `git -c push.negotiate=true push origin main`. If the push is rejected because `main` moved, run
    `git fetch --depth=50 origin main` and `git diff --name-only HEAD...origin/main`: if none of the new
    commits touch `data/` or `snapshots/` (for example, ratings code was added), `git rebase origin/main` and push
@@ -57,7 +65,16 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
 Before step 2, run `git log -1 --format=%cI origin/main`. If the last commit is under 20 minutes old and
 says `Capture in progress`, another run is working: stop and report. Right after planning, push an empty
 commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
-6. **Report** in 3–5 lines: dates captured per gender, games added and scores changed, games still missing
+6. **Refresh the rankings page.** The page is the private artifact "Texas Hoops Rankings"
+   (`https://claude.ai/artifact/HrouysAFWqZsiLoCvasfum`, slug `88869321-c644-40ec-8eac-f4ebab54310c`). It shows
+   only what `site/data/` holds, so after the push republish those five files, and nothing else:
+   `data/meta.json`, `data/boys.json`, `data/girls.json`, `data/games_boys.json`, `data/games_girls.json`
+   (each from `site/data/` in the clone). Use `mcp__claude-artifacts__publish_files` with that slug, mode `patch`,
+   `base_version` from `get_artifact`, and `shared_live` set to the artifact's `read` value whenever that is not
+   `owner`. If those tools aren't available, publish the same five files to the same URL with the built-in
+   Artifact tool. Never republish `index.html` from a scheduled run (page changes are made by hand) and never use
+   mode `replace`. If publishing fails, the repo is still correct: say so in the report.
+7. **Report** in 3–5 lines: dates captured per gender, games added and scores changed, games still missing
    a score, how many new dates are still waiting (the planner's last line), and anything that stopped the run.
 
 ## What's in the database

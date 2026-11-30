@@ -4,7 +4,7 @@ Usage: python3 ratings/backtest.py boys [--from 2026-11-20] [--grid]
 Reports winner accuracy, mean absolute error of the (capped) margin and Brier score, next to two baselines:
 "listed-second team wins" (home) and "class prior only" (no game results). --grid tries a few settings.
 """
-import argparse, collections, datetime, itertools, math, pathlib, sys
+import argparse, collections, datetime, itertools, json, math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import model
 
@@ -56,7 +56,16 @@ def main():
     a = ap.parse_args()
     schools, games = model.load_schools(), model.load_games(a.gender)
     base = {k: v for k, v in model.DEFAULTS.items() if k != 'min_games'}
-    print('default', base, evaluate(a.gender, a.start, base, games, schools))
+    res = evaluate(a.gender, a.start, base, games, schools)
+    print('default', base, res)
+    # keep the latest result for the rankings page (site/build.py reads it)
+    p = pathlib.Path(__file__).parent / 'backtest_latest.json'
+    try:
+        saved = json.loads(p.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        saved = {}
+    saved[a.gender] = {'from': a.start, 'run': datetime.date.today().isoformat(), 'settings': base, **res}
+    p.write_text(json.dumps(saved, indent=1), encoding='utf-8')
     if a.grid:
         best = None
         for cap, pg, hl in itertools.product([20, 25, 30], [1.5, 3, 5], [30, 60, 999]):

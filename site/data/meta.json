@@ -1,0 +1,99 @@
+{
+ "generated": "2026-11-30T02:10+00:00",
+ "model": {
+  "cap": 30.0,
+  "half_life": 60.0,
+  "prior_games": 1.5,
+  "class_prior_games": 15.0,
+  "min_games": 1
+ },
+ "uil_classes": [
+  "6A",
+  "5A",
+  "4A",
+  "3A",
+  "2A",
+  "1A"
+ ],
+ "metros": [
+  "Houston",
+  "DFW"
+ ],
+ "tabc_saved": "2026-11-29",
+ "boys": {
+  "gender": "boys",
+  "teams_ranked": 1563,
+  "games": 3998,
+  "games_no_score": 229,
+  "first_game": "2026-10-12",
+  "last_game": "2026-11-28",
+  "tabc_asof": "November 23, 2026",
+  "tabc_ranked": 189,
+  "review_count": 144
+ },
+ "girls": {
+  "gender": "girls",
+  "teams_ranked": 1574,
+  "games": 5087,
+  "games_no_score": 451,
+  "first_game": "2026-10-02",
+  "last_game": "2026-11-28",
+  "tabc_asof": "November 16, 2026",
+  "tabc_ranked": 207,
+  "review_count": 112
+ },
+ "backtest": {
+  "girls": {
+   "from": "2026-11-15",
+   "run": "2026-11-29",
+   "settings": {
+    "cap": 30.0,
+    "half_life": 60.0,
+    "prior_games": 1.5,
+    "class_prior_games": 15.0
+   },
+   "model": {
+    "games": 2624,
+    "accuracy": 0.744,
+    "mae": 12.51,
+    "brier": 0.1737
+   },
+   "prior": {
+    "games": 2624,
+    "accuracy": 0.557,
+    "mae": 17.15,
+    "brier": 0.2537
+   },
+   "home": {
+    "games": 2624,
+    "accuracy": 0.564
+   }
+  },
+  "boys": {
+   "from": "2026-11-15",
+   "run": "2026-11-29",
+   "settings": {
+    "cap": 30.0,
+    "half_life": 60.0,
+    "prior_games": 1.5,
+    "class_prior_games": 15.0
+   },
+   "model": {
+    "games": 2945,
+    "accuracy": 0.688,
+    "mae": 13.45,
+    "brier": 0.2023
+   },
+   "prior": {
+    "games": 2945,
+    "accuracy": 0.589,
+    "mae": 15.83,
+    "brier": 0.2457
+   },
+   "home": {
+    "games": 2945,
+    "accuracy": 0.568
+   }
+  }
+ }
+}

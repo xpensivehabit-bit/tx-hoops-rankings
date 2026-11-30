@@ -1,0 +1,54 @@
+{
+ "girls": {
+  "from": "2026-11-15",
+  "run": "2026-11-29",
+  "settings": {
+   "cap": 30.0,
+   "half_life": 60.0,
+   "prior_games": 1.5,
+   "class_prior_games": 15.0
+  },
+  "model": {
+   "games": 2624,
+   "accuracy": 0.744,
+   "mae": 12.51,
+   "brier": 0.1737
+  },
+  "prior": {
+   "games": 2624,
+   "accuracy": 0.557,
+   "mae": 17.15,
+   "brier": 0.2537
+  },
+  "home": {
+   "games": 2624,
+   "accuracy": 0.564
+  }
+ },
+ "boys": {
+  "from": "2026-11-15",
+  "run": "2026-11-29",
+  "settings": {
+   "cap": 30.0,
+   "half_life": 60.0,
+   "prior_games": 1.5,
+   "class_prior_games": 15.0
+  },
+  "model": {
+   "games": 2945,
+   "accuracy": 0.688,
+   "mae": 13.45,
+   "brier": 0.2023
+  },
+  "prior": {
+   "games": 2945,
+   "accuracy": 0.589,
+   "mae": 15.83,
+   "brier": 0.2457
+  },
+  "home": {
+   "games": 2945,
+   "accuracy": 0.568
+  }
+ }
+}
