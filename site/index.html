@@ -172,9 +172,7 @@ function rankView(D,list){
 function aboutView(){
   const M=S.meta||{},m=M.model||{},bt=M.backtest||{},pc=x=>x==null?'–':(x*100).toFixed(1)+'%';
   const btRow=g=>{const b=bt[g];return b?`<tr><td>${g==='boys'?'Boys':'Girls'}</td><td class="r">${b.model.games.toLocaleString()}</td><td class="r"><b>${pc(b.model.accuracy)}</b></td><td class="r">${pc(b.prior?.accuracy)}</td><td class="r">${pc(b.home?.accuracy)}</td></tr>`:''};
-  return `<div class="about"><h2 style="font-size:40px;margin:0 0 8px">How it works</h2>
-  <p>Every Texas varsity score MaxPreps posts is collected each morning, and the ratings are recalculated from the whole season's games. Boys and girls are rated separately.</p>
-  <h3>The ratings</h3>
+  return `<div class="about"><h2 style="font-size:40px;margin:0 0 8px">How it works</h2>  <h3>The ratings</h3>
   <p>A team's rating is how many points better it is than an average Texas team on a neutral floor. All teams are rated together so that, across every game, the rating gap plus a small home edge comes as close as possible to the real margins. Beating a strong team by 10 counts for more than beating a weak team by 10.</p>
   <ul><li>Margins are capped at ${esc(m.cap??'')} points, so running up the score adds nothing.</li>
   <li>Recent games count more: a game's weight halves every ${esc(m.half_life??'')} days.</li>
