@@ -74,6 +74,14 @@ commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
    - **Internal TABC check** "TABC Check (internal)" (`https://claude.ai/artifact/QwTXRMKwntqyZHo5CF2yfN`,
      slug `c1dcb2f5-0677-4bc3-975a-2bc31d5e6379`): `data/review.json` from `site/review/data/`.
      TABC data goes only to this page, never to the rankings page.
+   - **VYPE Homepage, Rankings tab** (`https://claude.ai/artifact/W8DynE44nf9SniH1TcsZ8K`,
+     slug `ebdb39e1-99bf-49bd-8592-dee392588468`, shared with named people, so `shared_live` is `users`):
+     the same five files, each from `site/data/`, served at `hoops/data/meta.json`, `hoops/data/boys.json`,
+     `hoops/data/girls.json`, `hoops/data/games_boys.json`, `hoops/data/games_girls.json`. Send only those
+     five files to this page, in one `publish_files` call (mode `patch`). Other desks share this page: never
+     send, change or remove any other file of it, and never use the built-in Artifact tool for it (that
+     resends its `index.html`, which this repo doesn't hold). If `publish_files` isn't available, skip
+     this page and put "Homepage Rankings tab not updated" in the report.
    If those tools aren't available, publish the same files to the same URLs with the built-in Artifact tool.
    Never republish `index.html` or the logo from a scheduled run (page changes are made by hand) and never use
    mode `replace`. If publishing fails, the repo is still correct: say so in the report.

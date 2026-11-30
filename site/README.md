@@ -13,6 +13,9 @@ rankings page; share it only inside VYPE.
   `data/benchmarks/tabc_*.csv` and `data/review/discrepancies_*.csv`. The pages only read those files.
 - Hosting: the private Claude artifact "Texas Hoops Rankings",
   https://claude.ai/artifact/HrouysAFWqZsiLoCvasfum (slug 88869321-c644-40ec-8eac-f4ebab54310c).
-  The daily run (RUNBOOK step 6) republishes both pages' data files after each capture.
+  The daily run (RUNBOOK step 6) republishes both pages' data files after each capture, and the same
+  rankings files to the Rankings tab of the VYPE Homepage (https://claude.ai/artifact/W8DynE44nf9SniH1TcsZ8K).
+  That tab carries its own copy of `index.html` (paths under `hoops/`), so a change to `site/index.html`
+  reaches the Homepage only when that copy is synced by hand.
 - Views are linkable: `#boys-6a`, `#girls-state-houston`, `#boys-5a-dfw`, `#girls-about` (older `#boys-houston` links still work).
 - To try it locally: `cd site && python3 -m http.server`, then open http://localhost:8000.
