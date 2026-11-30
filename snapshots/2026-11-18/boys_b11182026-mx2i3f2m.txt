@@ -1,0 +1,24 @@
+H|b11182026-mx2i3f2m|11/18/2026|boys|17|17|17|4|1|delta|9e7b30d2
+T|8b516b4e|Harmony School of Advancement
+T|0564af94|Harmony Science Academy
+T|3a8c448e|Westwood
+T|db6f8205|IDEA Health Professions
+G|477a45fb9da0|d8acd09b|12|63a70735|60|F
+G|4e51923d49a6|59e8abc8|86|8ab1bed3|70|F
+G|776185f9da3b|841dd2cd|42|e88f853d|40|F
+G|7e86fd14e5ec|8b516b4e||4583e3df||M
+G|e47b65e4e144|256b8260|68|5c916530|78|F
+G|ffbbd6040db1|192d9b46|72|c82a9edf|15|F
+G|c3c429456e89|0564af94||4eb51011||M
+G|07264e3dc791|2025e9f9|72|cb5cf02e|44|F
+G|e42aed8fb1c1|u:Varsity Opponent||u:Great Hearts Irving||M
+U|e42aed8fb1c1|7ccfe446,23bae8a4
+G|2b11b6b01585|cc926ee0|26|cf2a3a28|25|F
+G|bbe52b2d35e6|3a8c448e|15|d1ad237b|57|F
+G|1d251f4af406|23bae8a4|26|9b751eeb|104|F
+G|8de2f1f8ee55|e3d5d500|44|06fde935|42|F
+G|65be7a8ba0f3|9aec9c81|47|b872c416|16|F
+G|08588d01b201|70ea3b7a|35|fcdad7db|66|F
+G|0b0a1522479e|db6f8205|30|eacbda92|28|F
+G|dd26e726ae0d|23bae8a4|22|a374176c|68|F
+C|0|22|626ec11b
