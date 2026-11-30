@@ -10,7 +10,7 @@ import sqlite3, sys, datetime, argparse
 
 SEASON_START = datetime.date(2026, 10, 1)   # first date to backfill (empty dates cost one page view)
 SEASON_END = datetime.date(2027, 3, 15)     # after the UIL state tournament
-RECHECK_DAYS = 7
+RECHECK_DAYS = 6   # yesterday (new date) + the 5 days before it (recheck for late scores)
 
 ap = argparse.ArgumentParser()
 ap.add_argument('db'); ap.add_argument('last_ack')
@@ -41,8 +41,8 @@ for gender in ('boys', 'girls'):
         elif recent:
             jobs.append((d, gender, 'delta', 'recheck for late scores'))
         d += datetime.timedelta(days=1)
-# Rechecks and incomplete dates always run (they are small deltas). New dates (recent first, then the
-# oldest backfill dates) are capped per run, because every new date's rows pass through the run's context.
+# Rechecks and incomplete dates always run. New dates (recent first, then the oldest backfill dates)
+# follow; --max-new only guards against a runaway backfill, and every listed job is done in the same run.
 backfill.sort()
 recent_new = sorted([j for j in jobs if j[3] == 'new date'], reverse=True)
 always = sorted([j for j in jobs if j[3] != 'new date'], reverse=True)

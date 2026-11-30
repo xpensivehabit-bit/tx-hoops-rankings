@@ -118,7 +118,7 @@
       const rows = {};
       for (const [, row] of batch.page.games) rows[row.split('|')[1]] = row;
       sent[batch.key] = rows;
-      // keep only dates within 21 days of the newest one (daily rechecks look back 7 days)
+      // keep only dates within 21 days of the newest one (daily rechecks look back 5 days before yesterday)
       const t = k => { const [m, d, y] = k.split('|')[1].split('/'); return Date.UTC(+y, +m - 1, +d); };
       const newest = Math.max(...Object.keys(sent).map(t));
       for (const k of Object.keys(sent)) if (t(k) < newest - 21 * 864e5) delete sent[k];

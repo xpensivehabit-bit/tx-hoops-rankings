@@ -42,9 +42,8 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
       - `complete: false` means the database and the page disagree about which games exist that day.
         Do the same job once more with `full: true` right away.
    5. Only after a clean ingest: `__vype.ack('<batch>')` → `ACK|<batch>`.
-   6. **Budget:** keep a running total of `gameRows + teamRows` captured this run. Once it passes
-      **2,500**, stop taking jobs whose reason is `new date` (rechecks are small; finish those).
-      A header with 0 rows costs nothing toward the budget.
+   6. **No row budget:** do every job the planner lists, every run: yesterday, the 5-day recheck
+      (the 5 days before yesterday) and any waiting dates. Never defer a job to the next run for size.
 5. **Export, rate and save.** `python3 capture/export.py data/master_games.sqlite data`, then rebuild the
    ratings and the rankings page's data:
    ```
