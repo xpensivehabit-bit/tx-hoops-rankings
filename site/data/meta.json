@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30T02:10+00:00",
+ "generated": "2026-11-30T02:22+00:00",
  "model": {
   "cap": 30.0,
-  "half_life": 60.0,
+  "half_life": 31.0,
   "prior_games": 1.5,
   "class_prior_games": 15.0,
   "min_games": 1
@@ -19,28 +19,21 @@
   "Houston",
   "DFW"
  ],
- "tabc_saved": "2026-11-29",
  "boys": {
   "gender": "boys",
-  "teams_ranked": 1563,
+  "teams_ranked": 1554,
   "games": 3998,
   "games_no_score": 229,
   "first_game": "2026-10-12",
-  "last_game": "2026-11-28",
-  "tabc_asof": "November 23, 2026",
-  "tabc_ranked": 189,
-  "review_count": 144
+  "last_game": "2026-11-28"
  },
  "girls": {
   "gender": "girls",
-  "teams_ranked": 1574,
+  "teams_ranked": 1568,
   "games": 5087,
   "games_no_score": 451,
   "first_game": "2026-10-02",
-  "last_game": "2026-11-28",
-  "tabc_asof": "November 16, 2026",
-  "tabc_ranked": 207,
-  "review_count": 112
+  "last_game": "2026-11-28"
  },
  "backtest": {
   "girls": {
@@ -48,25 +41,25 @@
    "run": "2026-11-29",
    "settings": {
     "cap": 30.0,
-    "half_life": 60.0,
+    "half_life": 31.0,
     "prior_games": 1.5,
     "class_prior_games": 15.0
    },
    "model": {
-    "games": 2624,
-    "accuracy": 0.744,
-    "mae": 12.51,
-    "brier": 0.1737
+    "games": 2508,
+    "accuracy": 0.749,
+    "mae": 12.41,
+    "brier": 0.1704
    },
    "prior": {
-    "games": 2624,
-    "accuracy": 0.557,
-    "mae": 17.15,
-    "brier": 0.2537
+    "games": 2508,
+    "accuracy": 0.556,
+    "mae": 17.11,
+    "brier": 0.2536
    },
    "home": {
-    "games": 2624,
-    "accuracy": 0.564
+    "games": 2508,
+    "accuracy": 0.561
    }
   },
   "boys": {
@@ -74,25 +67,25 @@
    "run": "2026-11-29",
    "settings": {
     "cap": 30.0,
-    "half_life": 60.0,
+    "half_life": 31.0,
     "prior_games": 1.5,
     "class_prior_games": 15.0
    },
    "model": {
-    "games": 2945,
-    "accuracy": 0.688,
-    "mae": 13.45,
-    "brier": 0.2023
+    "games": 2763,
+    "accuracy": 0.692,
+    "mae": 13.2,
+    "brier": 0.1967
    },
    "prior": {
-    "games": 2945,
-    "accuracy": 0.589,
-    "mae": 15.83,
-    "brier": 0.2457
+    "games": 2763,
+    "accuracy": 0.578,
+    "mae": 15.75,
+    "brier": 0.2463
    },
    "home": {
-    "games": 2945,
-    "accuracy": 0.568
+    "games": 2763,
+    "accuracy": 0.567
    }
   }
  }

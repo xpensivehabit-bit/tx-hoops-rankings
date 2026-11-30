@@ -65,14 +65,17 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
 Before step 2, run `git log -1 --format=%cI origin/main`. If the last commit is under 20 minutes old and
 says `Capture in progress`, another run is working: stop and report. Right after planning, push an empty
 commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
-6. **Refresh the rankings page.** The page is the private artifact "Texas Hoops Rankings"
-   (`https://claude.ai/artifact/HrouysAFWqZsiLoCvasfum`, slug `88869321-c644-40ec-8eac-f4ebab54310c`). It shows
-   only what `site/data/` holds, so after the push republish those five files, and nothing else:
-   `data/meta.json`, `data/boys.json`, `data/girls.json`, `data/games_boys.json`, `data/games_girls.json`
-   (each from `site/data/` in the clone). Use `mcp__claude-artifacts__publish_files` with that slug, mode `patch`,
-   `base_version` from `get_artifact`, and `shared_live` set to the artifact's `read` value whenever that is not
-   `owner`. If those tools aren't available, publish the same five files to the same URL with the built-in
-   Artifact tool. Never republish `index.html` from a scheduled run (page changes are made by hand) and never use
+6. **Refresh the two pages.** Both show only what `site/build.py` wrote; after the push, republish their data
+   files and nothing else, with `mcp__claude-artifacts__publish_files`, mode `patch`, `base_version` from
+   `get_artifact`, and `shared_live` set to the artifact's `read` value whenever that is not `owner`:
+   - **Rankings page** "VYPE Texas Hoops Rankings" (`https://claude.ai/artifact/HrouysAFWqZsiLoCvasfum`,
+     slug `88869321-c644-40ec-8eac-f4ebab54310c`): `data/meta.json`, `data/boys.json`, `data/girls.json`,
+     `data/games_boys.json`, `data/games_girls.json`, each from `site/data/`.
+   - **Internal TABC check** "TABC Check (internal)" (`https://claude.ai/artifact/QwTXRMKwntqyZHo5CF2yfN`,
+     slug `c1dcb2f5-0677-4bc3-975a-2bc31d5e6379`): `data/review.json` from `site/review/data/`.
+     TABC data goes only to this page, never to the rankings page.
+   If those tools aren't available, publish the same files to the same URLs with the built-in Artifact tool.
+   Never republish `index.html` or the logo from a scheduled run (page changes are made by hand) and never use
    mode `replace`. If publishing fails, the repo is still correct: say so in the report.
 7. **Report** in 3–5 lines: dates captured per gender, games added and scores changed, games still missing
    a score, how many new dates are still waiting (the planner's last line), and anything that stopped the run.

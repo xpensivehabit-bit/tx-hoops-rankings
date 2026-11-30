@@ -1,6 +1,8 @@
 """Build the rankings page's data files from the repo's CSVs.
 
-Usage: python3 site/build.py      -> site/data/boys.json, girls.json, games_boys.json, games_girls.json, meta.json
+Usage: python3 site/build.py
+  -> site/data/{meta,boys,girls,games_boys,games_girls}.json    the rankings page (no TABC data in these)
+  -> site/review/data/review.json                                 the internal TABC check page
 
 Run after `ratings/model.py` and `benchmarks/compare.py` (both genders). The page (site/index.html) only reads
 these files; it computes nothing itself. Team rows are arrays (see "cols" in each file) to keep the files small.
@@ -14,7 +16,7 @@ import model  # noqa: E402
 
 UIL = ['6A', '5A', '4A', '3A', '2A', '1A']
 TEAM_COLS = ['key', 'name', 'city', 'class', 'district', 'region', 'metro', 'county', 'rank_state', 'rank_class',
-             'rank_metro', 'rating', 'sos', 'wins', 'losses', 'avg_margin', 'last5', 'tabc_rank', 'tabc_class']
+             'rank_metro', 'rating', 'sos', 'wins', 'losses', 'avg_margin', 'last5']
 GAME_COLS = ['date', 'k1', 't1', 's1', 'k2', 't2', 's2', 'status']
 
 
@@ -63,37 +65,21 @@ def last5(games):
     return {k: ''.join(v[-5:]) for k, v in res.items()}
 
 
-def build(gender, tabc_dates):
+def build(gender):
     games = games_for(gender)
     l5 = last5(games)
-    tabc = {}
-    p = ROOT / f'data/benchmarks/tabc_{gender}.csv'
-    if p.exists():
-        for r in csv.DictReader(open(p, encoding='utf-8')):
-            if r.get('team_key'):
-                tabc[r['team_key']] = (int(r['rank']), r['class'])
     teams = []
     for r in csv.DictReader(open(ROOT / f'data/ratings_{gender}.csv', encoding='utf-8')):
         k = r['team_key']
-        tr = tabc.get(k, (None, ''))
         teams.append([k, r['name'], r['city'], r['class'], r['district'], r['region'], r['metro'], r['county'],
                       num(r['rank_state'], int), num(r['rank_class'], int), num(r['rank_metro'], int),
                       num(r['rating']), num(r['sos']), num(r['wins'], int), num(r['losses'], int),
-                      num(r['avg_margin']), l5.get(k, ''), tr[0], tr[1]])
-    review = []
-    p = ROOT / f'data/review/discrepancies_{gender}.csv'
-    if p.exists():
-        for r in csv.DictReader(open(p, encoding='utf-8')):
-            review.append({'class': r['class'], 'team': r['team'], 'key': r['team_key'],
-                           'tabc_rank': num(r['tabc_rank'], int), 'our_rank': num(r['our_rank'], int),
-                           'tabc_record': r['tabc_record'], 'our_record': r['our_record'],
-                           'our_rating': num(r['our_rating']), 'flags': r['flags'].split()})
+                      num(r['avg_margin']), l5.get(k, '')])
     decided = [g for g in games if g[7] == 'F' and g[3] is not None]
     info = {'gender': gender, 'teams_ranked': len(teams), 'games': len(decided),
             'games_no_score': sum(1 for g in games if g[7] != 'F'),
-            'first_game': games[0][0] if games else '', 'last_game': max((g[0] for g in decided), default=''),
-            'tabc_asof': tabc_dates.get(gender, ''), 'tabc_ranked': len(tabc), 'review_count': len(review)}
-    data = {'cols': TEAM_COLS, 'teams': teams, 'review': review, 'info': info}
+            'first_game': games[0][0] if games else '', 'last_game': max((g[0] for g in decided), default='')}
+    data = {'cols': TEAM_COLS, 'teams': teams, 'info': info}
     (OUT / f'{gender}.json').write_text(json.dumps(data, separators=(',', ':'), ensure_ascii=False), encoding='utf-8')
     # one game per line, as the page loads it only when a team is opened
     with open(OUT / f'games_{gender}.json', 'w', encoding='utf-8') as f:
@@ -101,19 +87,48 @@ def build(gender, tabc_dates):
     return info
 
 
+def review(gender, tabc_date):
+    """Every TABC-ranked team next to our numbers, plus the flags from benchmarks/compare.py (internal page only)."""
+    ours = {r['team_key']: r for r in csv.DictReader(open(ROOT / f'data/ratings_{gender}.csv', encoding='utf-8'))}
+    flags = collections.defaultdict(list)
+    extra = []
+    p = ROOT / f'data/review/discrepancies_{gender}.csv'
+    tabc_keys = set()
+    tp = ROOT / f'data/benchmarks/tabc_{gender}.csv'
+    trows = list(csv.DictReader(open(tp, encoding='utf-8'))) if tp.exists() else []
+    tabc_keys = {(r['class'], r['team_key']) for r in trows}
+    if p.exists():
+        for r in csv.DictReader(open(p, encoding='utf-8')):
+            flags[(r['class'], r['team_key'])] += r['flags'].split()
+            if (r['class'], r['team_key']) not in tabc_keys:
+                extra.append({'class': r['class'], 'key': r['team_key'], 'team': r['team'], 'tabc_rank': None, 'tabc_record': ''})
+    rows = [{'class': r['class'], 'key': r['team_key'], 'team': r['our_name'] or r['tabc_name'], 'tabc_name': r['tabc_name'],
+             'tabc_rank': int(r['rank']), 'tabc_record': f"{r['wins']}-{r['losses']}", 'match': r['match']} for r in trows] + extra
+    for x in rows:
+        o = ours.get(x['key'])
+        x.update(our_class=o['class'] if o else '', our_rank=num(o['rank_class'], int) if o else None,
+                 our_state=num(o['rank_state'], int) if o else None,
+                 our_record=f"{o['wins']}-{o['losses']}" if o else '', rating=num(o['rating']) if o else None,
+                 flags=sorted(set(flags.get((x['class'], x['key']), []))))
+    return {'tabc_asof': tabc_date, 'rows': rows}
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    dates, tabc_dir = tabc_asof()
-    infos = {g: build(g, dates) for g in ('boys', 'girls')}
+    infos = {g: build(g) for g in ('boys', 'girls')}
     meta = {'generated': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes'),
             'model': {k: v for k, v in model.DEFAULTS.items()}, 'uil_classes': UIL, 'metros': ['Houston', 'DFW'],
-            'tabc_saved': tabc_dir, **{g: infos[g] for g in infos}}
+            **{g: infos[g] for g in infos}}
     bt = ROOT / 'ratings/backtest_latest.json'
     if bt.exists():
         meta['backtest'] = json.loads(bt.read_text(encoding='utf-8'))
     (OUT / 'meta.json').write_text(json.dumps(meta, indent=1), encoding='utf-8')
+    dates, tabc_dir = tabc_asof()
+    rv = {'generated': meta['generated'], 'tabc_saved': tabc_dir, **{g: review(g, dates.get(g, '')) for g in ('boys', 'girls')}}
+    (ROOT / 'site/review/data').mkdir(parents=True, exist_ok=True)
+    (ROOT / 'site/review/data/review.json').write_text(json.dumps(rv, separators=(',', ':'), ensure_ascii=False), encoding='utf-8')
     for g, i in infos.items():
-        print(g, i)
+        print(g, i, '| review rows', len(rv[g]['rows']))
 
 
 if __name__ == '__main__':

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TABC Check (internal)</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: an internal review sheet: quiet, exact, nothing to publish.
+   IDEA: the editor's marked-up proof of the TABC list next to ours.
+   PICTURE: one comparison table per class, flags in the margin.
+   COLOUR and TYPE: VYPE charcoal and silver, red only for flags; Barlow Condensed headings, Inter text.
+   LAYOUT: masthead, dropdown bar, note, table. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111315);--ink:light-dark(#15171a,#eceeef);--mute:light-dark(#5d6266,#a3a9ad);
+--line:light-dark(#e3e6e8,#2a2e32);--card:light-dark(#f2f3f4,#1b1e21);--red:#E0251B;--red-ink:light-dark(#c41e15,#ff6a5f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(18px,3vw,32px) max(4vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.mast{background:#15171a;color:#fff;border-bottom:4px solid var(--red)}
+.mast .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.mast img{height:36px}
+h1{font-family:"Barlow Condensed",sans-serif;margin:0;font-size:clamp(28px,4vw,42px);line-height:1.05}
+.mast p{margin:4px 0 0;color:#CED2D3;font-size:15px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:flex-end;margin-bottom:16px}
+.fld{display:grid;gap:3px}.fld span{font-size:13px;color:var(--mute);font-weight:600}
+select,input{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.note{background:var(--card);border-radius:10px;padding:12px 16px;margin:0 0 16px;font-size:15px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:13px;color:var(--mute);font-weight:600;text-align:left;padding:8px 10px;border-bottom:2px solid var(--ink);white-space:nowrap}
+td{padding:9px 10px;border-bottom:1px solid var(--line)}.r{text-align:right;white-space:nowrap}
+td b{font-weight:600}td small{display:block;color:var(--mute);font-size:12px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--card);color:var(--red-ink);white-space:nowrap;margin:1px 2px}
+.empty{padding:40px 0;color:var(--mute);text-align:center}
+@media(max-width:700px){.fld{flex:1 1 40%}.fld select,.fld input{width:100%}.hide-s{display:none}}
+</style>
+</head>
+<body>
+<header class="mast band"><div class="wrap"><img src="vype-logo.png" alt="VYPE"><div><h1>TABC check · internal</h1><p id="asof">Loading…</p></div></div></header>
+<main class="band"><div class="wrap">
+ <div class="bar">
+  <label class="fld"><span>Gender</span><select id="g"><option value="boys">Boys</option><option value="girls">Girls</option></select></label>
+  <label class="fld"><span>Class</span><select id="c"></select></label>
+  <label class="fld"><span>Show</span><select id="f"></select></label>
+  <label class="fld"><span>Search</span><input id="q" type="search" placeholder="Team"></label>
+ </div>
+ <p class="note">For VYPE only; not linked from the rankings page. Our computer ratings are the default and nothing here changes them. Ranks are within each class. Teams we rank in our class top 10 that TABC leaves out are listed with no TABC rank.</p>
+ <div id="out"><p class="empty">Loading…</p></div>
+</div></main>
+<script>
+{
+const FLAGS={tabc_higher:'TABC has them higher',ours_higher:'We have them higher',not_rated_yet:'No games on MaxPreps yet',order_gap:'Different order',missing_games:'TABC record shows games we lack'};
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let R=null;
+function opts(){
+  const rows=R[$('g').value].rows,cls=[...new Set(rows.map(r=>r.class))],keep=$('c').value;
+  $('c').innerHTML=cls.map(c=>`<option>${esc(c)}</option>`).join('');if(cls.includes(keep))$('c').value=keep;
+  const cnt={};for(const r of rows)for(const f of r.flags)cnt[f]=(cnt[f]||0)+1;
+  const fk=$('f').value;
+  $('f').innerHTML=`<option value="">All TABC-ranked teams</option><option value="any">Only disagreements (${rows.filter(r=>r.flags.length).length})</option>`+Object.keys(FLAGS).filter(f=>cnt[f]).map(f=>`<option value="${f}">${esc(FLAGS[f])} (${cnt[f]})</option>`).join('');
+  $('f').value=[...$('f').options].some(o=>o.value===fk)?fk:'';
+}
+function draw(){
+  const g=$('g').value,c=$('c').value,f=$('f').value,q=$('q').value.trim().toLowerCase();
+  $('asof').textContent=`${g==='boys'?'Boys':'Girls'} · TABC rankings as of ${R[g].tabc_asof||'unknown'} · our ratings updated ${new Date(R.generated).toLocaleString('en-US',{timeZone:'America/Chicago',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})} CT`;
+  let rows=R[g].rows.filter(r=>(q||r.class===c)&&(!q||r.team.toLowerCase().includes(q))&&(!f||(f==='any'?r.flags.length:r.flags.includes(f))));
+  rows.sort((a,b)=>(a.tabc_rank??99)-(b.tabc_rank??99)||(a.our_rank??999)-(b.our_rank??999));
+  if(!rows.length){$('out').innerHTML='<p class="empty">Nothing to show with these choices.</p>';return}
+  $('out').innerHTML=`<div class="scroll"><table><thead><tr>${q?'<th>Class</th>':''}<th class="r">TABC #</th><th>Team</th><th class="r hide-s">TABC W-L</th><th class="r">Our #</th><th class="r hide-s">Statewide</th><th class="r hide-s">Our W-L</th><th class="r hide-s">Rating</th><th>Flags</th></tr></thead><tbody>${rows.map(r=>`<tr>${q?`<td>${esc(r.class)}</td>`:''}<td class="r">${r.tabc_rank??'–'}</td><td><b>${esc(r.team)}</b>${r.tabc_name&&r.tabc_name!==r.team?`<small>TABC: ${esc(r.tabc_name)}</small>`:''}${r.our_class&&r.our_class!==r.class?`<small>Our class: ${esc(r.our_class)}</small>`:''}${r.match==='review'?'<small>Name match needs a check</small>':''}</td><td class="r hide-s">${esc(r.tabc_record||'–')}</td><td class="r">${r.our_rank??'–'}</td><td class="r hide-s">${r.our_state??'–'}</td><td class="r hide-s">${esc(r.our_record||'–')}</td><td class="r hide-s">${r.rating!=null?r.rating.toFixed(1):'–'}</td><td>${r.flags.map(x=>`<span class="chip">${esc(FLAGS[x]||x)}</span>`).join('')}</td></tr>`).join('')}</tbody></table></div>`;
+}
+$('g').onchange=()=>{opts();draw()};$('c').onchange=draw;$('f').onchange=draw;$('q').oninput=draw;
+fetch('data/review.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{R=d;opts();draw()})
+ .catch(e=>{$('out').innerHTML=`<p class="empty">The review data didn't load (${esc(e.message)}).</p>`});
+}
+</script>
+</body>
+</html>

@@ -8,8 +8,10 @@ a true home edge). Ratings are in points against an average team.
 - Recent games weigh more (half-life in days).
 - Each team is pulled toward the average of its class (6A ... 1A, TAPPS 6A, SPC ...) with a strength of
   `prior_games` games; class averages are fitted from the games, so the pull fades as a team plays.
-- Games with no school on one side (non-varsity, TBA) are dropped. Out-of-state opponents take part in the fit
-  but are not ranked.
+- Only games between two Texas schools in the directory (`data/schools.csv` with a county) count toward the
+  ratings, SOS and margin. Games against out-of-state teams, non-varsity or tournament placeholders, TBA, and
+  schools not yet in the directory are left out (VYPE decision, 2026-11-29). Win-loss records still count
+  every game.
 
 Usage:
   python3 ratings/model.py boys [--asof 2026-11-29]     -> data/ratings_boys.csv
@@ -20,7 +22,18 @@ import numpy as np
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Backtest 2026-11-29 (predict each date from earlier games, 11/15-11/28): cap 30 / prior 1.5 / half-life 60
 # lowered girls' Brier score 0.1794 -> 0.1737 (accuracy 72.7% -> 74.4%) and left boys level (0.2023 -> 0.2023).
-DEFAULTS = dict(cap=30.0, half_life=60.0, prior_games=1.5, class_prior_games=15.0, min_games=1)
+# Half-life set to 31 days by VYPE (2026-11-29).
+DEFAULTS = dict(cap=30.0, half_life=31.0, prior_games=1.5, class_prior_games=15.0, min_games=1)
+
+
+def is_texas(key, schools):
+    """A Texas school in the directory: has a county and a class. Everything else is left out of the ratings."""
+    s = schools.get(key)
+    return bool(s and s.get('county') and (s.get('class') or s.get('class_boys') or s.get('class_girls')))
+
+
+def texas_only(games, schools):
+    return [g for g in games if is_texas(g['t1'], schools) and is_texas(g['t2'], schools)]
 
 
 def load_schools():
@@ -106,13 +119,18 @@ def table(gender, asof=None, db=None, **params):
     games = load_games(gender, db=db, before=(datetime.date.fromisoformat(asof) + datetime.timedelta(days=1)).isoformat())
     if not games:
         return [], {}
-    ratings, h, sd, gmeans = fit(games, schools, gender, asof, **p)
-    rec = collections.defaultdict(lambda: {'w': 0, 'l': 0, 'pf': 0, 'pa': 0, 'opp': []})
-    for g in games:
+    tx_games = texas_only(games, schools)
+    if not tx_games:
+        return [], {}
+    ratings, h, sd, gmeans = fit(tx_games, schools, gender, asof, **p)
+    rec = collections.defaultdict(lambda: {'w': 0, 'l': 0, 'pf': 0, 'pa': 0, 'n': 0, 'opp': []})
+    tx_keys = {g['key'] for g in tx_games}
+    for g in games:   # records count every game; margin and SOS only the Texas games the ratings use
         for me, them, sm, so in ((g['t1'], g['t2'], g['s1'], g['s2']), (g['t2'], g['t1'], g['s2'], g['s1'])):
             x = rec[me]
             x['w' if sm > so else 'l'] += 1 if sm != so else 0
-            x['pf'] += sm; x['pa'] += so; x['opp'].append(them)
+            if g['key'] in tx_keys:
+                x['pf'] += sm; x['pa'] += so; x['n'] += 1; x['opp'].append(them)
     rows = []
     for t, rt in ratings.items():
         s = schools.get(t, {})
@@ -120,13 +138,13 @@ def table(gender, asof=None, db=None, **params):
         if cls == 'Unknown' or not s.get('county'):
             continue   # out of state or unidentified: in the fit, not in the rankings
         x = rec[t]; gp = x['w'] + x['l']
-        if gp < p['min_games']:
+        if x['n'] < p['min_games']:
             continue
         rows.append({'team_key': t, 'name': s.get('name', t), 'city': s.get('city', ''), 'county': s.get('county', ''),
                      'metro': s.get('metro', ''), 'class': cls, 'district': s.get('district', ''), 'region': s.get('region', ''),
                      'rating': round(rt, 2), 'sos': round(float(np.mean([ratings[o] for o in x['opp']])), 2),
                      'wins': x['w'], 'losses': x['l'], 'games': gp,
-                     'avg_margin': round((x['pf'] - x['pa']) / gp, 1) if gp else 0.0})
+                     'avg_margin': round((x['pf'] - x['pa']) / x['n'], 1) if x['n'] else 0.0})
     rows.sort(key=lambda r: -r['rating'])
     by_class, by_metro = collections.Counter(), collections.Counter()
     for i, r in enumerate(rows, 1):
@@ -136,7 +154,7 @@ def table(gender, asof=None, db=None, **params):
             by_metro[r['metro']] += 1; r['rank_metro'] = by_metro[r['metro']]
         else:
             r['rank_metro'] = ''
-    meta = {'gender': gender, 'asof': asof, 'games': len(games), 'teams_rated': len(rows), 'home_edge': round(h, 2),
+    meta = {'gender': gender, 'asof': asof, 'games': len(tx_games), 'games_left_out': len(games) - len(tx_games), 'teams_rated': len(rows), 'home_edge': round(h, 2),
             'residual_sd': round(sd, 2), 'class_means': {k: round(v, 1) for k, v in sorted(gmeans.items(), key=lambda kv: -kv[1])}, **p}
     return rows, meta
 

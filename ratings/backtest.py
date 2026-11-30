@@ -12,6 +12,7 @@ import model
 def evaluate(gender, start, params, games=None, schools=None):
     schools = schools or model.load_schools()
     games = games or model.load_games(gender)
+    games = model.texas_only(games, schools)
     by_date = collections.defaultdict(list)
     for g in games:
         by_date[g['date']].append(g)
