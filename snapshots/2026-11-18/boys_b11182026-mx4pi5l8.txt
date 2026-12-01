@@ -1,0 +1,5 @@
+H|b11182026-mx4pi5l8|11/18/2026|boys|17|17|1|2|1|delta|9e7b30d2|slices=0
+T|8b516b4e|Harmony School of Advancement
+T|4583e3df|ILTKW
+G|7e86fd14e5ec|8b516b4e|53|4583e3df|62|F
+C|0|3|c2a299af

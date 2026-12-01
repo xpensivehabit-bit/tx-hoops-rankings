@@ -1,0 +1,47 @@
+H|b11232026-mx4pforu|11/23/2026|boys|440|440|27|17|1|delta|b0402ab9|slices=0
+T|913eecca|Panther Creek
+T|b96ae312|Mullin
+T|8f5677e1|Pottsboro
+T|e45e582f|Cedar Creek
+T|b14f27b8|Eden
+T|f547fd9b|Robert Lee
+T|ba0cf114|River Road
+T|a4bd3575|Friona
+T|7d5005f0|Guilford
+T|87fe7765|Haskell
+T|4977f5a1|Tribe Warriors
+T|0e0bd005|Avinger
+T|cfdc0021|Weatherford Christian
+T|0b122a86|Groveton
+T|2693b06c|Dalhart
+T|63db2671|West Texas
+T|0c3837a7|King's Academy
+G|20bcc4fb0a29|cc34bf04|62|2be2184b|42|F
+G|ffbd1d384988|1fbaea09|48|f8979a1a|64|F
+G|af79c10f615c|913eecca|31|b96ae312|22|F
+G|bb396bc601b2|389a2397|85|aea0faaf|44|F
+G|b9b258e4e6b9|8f5677e1|60|c697f5b4|50|F
+G|a65e69c07576|0fc8c45f|39|58adcc7e|51|F
+G|a612a1316f2d|e45e582f|29|5e4df5fb|71|F
+G|aff43ae46d3d|b14f27b8|26|f547fd9b|17|F
+G|ff311d26ec93|3f5f5faf|77|2c0c2624|59|F
+G|a623fd959949|5ce3c70f|41|b24e950f|34|F
+G|ffaf71070936|ba0cf114|41|a4bd3575|67|F
+G|bb1318a64990|7d5005f0|66|8245e5ef|70|F
+G|bb2c1a61264a|57033f1b|50|0266834d|40|F
+G|af9a42cf6b88|87fe7765|56|f759caf6|36|F
+G|20bf7a5f33de|caa25f3b|49|892b2a06|63|F
+G|c5fc569b1fe8|4977f5a1|30|4d4ff908|61|F
+G|b9bd5ab3f998|62485e59|0|0e0bd005|F|F
+G|ff24253765a4|62a58ab0|49|b99aa039|68|F
+G|bba3e6b0cc26|de8433ff|63|cfdc0021|40|F
+G|ff5e5a38d4fb|ee4981b9|64|8cea4695|65|F
+G|ffad8b2b8420|2a824672|50|f423dd09|45|F
+G|ff399406b88a|86d83ae5|54|f73107bd|71|F
+G|407680e09e29|aa72e10f|24|0b122a86|46|F
+G|c81973ad207c|e8d3cf93|49|90501aa5|57|F
+G|c8c1beceb35a|2693b06c|46|63db2671|43|F
+G|c5c9d2e66d4c|e1cb56bf|29|0c3837a7|57|F
+G|bb38002e65a9|u:Varsity Opponent||u:FFANG||M
+U|bb38002e65a9|902016bb,23bae8a4
+C|0|45|b8471f96
