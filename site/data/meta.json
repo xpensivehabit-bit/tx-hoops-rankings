@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:57+00:00",
+ "generated": "2026-12-01T12:03+00:00",
  "model": {
   "cap": 30.0,
   "half_life": 31.0,
@@ -25,7 +25,10 @@
   "games": 4008,
   "games_no_score": 222,
   "first_game": "2026-10-12",
-  "last_game": "2026-11-28"
+  "last_game": "2026-11-28",
+  "rank_date": "2026-12-01",
+  "prev_date": "2026-11-29",
+  "week_date": "2026-11-24"
  },
  "girls": {
   "gender": "girls",
@@ -33,7 +36,10 @@
   "games": 5097,
   "games_no_score": 440,
   "first_game": "2026-10-02",
-  "last_game": "2026-11-28"
+  "last_game": "2026-11-28",
+  "rank_date": "2026-12-01",
+  "prev_date": "2026-11-29",
+  "week_date": "2026-11-24"
  },
  "backtest": {
   "girls": {

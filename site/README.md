@@ -19,3 +19,11 @@ rankings page; share it only inside VYPE.
   reaches the Homepage only when that copy is synced by hand.
 - Views are linkable: `#boys-6a`, `#girls-state-houston`, `#boys-5a-dfw`, `#girls-about` (older `#boys-houston` links still work).
 - To try it locally: `cd site && python3 -m http.server`, then open http://localhost:8000.
+
+## Rank movement
+`site/build.py` saves each day's ranks to `data/rank_history_<gender>.csv` (one snapshot per Central date, last 21
+days kept) and gives every team `prev_state` (its statewide rank at the last update that changed the rankings) and
+`week_state` (its statewide rank 7 days ago). The page turns those into the arrow next to each rank and the
+"Last 7 days" column for whichever view is shown (state, class, metro, private). The history was seeded on Dec 1,
+2026 from the published rankings of Nov 29 and Nov 30 and, for Nov 24-28, from the model re-run as of each day.
+
