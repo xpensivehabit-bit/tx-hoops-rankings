@@ -6,6 +6,10 @@
 // Unres: U|gameKey|key1,key2   (both sides lacked a logo id: assign by name later)
 // Team:  T|teamKey|name (teamKey = first 8 hex of MaxPreps schoolId)                                  (only teams this browser has not sent before)
 // Check: C|chunkIndex|rowCount|fnv32                                 (fnv32 over the chunk's lines joined by \n)
+// Gone:  R|gameKey   (delta only: a game this browser sent for this date that is no longer on MaxPreps)
+// Busy days: MaxPreps lists at most 500 games per scoreboard page. When a date's page shows 500, the date is read
+// again as one page per region filter (UIL Regions I-IV, each private league, Freelance), and the pages are combined.
+// Each slice must be under 500 and together they must contain every game on the statewide page, or extract returns ERR.
 (() => {
   const LS_SENT = 'vype_sent_v1', LS_TEAMS = 'vype_teams_v1', LS_PEND = 'vype_pending_v1';
   const CHUNK = 300;
@@ -73,19 +77,53 @@
     return { date, gender, summaryCount: m ? +m[1] : null, games, teams };
   }
 
+  const CAP = 500, sleep = ms => new Promise(r => setTimeout(r, ms));
+  async function getDoc(url) {
+    const res = await fetch(url, { credentials: 'include' });
+    if (!res.ok) return 'ERR|http ' + res.status;
+    const doc = new DOMParser().parseFromString(await res.text(), 'text/html');
+    if (!doc.querySelector('p.summary') && !doc.querySelector('li.c')) return 'ERR|not a scoreboard page (blocked or changed?)';
+    return doc;
+  }
+  // One date's games: the statewide page, or, when it is at the 500-game cap, every region slice combined.
+  async function loadDay(date, gender) {
+    const path = gender === 'girls' ? '/tx/basketball/girls/scores/' : '/tx/basketball/scores/';
+    const doc = await getDoc(path + '?date=' + date);
+    if (typeof doc === 'string') return doc;
+    const p = parsePage(doc, date, gender);
+    p.slices = 0;
+    if (p.redirectedTo || p.games.size < CAP) return p;
+    const qsb = doc.querySelector('#division_filter option[data-qsb]')?.getAttribute('data-qsb');
+    const secs = [...doc.querySelectorAll('#section_filter option')].filter(o => o.value).map(o => [o.textContent.trim(), o.value]);
+    if (!qsb || !secs.length) return 'ERR|busy day but the region filter is missing (page changed?)';
+    const games = new Map(), teams = new Map();
+    for (const [name, id] of secs) {
+      await sleep(1200);
+      const d = await getDoc('/list/schedules_scores.aspx?' + qsb + '&sectionid=' + id + '&date=' + date);
+      if (typeof d === 'string') return d + ' (slice ' + name + ')';
+      const s = parsePage(d, date, gender);
+      if (s.redirectedTo) continue;   // no games in this slice on this date
+      if (s.games.size >= CAP) return 'ERR|slice ' + name + ' is also at the 500-game cap';
+      for (const [k, v] of s.games) games.set(k, v);
+      for (const [k, v] of s.teams) teams.set(k, v);
+      p.slices++;
+    }
+    const missing = [...p.games.keys()].filter(k => !games.has(k)).length;
+    if (missing) return 'ERR|region slices missed ' + missing + ' games from the statewide page';
+    for (const [k, v] of p.teams) if (!teams.has(k)) teams.set(k, v);
+    return { date, gender, summaryCount: p.summaryCount, games, teams, slices: p.slices };
+  }
+  const bucketsOf = rows => { const b = {}; for (const r of [...rows].sort()) { const g = r.split('\n')[0]; (b[g.split('|')[1].slice(0, 2)] ||= []).push(g); } return b; };
+  let day = null;   // last day loaded by seed(), reused by seedKeys()
+
   let batch = null;
   window.__vype = {
     // date 'MM/DD/YYYY' and gender 'boys'|'girls' fetch that scoreboard; omit both to read the open page
     async extract({ date = null, gender = null, full = false } = {}) {
-      let doc = document;
-      if (date) {
-        const path = gender === 'girls' ? '/tx/basketball/girls/scores/' : '/tx/basketball/scores/';
-        const res = await fetch(path + '?date=' + date, { credentials: 'include' });
-        if (!res.ok) return 'ERR|http ' + res.status;
-        doc = new DOMParser().parseFromString(await res.text(), 'text/html');
-        if (!doc.querySelector('p.summary') && !doc.querySelector('li.c')) return 'ERR|not a scoreboard page (blocked or changed?)';
-      }
-      const p = parsePage(doc, date, gender);
+      // reuse the day seed() loaded moments ago (a busy day is 12 page loads), otherwise load it now
+      const fresh = date && day && day.k === gender + '|' + date && Date.now() - day.at < 300000;
+      const p = fresh ? day.p : date ? await loadDay(date, gender) : parsePage(document, date, gender);
+      if (typeof p === 'string') return p;
       if (p.redirectedTo) full = true; // no games on this date: a full (empty) capture clears any stale rows
       const sent = load(LS_SENT), seen = load(LS_TEAMS);
       const k = p.gender + '|' + p.date;
@@ -95,6 +133,8 @@
         const gk = row.split('|')[1];
         if (full || prev[gk] !== row) lines.push(...row.split('\n'));
       }
+      const onPage = new Set([...p.games.values()].map(r => r.split('|')[1]));
+      if (!full) for (const gk of Object.keys(prev)) if (!onPage.has(gk)) lines.push('R|' + gk);
       const newTeams = [];
       for (const [tk, t] of p.teams) if (full || !seen[tk]) newTeams.push(['T', tk, t.name].join('|'));
       const all = newTeams.concat(lines);
@@ -104,7 +144,7 @@
       batch = { id, key: k, chunks, page: p };
       const keysFnv = fnv([...p.games.values()].map(r => r.split('|')[1]).sort().join(','));
       const nG = lines.filter(l => l.startsWith('G|')).length;
-      const header = ['H', id, p.date, p.gender, p.games.size, p.summaryCount, nG, newTeams.length, chunks.length, full ? 'full' : 'delta', keysFnv].join('|');
+      const header = ['H', id, p.date, p.gender, p.games.size, p.summaryCount, nG, newTeams.length, chunks.length, full ? 'full' : 'delta', keysFnv, 'slices=' + (p.slices || 0)].join('|');
       return header;
     },
     chunk(i) {
@@ -118,7 +158,7 @@
       const rows = {};
       for (const [, row] of batch.page.games) rows[row.split('|')[1]] = row;
       sent[batch.key] = rows;
-      // keep only dates within 21 days of the newest one (daily rechecks look back 5 days before yesterday)
+      // keep only dates within 21 days of the newest one (daily rechecks look back 13 days before yesterday)
       const t = k => { const [m, d, y] = k.split('|')[1].split('/'); return Date.UTC(+y, +m - 1, +d); };
       const newest = Math.max(...Object.keys(sent).map(t));
       for (const k of Object.keys(sent)) if (t(k) < newest - 21 * 864e5) delete sent[k];
@@ -126,6 +166,28 @@
       const ok = save(LS_SENT, sent) && save(LS_TEAMS, seen);
       if (ok) localStorage.setItem('vype_last_ack', id);
       return ok ? 'ACK|' + id : 'ERR|storage';
+    },
+    // Starting point without re-sending a whole day: b256 is the database's fingerprint of this date in 256 groups
+    // (capture/seed.py). Page rows in groups that match the database count as already sent; the other groups are
+    // sent on the next extract. Returns SEED|date|gender|pageGames|matchedRows|groupsThatDiffer.
+    async seed({ date, gender, b256 }) {
+      const p = await loadDay(date, gender);
+      if (typeof p === 'string') return p;
+      const db = {}; for (let i = 0; i < b256.length; i += 6) db[b256.slice(i, i + 2)] = b256.slice(i + 2, i + 6);
+      const bk = bucketsOf(p.games.values()), diff = [...new Set([...Object.keys(bk), ...Object.keys(db)])].filter(b => (bk[b] ? fnv(bk[b].join('\n')).slice(0, 4) : null) !== (db[b] || null)).sort();
+      const sent = load(LS_SENT), seen = load(LS_TEAMS), k = gender + '|' + date, rows = {};
+      let n = 0;
+      for (const [, row] of p.games) { const gk = row.split('|')[1]; if (!diff.includes(gk.slice(0, 2))) { rows[gk] = row; n++; for (const f of [row.split('|')[2], row.split('|')[4]]) if (/^[0-9a-f]{8}$/.test(f)) seen[f] = 1; } }
+      sent[k] = rows; day = { k, diff, p, at: Date.now() };
+      return save(LS_SENT, sent) && save(LS_TEAMS, seen) ? ['SEED', date, gender, p.games.size, n, diff.join(',')].join('|') : 'ERR|storage';
+    },
+    // Database games in the groups that differ (capture/seed.py --keys): marked as sent with a placeholder so the
+    // next extract re-sends them if they are still on MaxPreps, or sends R| if they are gone.
+    seedKeys({ date, gender, keys }) {
+      const k = gender + '|' + date, sent = load(LS_SENT);
+      if (!day || day.k !== k || !sent[k]) return 'ERR|run seed() for this date first';
+      for (const gk of keys) if (!(gk in sent[k])) sent[k][gk] = '?';
+      return save(LS_SENT, sent) ? 'SEEDKEYS|' + date + '|' + gender + '|' + keys.length : 'ERR|storage';
     },
     // the last batch this browser marked as sent; the run compares it with the database's captures
     state() { return 'STATE|' + (localStorage.getItem('vype_last_ack') || 'none') + '|' + Object.keys(load(LS_SENT)).length + ' dates|' + Object.keys(load(LS_TEAMS)).length + ' teams'; },

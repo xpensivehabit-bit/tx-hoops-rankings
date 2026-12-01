@@ -3,7 +3,8 @@
 Usage: python3 ingest.py <db.sqlite> <capture.txt> [<capture.txt> ...]
 
 A capture file is the extractor's header line followed by each chunk exactly as the
-browser returned it (rows, then the C|i|n|fnv check line). Every chunk is checked
+browser returned it (rows, then the C|i|n|fnv check line). R|gameKey rows (delta captures) mark a game
+this browser sent before for this date that MaxPreps no longer lists. Every chunk is checked
 against its fingerprint before anything is written; one bad chunk rejects the file.
 """
 import sqlite3, sys, datetime, json, pathlib
@@ -76,7 +77,8 @@ def parse_capture(text: str):
     games = [r.split('|') for r in rows if r.startswith('G|')]
     teams = [r.split('|') for r in rows if r.startswith('T|')]
     unresolved = [r.split('|') for r in rows if r.startswith('U|')]
-    other = [r for r in rows if not r[:2] in ('G|', 'T|', 'U|')]
+    gone = [r.split('|')[1] for r in rows if r.startswith('R|')]
+    other = [r for r in rows if not r[:2] in ('G|', 'T|', 'U|', 'R|')]
     if other:
         raise CaptureError(f'unknown row: {other[0]}')
     if len(games) != header['n_rows'] or len(teams) != header['n_teams']:
@@ -87,7 +89,7 @@ def parse_capture(text: str):
     for g in games:
         if len(g) != 7:
             raise CaptureError(f'bad game row: {"|".join(g)}')
-    return header, games, teams, unresolved
+    return header, games, teams, unresolved, gone
 
 
 def side(field):
@@ -103,7 +105,7 @@ def to_int(s):
 
 def ingest(db_path, cap_path):
     text = pathlib.Path(cap_path).read_text(encoding='utf-8')
-    header, games, teams, unresolved = parse_capture(text)
+    header, games, teams, unresolved, gone = parse_capture(text)
     mm, dd, yy = header['date'].split('/')
     gdate = f'{yy}-{mm}-{dd}'
     gender = header['gender']
@@ -140,6 +142,14 @@ def ingest(db_path, cap_path):
                 if gk not in on_page:
                     con.execute('UPDATE games SET removed=1, last_changed=? WHERE game_key=?', (now, gk))
                     con.execute('INSERT INTO game_changes VALUES (?,?,?,?,?)', (gk, now, 'present', 'removed from scoreboard', header['batch_id']))
+        removed = 0
+        for gk in gone:
+            # only while the game is still filed under this date: a game MaxPreps moved to another date is
+            # updated by that date's capture and must not be removed here
+            if con.execute('SELECT 1 FROM games WHERE game_key=? AND gender=? AND game_date=? AND removed=0', (gk, gender, gdate)).fetchone():
+                con.execute('UPDATE games SET removed=1, last_changed=? WHERE game_key=?', (now, gk))
+                con.execute('INSERT INTO game_changes VALUES (?,?,?,?,?)', (gk, now, 'present', 'removed from scoreboard', header['batch_id']))
+                removed += 1
         for _, gk, ks in unresolved:
             con.execute('INSERT OR REPLACE INTO game_unresolved VALUES (?,?,?)', (gk, ks, now))
         keys = [r[0] for r in con.execute('SELECT game_key FROM games WHERE gender=? AND game_date=? AND removed=0', (gender, gdate))]
@@ -149,7 +159,7 @@ def ingest(db_path, cap_path):
                     (header['batch_id'], gender, gdate, now, header['mode'], header['page_games'], header['summary_count'],
                      len(games), len(teams), header['keys_fnv'], db_fnv, complete, str(cap_path)))
     con.close()
-    return dict(batch=header['batch_id'], gender=gender, date=gdate, added=added, changed=changed,
+    return dict(batch=header['batch_id'], gender=gender, date=gdate, added=added, changed=changed, removed=removed,
                 teams_new=len(teams), page_games=header['page_games'], db_games=len(keys), complete=bool(complete))
 
 

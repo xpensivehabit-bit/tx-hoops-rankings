@@ -25,12 +25,27 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
    (it installs `window.__vype`). It returns `ready|STATE|<last_ack>|...`.
 3. **Plan.** `python3 capture/plan.py data/master_games.sqlite <last_ack>`
    - First line `SYNC|reset`: run `__vype.reset()` in the tab before anything else (the browser remembers
-     a batch the database never received, so everything is sent again).
+     a batch the database never received). Then, instead of re-sending whole days, **seed** each job's date
+     before its extract, in this order (keys only ever come from `seed.py`, never typed by hand):
+     1. `python3 capture/seed.py data/master_games.sqlite <date> <gender>` → the database's fingerprint (b256).
+     2. `await __vype.seed({date, gender, b256: '<that output>'})` → `SEED|date|gender|pageGames|matched|groups`.
+     3. If `groups` is not empty: `python3 capture/seed.py data/master_games.sqlite <date> <gender> --keys <groups>`
+        → a JSON list; pass it as `__vype.seedKeys({date, gender, keys: <list>})` → `SEEDKEYS|...`.
+        (A long list can be joined into one string and split in the call with `.match(/.{12}/g)`.)
+     4. Then the job's `extract` (delta) as below, within 5 minutes so it reuses the day `seed` loaded.
+     Only the groups that differ from the database are sent, and games gone from MaxPreps come back as `R|`.
    - Each following line is a job: `<date> <gender> <delta|full> <reason>`, in the order to do them.
 4. **For each job, in order:**
    1. `await __vype.extract({date: '<date>', gender: '<gender>', full: <true if full>})` → a header line
-      `H|batch|date|gender|pageGames|summaryCount|gameRows|teamRows|chunks|mode|keysFnv`.
+      `H|batch|date|gender|pageGames|summaryCount|gameRows|teamRows|chunks|mode|keysFnv|slices=N`.
       - `ERR|...` → stop the run (see ground rules).
+      - **Busy days.** A MaxPreps scoreboard page shows at most 500 games. When a date has 500, the extractor
+        loads it again one section at a time (`slices=N`, N section pages ~1 s apart) and joins them; it
+        returns `ERR|...` if a section is itself at 500 or the sections miss a statewide game. `slices=0` is a
+        normal day. On a busy day `summaryCount` stays 500 and `pageGames` is the real count; that's expected.
+      - Delta captures also carry `R|<gameKey>` rows for games the browser sent before that are no longer on
+        the date's scoreboard; `ingest.py` marks them removed (only while the game is still filed under that
+        date, so a game MaxPreps moved to another day is updated there instead).
    2. Write the header as the first line of `snapshots/<YYYY-MM-DD>/<gender>_<batch>.txt`.
    3. For `i` = 0 … chunks−1: run `__vype.chunk(i)` and append its text, unchanged, to that file
       (a quoted heredoc such as `cat >> FILE <<'EOF_CHUNK'` keeps every character). Then run
@@ -42,8 +57,8 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
       - `complete: false` means the database and the page disagree about which games exist that day.
         Do the same job once more with `full: true` right away.
    5. Only after a clean ingest: `__vype.ack('<batch>')` → `ACK|<batch>`.
-   6. **No row budget:** do every job the planner lists, every run: yesterday, the 5-day recheck
-      (the 5 days before yesterday) and any waiting dates. Never defer a job to the next run for size.
+   6. **No row budget:** do every job the planner lists, every run: yesterday, the 13-day recheck
+      (the 13 days before yesterday) and any waiting dates. Never defer a job to the next run for size.
 5. **Export, rate and save.** `python3 capture/export.py data/master_games.sqlite data`, then rebuild the
    ratings and the rankings page's data:
    ```

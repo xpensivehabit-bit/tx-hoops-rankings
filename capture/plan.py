@@ -10,7 +10,7 @@ import sqlite3, sys, datetime, argparse
 
 SEASON_START = datetime.date(2026, 10, 1)   # first date to backfill (empty dates cost one page view)
 SEASON_END = datetime.date(2027, 3, 15)     # after the UIL state tournament
-RECHECK_DAYS = 6   # yesterday (new date) + the 5 days before it (recheck for late scores)
+RECHECK_DAYS = 14  # yesterday (new date) + the 13 days before it (recheck for late scores, changes, removals)
 
 ap = argparse.ArgumentParser()
 ap.add_argument('db'); ap.add_argument('last_ack')
