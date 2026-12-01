@@ -83,7 +83,7 @@ footer{color:var(--mute);font-size:13px}
   <optgroup label="UIL class"><option value="6a">6A</option><option value="5a">5A</option><option value="4a">4A</option><option value="3a">3A</option><option value="2a">2A</option><option value="1a">1A</option></optgroup>
   <option value="private">Private schools</option>
  </select></label>
- <label class="fld" id="mf"><span>Metro</span><select id="sm"><option value="">All of Texas</option><option value="houston">Houston area</option><option value="dfw">DFW</option><option value="austin">Austin area</option><option value="sanantonio">San Antonio area</option></select></label>
+ <label class="fld" id="mf"><span>Metro</span><select id="sm"><option value="">All of Texas</option><option value="houston">Houston</option><option value="dfw">DFW</option><option value="austin">Austin</option><option value="sanantonio">San Antonio</option></select></label>
  <label class="fld" id="ff"><span id="fl">Filter</span><select id="f1"></select></label>
  <label class="fld"><span>Search for a team</span><input id="q" type="search" placeholder="Team or city"></label>
  <button class="how" id="how" aria-pressed="false">How it works</button>
@@ -96,10 +96,10 @@ footer{color:var(--mute);font-size:13px}
 const UIL=['6A','5A','4A','3A','2A','1A'];
 const VIEWS=['state','6a','5a','4a','3a','2a','1a','private','about'];
 // slug: [metro value in the data, title, subtitle, phrase in the team panel]
-const METROS={houston:['Houston','Houston area','Full Houston metro','the Houston area'],
-  dfw:['DFW','Dallas–Fort Worth','Dallas and Fort Worth metro','Dallas–Fort Worth'],
-  austin:['Austin','Austin area','Austin metro','the Austin area'],
-  sanantonio:['San Antonio','San Antonio area','San Antonio metro','the San Antonio area']};
+const METROS={houston:['Houston','Houston','Full Houston Metro','Houston'],
+  dfw:['DFW','Dallas–Fort Worth','Dallas and Fort Worth Metro','Dallas–Fort Worth'],
+  austin:['Austin','Austin','Austin Metro','Austin'],
+  sanantonio:['San Antonio','San Antonio','San Antonio Metro','San Antonio']};
 const METRO_BY_KEY=Object.fromEntries(Object.values(METROS).map(m=>[m[0],m]));
 const S={g:'boys',v:'state',m:'',last:'state',q:'',f1:'',n:50,meta:null,data:{},games:{}};
 const $=id=>document.getElementById(id);
