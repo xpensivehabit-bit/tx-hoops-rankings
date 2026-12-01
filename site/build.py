@@ -13,6 +13,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'site/data'
 sys.path.insert(0, str(ROOT / 'ratings'))
 import model  # noqa: E402
+sys.path.insert(0, str(ROOT / 'directory'))
+import metros  # noqa: E402
 
 UIL = ['6A', '5A', '4A', '3A', '2A', '1A']
 TEAM_COLS = ['key', 'name', 'city', 'class', 'district', 'region', 'metro', 'county', 'rank_state', 'rank_class',
@@ -181,7 +183,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     infos = {g: build(g) for g in ('boys', 'girls')}
     meta = {'generated': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes'),
-            'model': {k: v for k, v in model.DEFAULTS.items()}, 'uil_classes': UIL, 'metros': ['Houston', 'DFW', 'Austin', 'San Antonio'],
+            'model': {k: v for k, v in model.DEFAULTS.items()}, 'uil_classes': UIL, 'metros': ['Houston', 'DFW', 'Austin', 'San Antonio'] + sorted(set(metros.LABELS.values()) - {'Houston', 'DFW', 'Austin', 'San Antonio'}),
             **{g: infos[g] for g in infos}}
     bt = ROOT / 'ratings/backtest_latest.json'
     if bt.exists():

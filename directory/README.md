@@ -12,15 +12,20 @@
 | `uil_2026_28.csv` | Conference, enrollment and basketball district for every UIL school | `Alpha_26-28.pdf` from uiltexas.org/alignments, parsed by `parse_uil.py` |
 | `tea_directory.csv` | Every public and charter campus with city and county | TEA AskTED "Download School and District Data File" |
 | `census_place_by_county.txt` | Texas places and their counties (fallback) | Census 2020 national_place_by_county2020.txt |
+| `snapshots/directory/maxpreps_metros_2025-26.txt` | MaxPreps metro (DMA) of every Texas school on the 2025–26 metro basketball rankings | read in the built-in browser from `/tx/dma/<metro>/basketball/25-26/rankings/`, fingerprint-verified |
 | `snapshots/directory/maxpreps_2025-26.txt` | MaxPreps school id, city and name for every Texas team on the 2025–26 rankings lists | `capture/directory.js` in the built-in browser, fingerprint-verified |
 
 ## Rules
-- **Metros** (OMB Bulletin 23-01, July 2023): Houston = Austin, Brazoria, Chambers, Fort Bend, Galveston,
-  Harris, Liberty, Montgomery, San Jacinto, Waller. DFW = Collin, Dallas, Denton, Ellis, Hunt, Johnson,
-  Kaufman, Parker, Rockwall, Tarrant, Wise (Dallas and Fort Worth are one metro). Austin (Austin-Round
-  Rock-San Marcos) = Bastrop, Caldwell, Hays, Travis, Williamson. San Antonio (San Antonio-New Braunfels) =
-  Atascosa, Bandera, Bexar, Comal, Guadalupe, Kendall, Medina, Wilson. Austin and San Antonio were added on
-  Dec 1, 2026 by setting the metro on the existing `schools.csv` rows; the next full build gives the same result.
+- **Metros** are MaxPreps' 18 Texas metros (its "Metros" filter: Abilene, Amarillo, Austin, Beaumont, Corpus
+  Christi, Dallas (shown as DFW), El Paso, Harlingen, Houston, Laredo, Lubbock, Odessa, San Angelo, San Antonio,
+  Tyler, Victoria, Waco, Wichita Falls & Lawton (shown as Wichita Falls)). `directory/metros.py` puts a school in
+  the metro whose 2025–26 MaxPreps basketball rankings list it (`snapshots/directory/maxpreps_metros_2025-26.txt`).
+  Schools listed under two metros, or not listed (new or unranked last season), get the metro most of their
+  county's listed schools are in; none = no metro (mostly the Texarkana and Shreveport TV markets, which MaxPreps
+  doesn't list for Texas). `python3 directory/metros.py` re-sets only the metro column of `schools.csv`;
+  `build.py` does the same at the end of a full build. Switched from the OMB county-based Houston, DFW, Austin and
+  San Antonio metros on Dec 1, 2026 (no school left those four; they gained the schools MaxPreps adds around them).
+  The OMB lists in `geo.py` are still used to score name matches.
 - **County** comes from the school's mailing city (majority county of that city's ISD high-school campuses).
 - **Region** is the UIL region implied by the district number (1–8 I, 9–16 II, 17–24 III, 25–32 IV).
 - **Private/Other** = not a UIL member (TAPPS, SPC, TCAL, homeschool and similar). Their own leagues come next.

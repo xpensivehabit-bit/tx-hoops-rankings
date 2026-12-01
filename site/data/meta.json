@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T13:27+00:00",
+ "generated": "2026-12-01T16:14+00:00",
  "model": {
   "cap": 30.0,
   "half_life": 31.0,
@@ -19,7 +19,21 @@
   "Houston",
   "DFW",
   "Austin",
-  "San Antonio"
+  "San Antonio",
+  "Abilene",
+  "Amarillo",
+  "Beaumont",
+  "Corpus Christi",
+  "El Paso",
+  "Harlingen",
+  "Laredo",
+  "Lubbock",
+  "Odessa",
+  "San Angelo",
+  "Tyler",
+  "Victoria",
+  "Waco",
+  "Wichita Falls"
  ],
  "boys": {
   "gender": "boys",

@@ -1,7 +1,8 @@
 # VYPE Texas high school basketball rankings
 
 An internal VYPE tool for Texas boys and girls basketball rankings, filterable statewide, by metro
-(Houston metro, DFW metro with Dallas and Fort Worth combined, Austin metro, San Antonio metro) and by class (6A–1A, private schools).
+(the 18 Texas metros MaxPreps uses: Houston, DFW with Dallas and Fort Worth combined, Austin, San Antonio and 14 more)
+and by class (6A–1A, private schools).
 
 ## What's here now: the game database
 - `data/master_games.sqlite`: every Texas varsity boys and girls game from the MaxPreps scoreboard,
