@@ -68,6 +68,10 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
    python3 site/build.py
    ```
    If any of these fails, still commit and push the capture, skip step 6, and say so in the report.
+   Team names on the rankings page link to each school's MaxPreps boys or girls page (the `mp` column
+   `site/build.py` adds from `snapshots/directory/maxpreps_<season>.txt`). This is a permanent part of the page:
+   `build.py` stops with `MaxPreps school links: only N found` rather than publish data without them. Treat that
+   like any other build failure (skip step 6, report it).
    Commit `data/`, `snapshots/` and `site/data/` with a message like `Capture 11/28: +612 games, 14 late scores` and push:
    `git -c push.negotiate=true push origin main`. If the push is rejected because `main` moved, run
    `git fetch --depth=50 origin main` and `git diff --name-only HEAD...origin/main`: if none of the new

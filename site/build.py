@@ -110,12 +110,15 @@ def maxpreps_paths():
     # team key -> 'city-slug/team-slug' from the newest verified MaxPreps school list (snapshots/directory);
     # the page links a team name to https://www.maxpreps.com/tx/<path>/basketball/ (girls: .../basketball/girls/),
     # MaxPreps' current-season team page
-    files = sorted((ROOT / 'snapshots/directory').glob('maxpreps_*.txt'))
+    # (school lists are named maxpreps_<season>.txt; other maxpreps_* snapshots, like the metro list, are skipped)
+    files = sorted((ROOT / 'snapshots/directory').glob('maxpreps_[0-9][0-9][0-9][0-9]-[0-9][0-9].txt'))
     out = {}
     for l in open(files[-1], encoding='utf-8') if files else []:
         p = l.rstrip('\n').split('|')
         if p[0] == 'D' and len(p) >= 4:
             out[p[1]] = p[2] + '/' + p[3]
+    if len(out) < 1000:   # the links are a permanent part of the page: never publish without them
+        raise SystemExit(f'MaxPreps school links: only {len(out)} found in {files[-1] if files else "no file"}')
     return out
 
 
