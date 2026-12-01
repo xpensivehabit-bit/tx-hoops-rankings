@@ -1,0 +1,127 @@
+H|b11302026-mx4nvnhr|11/30/2026|boys|52|52|52|71|1|delta|8cb1b267
+T|0fc8c45f|Anderson-Shiro
+T|58adcc7e|Mumford
+T|435246ce|Fort Bend Hightower
+T|82c030b7|Milby
+T|0f51b0ba|Churchill
+T|9f0439a3|Jay
+T|3de0639a|Sam Houston
+T|bf989c19|Clark
+T|c33f108a|Calhoun
+T|a0623466|St. Joseph
+T|1cdb7c94|Southside
+T|f1d55a57|Colmesneil
+T|83332060|Temple
+T|49748ca3|Mesquite
+T|b510c55b|Dickinson
+T|4a5796c8|Shadow Creek
+T|6128279b|Vidor
+T|4a31a92c|Nederland
+T|97f20acf|Lee
+T|3704f627|Sam Rayburn
+T|2f197e09|Byron Nelson
+T|b6c18ae1|Prosper
+T|5e20feac|Bowie
+T|251bc135|Hendrickson
+T|5d10452b|George Ranch
+T|bfd82b89|Iowa Colony
+T|201fc6a6|Fort Worth THESA
+T|e21a2b35|Burleson
+T|8d1b6371|Ranchview
+T|775f0480|Cypress Woods
+T|d6fb5a7a|Tomball Memorial
+T|9820a607|DaVinci Academy
+T|cc925715|New Braunfels Thunder
+T|af192c07|TMI-Episcopal
+T|cc3f7c5d|Harvest Christian Academy
+T|ca34546f|Holy Cross Christian Academy
+T|c8215255|Cambridge
+T|d1ad237b|Clariden
+T|911e2af7|Shady Acres Christian
+T|ca943d19|Humble Christian
+T|36804062|Tomas
+T|b77331da|Alvin
+T|cc57c665|Temple Christian
+T|ff1dc48d|Covenant Classical
+T|0664c05c|Crowell
+T|cc926ee0|Harmony Science Academy
+T|a259e4ba|Headwaters
+T|9426bc41|Cypress Falls
+T|db922f92|Stratford
+T|9b751eeb|Hampton Prep
+T|19f27531|Newman International Academy
+T|c280124c|Memorial
+T|fce7a00a|Little Elm
+T|562eeaea|Bishop Dunne
+T|d81fbe77|Pearce
+T|761e1afd|Lovejoy
+T|ca1c2e5b|Stafford
+T|2bcf80ae|Worthing
+T|eb2ac5c9|Yavneh Academy
+T|d03e1aaf|Madison
+T|d919ca8f|Lincoln
+T|d3ebefce|Macedonian Christian
+T|894a6b47|CCCA
+T|7e9cfeac|McCauley Christian Academy
+T|c1c0147d|Weatherford Express HomeSchool
+T|8e9ef470|Diamond Hill-Jarvis
+T|5437577b|XDOT Academy
+T|33fda530|JP Academy
+T|d566da84|BCHA
+T|a374176c|Founders Classical Academy
+T|b8ba8e6a|Marine Military Academy
+G|ebc8b874be3e|0fc8c45f||58adcc7e||M
+G|0b6bd4c65754|435246ce||82c030b7||M
+G|95f6e0b121ca|0f51b0ba|54|9f0439a3|66|F
+G|60b04becd3d7|3de0639a|37|bf989c19|50|F
+G|88baadfc2245|c33f108a||a0623466||M
+G|bb3f4738c711|69866610|46|1cdb7c94|43|F
+G|9ef418acbb32|f1d55a57|47|2ed1fb6f|71|F
+G|185cb900807d|83332060|67|49748ca3|75|F
+G|4ad52cd31827|584d6af3|71|6c332af2|67|F
+G|c0095ad58243|b510c55b|78|4a5796c8|86|F
+G|c9f4abebd7fe|6128279b||4a31a92c||M
+G|94647e4fd70a|97f20acf|62|3704f627|40|F
+G|b964a0ee25b8|2f197e09||b6c18ae1||M
+G|b8e545187d7b|5e20feac|63|251bc135|54|F
+G|c9df1bc2b583|5d10452b|73|bfd82b89|84|F
+G|8a93c2735f3a|789565ee||9aec9c81||M
+G|baa0b75377db|201fc6a6|58|5848b61f|62|F
+G|c24d11653228|e21a2b35|31|8d1b6371|28|F
+G|e714add77724|775f0480|42|d6fb5a7a|52|F
+G|ec6c537aa33b|9820a607||cc925715||M
+G|39122d2f9614|e73f31cb||c8494ffc||M
+G|ba1b7a788eb5|23bae8a4|36|af192c07|52|F
+G|237934b9d1ff|626b31ef|60|5656a487|30|F
+G|7d9c6b6b8f8c|cc3f7c5d||ca34546f||M
+G|e411981aa3d3|c8215255||d1ad237b||M
+G|4fd4e37c9912|911e2af7|47|ca943d19|88|F
+G|3a981600b983|36804062|55|b77331da|67|F
+G|1cee92c5fcb7|cc57c665||ff1dc48d||M
+G|f75658e0d8dc|4fc9dcd1||0664c05c||M
+G|2a137f0fc8fe|8109dbc0|70|c5502889|49|F
+G|ea188d3a7b7d|cc926ee0|48|a259e4ba|13|F
+G|11bfd54e87c1|u:Great Hearts Invictus||u:BACHS||M
+U|11bfd54e87c1|511f19ae,48cf6a62
+G|ddda1e7415a6|9426bc41|68|db922f92|50|F
+G|f0df5ed95c42|9b751eeb||19f27531||M
+G|5c735dd0ab49|c280124c|62|fce7a00a|59|F
+G|b4a45f27b6cc|562eeaea|73|13a06156|50|F
+G|cd5be42ba361|6712f4de||7b7cf448||M
+G|8de940385bde|d81fbe77||761e1afd||M
+G|ecb7b6c1e73b|5ce3c70f|33|fe87bfbf|42|F
+G|922d308a6418|ca1c2e5b||2bcf80ae||M
+G|3a214491c836|de8433ff|60|9f4807d3|27|F
+G|5e4e5364b18f|eb2ac5c9|38|17439ec8|93|F
+G|4b34263da831|u:Varsity Opponent||u:ACPA||M
+U|4b34263da831|f2e55ea5,23bae8a4
+G|2e0e4178c468|d03e1aaf|49|d919ca8f|68|F
+G|e5e0c094e557|4d7f84d4||d3ebefce||M
+G|b78b03b34dca|894a6b47|62|7e9cfeac|38|F
+G|75457d2375fc|c1c0147d|22|8e9ef470|61|F
+G|0e1e7e72f661|5437577b|62|33fda530|73|F
+G|b78851685a59|c0580ae6||5a24d50b||M
+G|a85d72b9312a|23bae8a4|39|d566da84|67|F
+G|1d429c644a46|23bae8a4|32|a374176c|65|F
+G|a0b68de12b21|b8ba8e6a|86|23bae8a4|4|F
+C|0|125|4f483b2a

@@ -64,7 +64,7 @@ de239b8c,Antonian Prep,girls,2026-11-29T21:57:07+00:00
 7d617fa3,Aquilla,girls,2026-11-29T23:25:54+00:00
 ed6ae34a,Aransas Pass,boys girls,2026-11-29T15:52:32+00:00
 60f6eb5b,Archer City,boys girls,2026-11-29T15:52:32+00:00
-c45343b8,Argyle,girls,2026-11-29T21:53:01+00:00
+c45343b8,Argyle,girls boys,2026-11-29T21:53:01+00:00
 a3b2bfa5,Arkansas,girls,2026-11-29T23:25:54+00:00
 8b5e5d6e,Arlington,boys girls,2026-11-29T15:52:32+00:00
 dae28d52,Arlington Heights,boys girls,2026-11-29T15:52:32+00:00
@@ -102,7 +102,7 @@ ca880000,BUCS,boys,2026-11-29T23:55:03+00:00
 4b3ff685,Baird,boys girls,2026-11-29T15:52:32+00:00
 4e548a7b,Ball,boys girls,2026-11-29T15:52:32+00:00
 eb88bc23,Ballinger,girls,2026-11-29T21:57:07+00:00
-7188d0d0,Balmorhea,girls,2026-11-29T21:53:01+00:00
+7188d0d0,Balmorhea,girls boys,2026-11-29T21:53:01+00:00
 c13df5f7,Bandera,boys,2026-11-29T22:00:58+00:00
 6432597b,Banff,boys,2026-11-29T22:07:32+00:00
 28ca721b,Bangs,boys girls,2026-11-29T15:52:32+00:00
@@ -392,7 +392,7 @@ fafabf5a,Corrigan-Camden,boys girls,2026-11-29T15:52:32+00:00
 a76f232f,Covenant Academy,boys,2026-11-29T23:20:12+00:00
 626b31ef,Covenant Christian,boys,2026-11-29T22:07:45+00:00
 bf457af0,Covenant Christian,girls,2026-11-29T21:59:11+00:00
-ff1dc48d,Covenant Classical,girls,2026-11-29T21:57:07+00:00
+ff1dc48d,Covenant Classical,girls boys,2026-11-29T21:57:07+00:00
 de7c2e5c,Covington,girls boys,2026-11-29T21:59:11+00:00
 fcaf3aa2,Crandall,girls boys,2026-11-29T21:53:01+00:00
 46fbf069,Crane,boys girls,2026-11-29T15:52:32+00:00
@@ -444,7 +444,7 @@ b0a62eec,Dallas Lutheran,boys,2026-11-29T23:23:51+00:00
 ce7eb6a1,Darrouzett,boys,2026-11-30T00:08:46+00:00
 28a16c58,DasCHE,boys,2026-11-29T23:20:12+00:00
 032ffe24,Davenport,girls boys,2026-11-29T21:59:11+00:00
-34cc3bac,Dawson,girls,2026-11-29T21:53:01+00:00
+34cc3bac,Dawson,girls boys,2026-11-29T21:53:01+00:00
 4eedaac9,Dawson,boys,2026-11-29T15:52:32+00:00
 6caf1d5c,Dawson,girls,2026-11-29T21:57:07+00:00
 c4980880,Dayton,boys girls,2026-11-29T15:52:32+00:00
@@ -535,7 +535,7 @@ c2f0d976,Eula,boys girls,2026-11-29T15:52:32+00:00
 d39669d9,Eustace,boys girls,2026-11-29T15:52:32+00:00
 4a8d1ca4,Evadale,boys girls,2026-11-29T15:52:32+00:00
 0a718d53,Evant,boys girls,2026-11-29T15:52:32+00:00
-358dec34,Everman,girls,2026-11-29T21:53:01+00:00
+358dec34,Everman,girls boys,2026-11-29T21:53:01+00:00
 113f4e42,Excel Christian Academy,boys,2026-11-29T22:04:53+00:00
 c1d56df6,FBCHA,boys,2026-11-29T22:07:32+00:00
 902016bb,FFANG,boys,2026-11-29T15:52:32+00:00
@@ -710,7 +710,7 @@ afe91e8d,Hamshire-Fannett,boys,2026-11-29T15:52:32+00:00
 60438c1b,Hanks,girls boys,2026-11-29T21:59:11+00:00
 d4d55598,Hanna,boys girls,2026-11-29T15:52:32+00:00
 f7cc388c,Happy,girls,2026-11-29T21:57:07+00:00
-5aa06945,Hardin,girls,2026-11-29T21:53:01+00:00
+5aa06945,Hardin,girls boys,2026-11-29T21:53:01+00:00
 8a8898e5,Hardin-Jefferson,boys,2026-11-29T15:52:32+00:00
 49ea89c0,Hargrave,girls,2026-11-29T21:57:07+00:00
 ecf0443b,Hargrave Military Academy,boys,2026-11-29T23:30:21+00:00
@@ -771,7 +771,7 @@ d15c6397,Highlands,girls boys,2026-11-29T21:57:07+00:00
 b263cbe9,Hill,boys,2026-11-29T23:19:03+00:00
 c7bd91eb,Hill Country Christian,boys,2026-11-29T23:20:12+00:00
 87aaab39,Hill Country Knights,boys,2026-11-29T23:23:51+00:00
-a3bd01c9,Hillcrest,girls,2026-11-29T21:53:01+00:00
+a3bd01c9,Hillcrest,girls boys,2026-11-29T21:53:01+00:00
 1b393966,Hillgrove,boys,2026-11-29T21:53:46+00:00
 cd50b7d5,Hillsboro,boys girls,2026-11-29T15:52:32+00:00
 0266834d,Hitchcock,girls boys,2026-11-29T21:55:00+00:00
@@ -868,13 +868,13 @@ c26b14da,Istrouma,boys,2026-11-29T21:53:46+00:00
 d09f92df,Itasca,boys girls,2026-11-29T15:52:32+00:00
 e13b160e,JCSA,boys,2026-11-29T23:55:03+00:00
 540aeaad,JLVUP,boys,2026-11-29T23:18:40+00:00
-33fda530,JP Academy,girls,2026-11-29T23:25:54+00:00
+33fda530,JP Academy,girls boys,2026-11-29T23:25:54+00:00
 155dc05e,JS Clark Leadership Academy,boys girls,2026-11-29T15:52:32+00:00
 e67a87db,Jacksboro,boys girls,2026-11-29T15:52:32+00:00
 57767bc9,Jacksonville,boys girls,2026-11-29T15:52:32+00:00
 2a4e4517,Jarrell,boys girls,2026-11-29T15:52:32+00:00
 47f1cbdd,Jasper,boys girls,2026-11-29T21:54:32+00:00
-9f0439a3,Jay,girls,2026-11-29T21:53:01+00:00
+9f0439a3,Jay,girls boys,2026-11-29T21:53:01+00:00
 5d2ce3f8,Jayton,girls,2026-11-29T21:59:11+00:00
 3461bb7c,Jefferson,girls boys,2026-11-29T21:59:11+00:00
 61d78e67,Jefferson,boys girls,2026-11-29T15:52:32+00:00
@@ -1140,6 +1140,7 @@ a48a5647,May,boys girls,2026-11-29T15:52:32+00:00
 f69339b5,McAllen Memorial,boys girls,2026-11-29T15:52:32+00:00
 2c5edbe3,McCallum,boys girls,2026-11-29T15:52:32+00:00
 65589a3d,McCamey,girls,2026-11-29T21:57:07+00:00
+7e9cfeac,McCauley Christian Academy,boys,2026-12-01T12:16:58+00:00
 8e64dd04,McCollum,boys girls,2026-11-29T15:52:32+00:00
 eff525bb,McDade,boys,2026-11-29T23:23:51+00:00
 7a6c6f1b,McGregor,boys girls,2026-11-29T15:52:32+00:00
@@ -1189,7 +1190,7 @@ c4fafe04,Millennium,girls,2026-11-30T00:07:08+00:00
 8abfc59f,Miller,boys girls,2026-11-29T15:52:32+00:00
 8b5b23e8,Miller Grove,boys girls,2026-11-29T15:52:32+00:00
 b5368a33,Millsap,boys girls,2026-11-29T15:52:32+00:00
-1a2f22a3,Mineola,girls,2026-11-29T21:53:01+00:00
+1a2f22a3,Mineola,girls boys,2026-11-29T21:53:01+00:00
 1ad6ac8a,Mineral Wells,boys girls,2026-11-29T15:52:32+00:00
 353d6d32,Mission,boys girls,2026-11-29T15:52:32+00:00
 c8567519,Mission Veterans Memorial,boys girls,2026-11-29T15:52:32+00:00
@@ -1618,7 +1619,7 @@ c65d657c,Somerville,boys girls,2026-11-29T15:52:32+00:00
 e2352974,Sonora,boys girls,2026-11-29T15:52:32+00:00
 f5a92668,Sotomayor,boys girls,2026-11-29T15:52:32+00:00
 8530c815,South Garland,boys,2026-11-29T15:52:32+00:00
-316a1cd0,South Grand Prairie,girls,2026-11-29T21:53:01+00:00
+316a1cd0,South Grand Prairie,girls boys,2026-11-29T21:53:01+00:00
 57adbc5a,South Hills,boys girls,2026-11-29T15:52:32+00:00
 f9ff48d2,South Houston,boys girls,2026-11-29T15:52:32+00:00
 7cb7e6a9,South Oak Cliff,boys girls,2026-11-29T15:52:32+00:00
@@ -1750,7 +1751,7 @@ d19d4a63,Timber Creek,boys girls,2026-11-29T15:52:32+00:00
 2702ded0,Tivy,boys girls,2026-11-29T15:52:32+00:00
 29547014,Tolar,girls,2026-11-29T21:59:11+00:00
 c5798446,Tom Bean,girls boys,2026-11-29T21:57:07+00:00
-36804062,Tomas,girls,2026-11-29T21:59:11+00:00
+36804062,Tomas,girls boys,2026-11-29T21:59:11+00:00
 dbe44b91,Tomball,girls,2026-11-29T21:59:11+00:00
 d6fb5a7a,Tomball Memorial,boys girls,2026-11-29T15:52:32+00:00
 08806caf,Tomball West,boys,2026-11-29T21:53:46+00:00
@@ -1863,6 +1864,7 @@ ee4981b9,Waxahachie,boys girls,2026-11-29T21:53:46+00:00
 b070e868,Wayside: Sci-Tech,boys,2026-11-29T23:20:12+00:00
 87734fb1,Weatherford,boys girls,2026-11-29T15:52:32+00:00
 cfdc0021,Weatherford Christian,boys,2026-11-29T22:00:58+00:00
+c1c0147d,Weatherford Express HomeSchool,boys,2026-12-01T12:16:58+00:00
 87e755bf,Weimar,girls,2026-11-29T21:57:07+00:00
 387fc107,Weiss,boys girls,2026-11-29T15:52:32+00:00
 cdc456d9,Wellington,girls,2026-11-29T21:59:11+00:00
@@ -1915,7 +1917,7 @@ be659aa5,Willis,boys,2026-11-29T15:52:32+00:00
 655660f8,Wilson,girls,2026-11-29T23:21:36+00:00
 4ccbc2a2,Wimberley,boys girls,2026-11-29T15:52:32+00:00
 84a25c1f,Windthorst,girls,2026-11-29T21:57:07+00:00
-40ca89fe,Wink,girls,2026-11-29T21:53:01+00:00
+40ca89fe,Wink,girls boys,2026-11-29T21:53:01+00:00
 4757941c,Winn,boys girls,2026-11-29T15:52:32+00:00
 2a6f5805,Winnsboro,girls,2026-11-29T21:57:07+00:00
 4ce9cd12,Winona,boys,2026-11-29T15:52:32+00:00
@@ -1935,7 +1937,7 @@ c3a36505,Woodville,boys girls,2026-11-29T15:52:32+00:00
 e4827d31,Wylie,boys girls,2026-11-29T15:52:32+00:00
 33e62773,Wylie East,boys,2026-11-29T21:55:15+00:00
 3fe3d3d0,Wylie Prep Academy,boys,2026-11-30T00:01:20+00:00
-5437577b,XDOT Academy,girls,2026-11-29T21:59:11+00:00
+5437577b,XDOT Academy,girls boys,2026-11-29T21:59:11+00:00
 5e83544f,YES Prep Fifth Ward,boys,2026-11-30T00:01:20+00:00
 6fce2ed8,YES Prep Northside,boys,2026-11-29T23:30:21+00:00
 d48f95a7,YES Prep Northwest,boys,2026-11-29T23:50:19+00:00

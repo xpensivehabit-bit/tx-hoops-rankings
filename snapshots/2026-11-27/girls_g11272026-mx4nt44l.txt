@@ -1,0 +1,5 @@
+H|g11272026-mx4nt44l|11/27/2026|girls|23|23|3|0|1|delta|bc77ec3f
+G|fb980f056e8e|353d6d32|26|4f5f5bf0|56|F
+G|7e30f1e774b7|293e3cd1|38|5eed7c82|56|F
+G|2e6b639d792f|42d0ed8f|82|1a6caeca|55|F
+C|0|3|6e4251a7
