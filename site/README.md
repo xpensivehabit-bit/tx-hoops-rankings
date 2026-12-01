@@ -26,7 +26,9 @@ rankings page; share it only inside VYPE.
 ## Rank movement
 `site/build.py` saves each day's ranks to `data/rank_history_<gender>.csv` (one snapshot per Central date, last 21
 days kept) and gives every team `prev_state` (its statewide rank at the last update that changed the rankings) and
-`week_state` (its statewide rank 7 days ago). The page turns those into the arrow next to each rank and the
-"Last 7 days" column for whichever view is shown (state, class, metro, private). The history was seeded on Dec 1,
+`week_state` (its statewide rank 7 days ago; kept in the data, no longer shown). The table's three rank columns are
+Texas (statewide), Metro and District, each with an arrow for its change since the last update: the page works out
+the district rank, and each team's metro and district position at the last update, by ordering teams by their
+statewide rank now and at `prev_state`. The top-three cards keep the rank and arrow for the view shown. The history was seeded on Dec 1,
 2026 from the published rankings of Nov 29 and Nov 30 and, for Nov 24-28, from the model re-run as of each day.
 
