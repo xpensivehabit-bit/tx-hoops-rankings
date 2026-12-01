@@ -1,7 +1,7 @@
 # Rankings page
 
 `site/index.html` is the VYPE Texas hoops rankings page. Dropdowns pick boys/girls and the list (statewide,
-each UIL class, private schools, Houston, DFW), with a district/class/league filter, search and a "How it works"
+each UIL class, private schools, Houston, DFW, Austin, San Antonio), with a district/class/league filter, search and a "How it works"
 note. Click a team for its game log. It holds no TABC data.
 
 `site/review/index.html` is the internal TABC check (https://claude.ai/artifact/QwTXRMKwntqyZHo5CF2yfN):
@@ -17,7 +17,7 @@ rankings page; share it only inside VYPE.
   rankings files to the Rankings tab of the VYPE Homepage (https://claude.ai/artifact/W8DynE44nf9SniH1TcsZ8K).
   That tab carries its own copy of `index.html` (paths under `hoops/`), so a change to `site/index.html`
   reaches the Homepage only when that copy is synced by hand.
-- Views are linkable: `#boys-6a`, `#girls-state-houston`, `#boys-5a-dfw`, `#girls-about` (older `#boys-houston` links still work).
+- Views are linkable: `#boys-6a`, `#girls-state-houston`, `#boys-5a-dfw`, `#boys-state-austin`, `#girls-6a-sanantonio`, `#girls-about` (older `#boys-houston` links still work).
 - To try it locally: `cd site && python3 -m http.server`, then open http://localhost:8000.
 
 ## Rank movement

@@ -3,6 +3,8 @@
 Metros follow the OMB July 2023 delineations (OMB Bulletin 23-01):
   Houston = Houston-Pasadena-The Woodlands MSA (10 counties, San Jacinto added in 2023)
   DFW     = Dallas-Fort Worth-Arlington MSA (11 counties; Dallas and Fort Worth are one metro)
+  Austin  = Austin-Round Rock-San Marcos MSA (5 counties; the metro, not Austin County, which is in Houston)
+  San Antonio = San Antonio-New Braunfels MSA (8 counties)
 City -> county comes from the TEA school directory (mailing city of every campus serving grade 12,
 weighted by campus count), with Census 2020 places as a fallback.
 """
@@ -13,6 +15,8 @@ METROS = {
                 'MONTGOMERY', 'SAN JACINTO', 'WALLER'},
     'DFW': {'COLLIN', 'DALLAS', 'DENTON', 'ELLIS', 'HUNT', 'JOHNSON', 'KAUFMAN', 'PARKER', 'ROCKWALL',
             'TARRANT', 'WISE'},
+    'Austin': {'BASTROP', 'CALDWELL', 'HAYS', 'TRAVIS', 'WILLIAMSON'},
+    'San Antonio': {'ATASCOSA', 'BANDERA', 'BEXAR', 'COMAL', 'GUADALUPE', 'KENDALL', 'MEDINA', 'WILSON'},
 }
 
 

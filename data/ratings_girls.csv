@@ -6,11 +6,11 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 5,4,3,Southlake Carroll,Southlake,6A,4-6A,I,DFW,Tarrant,27.78,7.84,9,0,9,26.8,fbce2bd4
 6,5,,Tyler Legacy,Tyler,6A,10-6A,II,,Smith,27.49,10.62,8,1,9,27.2,67e3cacb
 7,6,3,Klein Collins,Spring,6A,15-6A,II,Houston,Harris,26.92,11.53,10,2,12,23.4,440703e6
-8,7,,Taft,San Antonio,6A,29-6A,IV,,Bexar,26.72,8.82,11,1,12,32.9,bfd4ea38
+8,7,1,Taft,San Antonio,6A,29-6A,IV,San Antonio,Bexar,26.72,8.82,11,1,12,32.9,bfd4ea38
 9,8,4,King,Houston,6A,17-6A,III,Houston,Harris,26.53,14.78,11,1,12,18.2,f574c035
 10,9,4,Duncanville,Duncanville,6A,11-6A,II,DFW,Dallas,26.17,18.54,8,3,11,13.9,556cde7f
-11,2,,Anderson,Austin,5A,24-5A,III,,Travis,25.81,6.62,14,0,14,25.6,65454546
-12,10,,Westlake,Austin,6A,25-6A,IV,,Travis,25.77,18.26,9,1,10,12.5,001aabf6
+11,2,1,Anderson,Austin,5A,24-5A,III,Austin,Travis,25.81,6.62,14,0,14,25.6,65454546
+12,10,2,Westlake,Austin,6A,25-6A,IV,Austin,Travis,25.77,18.26,9,1,10,12.5,001aabf6
 13,1,5,Sunnyvale,Sunnyvale,4A,13-4A,II,DFW,Dallas,25.7,7.55,7,0,7,35.6,7deffa9d
 14,11,,Chaparral,Killeen,6A,12-6A,II,,Bell,25.6,13.34,9,1,10,18.0,04bf0891
 15,12,5,Fort Bend Elkins,Missouri City,6A,21-6A,III,Houston,Fort Bend,24.9,13.9,10,0,10,16.1,f1ff28b5
@@ -20,11 +20,11 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 19,15,6,Manvel,Manvel,6A,19-6A,III,Houston,Brazoria,24.32,15.16,9,3,12,17.1,f499e413
 20,16,7,Cypress Woods,Cypress,6A,16-6A,II,Houston,Harris,24.3,10.62,11,2,13,18.0,775f0480
 21,17,,Weslaco,Weslaco,6A,31-6A,IV,,Hidalgo,24.06,9.61,9,1,10,26.1,c56f03d1
-22,18,,Wagner,San Antonio,6A,27-6A,IV,,Bexar,23.79,15.45,8,1,9,16.9,c4703c75
+22,18,2,Wagner,San Antonio,6A,27-6A,IV,San Antonio,Bexar,23.79,15.45,8,1,9,16.9,c4703c75
 23,19,7,Wakeland,Frisco,6A,5-6A,I,DFW,Collin,23.77,16.75,11,3,14,10.6,5e9a169e
-24,20,,Steele,Cibolo,6A,27-6A,IV,,Bexar,23.41,15.17,6,3,9,10.0,dd7f6cd3
+24,20,3,Steele,Cibolo,6A,27-6A,IV,San Antonio,Bexar,23.41,15.17,6,3,9,10.0,dd7f6cd3
 25,3,,Rowe,Mcallen,5A,31-5A,IV,,Hidalgo,23.19,7.82,9,2,11,29.3,9684836a
-26,4,,Boerne,Boerne,5A,26-5A,IV,,Kendall,22.85,7.4,7,0,7,27.0,314a23ff
+26,4,4,Boerne,Boerne,5A,26-5A,IV,San Antonio,Kendall,22.85,7.4,7,0,7,27.0,314a23ff
 27,21,8,Bell,Hurst,6A,8-6A,I,DFW,Tarrant,22.82,2.56,12,0,12,33.2,786208bd
 28,22,9,Plano West,Plano,6A,7-6A,I,DFW,Collin,22.52,0.74,6,0,6,40.3,25d7c03e
 29,1,8,Houston Christian,Houston,Private (unverified),,,Houston,Harris,22.48,17.37,7,0,7,15.2,5e99d711
@@ -32,35 +32,35 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 31,24,9,Barbers Hill,Mt Belvieu,6A,18-6A,III,Houston,Chambers,22.28,13.22,9,4,13,10.9,d874e33f
 32,1,11,Greenhill,Addison,SPC,,,DFW,Dallas,22.09,12.33,7,1,8,13.6,343c815e
 33,2,10,CHSA HomeSchool Maroon,Houston,Private (unverified),,,Houston,Harris,21.87,5.75,14,2,16,22.1,57033f1b
-34,25,,Sotomayor,San Antonio,6A,29-6A,IV,,Bexar,21.87,11.0,8,1,9,15.7,f5a92668
+34,25,5,Sotomayor,San Antonio,6A,29-6A,IV,San Antonio,Bexar,21.87,11.0,8,1,9,15.7,f5a92668
 35,26,11,Grand Oaks,Spring,6A,13-6A,II,Houston,Harris,21.83,13.5,7,2,9,15.8,b5edbd10
 36,5,,Burges,El Paso,5A,1-5A,I,,El Paso,21.76,9.72,7,1,8,20.4,540b1cdb
-37,27,,Vandegrift,Austin,6A,24-6A,III,,Travis,21.72,12.88,8,3,11,11.7,bfe64fc4
+37,27,3,Vandegrift,Austin,6A,24-6A,III,Austin,Travis,21.72,12.88,8,3,11,11.7,bfe64fc4
 38,6,,Palo Duro,Amarillo,5A,3-5A,I,,Potter,21.63,7.84,7,0,7,31.7,7c4c5c93
 39,28,12,Marcus,Flower Mound,6A,5-6A,I,DFW,Denton,21.59,13.74,8,2,10,12.0,7c0e57a9
 40,29,,Franklin,El Paso,6A,1-6A,I,,El Paso,21.28,9.11,8,0,8,21.9,8954684f
-41,30,,Johnson,San Antonio,6A,28-6A,IV,,Bexar,21.27,5.51,9,1,10,22.7,b7b35422
+41,30,6,Johnson,San Antonio,6A,28-6A,IV,San Antonio,Bexar,21.27,5.51,9,1,10,22.7,b7b35422
 42,2,13,Mabank,Mabank,4A,15-4A,II,DFW,Kaufman,21.09,2.69,9,0,9,28.0,e5cb974b
 43,31,12,Shadow Creek,Pearland,6A,19-6A,III,Houston,Brazoria,20.97,16.31,6,3,9,8.4,4a5796c8
 44,32,14,Rock Hill,Frisco,6A,6-6A,I,DFW,Collin,20.78,12.38,7,3,10,12.5,ac4846ed
-45,33,,Warren,San Antonio,6A,29-6A,IV,,Bexar,20.65,6.03,6,2,8,37.2,27499ee4
+45,33,7,Warren,San Antonio,6A,29-6A,IV,San Antonio,Bexar,20.65,6.03,6,2,8,37.2,27499ee4
 46,7,15,Richland,Prosper,5A,6-5A,I,DFW,Collin,20.63,11.3,8,1,9,17.7,c9ab2215
-47,34,,Lake Travis,Austin,6A,25-6A,IV,,Travis,20.49,8.43,8,3,11,17.0,e095cff2
+47,34,4,Lake Travis,Austin,6A,25-6A,IV,Austin,Travis,20.49,8.43,8,3,11,17.0,e095cff2
 48,35,13,Tomball,Tomball,6A,15-6A,II,Houston,Harris,20.43,11.55,10,1,11,12.2,dbe44b91
 49,8,,Legacy,Wichita Falls,5A,4-5A,I,,Wichita,20.37,5.59,8,0,8,23.6,95c592de
-50,9,,Liberty Hill,Liberty Hill,5A,16-5A,II,,Williamson,20.33,9.33,7,3,10,18.1,8ad78532
+50,9,5,Liberty Hill,Liberty Hill,5A,16-5A,II,Austin,Williamson,20.33,9.33,7,3,10,18.1,8ad78532
 51,36,14,North Shore,Houston,6A,17-6A,III,Houston,Harris,20.3,11.35,8,5,13,13.7,0bcb98b4
 52,10,,Frenship Memorial,Lubbock,5A,3-5A,I,,Lubbock,20.2,5.06,5,0,5,35.6,cbd6726f
 53,37,15,Clear Creek,League City,6A,18-6A,III,Houston,Galveston,20.15,8.68,7,1,8,21.2,6c382b2d
 54,38,16,Cypress Springs,Cypress,6A,23-6A,III,Houston,Harris,19.98,16.2,8,3,11,9.0,35d647be
-55,3,,Davenport,San Antonio,4A,27-4A,IV,,Bexar,19.88,2.12,4,0,4,41.5,032ffe24
+55,3,8,Davenport,San Antonio,4A,27-4A,IV,San Antonio,Bexar,19.88,2.12,4,0,4,41.5,032ffe24
 56,39,17,Clear Springs,League City,6A,18-6A,III,Houston,Galveston,19.77,8.19,11,2,13,16.5,93e448a3
 57,40,16,Braswell,Little Elm,6A,5-6A,I,DFW,Denton,19.72,12.7,6,1,7,12.0,4d737300
 58,41,,Harlingen,Harlingen,6A,32-6A,IV,,Cameron,19.6,7.27,8,1,9,15.3,e45f8e5b
 59,42,,Edinburg,Edinburg,6A,31-6A,IV,,Hidalgo,19.59,11.99,6,2,8,14.6,4fe7d2d4
 60,43,18,Nimitz,Houston,6A,14-6A,II,Houston,Harris,19.55,14.8,3,2,5,9.2,be2176cc
 61,44,,Longview,Longview,6A,10-6A,II,,Gregg,19.47,10.72,7,1,8,13.0,2c86ab29
-62,45,,East Central,San Antonio,6A,27-6A,IV,,Bexar,19.4,10.43,10,2,12,11.8,bb85ebc9
+62,45,9,East Central,San Antonio,6A,27-6A,IV,San Antonio,Bexar,19.4,10.43,10,2,12,11.8,bb85ebc9
 63,3,,St. Joseph Academy,Brownsville,Private (unverified),,,,Cameron,19.3,6.73,7,2,9,26.1,4d7f84d4
 64,1,,Pottsboro,Pottsboro,3A,10-3A,II,,Grayson,19.29,6.07,11,1,12,18.7,8f5677e1
 65,46,17,Flower Mound,Flower Mound,6A,5-6A,I,DFW,Denton,19.23,14.49,5,1,6,9.5,bba7da7b
@@ -77,10 +77,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 76,51,20,Aledo,Aledo,6A,3-6A,I,DFW,Parker,18.35,9.18,6,3,9,10.6,f26565c0
 77,15,,Amarillo,Amarillo,5A,3-5A,I,,Potter,18.3,6.24,6,1,7,17.7,8dd9d584
 78,16,,Hanks,El Paso,5A,2-5A,I,,El Paso,18.21,5.26,5,0,5,27.6,60438c1b
-79,52,,Del Valle,Del Valle,6A,26-6A,IV,,Travis,18.11,8.52,5,3,8,17.4,d023433f
+79,52,6,Del Valle,Del Valle,6A,26-6A,IV,Austin,Travis,18.11,8.52,5,3,8,17.4,d023433f
 80,17,21,Crandall,Crandall,5A,15-5A,II,DFW,Kaufman,18.09,8.48,6,3,9,13.6,fcaf3aa2
-81,53,,Southwest,San Antonio,6A,30-6A,IV,,Bexar,18.04,4.72,8,2,10,19.4,3c8d3bbe
-82,54,,Harlan,San Antonio,6A,29-6A,IV,,Bexar,18.01,11.87,4,2,6,9.8,1bf59c8f
+81,53,10,Southwest,San Antonio,6A,30-6A,IV,San Antonio,Bexar,18.04,4.72,8,2,10,19.4,3c8d3bbe
+82,54,11,Harlan,San Antonio,6A,29-6A,IV,San Antonio,Bexar,18.01,11.87,4,2,6,9.8,1bf59c8f
 83,55,23,Humble,Humble,6A,17-6A,III,Houston,Harris,17.72,1.82,9,1,10,18.9,54d423c9
 84,4,,Edcouch-Elsa,Edcouch,4A,32-4A,IV,,Hidalgo,17.63,-4.6,6,0,6,37.5,025f38f7
 85,5,,China Spring,China Spring,4A,24-4A,III,,Mclennan,17.58,5.8,7,1,8,22.1,5a9ab198
@@ -89,7 +89,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 88,57,22,Skyline,Dallas,6A,11-6A,II,DFW,Dallas,17.42,-4.09,6,1,7,33.4,cc700fa7
 89,58,,Lake Belton,Temple,6A,12-6A,II,,Bell,17.4,9.26,11,1,12,10.9,0b1597e7
 90,59,23,Mansfield,Mansfield,6A,11-6A,II,DFW,Tarrant,17.34,8.31,7,2,9,12.1,2e2af98d
-91,60,,Pieper,San Antonio,6A,27-6A,IV,,Bexar,17.28,11.89,6,2,8,10.4,25344d3c
+91,60,12,Pieper,San Antonio,6A,27-6A,IV,San Antonio,Bexar,17.28,11.89,6,2,8,10.4,25344d3c
 92,61,24,Wylie East,Wylie,6A,9-6A,II,DFW,Collin,17.25,12.47,7,2,9,6.0,33e62773
 93,62,24,Dawson,Pearland,6A,19-6A,III,Houston,Brazoria,17.19,13.53,8,4,12,8.2,34cc3bac
 94,5,25,Prestonwood Christian,Plano,Private (unverified),,,DFW,Collin,17.03,8.86,9,2,11,12.4,d978f4b8
@@ -104,10 +104,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 103,67,29,Timber Creek,Fort Worth,6A,4-6A,I,DFW,Tarrant,16.69,6.77,3,2,5,12.8,d19d4a63
 104,68,27,Conroe,Conroe,6A,13-6A,II,Houston,Montgomery,16.67,7.27,7,2,9,17.9,2f443aaf
 105,7,,Bridge City,Bridge City,4A,18-4A,III,,Orange,16.56,1.18,8,2,10,25.5,c1fbfb8d
-106,20,,Medina Valley,Castroville,5A,28-5A,IV,,Medina,16.54,9.79,7,2,9,12.4,3ba24937
-107,21,,Weiss,Pflugerville,5A,23-5A,III,,Travis,16.52,13.39,8,5,13,6.8,387fc107
+106,20,13,Medina Valley,Castroville,5A,28-5A,IV,San Antonio,Medina,16.54,9.79,7,2,9,12.4,3ba24937
+107,21,7,Weiss,Pflugerville,5A,23-5A,III,Austin,Travis,16.52,13.39,8,5,13,6.8,387fc107
 108,69,28,Spring,Spring,6A,14-6A,II,Houston,Harris,16.48,3.9,6,5,11,15.2,000218c2
-109,6,,Saint Mary's Hall,San Antonio,Private (unverified),,,,Bexar,16.48,1.27,6,0,6,27.7,33ab004d
+109,6,14,Saint Mary's Hall,San Antonio,Private (unverified),,,San Antonio,Bexar,16.48,1.27,6,0,6,27.7,33ab004d
 110,70,30,McKinney Boyd,Mckinney,6A,6-6A,I,DFW,Collin,16.47,12.27,4,3,7,7.0,7c2e1ed2
 111,3,,Liberty-Eylau,Texarkana,3A,11-3A,II,,Bowie,16.4,2.02,7,1,8,26.2,4927e3a1
 112,22,31,Lancaster,Lancaster,5A,15-5A,II,DFW,Dallas,16.39,12.89,5,4,9,14.0,1a6caeca
@@ -118,7 +118,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 117,4,,Buffalo,Buffalo,3A,17-3A,III,,Leon,16.23,7.11,5,1,6,15.3,f9d092ee
 118,74,33,Keller,Keller,6A,4-6A,I,DFW,Tarrant,16.2,9.23,5,4,9,8.9,63481374
 119,75,31,Fort Bend Hightower,Missouri City,6A,21-6A,III,Houston,Fort Bend,16.16,6.48,5,2,7,16.7,435246ce
-120,76,,Brennan,San Antonio,6A,29-6A,IV,,Bexar,16.11,12.54,8,6,14,4.6,51a52eb7
+120,76,15,Brennan,San Antonio,6A,29-6A,IV,San Antonio,Bexar,16.11,12.54,8,6,14,4.6,51a52eb7
 121,24,34,Reedy,Frisco,5A,6-5A,I,DFW,Collin,16.09,8.54,9,3,12,11.4,5b95ec09
 122,2,,Broaddus,Broaddus,1A,27-1A,IV,,San Augustine,16.08,10.28,4,2,6,23.2,4677beb9
 123,25,,Wylie,Abilene,5A,4-5A,I,,Taylor,16.05,15.66,4,4,8,6.5,e4827d31
@@ -128,7 +128,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 127,79,32,Katy Taylor,Katy,6A,22-6A,III,Houston,Harris,15.85,4.35,11,3,14,16.4,5bd84368
 128,26,36,Melissa,Melissa,5A,9-5A,II,DFW,Collin,15.83,8.87,7,4,11,15.1,20c6c691
 129,80,33,Fort Bend Travis,Richmond,6A,21-6A,III,Houston,Fort Bend,15.76,11.49,8,4,12,6.9,bf77e3be
-130,27,,Georgetown,Georgetown,5A,23-5A,III,,Williamson,15.74,6.94,10,0,10,12.2,64b145cb
+130,27,8,Georgetown,Georgetown,5A,23-5A,III,Austin,Williamson,15.74,6.94,10,0,10,12.2,64b145cb
 131,9,37,Lake Dallas,Corinth,4A,9-4A,II,DFW,Denton,15.68,7.5,7,1,8,13.9,4308c707
 132,3,,Whiteface,Whiteface,1A,5-1A,I,,Cochran,15.67,-3.22,8,0,8,28.8,e60c8651
 133,1,38,Legion Preparatory Academy,Dallas,TCAL,,,DFW,Dallas,15.63,13.02,2,3,5,9.5,32c5ee89
@@ -141,7 +141,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 140,82,,United,Laredo,6A,30-6A,IV,,Webb,15.32,12.24,8,5,13,6.1,4a654ac5
 141,30,,West Brook,Beaumont,5A,19-5A,III,,Jefferson,15.28,13.63,7,4,11,4.1,99c8416b
 142,12,42,Decatur,Decatur,4A,7-4A,I,DFW,Wise,15.14,5.36,5,2,7,29.6,80384819
-143,8,,Hyde Park,Austin,Private (unverified),,,,Travis,15.11,1.92,8,2,10,23.3,1641c44e
+143,8,9,Hyde Park,Austin,Private (unverified),,,Austin,Travis,15.11,1.92,8,2,10,23.3,1641c44e
 144,31,,Whitehouse,Whitehouse,5A,10-5A,II,,Smith,15.05,3.81,5,3,8,24.2,6bb655cf
 145,83,,United South,Laredo,6A,30-6A,IV,,Webb,15.04,12.99,3,5,8,1.8,fecd5716
 146,5,,Orangefield,Orangefield,3A,22-3A,III,,Orange,15.03,3.88,7,2,9,19.2,688f290c
@@ -152,7 +152,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 151,86,35,The Woodlands,The Woodlands,6A,13-6A,II,Houston,Montgomery,14.86,9.19,6,3,9,11.1,a9887370
 152,87,36,Katy,Katy,6A,22-6A,III,Houston,Harris,14.78,8.47,9,3,12,14.0,eb9891a7
 153,33,37,La Porte,La Porte,5A,20-5A,III,Houston,Harris,14.77,12.43,7,5,12,4.2,523ae181
-154,88,,Stony Point,Round Rock,6A,25-6A,IV,,Williamson,14.72,13.03,5,5,10,2.6,a8a883aa
+154,88,10,Stony Point,Round Rock,6A,25-6A,IV,Austin,Williamson,14.72,13.03,5,5,10,2.6,a8a883aa
 155,4,,Ozona,Ozona,2A,6-2A,I,,Crockett,14.65,2.71,6,0,6,22.2,52eeeaf7
 156,89,38,Fulshear,Fulshear,6A,23-6A,III,Houston,Fort Bend,14.62,13.79,6,4,10,1.5,31c3502e
 157,9,39,Second Baptist,Houston,Private (unverified),,,Houston,Harris,14.6,7.82,6,2,8,11.9,7a5b2cce
@@ -172,7 +172,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 171,37,,Frenship,Wolfforth,5A,3-5A,I,,Lubbock,13.97,7.69,4,2,6,10.2,021ae453
 172,38,49,Lone Star,Frisco,5A,6-5A,I,DFW,Collin,13.83,13.05,8,4,12,4.2,51e1d104
 173,15,,Henderson,Henderson,4A,16-4A,II,,Rusk,13.8,-6.78,9,0,9,28.1,5bc33aef
-174,93,,O'Connor,Helotes,6A,29-6A,IV,,Bexar,13.79,14.62,6,6,12,-0.6,185b1317
+174,93,16,O'Connor,Helotes,6A,29-6A,IV,San Antonio,Bexar,13.79,14.62,6,6,12,-0.6,185b1317
 175,39,,Shoemaker,Killeen,5A,16-5A,II,,Bell,13.75,15.82,3,7,10,-0.7,6b86c6f0
 176,16,50,Bridgeport,Bridgeport,4A,7-4A,I,DFW,Wise,13.73,13.3,5,3,8,4.0,257d34de
 177,9,,Tidehaven,El Maton,3A,24-3A,III,,Matagorda,13.69,-2.24,9,1,10,21.0,30ad5797
@@ -184,29 +184,29 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 183,42,41,Angleton,Angleton,5A,20-5A,III,Houston,Brazoria,13.55,7.23,5,3,8,8.6,8f96a6c0
 184,43,42,Randle,Richmond,5A,22-5A,III,Houston,Fort Bend,13.54,7.64,8,4,12,10.2,8edeaac4
 185,17,,Canton,Canton,4A,15-4A,II,,Van Zandt,13.5,9.42,5,4,9,7.6,64108f0e
-186,44,,Sam Houston,San Antonio,5A,27-5A,IV,,Bexar,13.45,4.53,6,2,8,18.1,3de0639a
+186,44,17,Sam Houston,San Antonio,5A,27-5A,IV,San Antonio,Bexar,13.45,4.53,6,2,8,18.1,3de0639a
 187,18,53,Brock,Brock,4A,6-4A,I,DFW,Parker,13.42,11.38,5,5,10,12.3,0e1ad0e3
 188,11,54,Southwest Christian School,Fort Worth,Private (unverified),,,DFW,Tarrant,13.4,11.25,4,3,7,6.9,36d002d1
 189,95,55,Rowlett,Rowlett,6A,9-6A,II,DFW,Dallas,13.38,8.27,4,3,7,11.7,ce271035
 190,7,,Gruver,Gruver,2A,1-2A,I,,Hansford,13.38,2.35,5,1,6,18.8,f4408aa0
 191,45,56,Cedar Hill,Cedar Hill,5A,15-5A,II,DFW,Dallas,13.37,15.42,3,4,7,0.6,a1c9db21
 192,12,43,Episcopal,Bellaire,Private (unverified),,,Houston,Harris,13.28,2.77,6,0,6,19.5,5b73808d
-193,96,,Hays,Buda,6A,26-6A,IV,,Hays,13.14,5.18,7,1,8,9.9,97b0045f
-194,46,,Bastrop,Bastrop,5A,24-5A,III,,Bastrop,13.12,0.9,8,1,9,16.9,a03335a4
-195,97,,Marshall,San Antonio,6A,29-6A,IV,,Bexar,13.1,2.21,4,3,7,14.3,195e7693
+193,96,11,Hays,Buda,6A,26-6A,IV,Austin,Hays,13.14,5.18,7,1,8,9.9,97b0045f
+194,46,12,Bastrop,Bastrop,5A,24-5A,III,Austin,Bastrop,13.12,0.9,8,1,9,16.9,a03335a4
+195,97,18,Marshall,San Antonio,6A,29-6A,IV,San Antonio,Bexar,13.1,2.21,4,3,7,14.3,195e7693
 196,47,57,Community,Nevada,5A,9-5A,II,DFW,Collin,13.06,3.56,6,2,8,14.0,0c9b88a5
 197,48,44,Splendora,Splendora,5A,18-5A,III,Houston,Montgomery,13.06,-0.62,5,2,7,21.0,e88f853d
 198,8,,Nocona,Nocona,2A,11-2A,II,,Montague,12.99,2.69,5,0,5,19.6,6b8bbbce
-199,2,,Cornerstone Christian,San Antonio,TCAL,,,,Bexar,12.98,6.38,6,4,10,16.0,0d4488fa
+199,2,19,Cornerstone Christian,San Antonio,TCAL,,,San Antonio,Bexar,12.98,6.38,6,4,10,16.0,0d4488fa
 200,9,,Muenster,Muenster,2A,13-2A,II,,Cooke,12.94,6.63,5,3,8,10.1,2487eec4
 201,11,,Trinity,Trinity,3A,20-3A,III,,Trinity,12.94,4.65,7,2,9,10.7,e89ae7df
 202,19,,Bullard,Bullard,4A,17-4A,III,,Smith,12.93,1.73,10,1,11,15.2,8c6b258e
 203,98,58,Boswell,Fort Worth,6A,4-6A,I,DFW,Tarrant,12.88,13.91,6,7,13,0.8,2c92069e
-204,99,,San Marcos,San Marcos,6A,27-6A,IV,,Hays,12.87,4.96,6,4,10,10.3,08b14d91
-205,20,,La Vernia,La Vernia,4A,29-4A,IV,,Wilson,12.78,5.18,5,2,7,14.7,731ae8c9
+204,99,13,San Marcos,San Marcos,6A,27-6A,IV,Austin,Hays,12.87,4.96,6,4,10,10.3,08b14d91
+205,20,20,La Vernia,La Vernia,4A,29-4A,IV,San Antonio,Wilson,12.78,5.18,5,2,7,14.7,731ae8c9
 206,100,45,Cypress Park,Cypress,6A,23-6A,III,Houston,Harris,12.78,3.67,7,2,9,11.6,d674984e
 207,101,46,Dickinson,Dickinson,6A,18-6A,III,Houston,Galveston,12.75,16.21,4,6,10,-1.7,b510c55b
-208,102,,Austin,Austin,6A,26-6A,IV,,Travis,12.72,3.08,8,2,10,11.1,cc5c01f6
+208,102,14,Austin,Austin,6A,26-6A,IV,Austin,Travis,12.72,3.08,8,2,10,11.1,cc5c01f6
 209,13,47,St. Agnes Academy,Houston,Private (unverified),,,Houston,Harris,12.7,9.47,3,1,4,14.2,44acfa90
 210,103,48,Cypress Falls,Houston,6A,16-6A,II,Houston,Harris,12.68,6.92,6,3,9,6.8,9426bc41
 211,10,,Cisco,Cisco,2A,9-2A,II,,Eastland,12.68,7.4,8,3,11,10.5,f58cd087
@@ -218,7 +218,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 217,106,50,Tomball Memorial,Tomball,6A,15-6A,II,Houston,Harris,12.57,5.64,6,5,11,9.7,d6fb5a7a
 218,12,,Holliday,Holliday,3A,6-3A,I,,Archer,12.53,-1.05,6,2,8,22.6,8a35dd4f
 219,13,,Grand Saline,Grand Saline,3A,15-3A,II,,Van Zandt,12.51,-4.69,8,1,9,25.1,45893e0e
-220,49,,Boerne-Champion,Boerne,5A,26-5A,IV,,Kendall,12.51,4.62,6,4,10,17.2,de591d37
+220,49,21,Boerne-Champion,Boerne,5A,26-5A,IV,San Antonio,Kendall,12.51,4.62,6,4,10,17.2,de591d37
 221,11,,Chireno,Chireno,2A,23-2A,III,,Nacogdoches,12.51,5.96,8,1,9,9.3,df400462
 222,50,,Canutillo,Canutillo,5A,1-5A,I,,El Paso,12.49,4.65,5,3,8,10.4,b4713352
 223,15,,Brazos Christian,Bryan,Private (unverified),,,,Brazos,12.42,-1.89,6,1,7,26.1,c783d585
@@ -229,7 +229,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 228,25,63,Krum,Krum,4A,9-4A,II,DFW,Denton,12.37,2.28,4,1,5,15.2,7cdbf1a0
 229,12,,Refugio,Refugio,2A,31-2A,IV,,Refugio,12.36,1.54,5,1,6,24.3,3770e40c
 230,107,64,Crowley,Crowley,6A,11-6A,II,DFW,Tarrant,12.34,7.86,9,5,14,4.4,8245e5ef
-231,52,,McCollum,San Antonio,5A,26-5A,IV,,Bexar,12.32,7.57,8,1,9,5.3,8e64dd04
+231,52,22,McCollum,San Antonio,5A,26-5A,IV,San Antonio,Bexar,12.32,7.57,8,1,9,5.3,8e64dd04
 232,15,,Carrizo Springs,Carrizo Springs,3A,28-3A,IV,,Dimmit,12.27,2.43,7,1,8,14.5,d1f9fd2d
 233,26,,Jasper,Jasper,4A,18-4A,III,,Jasper,12.26,-1.05,11,3,14,18.3,47f1cbdd
 234,16,,Edgewood,Edgewood,3A,15-3A,II,,Van Zandt,12.2,2.75,4,2,6,14.8,df290f56
@@ -253,12 +253,12 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 252,18,71,Grace Prep,Arlington,Private (unverified),,,DFW,Tarrant,11.73,12.73,7,2,9,3.6,9f989c39
 253,31,,Levelland,Levelland,4A,5-4A,I,,Hockley,11.71,-3.22,6,1,7,24.4,bb5eb106
 254,4,,Graford,Graford,1A,17-1A,III,,Palo Pinto,11.67,-1.51,9,0,9,16.6,3720bd45
-255,110,,Clemens,Schertz,6A,27-6A,IV,,Guadalupe,11.67,6.48,7,5,12,7.6,5577caed
-256,59,,Crockett,Austin,5A,24-5A,III,,Travis,11.63,-0.56,7,2,9,15.9,ce1be5f2
+255,110,23,Clemens,Schertz,6A,27-6A,IV,San Antonio,Guadalupe,11.67,6.48,7,5,12,7.6,5577caed
+256,59,15,Crockett,Austin,5A,24-5A,III,Austin,Travis,11.63,-0.56,7,2,9,15.9,ce1be5f2
 257,60,72,Highland Park,Dallas,5A,12-5A,II,DFW,Dallas,11.63,12.88,6,5,11,1.5,ce78b157
 258,61,,Corpus Christi Veterans Memorial,Corpus Christi,5A,29-5A,IV,,Nueces,11.63,5.03,9,3,12,9.7,f0fde8bd
-259,32,,Wimberley,Wimberley,4A,27-4A,IV,,Hays,11.6,0.64,5,1,6,23.3,4ccbc2a2
-260,111,,Canyon,New Braunfels,6A,27-6A,IV,,Comal,11.57,3.34,7,3,10,8.5,174a0ac8
+259,32,16,Wimberley,Wimberley,4A,27-4A,IV,Austin,Hays,11.6,0.64,5,1,6,23.3,4ccbc2a2
+260,111,24,Canyon,New Braunfels,6A,27-6A,IV,San Antonio,Comal,11.57,3.34,7,3,10,8.5,174a0ac8
 261,33,,Harmony Science Academy,El Paso,4A,1-4A,I,,El Paso,11.55,-7.52,5,1,6,43.5,dc426f89
 262,19,,New Waverly,New Waverly,3A,20-3A,III,,Walker,11.5,-7.66,7,0,7,28.0,480b2118
 263,34,,Livingston,Livingston,4A,19-4A,III,,Polk,11.47,2.72,8,2,10,14.4,3ded6b9e
@@ -266,7 +266,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 265,112,73,Royse City,Royse City,6A,10-6A,II,DFW,Rockwall,11.39,10.66,5,4,9,1.8,289a6016
 266,15,,Union Grove,Gladewater,2A,20-2A,III,,Gregg,11.37,-8.46,6,1,7,33.0,93c98800
 267,16,,Mason,Mason,2A,7-2A,I,,Mason,11.36,0.65,8,0,8,13.9,823c9b40
-268,62,,Lehman,Kyle,5A,25-5A,IV,,Hays,11.25,6.05,5,4,9,7.7,69866610
+268,62,17,Lehman,Kyle,5A,25-5A,IV,Austin,Hays,11.25,6.05,5,4,9,7.7,69866610
 269,20,74,Lone Oak,Lone Oak,3A,15-3A,II,DFW,Hunt,11.21,-2.96,4,1,5,29.4,1e63bfb4
 270,113,53,Jordan,Fulshear,6A,22-6A,III,Houston,Fort Bend,11.19,7.33,5,5,10,4.7,1fb7ad95
 271,1,,Brook Hill,Bullard,TAPPS 5A,,,,Smith,11.13,5.0,7,4,11,9.5,667fec53
@@ -274,14 +274,14 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 273,19,,Harvest Christian,Edinburg,Private (unverified),,,,Hidalgo,11.04,6.06,5,2,7,10.6,b0b76c4e
 274,18,,Collinsville,Collinsville,2A,13-2A,II,,Grayson,11.01,-4.78,6,1,7,26.4,cc04b6ea
 275,21,,Anderson-Shiro,Anderson,3A,20-3A,III,,Grimes,10.95,2.64,4,1,5,14.4,0fc8c45f
-276,114,,Round Rock,Round Rock,6A,25-6A,IV,,Williamson,10.94,7.96,7,5,12,5.1,ba7a97b9
+276,114,18,Round Rock,Round Rock,6A,25-6A,IV,Austin,Williamson,10.94,7.96,7,5,12,5.1,ba7a97b9
 277,115,75,Hebron,Carrollton,6A,5-6A,I,DFW,Dallas,10.92,8.8,6,3,9,3.7,a9ea4d9b
 278,63,,University,Waco,5A,16-5A,II,,Mclennan,10.9,7.32,4,3,7,10.3,d4f668a7
 279,116,54,Seven Lakes,Katy,6A,22-6A,III,Houston,Harris,10.87,14.11,5,5,10,-1.9,2d51e95d
-280,64,,Highlands,San Antonio,5A,27-5A,IV,,Bexar,10.87,-0.2,6,2,8,16.6,d15c6397
+280,64,25,Highlands,San Antonio,5A,27-5A,IV,San Antonio,Bexar,10.87,-0.2,6,2,8,16.6,d15c6397
 281,20,,Trinity Christian,Lubbock,Private (unverified),,,,Lubbock,10.86,-3.06,8,1,9,25.6,8cea4695
-282,117,,Judson,Converse,6A,27-6A,IV,,Bexar,10.84,14.24,5,6,11,-3.1,0ce5b8dc
-283,118,,Reagan,San Antonio,6A,28-6A,IV,,Bexar,10.84,9.61,4,7,11,4.5,f6ec707a
+282,117,26,Judson,Converse,6A,27-6A,IV,San Antonio,Bexar,10.84,14.24,5,6,11,-3.1,0ce5b8dc
+283,118,27,Reagan,San Antonio,6A,28-6A,IV,San Antonio,Bexar,10.84,9.61,4,7,11,4.5,f6ec707a
 284,35,,Jones,Beeville,4A,31-4A,IV,,Bee,10.8,0.76,3,0,3,16.7,3eccfd09
 285,19,,San Augustine,San Augustine,2A,23-2A,III,,San Augustine,10.77,0.58,7,1,8,18.9,7bb85f5a
 286,22,,Mount Vernon,Mount Vernon,3A,14-3A,II,,Franklin,10.7,3.43,6,2,8,11.6,d9384eb9
@@ -291,24 +291,24 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 290,20,,Hawkins,Hawkins,2A,20-2A,III,,Wood,10.61,-1.03,7,3,10,18.4,1378d680
 291,21,,St. Paul,Shiner,Private (unverified),,,,Lavaca,10.57,0.24,2,0,2,26.0,bbf663fa
 292,36,,Liberty,Lubbock,4A,5-4A,I,,Lubbock,10.43,7.95,4,2,6,6.8,332f99b6
-293,65,,Glenn,Leander,5A,23-5A,III,,Williamson,10.4,17.4,5,4,9,-4.6,5416e04d
+293,65,19,Glenn,Leander,5A,23-5A,III,Austin,Williamson,10.4,17.4,5,4,9,-4.6,5416e04d
 294,37,,Hillsboro,Hillsboro,4A,12-4A,II,,Hill,10.34,-2.58,5,1,6,27.2,cd50b7d5
 295,119,55,Jersey Village,Houston,6A,16-6A,II,Houston,Harris,10.33,8.89,4,4,8,4.8,28f5568c
 296,25,,Central Heights,Nacogdoches,3A,21-3A,III,,Nacogdoches,10.31,-0.41,6,2,8,13.5,b03b0e8c
 297,21,,Leon,Jewett,2A,25-2A,IV,,Leon,10.28,-6.61,3,0,3,26.0,451d5a5b
 298,120,76,North Crowley,Fort Worth,6A,11-6A,II,DFW,Tarrant,10.24,13.93,2,6,8,-5.2,f2548e90
-299,22,,Veritas Academy,Austin,Private (unverified),,,,Travis,10.2,-4.78,2,0,2,47.0,5b6e216b
+299,22,20,Veritas Academy,Austin,Private (unverified),,,Austin,Travis,10.2,-4.78,2,0,2,47.0,5b6e216b
 300,66,77,Centennial,Burleson,5A,8-5A,I,DFW,Johnson,10.16,9.85,3,2,5,3.6,38f364bc
 301,67,78,Saginaw,Saginaw,5A,5-5A,I,DFW,Tarrant,10.16,6.48,5,3,8,10.9,fea8d21f
 302,5,,Saltillo,Saltillo,1A,20-1A,III,,Hopkins,10.14,-4.12,8,1,9,20.9,aed29181
 303,68,,Nixon,Laredo,5A,28-5A,IV,,Webb,10.12,5.99,6,5,11,7.8,4d5f8498
 304,26,,Valley View,Valley View,3A,8-3A,I,,Cooke,10.12,3.17,6,2,8,8.8,da738fc5
-305,121,,SA Roosevelt,San Antonio,6A,28-6A,IV,,Bexar,10.08,1.71,4,3,7,8.1,b2b38e37
+305,121,28,SA Roosevelt,San Antonio,6A,28-6A,IV,San Antonio,Bexar,10.08,1.71,4,3,7,8.1,b2b38e37
 306,122,56,Oak Ridge,Conroe,6A,13-6A,II,Houston,Montgomery,10.01,8.57,5,5,10,3.4,d330a4be
 307,38,,Graham,Graham,4A,6-4A,I,,Young,9.92,-1.64,4,1,5,18.2,d9bf8331
 308,27,,Quitman,Quitman,3A,14-3A,II,,Wood,9.83,5.28,6,2,8,9.5,334f2bb7
-309,69,,MacArthur,San Antonio,5A,25-5A,IV,,Bexar,9.76,4.05,5,4,9,9.9,664cad5c
-310,23,,Antonian Prep,San Antonio,Private (unverified),,,,Bexar,9.75,10.55,5,5,10,1.0,de239b8c
+309,69,29,MacArthur,San Antonio,5A,25-5A,IV,San Antonio,Bexar,9.76,4.05,5,4,9,9.9,664cad5c
+310,23,30,Antonian Prep,San Antonio,Private (unverified),,,San Antonio,Bexar,9.75,10.55,5,5,10,1.0,de239b8c
 311,70,,Coronado,Lubbock,5A,3-5A,I,,Lubbock,9.68,4.67,2,3,5,9.8,4a1e4cd2
 312,39,,North Lamar,Paris,4A,14-4A,II,,Lamar,9.67,8.08,3,1,4,8.5,71370ca8
 313,24,57,Kinkaid,Houston,Private (unverified),,,Houston,Harris,9.63,9.55,4,4,8,6.0,1a1233a9
@@ -316,22 +316,22 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 315,6,,Westbrook,Westbrook,1A,14-1A,II,,Mitchell,9.57,-7.56,5,1,6,33.0,58a0f2cb
 316,124,59,Cleveland,Cleveland,6A,13-6A,II,Houston,Liberty,9.56,-0.27,6,3,9,12.0,841dd2cd
 317,28,,Karnes City,Karnes City,3A,26-3A,IV,,Karnes,9.53,2.08,5,2,7,14.3,babcad38
-318,29,,Hondo,Hondo,3A,28-3A,IV,,Medina,9.51,-1.07,4,1,5,19.2,cc9663bb
+318,29,31,Hondo,Hondo,3A,28-3A,IV,San Antonio,Medina,9.51,-1.07,4,1,5,19.2,cc9663bb
 319,71,79,Heritage,Frisco,5A,11-5A,II,DFW,Collin,9.51,10.66,6,6,12,1.6,e30db99e
 320,125,60,Clear Lake,Houston,6A,18-6A,III,Houston,Harris,9.49,10.38,6,7,13,-0.8,536af9fc
-321,40,,John F. Kennedy,San Antonio,4A,28-4A,IV,,Bexar,9.48,-4.4,8,3,11,25.3,31353776
+321,40,32,John F. Kennedy,San Antonio,4A,28-4A,IV,San Antonio,Bexar,9.48,-4.4,8,3,11,25.3,31353776
 322,30,,Bushland,Bushland,3A,1-3A,I,,Potter,9.48,-0.68,5,1,6,15.2,90352165
-323,25,,Savio,Austin,Private (unverified),,,,Travis,9.45,-2.36,5,1,6,31.0,bb57cf0a
-324,72,,Southside,San Antonio,5A,28-5A,IV,,Bexar,9.43,-2.37,8,1,9,18.1,1cdb7c94
+323,25,21,Savio,Austin,Private (unverified),,,Austin,Travis,9.45,-2.36,5,1,6,31.0,bb57cf0a
+324,72,33,Southside,San Antonio,5A,28-5A,IV,San Antonio,Bexar,9.43,-2.37,8,1,9,18.1,1cdb7c94
 325,22,61,Danbury,Danbury,2A,28-2A,IV,Houston,Brazoria,9.42,-3.24,8,3,11,20.7,0d6217d4
 326,73,62,Iowa Colony,Iowa Colony,5A,20-5A,III,Houston,Brazoria,9.4,8.57,7,7,14,4.6,bfd82b89
 327,74,,Donna,Donna,5A,31-5A,IV,,Hidalgo,9.4,4.4,4,3,7,8.0,c60e5acd
 328,41,,Brownwood,Brownwood,4A,6-4A,I,,Brown,9.36,3.46,5,2,7,10.1,8a4b5d8d
-329,75,,Harlandale,San Antonio,5A,26-5A,IV,,Bexar,9.35,5.17,6,3,9,8.0,3bb9ad06
-330,42,,Floresville,Floresville,4A,29-4A,IV,,Wilson,9.35,8.33,3,4,7,3.4,9366f169
+329,75,34,Harlandale,San Antonio,5A,26-5A,IV,San Antonio,Bexar,9.35,5.17,6,3,9,8.0,3bb9ad06
+330,42,35,Floresville,Floresville,4A,29-4A,IV,San Antonio,Wilson,9.35,8.33,3,4,7,3.4,9366f169
 331,76,80,Paschal,Fort Worth,5A,7-5A,I,DFW,Tarrant,9.32,8.2,2,2,4,7.5,96fd1b05
 332,77,81,Centennial,Frisco,5A,11-5A,II,DFW,Collin,9.25,1.94,7,1,8,13.4,2f469700
-333,126,,Cedar Ridge,Round Rock,6A,25-6A,IV,,Williamson,9.25,8.75,2,3,5,-0.2,86255d97
+333,126,22,Cedar Ridge,Round Rock,6A,25-6A,IV,Austin,Williamson,9.25,8.75,2,3,5,-0.2,86255d97
 334,127,82,Prosper,Prosper,6A,6-6A,I,DFW,Collin,9.22,9.37,4,4,8,0.4,b6c18ae1
 335,26,83,Victory Baptist Academy,Weatherford,Private (unverified),,,DFW,Parker,9.18,-8.72,3,0,3,31.7,b2fbb269
 336,27,84,Dallas HSAA,Plano,Private (unverified),,,DFW,Collin,9.17,10.45,2,0,2,14.0,7773eb69
@@ -354,8 +354,8 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 353,132,,Pebble Hills,El Paso,6A,1-6A,I,,El Paso,8.7,8.02,7,4,11,0.6,49a06215
 354,32,,Rains,Emory,3A,15-3A,II,,Rains,8.67,6.63,6,2,8,7.2,63dd93c9
 355,81,,Sherman,Sherman,5A,9-5A,II,,Grayson,8.66,3.32,7,4,11,8.6,aa7866d1
-356,33,,Poth,Poth,3A,27-3A,IV,,Wilson,8.63,7.9,4,1,5,0.4,3ad71b3a
-357,133,,Vista Ridge,Cedar Park,6A,24-6A,III,,Williamson,8.62,7.75,5,6,11,0.6,574323d2
+356,33,36,Poth,Poth,3A,27-3A,IV,San Antonio,Wilson,8.63,7.9,4,1,5,0.4,3ad71b3a
+357,133,23,Vista Ridge,Cedar Park,6A,24-6A,III,Austin,Williamson,8.62,7.75,5,6,11,0.6,574323d2
 358,29,66,Cooper,The Woodlands,Private (unverified),,,Houston,Montgomery,8.53,-8.53,3,0,3,57.0,aea0faaf
 359,34,,Slaton,Slaton,3A,2-3A,I,,Lubbock,8.52,4.31,4,3,7,8.9,a2302efc
 360,26,,Yorktown,Yorktown,2A,28-2A,IV,,Dewitt,8.5,0.16,3,2,5,13.4,445c3420
@@ -374,9 +374,9 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 373,137,68,Cinco Ranch,Katy,6A,22-6A,III,Houston,Harris,8.05,7.22,9,6,15,3.4,19a14813
 374,29,,Mumford,Mumford,2A,26-2A,IV,,Robertson,8.04,-8.96,3,0,3,33.3,58adcc7e
 375,30,,Seymour,Seymour,2A,11-2A,II,,Baylor,8.03,1.32,7,2,9,21.0,94d4d871
-376,138,,Dripping Springs,Dripping Springs,6A,26-6A,IV,,Hays,8.03,7.65,6,6,12,-0.2,b1d0d71b
+376,138,24,Dripping Springs,Dripping Springs,6A,26-6A,IV,Austin,Hays,8.03,7.65,6,6,12,-0.2,b1d0d71b
 377,31,,Somerville,Somerville,2A,26-2A,IV,,Burleson,8.01,-8.42,10,0,10,23.1,c65d657c
-378,139,,Johnson,Buda,6A,26-6A,IV,,Hays,8.0,2.77,8,3,11,6.5,70eeef3f
+378,139,25,Johnson,Buda,6A,26-6A,IV,Austin,Hays,8.0,2.77,8,3,11,6.5,70eeef3f
 379,32,,Joaquin,Joaquin,2A,23-2A,III,,Shelby,7.89,-5.83,10,2,12,17.9,54b389da
 380,140,91,Arlington,Arlington,6A,3-6A,I,DFW,Tarrant,7.88,2.87,8,3,11,5.9,8b5e5d6e
 381,49,,Stephenville,Stephenville,4A,6-4A,I,,Erath,7.87,4.41,4,1,5,8.4,1e60baaa
@@ -386,13 +386,13 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 385,38,,Pineywoods Community Academy,Lufkin,3A,21-3A,III,,Angelina,7.71,-1.2,5,2,7,14.6,a9db6148
 386,31,69,Christian Homeschool Sports Ministries,Spring,Private (unverified),,,Houston,Harris,7.67,8.82,4,3,7,2.3,1884e1c3
 387,8,,Moulton,Moulton,1A,30-1A,IV,,Lavaca,7.6,-0.77,7,2,9,14.8,4d4ff908
-388,141,,Clark,San Antonio,6A,28-6A,IV,,Bexar,7.58,10.48,4,5,9,-2.0,bf989c19
+388,141,37,Clark,San Antonio,6A,28-6A,IV,San Antonio,Bexar,7.58,10.48,4,5,9,-2.0,bf989c19
 389,142,70,Memorial,Houston,6A,20-6A,III,Houston,Harris,7.56,10.15,4,9,13,-1.8,e78f7230
 390,143,71,Westfield,Houston,6A,14-6A,II,Houston,Harris,7.53,7.29,2,3,5,-0.4,2660bce4
 391,144,72,Klein Cain,Houston,6A,15-6A,II,Houston,Harris,7.48,9.34,6,6,12,-2.0,0d4009d3
-392,82,,Hendrickson,Pflugerville,5A,23-5A,III,,Travis,7.48,11.59,4,2,6,-1.8,251bc135
+392,82,26,Hendrickson,Pflugerville,5A,23-5A,III,Austin,Travis,7.48,11.59,4,2,6,-1.8,251bc135
 393,34,,Alba-Golden,Alba,2A,15-2A,II,,Wood,7.46,0.43,7,4,11,8.3,849b94e0
-394,32,,Austin Royals HomeSchool,Austin,Private (unverified),,,,Travis,7.43,-5.09,9,1,10,25.0,caa25f3b
+394,32,27,Austin Royals HomeSchool,Austin,Private (unverified),,,Austin,Travis,7.43,-5.09,9,1,10,25.0,caa25f3b
 395,39,,West Oso,Corpus Christi,3A,29-3A,IV,,Nueces,7.26,4.4,5,2,7,5.6,f76f6b08
 396,83,,Tyler,Tyler,5A,10-5A,II,,Smith,7.24,8.22,4,6,10,-2.0,a0ac44ab
 397,1,92,Bishop Lynch,Dallas,TAPPS 6A,,,DFW,Dallas,7.24,11.93,3,5,8,-2.6,f24e9c8c
@@ -416,7 +416,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 415,42,,Jacksboro,Jacksboro,3A,6-3A,I,,Jack,6.8,3.74,4,2,6,5.8,e67a87db
 416,43,,Tolar,Tolar,3A,7-3A,I,,Hood,6.7,6.43,4,3,7,2.6,29547014
 417,37,,Plains,Plains,2A,5-2A,I,,Yoakum,6.67,-9.77,4,0,4,23.5,6e4cd0e9
-418,147,,Round Rock Westwood,Austin,6A,25-6A,IV,,Travis,6.66,5.81,4,4,8,0.8,76679987
+418,147,28,Round Rock Westwood,Austin,6A,25-6A,IV,Austin,Travis,6.66,5.81,4,4,8,0.8,76679987
 419,86,76,Ball,Galveston,5A,20-5A,III,Houston,Galveston,6.64,11.01,3,5,8,-4.2,4e548a7b
 420,44,,Eustace,Eustace,3A,15-3A,II,,Henderson,6.62,-1.92,6,2,8,15.6,d39669d9
 421,87,,Lufkin,Lufkin,5A,17-5A,III,,Angelina,6.62,10.19,4,4,8,-7.0,e8601a8f
@@ -426,7 +426,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 425,54,,Lampasas,Lampasas,4A,25-4A,IV,,Lampasas,6.53,2.72,7,3,10,8.7,1aa7d810
 426,37,,Good Samaritan HomeSchool,Fred,Private (unverified),,,,Tyler,6.51,-6.0,4,0,4,25.0,2ed1fb6f
 427,47,,East Bernard,East Bernard,3A,23-3A,III,,Wharton,6.5,7.21,2,1,3,5.0,92202ed7
-428,48,,Cole,San Antonio,3A,27-3A,IV,,Bexar,6.46,5.45,5,3,8,2.2,740dd607
+428,48,38,Cole,San Antonio,3A,27-3A,IV,San Antonio,Bexar,6.46,5.45,5,3,8,2.2,740dd607
 429,11,,Paint Creek,Haskell,1A,15-1A,II,,Haskell,6.45,-8.55,5,0,5,29.2,6906837b
 430,88,97,Cleburne,Cleburne,5A,8-5A,I,DFW,Johnson,6.45,8.62,6,5,11,0.1,77dbddc0
 431,148,77,Klein Oak,Spring,6A,15-6A,II,Houston,Harris,6.44,12.08,3,7,10,-5.8,0a108304
@@ -445,9 +445,9 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 444,96,103,White,Dallas,5A,13-5A,II,DFW,Dallas,6.13,0.56,7,4,11,5.4,ccab0eca
 445,56,78,Worthing,Houston,4A,21-4A,III,Houston,Harris,6.07,-5.83,4,1,5,18.2,2bcf80ae
 446,38,,Frankston,Frankston,2A,20-2A,III,,Anderson,6.04,1.06,5,2,7,16.2,007aacc8
-447,57,,Manor New Tech,Manor,4A,26-4A,IV,,Travis,6.03,0.04,8,5,13,15.2,4908fe37
+447,57,29,Manor New Tech,Manor,4A,26-4A,IV,Austin,Travis,6.03,0.04,8,5,13,15.2,4908fe37
 448,51,,Coahoma,Coahoma,3A,3-3A,I,,Howard,6.03,5.82,2,2,4,3.5,9c86a720
-449,97,,McCallum,Austin,5A,24-5A,III,,Travis,6.02,-3.03,7,2,9,14.4,2c5edbe3
+449,97,30,McCallum,Austin,5A,24-5A,III,Austin,Travis,6.02,-3.03,7,2,9,14.4,2c5edbe3
 450,52,,Schulenburg,Schulenburg,3A,23-3A,III,,Fayette,6.01,2.23,4,1,5,5.8,17b9da73
 451,151,79,Channelview,Channelview,6A,17-6A,III,Houston,Harris,6.01,1.36,2,3,5,6.8,59afadf6
 452,39,104,Chico,Chico,2A,12-2A,II,DFW,Wise,5.97,-3.13,6,1,7,13.6,b12af79d
@@ -488,7 +488,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 487,57,110,Rio Vista,Rio Vista,3A,16-3A,II,DFW,Johnson,5.33,-0.67,5,3,8,10.0,78a8c70e
 488,64,,Plainview,Plainview,4A,5-4A,I,,Hale,5.3,6.62,3,3,6,2.2,36acc361
 489,40,,Incarnate Word Academy,Corpus Christi,Private (unverified),,,,Nueces,5.29,-1.23,8,2,10,8.4,8608a39c
-490,58,,Devine,Devine,3A,28-3A,IV,,Medina,5.26,2.55,3,1,4,6.8,715d688c
+490,58,39,Devine,Devine,3A,28-3A,IV,San Antonio,Medina,5.26,2.55,3,1,4,6.8,715d688c
 491,41,111,Ovilla Christian,Red Oak,Private (unverified),,,DFW,Ellis,5.2,-4.48,3,0,3,21.5,a93077e8
 492,13,,Eula,Clyde,1A,13-1A,II,,Callahan,5.2,0.05,5,4,9,7.3,c2f0d976
 493,42,112,Dallas Thunder,Dallas,Private (unverified),,,DFW,Dallas,5.17,0.32,2,2,4,9.2,61b89839
@@ -499,7 +499,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 498,160,86,Alief Taylor,Houston,6A,20-6A,III,Houston,Harris,5.08,9.29,5,6,11,-4.3,32870375
 499,59,,Comanche,Comanche,3A,7-3A,I,,Comanche,5.08,6.59,2,5,7,1.7,f2f76b6d
 500,161,87,Morton Ranch,Katy,6A,22-6A,III,Houston,Harris,5.08,8.25,3,6,9,-4.1,fcd95d37
-501,65,,Somerset,Somerset,4A,28-4A,IV,,Bexar,5.03,1.26,4,5,9,8.9,aefa113f
+501,65,40,Somerset,Somerset,4A,28-4A,IV,San Antonio,Bexar,5.03,1.26,4,5,9,8.9,aefa113f
 502,66,,Gilmer,Gilmer,4A,16-4A,II,,Upshur,5.01,4.04,5,4,9,3.6,0c39e7b7
 503,67,113,Aubrey,Aubrey,4A,9-4A,II,DFW,Denton,5.01,-3.88,6,2,8,10.1,a4007d35
 504,162,114,Forney,Forney,6A,10-6A,II,DFW,Kaufman,4.98,8.49,3,8,11,-2.7,638a88ef
@@ -521,10 +521,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 520,107,119,DeSoto,Desoto,5A,15-5A,II,DFW,Dallas,4.67,13.39,2,7,9,-8.3,9a075e03
 521,63,,Hooks,Hooks,3A,11-3A,II,,Bowie,4.67,0.68,5,4,9,5.9,9efb114d
 522,165,120,Coppell,Coppell,6A,7-6A,I,DFW,Dallas,4.66,15.92,2,8,10,-12.5,4be0fbea
-523,166,,Rouse,Leander,6A,24-6A,III,,Williamson,4.61,7.11,5,5,10,-3.5,39364f8f
+523,166,31,Rouse,Leander,6A,24-6A,III,Austin,Williamson,4.61,7.11,5,5,10,-3.5,39364f8f
 524,167,,Permian,Odessa,6A,2-6A,I,,Ector,4.61,9.27,3,5,8,-7.0,e7143c77
 525,53,,Bosqueville,Waco,2A,17-2A,III,,Mclennan,4.56,5.89,2,4,6,-0.2,471f1af1
-526,108,,Smithson Valley,Spring Branch,5A,25-5A,IV,,Comal,4.56,12.33,2,6,8,-8.8,9c4be553
+526,108,41,Smithson Valley,Spring Branch,5A,25-5A,IV,San Antonio,Comal,4.56,12.33,2,6,8,-8.8,9c4be553
 527,168,89,Langham Creek,Houston,6A,16-6A,II,Houston,Harris,4.5,10.38,2,7,9,-6.9,d8af3744
 528,44,121,Bethesda Christian,Fort Worth,Private (unverified),,,DFW,Tarrant,4.48,-3.62,3,1,4,16.2,bfcdb0f3
 529,72,,Tuloso-Midway,Corpus Christi,4A,31-4A,IV,,Nueces,4.48,-1.46,5,2,7,7.3,f4d5b89b
@@ -542,7 +542,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 541,17,,Fannindel,Ladonia,1A,19-1A,III,,Delta,4.1,-8.5,7,1,8,18.6,6d3e7c5c
 542,55,,Wink,Wink,2A,6-2A,I,,Winkler,4.08,1.23,1,1,2,4.5,40ca89fe
 543,112,125,Panther Creek,Frisco,5A,6-5A,I,DFW,Collin,4.08,7.18,4,5,9,-3.4,ba4ec0a4
-544,170,,Holmes,San Antonio,6A,29-6A,IV,,Bexar,4.08,6.57,4,6,10,-3.2,c828280b
+544,170,42,Holmes,San Antonio,6A,29-6A,IV,San Antonio,Bexar,4.08,6.57,4,6,10,-3.2,c828280b
 545,171,126,Trinity,Euless,6A,8-6A,I,DFW,Tarrant,4.05,9.87,2,5,7,-12.4,764ab384
 546,56,,Vega,Vega,2A,1-2A,I,,Oldham,4.03,4.03,4,1,5,1.2,7964636a
 547,113,90,Fort Bend Kempner,Sugar Land,5A,22-5A,III,Houston,Fort Bend,4.02,4.05,7,6,13,-2.0,49287265
@@ -569,7 +569,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 568,114,,Nederland,Nederland,5A,19-5A,III,,Jefferson,3.58,-0.68,8,5,13,8.2,4a31a92c
 569,80,,Kilgore,Kilgore,4A,16-4A,II,,Gregg,3.58,6.41,4,5,9,-1.0,965a2449
 570,50,133,Westlake Academy,Westlake,Private (unverified),,,DFW,Denton,3.57,-4.8,4,1,5,12.0,0cc2efc8
-571,115,,Jay,San Antonio,5A,26-5A,IV,,Bexar,3.57,4.54,7,4,11,-1.5,9f0439a3
+571,115,43,Jay,San Antonio,5A,26-5A,IV,San Antonio,Bexar,3.57,4.54,7,4,11,-1.5,9f0439a3
 572,116,134,Fossil Ridge,Keller,5A,5-5A,I,DFW,Tarrant,3.56,-0.63,4,2,6,4.7,3642dac0
 573,117,,Bel Air,El Paso,5A,2-5A,I,,El Paso,3.55,0.26,6,5,11,1.3,cf95a7b7
 574,58,,Taft,Taft,2A,31-2A,IV,,San Patricio,3.54,3.23,3,3,6,6.5,57cd156b
@@ -578,7 +578,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 577,70,,Bells,Bells,3A,10-3A,II,,Grayson,3.5,-7.67,5,2,7,13.6,81915803
 578,59,,San Saba,San Saba,2A,9-2A,II,,San Saba,3.46,-3.06,6,1,7,10.9,4bdf577a
 579,60,,West Sabine,Pineland,2A,24-2A,III,,Sabine,3.45,5.18,1,1,2,5.5,296537bb
-580,51,,St. Andrew's,Austin,Private (unverified),,,,Travis,3.43,-0.52,2,1,3,9.0,10dfc2f0
+580,51,32,St. Andrew's,Austin,Private (unverified),,,Austin,Travis,3.43,-0.52,2,1,3,9.0,10dfc2f0
 581,52,135,Dallas Christian,Mesquite,Private (unverified),,,DFW,Dallas,3.4,-3.69,3,1,4,17.5,1ce2d72b
 582,82,,Calallen,Corpus Christi,4A,31-4A,IV,,Nueces,3.38,0.1,5,2,7,5.7,33698666
 583,176,94,Lamar,Houston,6A,20-6A,III,Houston,Harris,3.32,7.5,1,4,5,-7.8,faa7802b
@@ -612,11 +612,11 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 611,121,,Porter,Brownsville,5A,32-5A,IV,,Cameron,2.85,-0.74,4,1,5,1.8,3ecc271b
 612,22,,Centerville,Groveton,1A,27-1A,IV,,Trinity,2.84,-6.95,7,1,8,15.0,de9f918a
 613,88,141,Sanger,Sanger,4A,9-4A,II,DFW,Denton,2.82,-2.86,4,4,8,11.1,24c5d4d2
-614,182,,East View,Georgetown,6A,24-6A,III,,Williamson,2.8,4.27,3,6,9,-3.3,fc546d62
+614,182,33,East View,Georgetown,6A,24-6A,III,Austin,Williamson,2.8,4.27,3,6,9,-3.3,fc546d62
 615,77,,Pollok Central,Pollok,3A,21-3A,III,,Angelina,2.78,9.53,2,4,6,-7.3,807577df
 616,64,,Rosebud-Lott,Rosebud,2A,18-2A,III,,Falls,2.75,-4.06,6,3,9,8.7,74d0674a
 617,65,,McLeod,Mcleod,2A,21-2A,III,,Cass,2.74,-5.77,7,5,12,13.1,b5ff9109
-618,183,,Hutto,Hutto,6A,24-6A,III,,Williamson,2.71,9.83,3,7,10,-10.9,78b3b0c6
+618,183,34,Hutto,Hutto,6A,24-6A,III,Austin,Williamson,2.71,9.83,3,7,10,-10.9,78b3b0c6
 619,89,,Ysleta,El Paso,4A,2-4A,I,,El Paso,2.69,-1.07,5,1,6,6.3,d0b50e14
 620,55,142,Fort Worth Christian,North Richland Hills,Private (unverified),,,DFW,Tarrant,2.65,0.69,3,2,5,-5.0,4b846568
 621,56,,Providence Prep,Belton,Private (unverified),,,,Bell,2.64,-6.63,3,1,4,11.8,7e8a1e39
@@ -634,7 +634,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 633,187,145,South Garland,Garland,6A,9-6A,II,DFW,Dallas,2.31,-6.58,4,2,6,9.0,8530c815
 634,125,146,Mansfield Legacy,Mansfield,5A,8-5A,I,DFW,Tarrant,2.29,6.16,5,5,10,-4.5,bd8a8def
 635,24,,Claude,Claude,1A,2-1A,I,,Armstrong,2.29,2.51,2,1,3,8.3,e538c3a4
-636,188,,Brandeis,San Antonio,6A,28-6A,IV,,Bexar,2.27,11.41,2,7,9,-11.7,0797bfcd
+636,188,44,Brandeis,San Antonio,6A,28-6A,IV,San Antonio,Bexar,2.27,11.41,2,7,9,-11.7,0797bfcd
 637,189,100,Cy-Fair,Cypress,6A,16-6A,II,Houston,Harris,2.27,7.01,3,7,10,-7.8,e4b144de
 638,25,,Meadow,Meadow,1A,5-1A,I,,Terry,2.21,-7.49,4,0,4,15.0,88045c1b
 639,91,101,Hitchcock,Hitchcock,4A,21-4A,III,Houston,Galveston,2.19,6.17,5,5,10,-2.1,0266834d
@@ -647,14 +647,14 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 646,80,,C.H. Yoe,Cameron,3A,19-3A,III,,Milam,2.11,-2.72,3,0,3,7.3,dabc955c
 647,92,,Sulphur Springs,Sulphur Springs,4A,14-4A,II,,Hopkins,2.1,5.33,5,6,11,-0.7,016461cc
 648,58,,Sacred Heart,Hallettsville,Private (unverified),,,,Lavaca,2.09,-14.62,1,0,1,25.0,62d60a0e
-649,1,,Grace Academy,Georgetown,TCAF,,,,Williamson,2.08,-4.31,6,3,9,8.8,7b29342d
+649,1,35,Grace Academy,Georgetown,TCAF,,,Austin,Williamson,2.08,-4.31,6,3,9,8.8,7b29342d
 650,59,,Longview Christian,Longview,Private (unverified),,,,Gregg,2.07,-7.5,5,1,6,17.0,d46425fe
 651,27,,Huckabay,Stephenville,1A,22-1A,III,,Erath,2.06,2.56,5,4,9,1.9,653aff15
 652,28,,Brookeland,Brookeland,1A,28-1A,IV,,Jasper,2.06,14.2,1,4,5,-9.8,e7ec1db7
 653,70,,Crawford,Crawford,2A,17-2A,III,,Mclennan,2.05,-0.46,1,1,2,13.5,80e96d57
-654,81,,Natalia,Natalia,3A,28-3A,IV,,Medina,2.05,-1.88,6,3,9,5.7,ba9beba1
+654,81,45,Natalia,Natalia,3A,28-3A,IV,San Antonio,Medina,2.05,-1.88,6,3,9,5.7,ba9beba1
 655,127,148,Liberty,Frisco,5A,11-5A,II,DFW,Collin,1.95,5.88,4,8,12,-3.3,a8d510cb
-656,60,,St. Stephen's Episcopal,Austin,Private (unverified),,,,Travis,1.94,8.83,1,2,3,-3.0,f73107bd
+656,60,36,St. Stephen's Episcopal,Austin,Private (unverified),,,Austin,Travis,1.94,8.83,1,2,3,-3.0,f73107bd
 657,71,,Lovelady,Lovelady,2A,25-2A,IV,,Houston,1.91,-4.5,2,0,2,13.0,0e55ebfd
 658,29,,Lohn,Lohn,1A,12-1A,II,,Mcculloch,1.87,-6.56,9,1,10,15.4,8681869e
 659,82,,Idalou,Idalou,3A,2-3A,I,,Lubbock,1.83,10.71,2,5,7,-7.1,cb1602f1
@@ -666,7 +666,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 665,61,,St. Joseph,Victoria,Private (unverified),,,,Victoria,1.7,1.37,2,0,2,3.5,a0623466
 666,31,,Whitharral,Whitharral,1A,5-1A,I,,Hockley,1.69,1.9,4,3,7,3.7,916905e5
 667,95,,Dumas,Dumas,4A,4-4A,I,,Moore,1.66,2.28,3,3,6,-1.3,3a07b229
-668,128,,Manor,Manor,5A,23-5A,III,,Travis,1.62,0.97,6,6,12,0.8,a1140fe0
+668,128,37,Manor,Manor,5A,23-5A,III,Austin,Travis,1.62,0.97,6,6,12,0.8,a1140fe0
 669,74,,Como-Pickton,Como,2A,15-2A,II,,Hopkins,1.6,5.11,2,2,4,-0.5,cf302cba
 670,190,102,Clear Brook,Friendswood,6A,18-6A,III,Houston,Galveston,1.56,9.01,3,6,9,-14.9,fa03ec47
 671,62,103,Faith Christian,Pasadena,Private (unverified),,,Houston,Harris,1.53,-5.63,1,1,2,17.0,ff819d7d
@@ -680,10 +680,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 679,84,,Crane,Crane,3A,3-3A,I,,Crane,1.36,-9.67,4,2,6,12.8,46fbf069
 680,63,150,Covenant,Dallas,Private (unverified),,,DFW,Dallas,1.33,-6.29,3,1,4,6.0,3aabfe7c
 681,32,,Walnut Springs,Walnut Springs,1A,22-1A,III,,Bosque,1.32,-10.58,2,1,3,21.7,71de10da
-682,64,,TMI-Episcopal,San Antonio,Private (unverified),,,,Bexar,1.29,1.62,3,2,5,3.6,af192c07
+682,64,46,TMI-Episcopal,San Antonio,Private (unverified),,,San Antonio,Bexar,1.29,1.62,3,2,5,3.6,af192c07
 683,192,,Odessa,Odessa,6A,2-6A,I,,Ector,1.27,5.88,3,7,10,-7.1,0c62fe3a
 684,79,,Albany,Albany,2A,10-2A,II,,Shackelford,1.27,-7.41,5,2,7,8.4,cdb86ff0
-685,97,,Navarro,Geronimo,4A,29-4A,IV,,Guadalupe,1.27,-5.24,4,3,7,7.1,fa488e7a
+685,97,47,Navarro,Geronimo,4A,29-4A,IV,San Antonio,Guadalupe,1.27,-5.24,4,3,7,7.1,fa488e7a
 686,33,,Dodd City,Dodd City,1A,19-1A,III,,Fannin,1.24,-8.27,2,0,2,16.0,d88fdea4
 687,129,,Jefferson,El Paso,5A,1-5A,I,,El Paso,1.23,-6.31,7,5,12,6.3,3461bb7c
 688,34,,Iraan,Iraan,1A,10-1A,II,,Pecos,1.22,-1.98,1,2,3,9.3,2a7a01ca
@@ -692,7 +692,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 691,86,,Westwood,Palestine,3A,17-3A,III,,Anderson,1.1,6.27,1,2,3,-3.7,2f161f84
 692,81,,Dawson,Dawson,2A,19-2A,III,,Navarro,1.06,-6.74,5,2,7,10.0,6caf1d5c
 693,35,,Midway,Henrietta,1A,18-1A,III,,Clay,1.05,-7.19,4,0,4,15.7,405e39bb
-694,65,,Providence Catholic,San Antonio,Private (unverified),,,,Bexar,1.05,-5.85,6,3,9,7.9,5840d99e
+694,65,48,Providence Catholic,San Antonio,Private (unverified),,,San Antonio,Bexar,1.05,-5.85,6,3,9,7.9,5840d99e
 695,82,151,Italy,Italy,2A,19-2A,III,DFW,Ellis,1.01,-10.66,5,3,8,17.8,92bcfa86
 696,87,,Jefferson,Jefferson,3A,12-3A,II,,Marion,0.95,1.05,8,4,12,-0.3,93ba4964
 697,130,104,Kingwood Park,Kingwood,5A,18-5A,III,Houston,Harris,0.91,14.53,2,6,8,-21.1,4e0f41d4
@@ -717,19 +717,19 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 716,68,156,Highlands,Irving,Private (unverified),,,DFW,Dallas,0.57,-11.3,2,0,2,15.0,36f1ca8a
 717,69,110,The Covenant Preparatory School,Kingwood,Private (unverified),,,Houston,Harris,0.57,-8.34,1,0,1,17.0,9d3e5490
 718,197,157,Garland,Garland,6A,9-6A,II,DFW,Dallas,0.55,3.85,4,6,10,-3.4,763e4bed
-719,70,,Regents,Austin,Private (unverified),,,,Travis,0.54,7.01,1,2,3,-5.7,9e128bdc
-720,92,,Luling,Luling,3A,26-3A,IV,,Caldwell,0.53,-0.6,4,1,5,6.2,7bac5338
+719,70,38,Regents,Austin,Private (unverified),,,Austin,Travis,0.54,7.01,1,2,3,-5.7,9e128bdc
+720,92,39,Luling,Luling,3A,26-3A,IV,Austin,Caldwell,0.53,-0.6,4,1,5,6.2,7bac5338
 721,198,158,Lamar,Arlington,6A,3-6A,I,DFW,Tarrant,0.52,8.75,2,8,10,-12.2,40bbee4e
 722,93,,Lexington,Lexington,3A,19-3A,III,,Lee,0.5,-6.97,4,3,7,9.7,279401a0
-723,100,,Pleasanton,Pleasanton,4A,28-4A,IV,,Atascosa,0.49,-0.92,7,5,12,3.6,12da6da1
+723,100,49,Pleasanton,Pleasanton,4A,28-4A,IV,San Antonio,Atascosa,0.49,-0.92,7,5,12,3.6,12da6da1
 724,133,159,Azle,Azle,5A,5-5A,I,DFW,Tarrant,0.46,2.77,3,6,9,-3.2,b8f94f70
 725,101,111,Stafford,Stafford,4A,22-4A,III,Houston,Fort Bend,0.46,3.09,3,2,5,-3.2,ca1c2e5b
 726,71,,Victoria Gators HomeSchool,Victoria,Private (unverified),,,,Victoria,0.45,-8.83,1,0,1,15.0,6a47b584
 727,134,,Chapin,El Paso,5A,1-5A,I,,El Paso,0.45,11.59,1,4,5,-12.8,b53ed77b
-728,199,,McNeil,Austin,6A,25-6A,IV,,Travis,0.44,3.24,4,10,14,-3.6,2af99086
+728,199,40,McNeil,Austin,6A,25-6A,IV,Austin,Travis,0.44,3.24,4,10,14,-3.6,2af99086
 729,200,112,Benjamin Davis,Houston,6A,14-6A,II,Houston,Harris,0.43,2.88,5,4,9,-4.1,674e9e61
 730,87,,Hawley,Hawley,2A,10-2A,II,,Jones,0.34,10.31,2,5,7,-12.6,068507fc
-731,72,,New Braunfels Thunder,New Braunfels,Private (unverified),,,,Comal,0.34,0.5,1,0,1,4.0,cc925715
+731,72,50,New Braunfels Thunder,New Braunfels,Private (unverified),,,San Antonio,Comal,0.34,0.5,1,0,1,4.0,cc925715
 732,73,,Texoma Christian,Sherman,Private (unverified),,,,Grayson,0.32,-7.74,1,0,1,17.0,1e65eb7f
 733,135,,Gregory-Portland,Portland,5A,29-5A,IV,,San Patricio,0.32,0.39,3,5,8,-0.2,2a824672
 734,74,160,Hockaday,Dallas,Private (unverified),,,DFW,Dallas,0.29,6.84,1,0,1,1.0,6ec7ad4d
@@ -742,15 +742,15 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 741,102,,Zapata,Zapata,4A,32-4A,IV,,Zapata,0.16,-2.84,4,1,5,5.2,53ead7c1
 742,77,,Christian Heritage,Longview,Private (unverified),,,,Gregg,0.16,-8.47,5,1,6,9.2,9785559a
 743,78,,Faith Academy,Marble Falls,Private (unverified),,,,Burnet,0.16,-4.71,3,2,5,8.8,9a1e401e
-744,79,,Bracken Christian,Bulverde,Private (unverified),,,,Comal,0.16,-3.07,3,2,5,3.0,9ef6ddba
+744,79,51,Bracken Christian,Bulverde,Private (unverified),,,San Antonio,Comal,0.16,-3.07,3,2,5,3.0,9ef6ddba
 745,36,,Groom,Groom,1A,2-1A,I,,Carson,0.15,-3.4,3,1,4,9.0,5555501f
-746,202,,Cedar Park,Cedar Park,6A,24-6A,III,,Williamson,0.15,11.68,3,8,11,-15.1,874602c4
+746,202,41,Cedar Park,Cedar Park,6A,24-6A,III,Austin,Williamson,0.15,11.68,3,8,11,-15.1,874602c4
 747,80,161,Providence Academy,Rockwall,Private (unverified),,,DFW,Rockwall,0.08,-8.84,5,1,6,14.0,c5502889
 748,136,162,Burleson,Burleson,5A,8-5A,I,DFW,Johnson,0.02,3.28,5,6,11,-4.5,e21a2b35
 749,37,,Spurger,Spurger,1A,28-1A,IV,,Tyler,-0.04,-9.88,2,0,2,21.5,027e58dc
 750,89,,North Hopkins,Sulphur Springs,2A,14-2A,II,,Hopkins,-0.04,-3.43,2,1,3,10.3,a21cddc5
 751,90,,Snook,Snook,2A,26-2A,IV,,Burleson,-0.05,-0.78,4,4,8,1.2,2cbe7421
-752,81,,Valor North Austin,Austin,Private (unverified),,,,Travis,-0.05,-1.38,6,4,10,1.7,f7a32595
+752,81,42,Valor North Austin,Austin,Private (unverified),,,Austin,Travis,-0.05,-1.38,6,4,10,1.7,f7a32595
 753,137,163,Mansfield Summit,Arlington,5A,8-5A,I,DFW,Tarrant,-0.07,9.95,2,4,6,-12.5,d6986ef1
 754,138,,Nacogdoches,Nacogdoches,5A,10-5A,II,,Nacogdoches,-0.1,6.95,1,4,5,-8.8,d88cc713
 755,91,,Alto,Alto,2A,22-2A,III,,Cherokee,-0.11,-10.86,3,1,4,8.0,146a3269
@@ -758,8 +758,8 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 757,204,114,Fort Bend Clements,Sugar Land,6A,21-6A,III,Houston,Fort Bend,-0.12,8.29,2,3,5,-16.0,841642a7
 758,96,,Vanguard Academy Rembrandt,Pharr,3A,31-3A,IV,,Hidalgo,-0.14,-11.44,2,0,2,12.5,2d1780d7
 759,38,,Zephyr,Zephyr,1A,25-1A,IV,,Brown,-0.15,-1.64,4,5,9,3.3,637a439c
-760,82,,St. Anthony,San Antonio,Private (unverified),,,,Bexar,-0.17,-6.91,5,1,6,6.5,27a69e2f
-761,83,,Meridian,Round Rock,Private (unverified),,,,Williamson,-0.2,-6.55,3,1,4,10.7,e76c32b9
+760,82,52,St. Anthony,San Antonio,Private (unverified),,,San Antonio,Bexar,-0.17,-6.91,5,1,6,6.5,27a69e2f
+761,83,43,Meridian,Round Rock,Private (unverified),,,Austin,Williamson,-0.2,-6.55,3,1,4,10.7,e76c32b9
 762,39,,Zavalla,Zavalla,1A,27-1A,IV,,Angelina,-0.21,0.93,3,4,7,1.4,60bd5c53
 763,92,,Bremond,Bremond,2A,18-2A,III,,Robertson,-0.21,-1.39,3,4,7,1.9,b1656961
 764,40,,Grady,Lenorah,1A,6-1A,I,,Martin,-0.22,2.07,1,2,3,1.7,125bdbe3
@@ -772,18 +772,18 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 771,98,166,Blue Ridge,Blue Ridge,3A,10-3A,II,DFW,Collin,-0.28,-3.11,6,3,9,4.9,5b5dd47f
 772,103,,King,Corpus Christi,4A,30-4A,IV,,Nueces,-0.28,1.73,3,4,7,-6.3,9f4e6bb4
 773,99,,Hamilton,Hamilton,3A,7-3A,I,,Hamilton,-0.29,5.14,2,4,6,-4.5,fba131c9
-774,205,,Churchill,San Antonio,6A,28-6A,IV,,Bexar,-0.31,6.6,3,6,9,-7.8,0f51b0ba
+774,205,53,Churchill,San Antonio,6A,28-6A,IV,San Antonio,Bexar,-0.31,6.6,3,6,9,-7.8,0f51b0ba
 775,206,,San Benito,San Benito,6A,32-6A,IV,,Cameron,-0.32,4.58,3,5,8,-6.9,5e4edbf6
 776,100,,Blooming Grove,Blooming Grove,3A,16-3A,II,,Navarro,-0.33,-7.82,3,2,5,14.0,4af25aad
 777,85,115,St. Francis Episcopal,Houston,Private (unverified),,,Houston,Harris,-0.34,2.26,1,1,2,10.0,07d6dbed
 778,104,,Cuero,Cuero,4A,29-4A,IV,,Dewitt,-0.34,4.77,3,4,7,-8.6,4a2ccf17
-779,101,,IDEA Bluff Springs,Austin,3A,none (no varsity basketball listed),,,Travis,-0.36,-5.5,2,0,2,7.0,06fde935
-780,140,,New Braunfels,New Braunfels,5A,25-5A,IV,,Comal,-0.37,5.56,3,6,9,-9.2,1acb5a0e
+779,101,44,IDEA Bluff Springs,Austin,3A,none (no varsity basketball listed),,Austin,Travis,-0.36,-5.5,2,0,2,7.0,06fde935
+780,140,54,New Braunfels,New Braunfels,5A,25-5A,IV,San Antonio,Comal,-0.37,5.56,3,6,9,-9.2,1acb5a0e
 781,42,,Jonesboro,Jonesboro,1A,26-1A,IV,,Coryell,-0.38,-11.36,3,1,4,20.8,c49a0b98
 782,102,,Hallettsville,Hallettsville,3A,26-3A,IV,,Lavaca,-0.39,-0.82,4,1,5,0.6,328556e0
 783,43,,Brookesmith,Brookesmith,1A,25-1A,IV,,Brown,-0.39,-13.28,4,0,4,17.5,e21848cf
 784,86,116,Rosehill Christian,Tomball,Private (unverified),,,Houston,Harris,-0.4,-5.83,2,1,3,9.3,c49e5671
-785,141,,Long Creek,New Braunfels,5A,25-5A,IV,,Comal,-0.45,-2.03,4,3,7,1.9,29232257
+785,141,55,Long Creek,New Braunfels,5A,25-5A,IV,San Antonio,Comal,-0.45,-2.03,4,3,7,1.9,29232257
 786,103,,Goliad,Goliad,3A,26-3A,IV,,Goliad,-0.45,-3.66,3,1,4,3.8,381e0e37
 787,142,167,Lebanon Trail,Frisco,5A,11-5A,II,DFW,Collin,-0.45,8.49,2,4,6,-20.5,e35373c7
 788,143,117,Sterling,Baytown,5A,19-5A,III,Houston,Harris,-0.5,7.11,1,4,5,-9.0,63c0c7fd
@@ -800,36 +800,36 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 799,105,,Leonard,Leonard,3A,10-3A,II,,Fannin,-0.71,-1.3,3,4,7,2.3,e8c4a24a
 800,145,119,West Fork,Kingwood,5A,18-5A,III,Houston,Harris,-0.74,0.4,4,3,7,-0.9,53835be8
 801,146,170,Memorial,Frisco,5A,11-5A,II,DFW,Collin,-0.74,12.49,1,10,11,-15.6,c280124c
-802,147,,Liberal Arts & Science Academy - Austin,Austin,5A,24-5A,III,,Travis,-0.74,6.12,2,6,8,-10.0,f52d232a
+802,147,45,Liberal Arts & Science Academy - Austin,Austin,5A,24-5A,III,Austin,Travis,-0.74,6.12,2,6,8,-10.0,f52d232a
 803,100,,Freer,Freer,2A,30-2A,IV,,Duval,-0.75,4.18,0,1,1,-1.0,596dc8e2
 804,105,,San Elizario,San Elizario,4A,2-4A,I,,El Paso,-0.8,0.89,2,3,5,-4.2,9b3f9d35
-805,106,,Smithville,Smithville,3A,23-3A,III,,Bastrop,-0.84,-1.26,6,4,10,1.9,4cdba2a9
+805,106,46,Smithville,Smithville,3A,23-3A,III,Austin,Bastrop,-0.84,-1.26,6,4,10,1.9,4cdba2a9
 806,207,120,College Park,The Woodlands,6A,13-6A,II,Houston,Montgomery,-0.87,9.78,3,7,10,-14.1,06029cb1
-807,148,,Lockhart,Lockhart,5A,25-5A,IV,,Caldwell,-0.88,2.99,3,3,6,-4.0,5e4df5fb
-808,3,,Lifegate Christian,Seguin,TCAL,,,,Guadalupe,-0.91,-8.14,3,0,3,7.5,2b6ee0d1
+807,148,47,Lockhart,Lockhart,5A,25-5A,IV,Austin,Caldwell,-0.88,2.99,3,3,6,-4.0,5e4df5fb
+808,3,56,Lifegate Christian,Seguin,TCAL,,,San Antonio,Guadalupe,-0.91,-8.14,3,0,3,7.5,2b6ee0d1
 809,106,,Bay City,Bay City,4A,22-4A,III,,Matagorda,-0.91,-2.74,5,5,10,6.7,4857189a
 810,45,,May,May,1A,21-1A,III,,Brown,-0.92,-3.37,5,4,9,4.7,a48a5647
 811,46,,Coolidge,Coolidge,1A,24-1A,III,,Limestone,-0.93,-7.46,4,1,5,8.4,1ac86f83
 812,89,,Valor Preparatory Academy,Waco,Private (unverified),,,,Mclennan,-0.95,-7.77,2,1,3,12.7,fde8af61
 813,107,,Pine Tree,Longview,4A,16-4A,II,,Gregg,-0.96,6.43,0,2,2,-9.5,e9327a8f
 814,208,121,Caney Creek,Conroe,6A,13-6A,II,Houston,Montgomery,-0.97,6.8,2,6,8,-11.0,19103445
-815,90,,Idea Pflugerville,Pflugerville,Private (unverified),,,,Travis,-0.98,-6.04,3,1,4,7.7,f61da986
-816,107,,Jourdanton,Jourdanton,3A,27-3A,IV,,Atascosa,-1.06,2.43,3,4,7,-3.6,25291a3b
+815,90,48,Idea Pflugerville,Pflugerville,Private (unverified),,,Austin,Travis,-0.98,-6.04,3,1,4,7.7,f61da986
+816,107,57,Jourdanton,Jourdanton,3A,27-3A,IV,San Antonio,Atascosa,-1.06,2.43,3,4,7,-3.6,25291a3b
 817,47,,Forestburg,Forestburg,1A,18-1A,III,,Montague,-1.09,-8.41,2,0,2,14.0,675bd2c2
 818,108,,Crockett,Crockett,3A,20-3A,III,,Houston,-1.1,-8.24,4,3,7,12.6,4ac83942
 819,149,171,Wyatt,Fort Worth,5A,7-5A,I,DFW,Tarrant,-1.15,-0.85,4,5,9,-3.6,4cabb235
 820,209,172,Lewisville,Lewisville,6A,5-6A,I,DFW,Denton,-1.17,5.96,2,8,10,-9.0,929dcb6e
 821,210,173,Grand Prairie,Grand Prairie,6A,8-6A,I,DFW,Dallas,-1.18,-0.34,6,6,12,-4.0,56bb1a96
 822,91,174,Garland Christian Academy,Garland,Private (unverified),,,DFW,Dallas,-1.18,-7.9,1,1,2,5.0,686fabb3
-823,211,,Madison,San Antonio,6A,28-6A,IV,,Bexar,-1.18,3.33,4,7,11,-5.8,9e49511f
-824,92,,Texas School for the Deaf,Austin,Private (unverified),,,,Travis,-1.22,-5.88,4,3,7,7.0,eacbda92
+823,211,58,Madison,San Antonio,6A,28-6A,IV,San Antonio,Bexar,-1.18,3.33,4,7,11,-5.8,9e49511f
+824,92,49,Texas School for the Deaf,Austin,Private (unverified),,,Austin,Travis,-1.22,-5.88,4,3,7,7.0,eacbda92
 825,101,,Honey Grove,Honey Grove,2A,14-2A,II,,Fannin,-1.26,0.01,2,3,5,-3.4,7146534a
-826,93,,San Antonio Patriots HomeSchool,San Antonio,Private (unverified),,,,Bexar,-1.27,-3.79,1,0,1,4.0,060d403a
+826,93,59,San Antonio Patriots HomeSchool,San Antonio,Private (unverified),,,San Antonio,Bexar,-1.27,-3.79,1,0,1,4.0,060d403a
 827,150,,Pioneer,Mission,5A,30-5A,IV,,Hidalgo,-1.28,-2.0,5,6,11,-1.3,90b59be3
 828,94,175,Azle Christian,Azle,Private (unverified),,,DFW,Tarrant,-1.33,-6.7,1,0,1,7.0,19b316ea
-829,102,,Charlotte,Charlotte,2A,30-2A,IV,,Atascosa,-1.38,-3.02,5,2,7,1.4,aadeac68
+829,102,60,Charlotte,Charlotte,2A,30-2A,IV,San Antonio,Atascosa,-1.38,-3.02,5,2,7,1.4,aadeac68
 830,108,176,Benbrook,Benbrook,4A,8-4A,I,DFW,Tarrant,-1.39,4.01,1,4,5,-5.6,e16c086a
-831,95,,Incarnate Word,San Antonio,Private (unverified),,,,Bexar,-1.4,2.04,3,5,8,-5.8,4b454b07
+831,95,61,Incarnate Word,San Antonio,Private (unverified),,,San Antonio,Bexar,-1.4,2.04,3,5,8,-5.8,4b454b07
 832,109,,Grulla,Rio Grande City,4A,32-4A,IV,,Starr,-1.45,-0.04,1,2,3,6.0,6313d3c3
 833,151,,Hallsville,Hallsville,5A,10-5A,II,,Harrison,-1.46,8.28,1,5,6,-14.8,33cebbc7
 834,109,,Tatum,Tatum,3A,13-3A,II,,Rusk,-1.48,4.92,0,1,1,-8.0,d935e76f
@@ -839,7 +839,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 838,110,,Athens,Athens,4A,15-4A,II,,Henderson,-1.56,4.25,2,3,5,-6.8,ffe8f067
 839,153,179,Ennis,Ennis,5A,15-5A,II,DFW,Ellis,-1.57,3.85,4,9,13,-7.2,916f5473
 840,104,,Miles,Miles,2A,8-2A,I,,Runnels,-1.57,-0.68,1,2,3,0.3,d60196bd
-841,97,,Brentwood Christian,Austin,Private (unverified),,,,Travis,-1.61,-4.2,5,1,6,2.0,836a0cd1
+841,97,50,Brentwood Christian,Austin,Private (unverified),,,Austin,Travis,-1.61,-4.2,5,1,6,2.0,836a0cd1
 842,105,,Johnson City,Johnson City,2A,29-2A,IV,,Blanco,-1.62,-1.33,1,2,3,-2.0,d67b0711
 843,110,,Newton,Newton,3A,21-3A,III,,Newton,-1.64,6.51,0,1,1,-10.0,15b99622
 844,106,,Iola,Iola,2A,26-2A,IV,,Grimes,-1.65,-6.38,2,0,2,5.0,69a9020f
@@ -850,10 +850,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 849,49,,Rocksprings,Rocksprings,1A,31-1A,IV,,Edwards,-1.83,4.3,2,3,5,-7.2,5c18d170
 850,111,,Uvalde,Uvalde,4A,28-4A,IV,,Uvalde,-1.83,-3.41,6,2,8,1.4,e53e917c
 851,98,122,Founders Christian,Spring,Private (unverified),,,Houston,Harris,-1.84,1.71,1,1,2,-8.0,90501aa5
-852,212,,Leander,Leander,6A,24-6A,III,,Williamson,-1.84,4.89,5,5,10,-8.0,eee2fbed
+852,212,51,Leander,Leander,6A,24-6A,III,Austin,Williamson,-1.84,4.89,5,5,10,-8.0,eee2fbed
 853,112,,Hardin-Jefferson,Sour Lake,4A,19-4A,III,,Hardin,-1.85,5.59,2,6,8,-12.0,8a8898e5
 854,213,123,Westside,Houston,6A,20-6A,III,Houston,Harris,-1.87,5.28,4,7,11,-13.8,05364ca0
-855,113,,Canyon Lake,Fischer,4A,27-4A,IV,,Comal,-1.88,-1.18,1,1,2,1.5,2ac01e9f
+855,113,62,Canyon Lake,Fischer,4A,27-4A,IV,San Antonio,Comal,-1.88,-1.18,1,1,2,1.5,2ac01e9f
 856,111,,Littlefield,Littlefield,3A,2-3A,I,,Lamb,-1.93,8.27,2,3,5,-10.0,bfc4a6a7
 857,112,,Groesbeck,Groesbeck,3A,17-3A,III,,Limestone,-1.96,-2.55,3,4,7,3.0,b57622bb
 858,99,181,Lucas Christian Academy,Lucas,Private (unverified),,,DFW,Collin,-1.97,-3.66,3,2,5,0.6,925bbc22
@@ -866,7 +866,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 865,110,,Cushing,Cushing,2A,22-2A,III,,Nacogdoches,-2.19,0.87,2,4,6,-3.8,a4820d85
 866,115,,Giddings,Giddings,4A,23-4A,III,,Lee,-2.2,0.74,1,4,5,-5.4,987a8773
 867,101,183,St. Paul's Prep,Arlington,Private (unverified),,,DFW,Tarrant,-2.26,5.2,0,1,1,-8.0,9f4807d3
-868,157,,South San Antonio,San Antonio,5A,26-5A,IV,,Bexar,-2.3,3.27,3,5,8,-12.8,912dd3ea
+868,157,63,South San Antonio,San Antonio,5A,26-5A,IV,San Antonio,Bexar,-2.3,3.27,3,5,8,-12.8,912dd3ea
 869,111,,Itasca,Itasca,2A,19-2A,III,,Hill,-2.3,-6.55,6,6,12,6.8,d09f92df
 870,158,124,Tomas,Richmond,5A,22-5A,III,Houston,Fort Bend,-2.34,4.46,5,7,12,-8.2,36804062
 871,116,184,Castleberry,Fort Worth,4A,7-4A,I,DFW,Tarrant,-2.35,-6.27,3,6,9,6.3,54b8cd69
@@ -876,7 +876,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 875,102,126,FBCHA,Richmond,Private (unverified),,,Houston,Fort Bend,-2.42,16.89,1,4,5,-23.8,c1d56df6
 876,117,127,Austin,Houston,4A,20-4A,III,Houston,Harris,-2.44,-1.05,4,3,7,-0.7,3adca98f
 877,112,,Timpson,Timpson,2A,23-2A,III,,Shelby,-2.45,2.55,2,4,6,-4.7,0ec1fe63
-878,114,,Comfort,Comfort,3A,25-3A,IV,,Kendall,-2.45,-4.1,2,3,5,1.2,dc283e90
+878,114,64,Comfort,Comfort,3A,25-3A,IV,San Antonio,Kendall,-2.45,-4.1,2,3,5,1.2,dc283e90
 879,113,,Ballinger,Ballinger,2A,8-2A,I,,Runnels,-2.48,-9.25,2,1,3,9.3,eb88bc23
 880,216,128,Paetow,Katy,6A,22-6A,III,Houston,Harris,-2.5,6.9,2,7,9,-13.2,5139deb1
 881,50,,Nueces Canyon,Barksdale,1A,31-1A,IV,,Edwards,-2.54,-2.61,2,2,4,3.0,5553b25f
@@ -890,9 +890,9 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 889,119,,Mountain View,El Paso,4A,2-4A,I,,El Paso,-2.78,-1.78,5,5,10,-0.7,3760fb7b
 890,51,,Guthrie,Guthrie,1A,8-1A,I,,King,-2.78,1.06,1,2,3,-1.7,787a2cb1
 891,52,,Valley,Turkey,1A,8-1A,I,,Hall,-2.78,-2.54,3,3,6,-0.2,838c10d3
-892,120,,Creek View,,4A,28-4A,IV,,Medina,-2.81,3.3,4,6,10,-7.6,7bad2a6f
+892,120,65,Creek View,,4A,28-4A,IV,San Antonio,Medina,-2.81,3.3,4,6,10,-7.6,7bad2a6f
 893,162,129,Waltrip,Houston,5A,21-5A,III,Houston,Harris,-2.82,-8.33,1,1,2,1.0,a221d051
-894,163,,Alamo Heights,San Antonio,5A,26-5A,IV,,Bexar,-2.83,6.59,2,7,9,-13.7,e41933ef
+894,163,66,Alamo Heights,San Antonio,5A,26-5A,IV,San Antonio,Bexar,-2.83,6.59,2,7,9,-13.7,e41933ef
 895,114,,Sunray,Sunray,2A,1-2A,I,,Moore,-2.89,2.72,1,1,2,-27.5,0b560fad
 896,117,130,Sweeny,Sweeny,3A,24-3A,III,Houston,Brazoria,-2.89,-3.0,2,3,5,-2.0,e66503ab
 897,53,,Lometa,Lometa,1A,25-1A,IV,,Lampasas,-2.91,-3.19,1,0,1,5.0,be305967
@@ -910,7 +910,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 909,118,,Ganado,Ganado,2A,28-2A,IV,,Jackson,-3.11,1.85,2,4,6,-5.2,5bc17844
 910,123,188,Alvarado,Alvarado,4A,12-4A,II,DFW,Johnson,-3.12,-2.11,3,3,6,3.2,fa3c2f49
 911,121,,Troy,Troy,3A,18-3A,III,,Bell,-3.14,3.07,4,5,9,-10.0,160157e8
-912,104,,Gloria Deo Academy,Bulverde,Private (unverified),,,,Comal,-3.15,-8.81,1,2,3,3.7,2afeed59
+912,104,67,Gloria Deo Academy,Bulverde,Private (unverified),,,San Antonio,Comal,-3.15,-8.81,1,2,3,3.7,2afeed59
 913,124,189,Kimball,Dallas,4A,11-4A,II,DFW,Dallas,-3.16,-5.06,5,4,9,2.1,fb32d076
 914,54,,Crosbyton,Crosbyton,1A,7-1A,I,,Crosby,-3.18,-7.3,4,2,6,3.5,16892cf3
 915,167,190,Eagle Mountain,Fort Worth,5A,5-5A,I,DFW,Tarrant,-3.18,11.19,1,7,8,-21.1,31013dd3
@@ -918,10 +918,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 917,218,,Temple,Temple,6A,12-6A,II,,Bell,-3.2,7.1,1,9,10,-18.4,83332060
 918,119,,Bovina,Bovina,2A,3-2A,I,,Parmer,-3.21,-5.88,2,2,4,5.0,87811f31
 919,105,132,Frassati Catholic,Spring,Private (unverified),,,Houston,Harris,-3.21,-4.09,1,1,2,-10.0,c00b5b3d
-920,123,,Stockdale,Stockdale,3A,27-3A,IV,,Wilson,-3.22,3.65,0,2,2,-9.0,13098acc
-921,2,,St. Michael's,Austin,TAPPS 6A,,,,Travis,-3.29,-2.45,2,4,6,-1.2,d8909397
+920,123,68,Stockdale,Stockdale,3A,27-3A,IV,San Antonio,Wilson,-3.22,3.65,0,2,2,-9.0,13098acc
+921,2,52,St. Michael's,Austin,TAPPS 6A,,,Austin,Travis,-3.29,-2.45,2,4,6,-1.2,d8909397
 922,124,,New Diana,Diana,3A,12-3A,II,,Upshur,-3.3,-14.35,5,4,9,17.1,75b83cd6
-923,106,,Austin Waldorf,Austin,Private (unverified),,,,Travis,-3.34,-12.11,1,0,1,9.0,bb900916
+923,106,53,Austin Waldorf,Austin,Private (unverified),,,Austin,Travis,-3.34,-12.11,1,0,1,9.0,bb900916
 924,55,,Sanderson,Sanderson,1A,10-1A,II,,Terrell,-3.36,-7.29,2,1,3,4.5,b24e950f
 925,125,,El Campo,El Campo,4A,22-4A,III,,Wharton,-3.37,2.96,2,8,10,-8.8,67c4d01d
 926,107,133,Houston Adventist Academy,Cypress,Private (unverified),,,Houston,Harris,-3.39,-5.55,1,0,1,2.0,5656a487
@@ -933,27 +933,27 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 932,57,,Dime Box,Dime Box,1A,29-1A,IV,,Lee,-3.47,-9.57,1,1,2,9.0,a2e46972
 933,109,192,Faustina Academy,Irving,Private (unverified),,,DFW,Dallas,-3.5,-3.93,0,1,1,-3.0,3dc8a89d
 934,126,,Vanguard Academy Beethoven,Edinburg,3A,31-3A,IV,,Hidalgo,-3.57,-5.6,5,3,8,2.2,5eed7c82
-935,219,,Southwest Legacy,Von Ormy,6A,30-6A,IV,,Bexar,-3.58,5.16,2,8,10,-11.3,92239831
+935,219,69,Southwest Legacy,Von Ormy,6A,30-6A,IV,San Antonio,Bexar,-3.58,5.16,2,8,10,-11.3,92239831
 936,220,134,Mayde Creek,Houston,6A,22-6A,III,Houston,Harris,-3.59,7.77,1,6,7,-21.6,6f5880cb
 937,121,,New Deal,New Deal,2A,4-2A,I,,Lubbock,-3.6,0.57,2,5,7,-5.3,1e606bbf
 938,126,,Gainesville,Gainesville,4A,9-4A,II,,Cooke,-3.63,-5.56,3,2,5,2.6,e2461031
 939,58,,Miami,Miami,1A,1-1A,I,,Roberts,-3.67,-5.58,1,0,1,10.0,b3e1b1c5
-940,169,,Seguin,Seguin,5A,25-5A,IV,,Guadalupe,-3.68,10.12,3,9,12,-16.2,a87504cc
+940,169,70,Seguin,Seguin,5A,25-5A,IV,San Antonio,Guadalupe,-3.68,10.12,3,9,12,-16.2,a87504cc
 941,110,135,Empowering Others Prep,Cypress,Private (unverified),,,Houston,Harris,-3.68,17.26,0,2,2,-24.0,b1209c81
 942,122,,Tahoka,Tahoka,2A,4-2A,I,,Lynn,-3.72,-5.86,3,4,7,3.7,502e62c9
 943,111,193,International Leadership of Texas Keller,Fort Worth,Private (unverified),,,DFW,Tarrant,-3.73,-2.15,1,1,2,-2.0,8fa1635f
 944,127,194,UME Preparatory Academy,Dallas,3A,9-3A,II,DFW,Dallas,-3.75,1.1,1,1,2,-5.5,7ed36113
-945,112,,The Christian School at Castle Hills,San Antonio,Private (unverified),,,,Bexar,-3.79,-3.4,6,4,10,0.6,197f14c5
+945,112,71,The Christian School at Castle Hills,San Antonio,Private (unverified),,,San Antonio,Bexar,-3.79,-3.4,6,4,10,0.6,197f14c5
 946,113,195,Prince of Peace,Carrollton,Private (unverified),,,DFW,Dallas,-3.82,-11.19,1,2,3,5.0,98cd3931
 947,59,,Kress,Kress,1A,4-1A,I,,Swisher,-3.83,-5.15,3,2,5,1.6,7cf03708
 948,170,196,Hillcrest,Dallas,5A,13-5A,II,DFW,Dallas,-3.83,0.66,5,7,12,-7.4,a3bd01c9
 949,128,,Ingram Moore,Ingram,3A,25-3A,IV,,Kerr,-3.83,5.98,0,3,3,-10.7,aadc12d0
 950,171,,Hanna,Brownsville,5A,32-5A,IV,,Cameron,-3.84,0.65,3,6,9,-8.7,d4d55598
-951,127,,Jarrell,Jarrell,4A,25-4A,IV,,Williamson,-3.85,1.07,4,5,9,-6.1,2a4e4517
-952,172,,Veterans Memorial,San Antonio,5A,25-5A,IV,,Bexar,-3.85,9.67,1,8,9,-19.0,5987f6d0
+951,127,54,Jarrell,Jarrell,4A,25-4A,IV,Austin,Williamson,-3.85,1.07,4,5,9,-6.1,2a4e4517
+952,172,72,Veterans Memorial,San Antonio,5A,25-5A,IV,San Antonio,Bexar,-3.85,9.67,1,8,9,-19.0,5987f6d0
 953,123,,Seagraves,Seagraves,2A,5-2A,I,,Gaines,-3.85,-6.71,2,1,3,-11.3,ca5d2b51
 954,3,136,Concordia Lutheran,Tomball,TAPPS 6A,,,Houston,Harris,-3.91,0.25,3,6,9,-9.8,ad88b6bc
-955,124,,Granger,Granger,2A,27-2A,IV,,Williamson,-3.92,-3.36,1,4,5,1.0,66af101a
+955,124,55,Granger,Granger,2A,27-2A,IV,Austin,Williamson,-3.92,-3.36,1,4,5,1.0,66af101a
 956,173,197,Samuell,Dallas,5A,14-5A,II,DFW,Dallas,-3.93,-5.92,2,3,5,-3.6,1e54cc6b
 957,114,198,Cornerstone Christian Academy,Mckinney,Private (unverified),,,DFW,Collin,-3.93,-5.04,1,1,2,1.0,9b0575d8
 958,128,,Pampa,Pampa,4A,4-4A,I,,Gray,-3.97,3.8,3,5,8,-7.5,1beebb73
@@ -962,7 +962,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 961,115,,Bishop Gorman,Tyler,Private (unverified),,,,Smith,-3.98,7.88,1,4,5,-13.0,9ea2b8bd
 962,61,,Lasara,Lasara,1A,32-1A,IV,,Willacy,-4.0,-5.12,3,2,5,4.4,244a0ff0
 963,62,,Baird,Baird,1A,13-1A,II,,Callahan,-4.02,-5.86,3,4,7,4.6,4b3ff685
-964,116,,Austin Classical,Austin,Private (unverified),,,,Travis,-4.04,-0.2,0,1,1,-8.0,497f2f87
+964,116,56,Austin Classical,Austin,Private (unverified),,,Austin,Travis,-4.04,-0.2,0,1,1,-8.0,497f2f87
 965,117,,Lubbock Titans,Lubbock,Private (unverified),,,,Lubbock,-4.07,3.69,0,2,2,-9.5,a6ca6b6c
 966,174,199,Emerson,Mckinney,5A,11-5A,II,DFW,Collin,-4.17,11.12,1,8,9,-20.0,9feebc51
 967,118,137,St. John's,Houston,Private (unverified),,,Houston,Harris,-4.17,4.72,3,5,8,-17.5,f0f64269
@@ -991,16 +991,16 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 990,177,,Martin,Laredo,5A,28-5A,IV,,Webb,-4.54,0.63,4,6,10,-7.1,4a1308a1
 991,131,208,Ferris,Ferris,4A,12-4A,II,DFW,Ellis,-4.54,-4.9,6,6,12,1.9,83059ad9
 992,178,209,Terrell,Terrell,5A,14-5A,II,DFW,Kaufman,-4.55,3.94,3,6,9,-10.7,b1970802
-993,134,,Lytle,Lytle,3A,28-3A,IV,,Atascosa,-4.56,-4.38,3,4,7,-2.7,9f141ff5
+993,134,73,Lytle,Lytle,3A,28-3A,IV,San Antonio,Atascosa,-4.56,-4.38,3,4,7,-2.7,9f141ff5
 994,66,,Spur,Spur,1A,8-1A,I,,Dickens,-4.59,-2.89,5,3,8,-1.4,2f343f54
 995,226,,Eagle Pass,Eagle Pass,6A,30-6A,IV,,Maverick,-4.65,2.82,2,6,8,-12.4,52047b67
 996,135,,Nixon-Smiley,Nixon,3A,26-3A,IV,,Gonzales,-4.65,-1.36,2,3,5,-7.8,630c7f7d
 997,127,210,Poolville,Poolville,2A,12-2A,II,DFW,Parker,-4.7,-0.04,2,5,7,-7.3,1fbaea09
-998,136,,Somerset Academy Collegiate,San Antonio,3A,none (no varsity basketball listed),,,Bexar,-4.71,-6.18,2,2,4,-0.2,44c297f9
+998,136,74,Somerset Academy Collegiate,San Antonio,3A,none (no varsity basketball listed),,San Antonio,Bexar,-4.71,-6.18,2,2,4,-0.2,44c297f9
 999,132,211,Kennedale,Kennedale,4A,12-4A,II,DFW,Tarrant,-4.73,2.06,1,8,9,-9.0,094645c9
 1000,227,143,Aldine,Houston,6A,14-6A,II,Houston,Harris,-4.74,5.45,2,7,9,-17.1,48542933
-1001,122,,Lutheran,San Antonio,Private (unverified),,,,Bexar,-4.74,-6.1,2,2,4,3.0,5096bfd1
-1002,123,,First Baptist Academy,Universal City,Private (unverified),,,,Bexar,-4.76,-0.91,0,1,1,-10.0,cec12460
+1001,122,75,Lutheran,San Antonio,Private (unverified),,,San Antonio,Bexar,-4.74,-6.1,2,2,4,3.0,5096bfd1
+1002,123,76,First Baptist Academy,Universal City,Private (unverified),,,San Antonio,Bexar,-4.76,-0.91,0,1,1,-10.0,cec12460
 1003,67,,Benjamin,Benjamin,1A,16-1A,II,,Knox,-4.76,-8.04,1,1,2,13.5,e3a96e72
 1004,179,,El Dorado,El Paso,5A,2-5A,I,,El Paso,-4.82,-3.17,2,5,7,-2.0,74f40ac5
 1005,128,,Era,Era,2A,13-2A,II,,Cooke,-4.83,-3.09,4,4,8,-2.9,69247331
@@ -1013,21 +1013,21 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1012,134,,Fort Stockton,Fort Stockton,4A,3-4A,I,,Pecos,-5.01,1.81,2,3,5,-13.0,cf9cf3c3
 1013,137,,San Diego,San Diego,3A,30-3A,IV,,Duval,-5.03,-4.89,4,3,7,-0.9,55e71a00
 1014,138,,Mathis,Mathis,3A,29-3A,IV,,San Patricio,-5.1,-5.56,2,5,7,-0.6,d89980d7
-1015,181,,Brackenridge,San Antonio,5A,27-5A,IV,,Bexar,-5.11,1.05,3,4,7,-9.7,db2da669
+1015,181,77,Brackenridge,San Antonio,5A,27-5A,IV,San Antonio,Bexar,-5.11,1.05,3,4,7,-9.7,db2da669
 1016,182,146,Fort Bend Dulles,Sugar Land,5A,22-5A,III,Houston,Fort Bend,-5.12,7.25,1,6,7,-19.0,be81d4a8
 1017,139,,Clyde,Clyde,3A,5-3A,I,,Callahan,-5.13,0.46,5,4,9,-8.8,5a8481e8
 1018,68,,Silverton,Silverton,1A,4-1A,I,,Briscoe,-5.13,-2.3,2,2,4,3.2,aeed0f27
-1019,125,,KIPP Somos Collegiate,San Antonio,Private (unverified),,,,Bexar,-5.17,-4.71,3,1,4,-2.5,534331f8
+1019,125,78,KIPP Somos Collegiate,San Antonio,Private (unverified),,,San Antonio,Bexar,-5.17,-4.71,3,1,4,-2.5,534331f8
 1020,126,147,Lake Houston HomeSchool,Houston,Private (unverified),,,Houston,Harris,-5.17,-0.62,0,1,1,-12.0,e1e03b1c
-1021,183,,Lanier,San Antonio,5A,27-5A,IV,,Bexar,-5.19,-2.26,3,5,8,-6.1,c4f245fc
-1022,184,,Burbank,San Antonio,5A,27-5A,IV,,Bexar,-5.19,4.97,1,7,8,-14.9,eadbdf2f
+1021,183,79,Lanier,San Antonio,5A,27-5A,IV,San Antonio,Bexar,-5.19,-2.26,3,5,8,-6.1,c4f245fc
+1022,184,80,Burbank,San Antonio,5A,27-5A,IV,San Antonio,Bexar,-5.19,4.97,1,7,8,-14.9,eadbdf2f
 1023,69,,Savoy,Savoy,1A,19-1A,III,,Fannin,-5.19,-11.16,5,2,7,7.6,ef2e3181
 1024,135,212,Godley,Godley,4A,12-4A,II,DFW,Johnson,-5.19,9.13,0,8,8,-15.5,fdf9f6b0
 1025,127,148,Fort Bend Christian Academy,Sugar Land,Private (unverified),,,Houston,Fort Bend,-5.23,-7.37,1,1,2,-1.0,2c6be654
 1026,128,213,Nolan Catholic,Fort Worth,Private (unverified),,,DFW,Tarrant,-5.23,6.72,0,2,2,-19.0,a32ceff1
 1027,185,214,Seguin,Arlington,5A,8-5A,I,DFW,Tarrant,-5.24,7.22,1,2,3,-21.0,ec178cdb
 1028,70,,Texline,Texline,1A,3-1A,I,,Dallam,-5.26,1.27,2,3,5,-5.8,b99aa039
-1029,140,,Marion,Marion,3A,27-3A,IV,,Guadalupe,-5.27,-3.79,2,5,7,-2.1,6747ad4a
+1029,140,81,Marion,Marion,3A,27-3A,IV,San Antonio,Guadalupe,-5.27,-3.79,2,5,7,-2.1,6747ad4a
 1030,141,,New Boston,New Boston,3A,11-3A,II,,Bowie,-5.32,-5.78,5,5,10,1.1,112e8e93
 1031,131,215,Wolfe City,Wolfe City,2A,14-2A,II,DFW,Hunt,-5.36,-0.4,2,2,4,-6.0,1aa55529
 1032,136,,Hamshire-Fannett,Hamshire,4A,19-4A,III,,Jefferson,-5.37,8.25,2,6,8,-16.0,afe91e8d
@@ -1039,7 +1039,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1038,132,,Big Sandy,Dallardsville,2A,24-2A,III,,Polk,-5.41,4.39,0,5,5,-12.8,9d141ebb
 1039,130,217,Johnson County Sports Association,Cleburne,Private (unverified),,,DFW,Johnson,-5.41,-0.49,1,1,2,-7.5,e13b160e
 1040,140,149,Wheatley,Houston,4A,21-4A,III,Houston,Harris,-5.42,17.05,0,2,2,-45.0,2025e9f9
-1041,229,,Bowie,Austin,6A,26-6A,IV,,Travis,-5.44,8.9,2,7,9,-25.1,5e20feac
+1041,229,57,Bowie,Austin,6A,26-6A,IV,Austin,Travis,-5.44,8.9,2,7,9,-25.1,5e20feac
 1042,186,,Cigarroa,Laredo,5A,28-5A,IV,,Webb,-5.45,7.43,1,6,7,-21.4,7cc2d2e1
 1043,131,218,Trinity Christian,Willow Park,Private (unverified),,,DFW,Parker,-5.46,-9.66,1,2,3,1.0,1a9c8239
 1044,187,,Pharr-San Juan-Alamo Memorial,Alamo,5A,31-5A,IV,,Hidalgo,-5.47,2.88,3,7,10,-14.7,96e31ae8
@@ -1051,9 +1051,9 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1050,189,,Ellison,Killeen,5A,16-5A,II,,Bell,-5.55,9.02,2,9,11,-19.0,33b9aee3
 1051,71,,Hermleigh,Hermleigh,1A,14-1A,II,,Scurry,-5.55,-3.43,3,4,7,-2.4,8948d7ec
 1052,132,,Legacy Christian Academy,Beaumont,Private (unverified),,,,Jefferson,-5.55,-9.34,1,2,3,7.0,e8d3cf93
-1053,133,,Founders Classical Academy,Leander,Private (unverified),,,,Williamson,-5.58,5.67,1,2,3,-26.3,0d9e3131
+1053,133,58,Founders Classical Academy,Leander,Private (unverified),,,Austin,Williamson,-5.58,5.67,1,2,3,-26.3,0d9e3131
 1054,134,,West Texas,Stinnett,2A,1-2A,I,,Hutchinson,-5.58,-5.51,3,3,6,3.3,63db2671
-1055,190,,Pflugerville,Pflugerville,5A,23-5A,III,,Travis,-5.61,4.94,3,7,10,-11.9,47648dd4
+1055,190,59,Pflugerville,Pflugerville,5A,23-5A,III,Austin,Travis,-5.61,4.94,3,7,10,-11.9,47648dd4
 1056,144,,Canadian,Canadian,3A,1-3A,I,,Hemphill,-5.65,1.8,2,5,7,-8.7,3c787125
 1057,135,,Floydada,Floydada,2A,4-2A,I,,Floyd,-5.66,-2.1,2,4,6,-5.2,21763f59
 1058,72,,Rotan,Rotan,1A,15-1A,II,,Fisher,-5.69,-2.32,1,2,3,0.0,fcbcbc54
@@ -1062,12 +1062,12 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1061,136,,Grapeland,Grapeland,2A,25-2A,IV,,Houston,-5.74,2.98,1,3,4,-11.5,7ae4cfc2
 1062,145,220,A Plus Academy,Dallas,3A,9-3A,II,DFW,Dallas,-5.77,-10.63,0,1,1,-8.0,fcdad7db
 1063,231,,Edinburg North,Edinburg,6A,31-6A,IV,,Hidalgo,-5.8,0.47,3,7,10,-14.8,565a907e
-1064,191,,Cedar Creek,Cedar Creek,5A,24-5A,III,,Bastrop,-5.82,-6.06,2,5,7,2.3,e45e582f
+1064,191,60,Cedar Creek,Cedar Creek,5A,24-5A,III,Austin,Bastrop,-5.82,-6.06,2,5,7,2.3,e45e582f
 1065,73,,Springlake-Earth,Earth,1A,5-1A,I,,Lamb,-5.82,-2.09,1,2,3,-8.0,eef9aacc
 1066,137,,West Hardin,Saratoga,2A,24-2A,III,,Hardin,-5.83,-0.2,3,3,6,-9.0,f2220563
 1067,146,,Boling,Boling,3A,24-3A,III,,Wharton,-5.84,1.96,2,5,7,-9.0,531ba8c8
 1068,135,,El Paso HomeSchool,El Paso,Private (unverified),,,,El Paso,-5.87,-6.58,1,2,3,-1.0,8a95a9a1
-1069,232,,Akins,Austin,6A,26-6A,IV,,Travis,-5.87,8.23,0,2,2,-53.5,d78b8334
+1069,232,61,Akins,Austin,6A,26-6A,IV,Austin,Travis,-5.87,8.23,0,2,2,-53.5,d78b8334
 1070,143,,Madisonville,Madisonville,4A,17-4A,III,,Madison,-5.89,5.79,1,4,5,-22.6,a25356b9
 1071,147,,Dublin,Dublin,3A,7-3A,I,,Erath,-5.91,-2.77,4,4,8,-10.2,6e957d3d
 1072,148,152,Brazos,Wallis,3A,23-3A,III,Houston,Austin,-5.91,-7.67,2,3,5,-3.8,a1f60043
@@ -1076,7 +1076,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1075,136,221,Uplift Elevate Prep,Fort Worth,Private (unverified),,,DFW,Tarrant,-6.01,-10.37,0,1,1,-5.0,4e277736
 1076,138,,Frost,Frost,2A,19-2A,III,,Navarro,-6.02,-5.2,4,2,6,-3.7,044a057b
 1077,75,,Wildorado,Wildorado,1A,3-1A,I,,Oldham,-6.02,-5.82,1,0,1,4.0,c45dad56
-1078,192,,Richards School for Young Women Leaders,Austin,5A,24-5A,III,,Travis,-6.02,-9.04,3,2,5,-3.4,c632b322
+1078,192,62,Richards School for Young Women Leaders,Austin,5A,24-5A,III,Austin,Travis,-6.02,-9.04,3,2,5,-3.4,c632b322
 1079,139,,Sanford-Fritch,Fritch,2A,1-2A,I,,Hutchinson,-6.03,-10.11,1,4,5,1.0,02a9b9d9
 1080,145,153,Sterling,Houston,4A,21-4A,III,Houston,Harris,-6.03,-5.03,2,2,4,-1.5,63111a5a
 1081,76,,Booker,Booker,1A,1-1A,I,,Lipscomb,-6.04,-10.71,2,3,5,6.7,89883aab
@@ -1105,13 +1105,13 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1104,235,,Veterans Memorial,Brownsville,6A,32-6A,IV,,Cameron,-6.61,4.1,3,5,8,-23.1,5ca991db
 1105,236,160,Sam Rayburn,Pasadena,6A,19-6A,III,Houston,Harris,-6.62,1.32,2,5,7,-14.1,3704f627
 1106,141,,Holland,Holland,2A,27-2A,IV,,Bell,-6.65,-1.07,1,2,3,-9.3,1eb7e579
-1107,149,,Northeast Early College,Austin,4A,26-4A,IV,,Travis,-6.65,0.03,1,2,3,-12.0,28b42f49
+1107,149,63,Northeast Early College,Austin,4A,26-4A,IV,Austin,Travis,-6.65,0.03,1,2,3,-12.0,28b42f49
 1108,80,,Cranfills Gap,Cranfills Gap,1A,26-1A,IV,,Bosque,-6.66,-15.44,1,0,1,12.0,877bb13a
 1109,144,227,Waxahachie Prep,Waxahachie,Private (unverified),,,DFW,Ellis,-6.7,-3.15,1,3,4,-8.3,90bd5e11
 1110,81,,Sidney,Sidney,1A,21-1A,III,,Comanche,-6.7,-0.38,2,3,5,-4.4,9bef1695
 1111,142,,Electra,Electra,2A,11-2A,II,,Wichita,-6.7,-4.44,0,1,1,-9.0,9e324432
 1112,143,,Sundown,Sundown,2A,5-2A,I,,Hockley,-6.72,4.54,3,3,6,-15.6,41a01d6a
-1113,145,,New Braunfels Christian Academy,New Braunfels,Private (unverified),,,,Comal,-6.72,-3.78,1,2,3,-4.7,a96a2141
+1113,145,82,New Braunfels Christian Academy,New Braunfels,Private (unverified),,,San Antonio,Comal,-6.72,-3.78,1,2,3,-4.7,a96a2141
 1114,144,,Marlin,Marlin,2A,18-2A,III,,Falls,-6.72,-1.58,4,4,8,-5.4,b88319a9
 1115,146,228,Mercy Prep Academy,Waxahachie,Private (unverified),,,DFW,Ellis,-6.73,0.08,0,1,1,-18.0,71aec2fb
 1116,150,,Perryton,Perryton,4A,4-4A,I,,Ochiltree,-6.73,1.17,1,4,5,-9.8,dafda91e
@@ -1157,7 +1157,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1156,154,,Hemphill,Hemphill,2A,24-2A,III,,Sabine,-7.53,-3.54,0,4,4,-7.8,1970c8f2
 1157,154,164,Covenant Christian,Conroe,Private (unverified),,,Houston,Montgomery,-7.53,1.39,1,2,3,-15.0,626b31ef
 1158,155,,St. Augustine,Laredo,Private (unverified),,,,Webb,-7.56,-0.06,3,6,9,-10.9,8c096e8f
-1159,156,,Hill Country Christian,San Marcos,Private (unverified),,,,Hays,-7.56,-1.61,0,1,1,-17.0,c7bd91eb
+1159,156,64,Hill Country Christian,San Marcos,Private (unverified),,,Austin,Hays,-7.56,-1.61,0,1,1,-17.0,c7bd91eb
 1160,157,165,Duchesne Academy of the Sacred Heart,Houston,Private (unverified),,,Houston,Harris,-7.61,8.38,1,5,6,-25.5,374962f8
 1161,89,,Lorenzo,Lorenzo,1A,7-1A,I,,Crosby,-7.65,-1.89,2,2,4,-7.0,bb3bf39c
 1162,155,,Denver City,Denver City,3A,3-3A,I,,Yoakum,-7.66,1.17,2,3,5,-11.6,8b7a99b2
@@ -1168,26 +1168,26 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1167,2,,Trinity Christian Academy,Paris,TCAF,,,,Lamar,-7.74,-4.77,4,3,7,-7.3,ccc417f2
 1168,158,,Bishop Reicher Catholic,Waco,Private (unverified),,,,Mclennan,-7.74,-1.61,0,1,1,-16.0,f9a886ea
 1169,156,,Vidor,Vidor,4A,18-4A,III,,Orange,-7.76,0.82,1,3,4,-16.5,6128279b
-1170,159,,Harmony School Of Excellence-Austin,Austin,Private (unverified),,,,Travis,-7.76,4.24,0,2,2,-42.5,b08cf051
+1170,159,65,Harmony School Of Excellence-Austin,Austin,Private (unverified),,,Austin,Travis,-7.76,4.24,0,2,2,-42.5,b08cf051
 1171,160,237,McKinney Christian Academy,Mckinney,Private (unverified),,,DFW,Collin,-7.78,-1.36,3,4,7,-9.7,17439ec8
 1172,155,,Milano,Milano,2A,27-2A,IV,,Milam,-7.79,2.29,0,2,2,-15.0,372aa92e
 1173,157,,Lake View,San Angelo,4A,5-4A,I,,Tom Green,-7.82,-0.21,1,3,4,-14.8,1bacfc47
 1174,156,,New Summerfield,New Summerfield,2A,22-2A,III,,Cherokee,-7.83,-8.84,1,2,3,-1.0,e69ee923
 1175,239,166,Dekaney,Houston,6A,14-6A,II,Houston,Harris,-7.85,9.97,0,7,7,-41.1,315394e9
 1176,158,238,Diamond Hill-Jarvis,Fort Worth,4A,8-4A,I,DFW,Tarrant,-7.87,-6.32,1,2,3,-2.7,8e9ef470
-1177,159,,Great Hearts Northern Oaks,San Antonio,4A,29-4A,IV,,Bexar,-7.9,1.67,1,4,5,-17.4,4b37a09f
+1177,159,83,Great Hearts Northern Oaks,San Antonio,4A,29-4A,IV,San Antonio,Bexar,-7.9,1.67,1,4,5,-17.4,4b37a09f
 1178,157,,Waskom,Waskom,2A,21-2A,III,,Harrison,-7.91,3.23,0,1,1,-25.0,feb49ca4
 1179,158,,Colmesneil,Colmesneil,2A,24-2A,III,,Tyler,-7.92,-1.22,1,2,3,-11.0,f1d55a57
 1180,159,,Moody,Moody,2A,18-2A,III,,Mclennan,-7.93,-6.87,2,2,4,-3.5,76d4ae1a
-1181,161,,John Paul II,New Braunfels,Private (unverified),,,,Comal,-7.94,-3.73,1,1,2,-26.5,35ad9fb9
+1181,161,84,John Paul II,New Braunfels,Private (unverified),,,San Antonio,Comal,-7.94,-3.73,1,1,2,-26.5,35ad9fb9
 1182,92,,Petersburg,Petersburg,1A,7-1A,I,,Hale,-8.01,-4.87,2,2,4,-8.2,935bd1e1
-1183,201,,Edison,San Antonio,5A,27-5A,IV,,Bexar,-8.03,0.91,1,7,8,-17.6,85ffe074
+1183,201,85,Edison,San Antonio,5A,27-5A,IV,San Antonio,Bexar,-8.03,0.91,1,7,8,-17.6,85ffe074
 1184,93,,Wilson,Wilson,1A,7-1A,I,,Lynn,-8.1,-10.48,2,1,3,-9.7,655660f8
 1185,158,,Brownfield,Brownfield,3A,3-3A,I,,Terry,-8.11,1.34,0,7,7,-12.6,6a07e112
 1186,94,,Blackwell,Blackwell,1A,14-1A,II,,Nolan,-8.12,-4.68,2,4,6,-3.0,86877c0e
 1187,240,167,Eisenhower,Houston,6A,14-6A,II,Houston,Harris,-8.14,6.82,2,6,8,-29.1,d111888b
 1188,159,,West Rusk,New London,3A,13-3A,II,,Rusk,-8.15,-0.62,3,4,7,-15.0,dd190b7b
-1189,160,,Bandera,Bandera,4A,27-4A,IV,,Bandera,-8.18,7.75,0,3,3,-32.0,c13df5f7
+1189,160,86,Bandera,Bandera,4A,27-4A,IV,San Antonio,Bandera,-8.18,7.75,0,3,3,-32.0,c13df5f7
 1190,202,,Donna North,Donna,5A,31-5A,IV,,Hidalgo,-8.24,1.4,1,3,4,-23.2,dacf9ced
 1191,162,,Vanguard College Prep,Waco,Private (unverified),,,,Mclennan,-8.27,6.02,0,2,2,-28.5,0c22c784
 1192,160,,Harper,Harper,2A,29-2A,IV,,Gillespie,-8.3,-6.18,3,4,7,-2.0,f0d9668a
@@ -1212,7 +1212,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1211,96,,Chillicothe,Chillicothe,1A,16-1A,II,,Hardeman,-8.59,-3.55,1,1,2,-9.0,6c3f2ea6
 1212,165,,Little Cypress-Mauriceville,Orange,4A,18-4A,III,,Orange,-8.6,1.55,1,4,5,-16.2,e6cb1374
 1213,161,245,Palmer,Palmer,3A,16-3A,II,DFW,Ellis,-8.62,-3.37,3,5,8,-11.8,f93e2223
-1214,166,,Lago Vista,Lago Vista,4A,25-4A,IV,,Travis,-8.66,8.93,0,3,3,-28.0,b8d7c027
+1214,166,66,Lago Vista,Lago Vista,4A,25-4A,IV,Austin,Travis,-8.66,8.93,0,3,3,-28.0,b8d7c027
 1215,171,,All Saints Episcopal,Tyler,Private (unverified),,,,Smith,-8.67,0.86,1,3,4,-11.8,5777d7b8
 1216,162,,George West,George West,3A,29-3A,IV,,Live Oak,-8.7,-2.69,0,2,2,-13.0,3ef1ef4e
 1217,163,,Rogers,Rogers,3A,19-3A,III,,Bell,-8.7,1.7,1,4,5,-13.8,8dee9b95
@@ -1252,7 +1252,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1251,100,,McMullen County,Tilden,1A,32-1A,IV,,Mcmullen,-9.42,-14.55,3,3,6,6.8,911b66e7
 1252,170,,Ore City,Ore City,2A,21-2A,III,,Upshur,-9.45,-9.07,3,4,7,-0.6,0d3b9eee
 1253,170,,Rockdale,Rockdale,3A,19-3A,III,,Milam,-9.45,1.62,1,7,8,-15.0,2fe24182
-1254,171,,Florence,Florence,3A,25-3A,IV,,Williamson,-9.45,-4.83,2,5,7,-6.9,aaf46c53
+1254,171,67,Florence,Florence,3A,25-3A,IV,Austin,Williamson,-9.45,-4.83,2,5,7,-6.9,aaf46c53
 1255,180,250,Trinity Valley,Fort Worth,Private (unverified),,,DFW,Tarrant,-9.47,6.84,0,1,1,-43.0,db3bf5da
 1256,171,,Rusk,Rusk,4A,17-4A,III,,Cherokee,-9.48,-0.87,1,5,6,-12.6,c1965da4
 1257,101,,Ralls,Ralls,1A,7-1A,I,,Crosby,-9.5,1.73,1,1,2,-20.0,08a79b1f
@@ -1276,20 +1276,20 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1275,102,,Abbott,Abbott,1A,26-1A,IV,,Hill,-9.89,2.41,0,2,2,-16.0,9d704db1
 1276,103,,Leggett,Leggett,1A,28-1A,IV,,Polk,-9.9,-4.61,3,3,6,-6.3,83d5b723
 1277,213,256,Adams,Dallas,5A,14-5A,II,DFW,Dallas,-9.9,-0.89,0,5,5,-18.8,9b4e9869
-1278,242,,LEE,San Antonio,6A,28-6A,IV,,Bexar,-9.91,5.24,1,8,9,-24.4,cecec3d4
+1278,242,87,LEE,San Antonio,6A,28-6A,IV,San Antonio,Bexar,-9.91,5.24,1,8,9,-24.4,cecec3d4
 1279,104,,Kopperl,Kopperl,1A,23-1A,III,,Bosque,-9.93,-10.19,1,2,3,0.3,85b15933
 1280,186,257,All Saints,Fort Worth,Private (unverified),,,DFW,Tarrant,-9.94,4.33,0,1,1,-33.0,776e1b74
 1281,105,,Buena Vista,Imperial,1A,10-1A,II,,Pecos,-9.95,16.87,0,1,1,-40.0,8835e5a5
 1282,176,,La Pryor,La Pryor,2A,29-2A,IV,,Zavala,-9.95,-2.15,2,5,7,-6.6,925fa8e8
 1283,177,,Shiner,Shiner,2A,28-2A,IV,,Lavaca,-9.95,-0.39,0,3,3,-15.7,e179cae5
-1284,187,,Harmony Science Academy,Pflugerville,Private (unverified),,,,Travis,-10.02,-1.14,3,4,7,-23.6,cc926ee0
+1284,187,68,Harmony Science Academy,Pflugerville,Private (unverified),,,Austin,Travis,-10.02,-1.14,3,4,7,-23.6,cc926ee0
 1285,173,176,Columbia,West Columbia,4A,22-4A,III,Houston,Brazoria,-10.05,2.39,1,5,6,-18.5,924bd0f7
 1286,214,,Caprock,Amarillo,5A,3-5A,I,,Potter,-10.08,7.87,0,4,4,-38.2,27fd61e9
 1287,188,,Cornerstone Christian,San Angelo,Private (unverified),,,,Tom Green,-10.08,3.9,0,1,1,-49.0,bf2ee8d1
 1288,178,,Sabine Pass,Sabine Pass,2A,24-2A,III,,Jefferson,-10.11,-0.04,0,1,1,-34.0,073547c6
 1289,174,,Monahans,Monahans,4A,3-4A,I,,Ward,-10.11,-1.88,1,2,3,-18.0,7995b72f
 1290,179,,Petrolia,Petrolia,2A,11-2A,II,,Clay,-10.12,-1.31,3,6,9,-11.6,c1746454
-1291,175,,Travis,Austin,4A,26-4A,IV,,Travis,-10.13,-0.51,0,2,2,-28.5,60f817c9
+1291,175,69,Travis,Austin,4A,26-4A,IV,Austin,Travis,-10.13,-0.51,0,2,2,-28.5,60f817c9
 1292,106,,O'Donnell,Odonnell,1A,6-1A,I,,Lynn,-10.14,6.83,0,2,2,-24.5,351e2427
 1293,176,,Robstown,Robstown,4A,31-4A,IV,,Nueces,-10.15,-8.65,1,1,2,-13.5,e54c2e64
 1294,189,258,Joshua Christian,Joshua,Private (unverified),,,DFW,Johnson,-10.16,-0.81,0,2,2,-16.5,8d9b43fa
@@ -1304,7 +1304,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1303,180,,Garrison,Garrison,2A,23-2A,III,,Nacogdoches,-10.42,-2.51,3,5,8,-11.8,f2b27cb9
 1304,216,,Lubbock,Lubbock,5A,3-5A,I,,Lubbock,-10.46,8.9,0,7,7,-29.6,8b20ab8e
 1305,110,,Oglesby,Oglesby,1A,26-1A,IV,,Coryell,-10.48,-7.85,1,3,4,-0.2,2fbcd826
-1306,217,,Legacy Ranch,Liberty Hill,5A,16-5A,II,,Williamson,-10.48,8.55,1,12,13,-21.5,f169e2e1
+1306,217,70,Legacy Ranch,Liberty Hill,5A,16-5A,II,Austin,Williamson,-10.48,8.55,1,12,13,-21.5,f169e2e1
 1307,218,177,Madison,Houston,5A,21-5A,III,Houston,Harris,-10.49,-2.54,1,4,5,-13.4,dbd78f6f
 1308,181,,Tulia,Tulia,2A,3-2A,I,,Swisher,-10.53,-1.77,1,2,3,-21.0,6ef99d4d
 1309,191,262,Poetry Community Christian,Poetry,Private (unverified),,,DFW,Kaufman,-10.59,-7.67,0,2,2,-10.5,b42b9786
@@ -1318,7 +1318,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1317,179,266,North Dallas,Dallas,4A,11-4A,II,DFW,Dallas,-10.77,-3.7,4,4,8,-10.7,581b20ea
 1318,195,,Juan Diego Academy,Mission,Private (unverified),,,,Hidalgo,-10.8,-3.57,0,1,1,-32.0,14bd02cf
 1319,182,,Valley Mills,Valley Mills,2A,17-2A,III,,Bosque,-10.88,0.09,1,4,5,-17.2,548d3823
-1320,243,,Stevens,San Antonio,6A,29-6A,IV,,Bexar,-10.88,-0.15,2,9,11,-17.4,934fa0e4
+1320,243,88,Stevens,San Antonio,6A,29-6A,IV,San Antonio,Bexar,-10.88,-0.15,2,9,11,-17.4,934fa0e4
 1321,183,,Winters,Winters,2A,8-2A,I,,Runnels,-10.9,-5.96,1,5,6,-7.5,35448419
 1322,219,,Waco,Waco,5A,16-5A,II,,Mclennan,-10.91,7.71,0,4,4,-29.0,447ed459
 1323,112,,Hart,Hart,1A,4-1A,I,,Castro,-10.93,-7.65,0,1,1,-11.0,d297e2af
@@ -1339,18 +1339,18 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1338,185,,Elysian Fields,Elysian Fields,2A,21-2A,III,,Harrison,-11.27,-2.46,2,3,5,-13.4,6d1a9a0a
 1339,182,183,La Marque,La Marque,4A,21-4A,III,Houston,Galveston,-11.3,-1.94,2,8,10,-16.3,f88147c7
 1340,117,,North Zulch,North Zulch,1A,29-1A,IV,,Madison,-11.35,-0.31,0,3,3,-15.7,9d42916b
-1341,198,,Valor South Austin,Austin,Private (unverified),,,,Travis,-11.44,-0.4,0,3,3,-22.3,7dfe1006
-1342,118,,D'Hanis,Dhanis,1A,31-1A,IV,,Medina,-11.48,-5.27,0,1,1,-17.0,d59d5e4a
+1341,198,71,Valor South Austin,Austin,Private (unverified),,,Austin,Travis,-11.44,-0.4,0,3,3,-22.3,7dfe1006
+1342,118,89,D'Hanis,Dhanis,1A,31-1A,IV,San Antonio,Medina,-11.48,-5.27,0,1,1,-17.0,d59d5e4a
 1343,199,268,Yavneh Academy,Dallas,Private (unverified),,,DFW,Dallas,-11.48,-0.18,2,4,6,-16.0,eb2ac5c9
 1344,222,184,Pasadena,Pasadena,5A,20-5A,III,Houston,Harris,-11.5,-1.85,5,8,13,-16.6,c0d7a212
 1345,200,,Victoria Cobra HomeSchool,Victoria,Private (unverified),,,,Victoria,-11.52,2.48,0,3,3,-35.3,1577c291
 1346,201,269,Christian Life Preparatory,Fort Worth,Private (unverified),,,DFW,Tarrant,-11.55,-10.37,0,1,1,-23.0,b9a858f5
 1347,183,,Ingleside,Ingleside,4A,30-4A,IV,,San Patricio,-11.58,2.73,0,3,3,-23.0,4b9fcf10
-1348,202,,IDEA Parmer Park,Austin,Private (unverified),,,,Travis,-11.61,-10.02,0,1,1,-21.0,2b014738
+1348,202,72,IDEA Parmer Park,Austin,Private (unverified),,,Austin,Travis,-11.61,-10.02,0,1,1,-21.0,2b014738
 1349,184,,Burnet,Burnet,4A,25-4A,IV,,Burnet,-11.61,3.85,1,9,10,-27.4,abc76ec6
 1350,180,,Callisburg,Gainesville,3A,8-3A,I,,Cooke,-11.61,-2.4,1,5,6,-15.3,c8494ffc
 1351,203,,Cornerstone Christian Academy,Granbury,Private (unverified),,,,Hood,-11.68,-0.84,0,1,1,-36.0,a7479109
-1352,223,,Young Women's Leadership Academy,San Antonio,5A,27-5A,IV,,Bexar,-11.71,3.97,0,4,4,-29.0,243362e7
+1352,223,90,Young Women's Leadership Academy,San Antonio,5A,27-5A,IV,San Antonio,Bexar,-11.71,3.97,0,4,4,-29.0,243362e7
 1353,119,,Lueders-Avoca,Avoca,1A,15-1A,II,,Jones,-11.73,-6.84,0,1,1,-15.0,da124586
 1354,224,,Ray,Corpus Christi,5A,29-5A,IV,,Nueces,-11.82,1.23,3,7,10,-21.3,e74bd9fa
 1355,181,,Mildred,Corsicana,3A,16-3A,II,,Navarro,-11.89,-3.52,2,7,9,-11.9,c961bf15
@@ -1365,7 +1365,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1364,183,,Kountze,Kountze,3A,22-3A,III,,Hardin,-12.0,2.06,1,5,6,-22.0,06829c18
 1365,205,272,Shelton,Dallas,Private (unverified),,,DFW,Dallas,-12.01,-1.74,1,2,3,-16.3,a200d015
 1366,121,187,Hull-Daisetta,Daisetta,1A,28-1A,IV,Houston,Liberty,-12.06,5.66,0,1,1,-41.0,1f0ac32e
-1367,206,,Round Rock Christian Academy,Round Rock,Private (unverified),,,,Williamson,-12.11,-1.76,0,4,4,-20.5,52c6c512
+1367,206,73,Round Rock Christian Academy,Round Rock,Private (unverified),,,Austin,Williamson,-12.11,-1.76,0,4,4,-20.5,52c6c512
 1368,207,,Panhandle Christian Home Educators,Amarillo,Private (unverified),,,,Potter,-12.14,-11.24,0,2,2,-12.5,1241f4dd
 1369,122,,Paint Rock,Paint Rock,1A,12-1A,II,,Concho,-12.18,-4.05,1,1,2,-14.5,3c297b83
 1370,185,188,Washington,Houston,4A,20-4A,III,Houston,Harris,-12.2,-6.41,1,4,5,-23.2,5c916530
@@ -1396,7 +1396,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1395,230,,Winn,Eagle Pass,5A,28-5A,IV,,Maverick,-12.95,5.62,0,7,7,-30.4,4757941c
 1396,191,,McGregor,Mcgregor,3A,18-3A,III,,Mclennan,-13.01,-4.35,1,7,8,-9.6,7a6c6f1b
 1397,188,,Van Horn,Van Horn,2A,6-2A,I,,Culberson,-13.05,-2.32,1,3,4,-18.8,5ce3c70f
-1398,192,,Poteet,Poteet,3A,27-3A,IV,,Atascosa,-13.07,-7.13,1,3,4,-11.8,00675b34
+1398,192,91,Poteet,Poteet,3A,27-3A,IV,San Antonio,Atascosa,-13.07,-7.13,1,3,4,-11.8,00675b34
 1399,231,193,New Caney,New Caney,5A,18-5A,III,Houston,Montgomery,-13.17,3.17,3,8,11,-26.3,67de1d3e
 1400,193,,Onalaska,Onalaska,3A,20-3A,III,,Polk,-13.18,8.2,0,3,3,-48.0,b3d530ff
 1401,213,282,Lakewood Presbyterian,Dallas,Private (unverified),,,DFW,Dallas,-13.3,-6.85,0,2,2,-16.5,733d9552
@@ -1404,16 +1404,16 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1403,190,,Port Isabel,Port Isabel,4A,32-4A,IV,,Cameron,-13.34,4.02,0,6,6,-38.5,293e3cd1
 1404,214,194,Bay Area Christian,League City,Private (unverified),,,Houston,Galveston,-13.39,-5.12,0,2,2,-19.0,a9332364
 1405,232,,Corsicana,Corsicana,5A,15-5A,II,,Navarro,-13.4,1.01,0,6,6,-28.3,3d02f783
-1406,233,,Elgin,Elgin,5A,23-5A,III,,Bastrop,-13.4,3.49,2,9,11,-26.0,86d83ae5
+1406,233,74,Elgin,Elgin,5A,23-5A,III,Austin,Bastrop,-13.4,3.49,2,9,11,-26.0,86d83ae5
 1407,129,,Bruni,Bruni,1A,32-1A,IV,,Webb,-13.42,2.95,0,1,1,-70.0,933013df
 1408,215,,Christian Home Educators,Sulphur Springs,Private (unverified),,,,Hopkins,-13.42,-7.67,3,5,8,-10.2,aea8925c
 1409,194,,Redwater,Redwater,3A,11-3A,II,,Bowie,-13.43,-3.04,1,3,4,-29.0,9f3a5219
 1410,234,195,Spring Woods,Houston,5A,18-5A,III,Houston,Harris,-13.45,-1.05,1,7,8,-23.2,43e360ae
-1411,191,,Taylor,Taylor,4A,26-4A,IV,,Williamson,-13.45,-1.95,1,8,9,-20.1,bc408fba
+1411,191,75,Taylor,Taylor,4A,26-4A,IV,Austin,Williamson,-13.45,-1.95,1,8,9,-20.1,bc408fba
 1412,195,,Queen City,Queen City,3A,11-3A,II,,Cass,-13.46,-6.58,2,5,7,-12.1,921999b5
 1413,216,,Jesus Chapel,El Paso,Private (unverified),,,,El Paso,-13.5,-3.97,0,1,1,-30.0,41a88e02
 1414,130,,Bluff Dale,Bluff Dale,1A,22-1A,III,,Erath,-13.53,0.79,1,2,3,-29.0,04857524
-1415,217,,San Antonio Christian,San Antonio,Private (unverified),,,,Bexar,-13.57,0.01,1,6,7,-19.6,4f1b40ba
+1415,217,92,San Antonio Christian,San Antonio,Private (unverified),,,San Antonio,Bexar,-13.57,0.01,1,6,7,-19.6,4f1b40ba
 1416,218,,Amarillo Collegiate Academy,Amarillo,Private (unverified),,,,Potter,-13.59,-1.93,0,4,4,-20.0,b03dfd3a
 1417,189,,Maud,Maud,2A,16-2A,II,,Bowie,-13.61,-7.2,1,2,3,-19.0,4adb148f
 1418,131,,Cherokee,Cherokee,1A,25-1A,IV,,San Saba,-13.61,1.95,0,4,4,-25.8,ce3928dc
@@ -1427,7 +1427,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1426,220,,San Angelo HomeSchool,San Angelo,Private (unverified),,,,Tom Green,-13.9,-5.09,4,3,7,-23.7,cd796baa
 1427,221,,Sacred Heart,Muenster,Private (unverified),,,,Cooke,-13.9,-2.11,1,3,4,-25.0,e73f31cb
 1428,235,,Weslaco East,Weslaco,5A,31-5A,IV,,Hidalgo,-13.95,-3.32,1,6,7,-15.6,0fa7eda8
-1429,136,,Prairie Lea,Prairie Lea,1A,30-1A,IV,,Caldwell,-14.07,-1.22,0,1,1,-38.0,0069ca67
+1429,136,76,Prairie Lea,Prairie Lea,1A,30-1A,IV,Austin,Caldwell,-14.07,-1.22,0,1,1,-38.0,0069ca67
 1430,137,284,Avalon,Avalon,1A,23-1A,III,DFW,Ellis,-14.16,1.06,0,1,1,-43.0,51c69dbf
 1431,138,,Yantis,Yantis,1A,20-1A,III,,Wood,-14.22,-5.23,1,2,3,-13.0,c149e3e8
 1432,139,,Balmorhea,Balmorhea,1A,9-1A,II,,Reeves,-14.26,4.66,0,3,3,-33.3,7188d0d0
@@ -1449,10 +1449,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1448,143,,Wells,Wells,1A,27-1A,IV,,Cherokee,-14.62,6.61,0,3,3,-32.3,7949201a
 1449,144,,Paducah,Paducah,1A,8-1A,I,,Cottle,-14.65,-5.13,0,1,1,-44.0,5a956896
 1450,222,285,Lake Country Christian,Fort Worth,Private (unverified),,,DFW,Tarrant,-14.68,3.68,0,5,5,-29.8,5848b61f
-1451,223,,DaVinci Academy,San Antonio,Private (unverified),,,,Bexar,-14.71,-9.95,0,1,1,-50.0,9820a607
+1451,223,93,DaVinci Academy,San Antonio,Private (unverified),,,San Antonio,Bexar,-14.71,-9.95,0,1,1,-50.0,9820a607
 1452,200,,Prairiland,Pattonville,3A,10-3A,II,,Lamar,-14.74,-4.32,1,5,6,-15.7,1ff12aea
-1453,224,,LBJ Austin,Austin,Private (unverified),,,,Travis,-14.88,5.23,0,9,9,-31.9,cc4e57f7
-1454,145,,Medina,Medina,1A,31-1A,IV,,Bandera,-14.93,-8.66,1,2,3,-4.7,cbd3fab8
+1453,224,77,LBJ Austin,Austin,Private (unverified),,,Austin,Travis,-14.88,5.23,0,9,9,-31.9,cc4e57f7
+1454,145,94,Medina,Medina,1A,31-1A,IV,San Antonio,Bandera,-14.93,-8.66,1,2,3,-4.7,cbd3fab8
 1455,4,,Cornerstone Christian Academy,Bryan,TCAL,,,,Brazos,-14.96,0.97,0,4,4,-28.5,6531e480
 1456,237,286,Independence,Frisco,5A,11-5A,II,DFW,Collin,-14.97,-1.51,2,5,7,-21.9,c1d54fa8
 1457,146,,Blum,Blum,1A,23-1A,III,,Hill,-15.05,1.32,0,1,1,-30.0,1e746272
@@ -1465,12 +1465,12 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1464,149,,Fayetteville,Fayetteville,1A,29-1A,IV,,Fayette,-15.27,6.64,0,4,4,-26.2,179a82b6
 1465,195,,Cumby,Cumby,2A,15-2A,II,,Hopkins,-15.28,-4.09,1,4,5,-18.8,78ecb221
 1466,196,,Irvin,El Paso,4A,1-4A,I,,El Paso,-15.3,3.27,0,5,5,-28.5,ad2bc15b
-1467,238,,Fox Tech,San Antonio,5A,27-5A,IV,,Bexar,-15.33,1.23,0,5,5,-45.2,59289b15
+1467,238,95,Fox Tech,San Antonio,5A,27-5A,IV,San Antonio,Bexar,-15.33,1.23,0,5,5,-45.2,59289b15
 1468,196,288,Celeste,Celeste,2A,14-2A,II,DFW,Hunt,-15.35,5.05,0,6,6,-32.2,6dd0445b
 1469,225,200,O'Connell,Galveston,Private (unverified),,,Houston,Galveston,-15.36,-6.4,0,1,1,-59.0,f5396522
 1470,150,,Kennard,Kennard,1A,27-1A,IV,,Houston,-15.38,-6.37,2,3,5,-17.2,26eac6d5
 1471,197,,Colorado,Colorado City,2A,8-2A,I,,Mitchell,-15.38,5.38,0,3,3,-38.7,50c71f5d
-1472,226,,Holy Cross,San Antonio,Private (unverified),,,,Bexar,-15.39,5.15,0,5,5,-39.4,ac8b5b94
+1472,226,96,Holy Cross,San Antonio,Private (unverified),,,San Antonio,Bexar,-15.39,5.15,0,5,5,-39.4,ac8b5b94
 1473,198,,Bruceville-Eddy,Eddy,2A,18-2A,III,,Mclennan,-15.44,-6.63,1,4,5,-15.4,bf3dcf75
 1474,151,,Oakwood,Oakwood,1A,24-1A,III,,Leon,-15.45,-5.77,0,2,2,-30.5,54799b3d
 1475,199,,Louise,Louise,2A,28-2A,IV,,Wharton,-15.46,-1.48,0,2,2,-35.0,9caa33e5
@@ -1487,10 +1487,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1486,199,290,Southwest,Fort Worth,4A,8-4A,I,DFW,Tarrant,-16.14,-2.14,1,7,8,-19.9,0be43533
 1487,155,291,Milford,Milford,1A,23-1A,III,DFW,Ellis,-16.14,1.62,0,4,4,-22.5,2de603e7
 1488,203,292,Keene,Keene,3A,16-3A,II,DFW,Johnson,-16.25,-5.9,1,6,7,-13.3,8a8f0b57
-1489,240,,Pflugerville Connally,Austin,5A,23-5A,III,,Travis,-16.38,0.71,1,8,9,-34.6,c8e0c678
+1489,240,78,Pflugerville Connally,Austin,5A,23-5A,III,Austin,Travis,-16.38,0.71,1,8,9,-34.6,c8e0c678
 1490,241,,Cooper,Abilene,5A,4-5A,I,,Taylor,-16.47,3.12,1,10,11,-37.2,55e7ef00
 1491,242,293,South Hills,Fort Worth,5A,7-5A,I,DFW,Tarrant,-16.6,-3.38,0,5,5,-24.2,57adbc5a
-1492,243,,Navarro,Austin,5A,24-5A,III,,Travis,-16.62,-6.11,3,5,8,-15.8,fb4113c9
+1492,243,79,Navarro,Austin,5A,24-5A,III,Austin,Travis,-16.62,-6.11,3,5,8,-15.8,fb4113c9
 1493,156,,Comstock,Comstock,1A,31-1A,IV,,Val Verde,-16.64,-12.2,0,2,2,-14.0,24538cc9
 1494,157,,McLean,Mclean,1A,2-1A,I,,Gray,-16.66,-6.74,1,2,3,-29.0,203fb2b4
 1495,244,,Juarez-Lincoln,La Joya,5A,30-5A,IV,,Hidalgo,-16.94,-4.08,0,7,7,-26.0,6eec6813
@@ -1504,20 +1504,20 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1503,159,,Gorman,Gorman,1A,22-1A,III,,Eastland,-17.41,-1.52,0,5,5,-25.0,402bccac
 1504,202,204,Scarborough,Houston,4A,20-4A,III,Houston,Harris,-17.41,-6.79,0,2,2,-39.0,47b461b3
 1505,204,,Sam Rayburn,Ivanhoe,2A,14-2A,II,,Fannin,-17.43,4.06,0,6,6,-35.0,ccccec17
-1506,205,,Thrall,Thrall,3A,19-3A,III,,Williamson,-17.45,5.14,1,9,10,-37.1,b8f03fd1
+1506,205,80,Thrall,Thrall,3A,19-3A,III,Austin,Williamson,-17.45,5.14,1,9,10,-37.1,b8f03fd1
 1507,206,,IDEA Edinburg College Prep,Edinburg,3A,31-3A,IV,,Hidalgo,-17.55,-4.89,0,3,3,-26.0,853f8027
-1508,207,,Randolph,Universal City,3A,27-3A,IV,,Bexar,-17.57,-5.53,0,3,3,-24.0,24fe53ee
+1508,207,97,Randolph,Universal City,3A,27-3A,IV,San Antonio,Bexar,-17.57,-5.53,0,3,3,-24.0,24fe53ee
 1509,160,,Bloomburg,Bloomburg,1A,20-1A,III,,Cass,-17.6,-9.02,0,8,8,-13.4,561833e5
 1510,208,,Kermit,Kermit,3A,4-3A,I,,Winkler,-17.64,-8.4,0,4,4,-19.2,fe728cb4
-1511,2,,Hill Country Christian School of Austin,Austin,TAPPS 4A,,,,Travis,-17.65,-0.02,0,5,5,-33.4,acbbe0e1
+1511,2,81,Hill Country Christian School of Austin,Austin,TAPPS 4A,,,Austin,Travis,-17.65,-0.02,0,5,5,-33.4,acbbe0e1
 1512,209,,Rice,Rice,3A,16-3A,II,,Navarro,-17.68,-0.9,0,4,4,-32.0,30b4fd76
 1513,205,,Texas Leadership of Abilene,Abilene,2A,10-2A,II,,Taylor,-17.69,1.35,0,3,3,-55.0,d5777627
-1514,203,,Austin Achieve,Austin,4A,26-4A,IV,,Travis,-17.73,-7.63,0,2,2,-46.0,dba99dab
+1514,203,82,Austin Achieve,Austin,4A,26-4A,IV,Austin,Travis,-17.73,-7.63,0,2,2,-46.0,dba99dab
 1515,229,,Athens Christian Preparatory Academy,Athens,Private (unverified),,,,Henderson,-17.88,-4.0,0,4,4,-24.0,f2e55ea5
 1516,161,,Loraine,Loraine,1A,14-1A,II,,Mitchell,-17.94,-1.79,0,2,2,-38.5,8b044db9
-1517,246,,Jefferson,San Antonio,5A,27-5A,IV,,Bexar,-17.96,2.43,0,7,7,-38.1,89ef55c1
+1517,246,98,Jefferson,San Antonio,5A,27-5A,IV,San Antonio,Bexar,-17.96,2.43,0,7,7,-38.1,89ef55c1
 1518,162,,Anton,Anton,1A,5-1A,I,,Hockley,-18.01,1.75,0,2,2,-36.5,b1569b94
-1519,204,,San Antonio Memorial,San Antonio,4A,28-4A,IV,,Bexar,-18.03,-4.8,1,4,5,-25.0,72474c5c
+1519,204,99,San Antonio Memorial,San Antonio,4A,28-4A,IV,San Antonio,Bexar,-18.03,-4.8,1,4,5,-25.0,72474c5c
 1520,163,,Bronte,Bronte,1A,11-1A,II,,Coke,-18.06,-3.59,0,2,2,-27.0,1fa8e929
 1521,205,,Young Women's STEAM Research & Preparatory Academy,El Paso,4A,1-4A,I,,El Paso,-18.09,-1.69,1,7,8,-27.1,1a1fcbb1
 1522,164,,Adrian,Adrian,1A,3-1A,I,,Oldham,-18.18,-1.96,0,3,3,-34.7,e67288c5
@@ -1528,10 +1528,10 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1527,206,205,Liberty,Liberty,4A,19-4A,III,Houston,Liberty,-18.61,0.91,0,9,9,-39.4,d39fe5fa
 1528,207,295,Carter-Riverside,Fort Worth,4A,8-4A,I,DFW,Tarrant,-18.64,-8.82,1,3,4,-24.5,ac624610
 1529,210,296,Boyd,Boyd,3A,8-3A,I,DFW,Wise,-18.73,0.75,0,9,9,-29.0,719ad308
-1530,208,,Eastside Early College,Austin,4A,26-4A,IV,,Travis,-18.74,-6.35,0,5,5,-25.6,be4ffcee
+1530,208,83,Eastside Early College,Austin,4A,26-4A,IV,Austin,Travis,-18.74,-6.35,0,5,5,-25.6,be4ffcee
 1531,166,,Lazbuddie,Lazbuddie,1A,4-1A,I,,Parmer,-18.79,-6.6,0,4,4,-18.0,104c5dd8
 1532,208,,Big Sandy,Big Sandy,2A,20-2A,III,,Upshur,-18.85,-5.45,3,11,14,-17.6,6fd0fee0
-1533,231,,Geneva,Boerne,Private (unverified),,,,Kendall,-18.86,0.33,0,9,9,-26.2,349a0ad0
+1533,231,100,Geneva,Boerne,Private (unverified),,,San Antonio,Kendall,-18.86,0.33,0,9,9,-26.2,349a0ad0
 1534,167,,Panther Creek,Valera,1A,12-1A,II,,Coleman,-19.02,-6.27,0,3,3,-30.0,913eecca
 1535,211,206,Tarkington,Cleveland,3A,20-3A,III,Houston,Liberty,-19.24,0.42,0,6,6,-31.5,eec31149
 1536,168,207,High Island,High Island,1A,28-1A,IV,Houston,Galveston,-19.37,0.45,0,5,5,-35.0,51e46c1d
@@ -1544,7 +1544,7 @@ rank_state,rank_class,rank_metro,name,city,class,district,region,metro,county,ra
 1543,214,,Daingerfield,Daingerfield,3A,12-3A,II,,Morris,-19.62,-5.67,2,10,12,-20.0,01eedba4
 1544,171,,Cotton Center,Cotton Center,1A,5-1A,I,,Hale,-19.66,-7.84,0,3,3,-22.0,6606a160
 1545,172,,Utopia,Utopia,1A,31-1A,IV,,Uvalde,-19.7,-4.24,0,5,5,-29.0,f88dd2c5
-1546,210,,Stacey,San Antonio,2A,29-2A,IV,,Bexar,-19.79,-11.98,0,2,2,-49.5,53a8e933
+1546,210,101,Stacey,San Antonio,2A,29-2A,IV,San Antonio,Bexar,-19.79,-11.98,0,2,2,-49.5,53a8e933
 1547,173,,San Perlita,San Perlita,1A,32-1A,IV,,Willacy,-20.18,-5.55,0,2,2,-40.5,742f5069
 1548,174,,Rankin,Rankin,1A,10-1A,II,,Upton,-20.2,-3.74,0,4,4,-23.5,d1cadbbc
 1549,215,298,Trinity Leadership,Cedar Hill,3A,9-3A,II,DFW,Dallas,-20.21,-0.23,0,4,4,-47.2,e37fd22c

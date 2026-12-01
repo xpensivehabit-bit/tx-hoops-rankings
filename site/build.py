@@ -167,7 +167,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     infos = {g: build(g) for g in ('boys', 'girls')}
     meta = {'generated': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes'),
-            'model': {k: v for k, v in model.DEFAULTS.items()}, 'uil_classes': UIL, 'metros': ['Houston', 'DFW'],
+            'model': {k: v for k, v in model.DEFAULTS.items()}, 'uil_classes': UIL, 'metros': ['Houston', 'DFW', 'Austin', 'San Antonio'],
             **{g: infos[g] for g in infos}}
     bt = ROOT / 'ratings/backtest_latest.json'
     if bt.exists():

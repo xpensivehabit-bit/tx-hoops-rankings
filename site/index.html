@@ -83,7 +83,7 @@ footer{color:var(--mute);font-size:13px}
   <optgroup label="UIL class"><option value="6a">6A</option><option value="5a">5A</option><option value="4a">4A</option><option value="3a">3A</option><option value="2a">2A</option><option value="1a">1A</option></optgroup>
   <option value="private">Private schools</option>
  </select></label>
- <label class="fld" id="mf"><span>Metro</span><select id="sm"><option value="">All of Texas</option><option value="houston">Houston area</option><option value="dfw">DFW</option></select></label>
+ <label class="fld" id="mf"><span>Metro</span><select id="sm"><option value="">All of Texas</option><option value="houston">Houston area</option><option value="dfw">DFW</option><option value="austin">Austin area</option><option value="sanantonio">San Antonio area</option></select></label>
  <label class="fld" id="ff"><span id="fl">Filter</span><select id="f1"></select></label>
  <label class="fld"><span>Search for a team</span><input id="q" type="search" placeholder="Team or city"></label>
  <button class="how" id="how" aria-pressed="false">How it works</button>
@@ -95,7 +95,12 @@ footer{color:var(--mute);font-size:13px}
 {
 const UIL=['6A','5A','4A','3A','2A','1A'];
 const VIEWS=['state','6a','5a','4a','3a','2a','1a','private','about'];
-const METROS={houston:['Houston','Houston area'],dfw:['DFW','Dallas–Fort Worth']};
+// slug: [metro value in the data, title, subtitle, phrase in the team panel]
+const METROS={houston:['Houston','Houston area','Full Houston metro','the Houston area'],
+  dfw:['DFW','Dallas–Fort Worth','Dallas and Fort Worth metro','Dallas–Fort Worth'],
+  austin:['Austin','Austin area','Austin metro','the Austin area'],
+  sanantonio:['San Antonio','San Antonio area','San Antonio metro','the San Antonio area']};
+const METRO_BY_KEY=Object.fromEntries(Object.values(METROS).map(m=>[m[0],m]));
 const S={g:'boys',v:'state',m:'',last:'state',q:'',f1:'',n:50,meta:null,data:{},games:{}};
 const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -116,7 +121,7 @@ async function load(g){
 async function games(g){if(!S.games[g])S.games[g]=await getJSON('data/games_'+g+'.json');return S.games[g]}
 
 function readHash(){
-  const m=(location.hash||'').match(/^#(boys|girls)-([a-z0-9]+)(?:-(houston|dfw))?$/);
+  const m=(location.hash||'').match(/^#(boys|girls)-([a-z0-9]+)(?:-(houston|dfw|austin|sanantonio))?$/);
   if(!m)return;
   let v=m[2],mt=m[3]||'';
   if(METROS[v]){mt=v;v='state'}   // older links: #boys-houston
@@ -132,10 +137,10 @@ function listFor(D){
   else if(isUIL(v)){const c=v.toUpperCase();rows=D.T.filter(t=>t.class===c);rk='rank_class';title='Class '+c;sub='UIL '+c}
   else{rows=D.T.filter(t=>!UIL.includes(t.class));rk=null;title='Private schools';sub='TAPPS, SPC and other leagues, ranked together'}
   if(S.m){
-    const [key,name]=METROS[S.m];rows=rows.filter(t=>t.metro===key);
+    const [key,name,msub]=METROS[S.m];rows=rows.filter(t=>t.metro===key);
     rk=v==='state'?'rank_metro':null;
     title=v==='state'?name:title+' · '+name;
-    sub=(S.m==='dfw'?'Dallas and Fort Worth metro':'Full Houston metro')+(v==='state'?', all classes':'')+'; ranked within the metro';
+    sub=msub+(v==='state'?', all classes':'')+'; ranked within the metro';
   }
   // movement: each team's position in this same view at the last update and 7 days ago (from its statewide rank then)
   const prevPos=f=>{if(rk==='rank_state')return t=>t[f];const m=new Map();rows.filter(t=>t[f]!=null).sort((a,b)=>a[f]-b[f]).forEach((t,i)=>m.set(t.key,i+1));return t=>m.get(t.key)};
@@ -212,7 +217,7 @@ async function openTeam(k){
   if(!t)return;
   p.innerHTML=`<button class="x" id="xb">Close</button><h2 id="dt">${esc(t.name)}</h2><div style="color:var(--mute)">${esc(t.city)} · ${esc(t.class)}${t.district?' · District '+esc(t.district):''}${t.metro?' · '+esc(t.metro):''}</div>
   <div class="stats"><div><span class="num">${t.wins}-${t.losses}</span><small>Record</small></div><div><span class="num">${t.rating.toFixed(1)}</span><small>Rating</small></div><div><span class="num">${t.rank_class}</span><small>In ${esc(t.class)}</small></div><div><span class="num">${t.rank_state}</span><small>Statewide</small></div></div>
-  <p>${t.rank_metro?`#${t.rank_metro} in ${esc(t.metro==='DFW'?'Dallas–Fort Worth':'the Houston area')} · `:''}SOS ${fmt1(t.sos)} · margin ${fmt1(t.avg_margin)}</p>
+  <p>${t.rank_metro?`#${t.rank_metro} in ${esc((METRO_BY_KEY[t.metro]||[0,0,0,t.metro])[3])} · `:''}SOS ${fmt1(t.sos)} · margin ${fmt1(t.avg_margin)}</p>
   <h3 style="margin:22px 0 6px">Games</h3><div id="glog"><p class="empty">Loading games…</p></div>`;
   show();
   const G=(await games(S.g)).filter(x=>x[1]===k||x[4]===k).sort((a,b)=>a[0]<b[0]?1:-1);

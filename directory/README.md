@@ -17,7 +17,10 @@
 ## Rules
 - **Metros** (OMB Bulletin 23-01, July 2023): Houston = Austin, Brazoria, Chambers, Fort Bend, Galveston,
   Harris, Liberty, Montgomery, San Jacinto, Waller. DFW = Collin, Dallas, Denton, Ellis, Hunt, Johnson,
-  Kaufman, Parker, Rockwall, Tarrant, Wise (Dallas and Fort Worth are one metro).
+  Kaufman, Parker, Rockwall, Tarrant, Wise (Dallas and Fort Worth are one metro). Austin (Austin-Round
+  Rock-San Marcos) = Bastrop, Caldwell, Hays, Travis, Williamson. San Antonio (San Antonio-New Braunfels) =
+  Atascosa, Bandera, Bexar, Comal, Guadalupe, Kendall, Medina, Wilson. Austin and San Antonio were added on
+  Dec 1, 2026 by setting the metro on the existing `schools.csv` rows; the next full build gives the same result.
 - **County** comes from the school's mailing city (majority county of that city's ISD high-school campuses).
 - **Region** is the UIL region implied by the district number (1–8 I, 9–16 II, 17–24 III, 25–32 IV).
 - **Private/Other** = not a UIL member (TAPPS, SPC, TCAL, homeschool and similar). Their own leagues come next.
