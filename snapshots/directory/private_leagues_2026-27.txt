@@ -1,0 +1,618 @@
+# MaxPreps private-school districts (leagues) for 2026-27 Texas varsity basketball, boys and girls: every league in the
+# scoreboard's district filter that isn't a UIL "nA Region X District N" (TAPPS, Southwest Prep, TAIAO, TCAF, TCAL, TCSAAL,
+# HCAL), read Dec 1, 2026 in the built-in browser from /tx/basketball[/girls]/26-27/district/<slug>/?leagueid=<id>.
+# "Freelance" and "TAPPS Freelance" (independents) are left out. Team keys come from snapshots/directory/maxpreps_2025-26.txt
+# by MaxPreps city/team path, or for schools not on it from the school's own MaxPreps page.
+# Line: L|gender|league|team_key|maxpreps city/team path|name. Rosters' fnv (as read) dbecb5cb.
+L|boys|HCAL D1|584221c5|austin/idea-rundberg-rattlers|IDEA Rundberg
+L|boys|HCAL D2|6c2c0829|houston/yes-prep-southwest-mavericks|Yes Prep Southwest
+L|boys|HCAL D2|78661454|houston/yes-prep-southside-giants|Yes Prep Southside
+L|boys|HCAL D2|e2439170|houston/yes-college-prep-gulfton-forces|Yes College Prep Gulfton
+L|boys|HCAL D2|5af9194c|houston/yes-prep-brays-oaks-cavaliers|YES Prep Brays Oaks
+L|boys|HCAL D2|9f855b8d|houston/yes-prep-west|Yes Prep West
+L|boys|HCAL D3|c3fa9385|conroe/founders-classical-academy-voyagers|Founders Classical Academy
+L|boys|HCAL North|320de46f|round-rock/idea-round-rock-tech-thunderbirds|IDEA Round Rock Tech
+L|boys|HCAL South|1536a161|austin/kipp-paseo-prep-thunderbird|Kipp Paseo Prep
+L|boys|Southwest Prep - North|06cee289|fort-worth/fort-worth-country-day-falcons|Fort Worth Country Day
+L|boys|Southwest Prep - North|343c815e|addison/greenhill-hornets|Greenhill
+L|boys|Southwest Prep - North|db3bf5da|fort-worth/trinity-valley-trojans|Trinity Valley
+L|boys|Southwest Prep - North|d1f093a3|irving/cistercian-hawks|Cistercian
+L|boys|Southwest Prep - North|9c648b8b|arlington/oakridge-owls|Oakridge
+L|boys|Southwest Prep - North|10dfc2f0|austin/st-andrews-highlanders|St. Andrew's
+L|boys|Southwest Prep - North|82079ff8|dallas/episcopal-school-of-dallas-eagles|Episcopal School of Dallas
+L|boys|Southwest Prep - North|ed60837c|dallas/st-marks-lions|St. Mark's
+L|boys|Southwest Prep - North|f73107bd|austin/st-stephens-episcopal-spartans|St. Stephen's Episcopal
+L|boys|Southwest Prep - South|5b73808d|bellaire/episcopal-knights|Episcopal
+L|boys|Southwest Prep - South|31d78fa7|houston/the-awty-international-rams|The Awty International
+L|boys|Southwest Prep - South|5e99d711|houston/houston-christian-mustangs|Houston Christian
+L|boys|Southwest Prep - South|f0f64269|houston/st-johns-mavericks|St. John's
+L|boys|Southwest Prep - South|1a1233a9|houston/kinkaid-falcons|Kinkaid
+L|boys|Southwest Prep - South|aea0faaf|the-woodlands/cooper-dragons|Cooper
+L|boys|TAIAO 1 - North|aea8925c|sulphur-springs/christian-home-educators-knights|Christian Home Educators
+L|boys|TAIAO 1 - North|59df5827|mineral-wells/community-christian-warriors|Community Christian
+L|boys|TAIAO 1 - North|e13b160e|cleburne/johnson-county-sports-association-lions|Johnson County Sports Association
+L|boys|TAIAO 1 - North|0c3837a7|tyler/kings-academy-knights|King's Academy
+L|boys|TAIAO 1 - North|b8a0e51c|midland/midland-texas-leadership-charter-academy-eagles|Midland Texas Leadership Charter Academy
+L|boys|TAIAO 1 - North|84fc6976|granbury/north-central-texas-academy-pioneers|North Central Texas Academy
+L|boys|TAIAO 1 - North|846ed0cb|stephenville/stephenville-faith-knights|Stephenville FAITH
+L|boys|TAIAO 1 - South|6a47b584|victoria/victoria-gators-homeschool-gators|Victoria Gators HomeSchool
+L|boys|TAIAO 1 - South|4977f5a1|bastrop/tribe-warriors-warriors|Tribe Warriors
+L|boys|TAIAO 1 - South|4af0a632|corpus-christi/coastal-christian-homeschool-badgers|Coastal Christian HomeSchool
+L|boys|TAIAO 1 - South|f27925bb|corpus-christi/corpus-christi-united-watchmen|Corpus Christi United
+L|boys|TAIAO 1 - South|2afeed59|bulverde/gloria-deo-academy-lions|Gloria Deo Academy
+L|boys|TAIAO 1 - South|14b7a5f5|san-antonio/prep-student-academic-training|Prep Student Academic Training
+L|boys|TAIAO 1 - South|428595e4|waco/texas-wind|Texas Wind
+L|boys|TAIAO 2 - North|b03dfd3a|amarillo/amarillo-collegiate-academy-eagles|Amarillo Collegiate Academy
+L|boys|TAIAO 2 - North|c1c0147d|weatherford/weatherford-express-homeschool-express|Weatherford Express HomeSchool
+L|boys|TAIAO 2 - North|67ecf479|granbury/grace-classical-christian-academy-gryphons|Grace Classical Christian Academy
+L|boys|TAIAO 2 - North|f21475b9|hillsboro/hill-county-wolves|Hill County
+L|boys|TAIAO 2 - South|fd2e7b3d|san-antonio/winston-eagles|Winston
+L|boys|TAIAO 2 - South|06848df4|san-antonio/town-east-christian-eagles|Town East Christian
+L|boys|TAIAO 2 - South|9fba232b|boerne/crestmont-christian-prep-warriors|Crestmont Christian Prep
+L|boys|TAIAO 2 - South|87aaab39|bertram/hill-country-knights-knights|Hill Country Knights
+L|boys|TAIAO 2 - South|fedf831b|adkins/salem-sayers-baptist-academy|Salem Sayers Baptist Academy
+L|boys|TAPPS 1A District 1|f83d73a2|amarillo/accelerate-christian-warriors|Accelerate Christian
+L|boys|TAPPS 1A District 1|b3b4da71|amarillo/ascension-academy-cardinals|Ascension Academy
+L|boys|TAPPS 1A District 1|f4b8f7a6|amarillo/holy-cross-catholic-academy-mustangs|Holy Cross Catholic Academy
+L|boys|TAPPS 1A District 1|6ee713b7|houston/beren-academy|Beren Academy
+L|boys|TAPPS 1A District 1|41a88e02|el-paso/jesus-chapel-chargers|Jesus Chapel
+L|boys|TAPPS 1A District 1|65eef000|lubbock/christ-the-king-cathedral-golden-lions|Christ the King Cathedral
+L|boys|TAPPS 1A District 1|a7711e11|houston/grace-christian-academy-eagles|Grace Christian Academy
+L|boys|TAPPS 1A District 1|5aa1649f|bellville/faith-academy-knights|Faith Academy
+L|boys|TAPPS 1A District 1|f72a2b21|amarillo/san-jacinto-christian-academy-patriots|San Jacinto Christian Academy
+L|boys|TAPPS 1A District 1|e10a63f4|highlands/chinquapin-prep-burrs|Chinquapin Prep
+L|boys|TAPPS 1A District 1|78ff4ca4|houston/memorial-lutheran|Memorial Lutheran
+L|boys|TAPPS 1A District 2|a7479109|granbury/cornerstone-christian-academy-crusaders|Cornerstone Christian Academy
+L|boys|TAPPS 1A District 2|b2fbb269|weatherford/victory-baptist-academy-patriots|Victory Baptist Academy
+L|boys|TAPPS 1A District 2|d880a262|wichita-falls/christ-academy-warriors|Christ Academy
+L|boys|TAPPS 1A District 2|c45e2811|wichita-falls/wichita-christian-stars|Wichita Christian
+L|boys|TAPPS 1A District 2|1e65eb7f|sherman/texoma-christian-eagles|Texoma Christian
+L|boys|TAPPS 1A District 3|d1ad237b|southlake/clariden-cougars|Clariden
+L|boys|TAPPS 1A District 3|3a8c448e|dallas/westwood-wildcats|Westwood
+L|boys|TAPPS 1A District 3|1a7f185b|dallas/winston-school-of-dallas-eagles|Winston School of Dallas
+L|boys|TAPPS 1A District 3|b0a62eec|dallas/dallas-lutheran-lions|Dallas Lutheran
+L|boys|TAPPS 1A District 3|d1382e41|dallas/fairhill-falcons|Fairhill
+L|boys|TAPPS 1A District 3|c5502889|rockwall/providence-academy-lions|Providence Academy
+L|boys|TAPPS 1A District 3|90bd5e11|waxahachie/waxahachie-prep-warriors|Waxahachie Prep
+L|boys|TAPPS 1A District 4|f03dda1f|longview/trinity-school-of-texas-titans|Trinity School of Texas
+L|boys|TAPPS 1A District 4|3373e104|nacogdoches/st-boniface-catholic-classical|St. Boniface Catholic Classical
+L|boys|TAPPS 1A District 4|d6400093|longview/st-marys|St. Mary's
+L|boys|TAPPS 1A District 4|b2cec86d|greenville/greenville-christian-eagles|Greenville Christian
+L|boys|TAPPS 1A District 4|6ee1d140|nacogdoches/regents-academy-eagles|Regents Academy
+L|boys|TAPPS 1A District 5|497f2f87|austin/austin-classical-mustangs|Austin Classical
+L|boys|TAPPS 1A District 5|cf0214d4|kerrville/our-lady-of-the-hills-hawks|Our Lady of the Hills
+L|boys|TAPPS 1A District 5|bf2ee8d1|san-angelo/cornerstone-christian-lions|Cornerstone Christian
+L|boys|TAPPS 1A District 5|96eda166|fredericksburg/heritage-christian-eagles|Heritage Christian
+L|boys|TAPPS 1A District 5|8c6660da|temple/holy-trinity-catholic-celtics|Holy Trinity Catholic
+L|boys|TAPPS 1A District 5|3800d49b|san-angelo/san-angelo-christian-eagles|San Angelo Christian
+L|boys|TAPPS 1A District 6|d3ebefce|alamo/macedonian-christian|Macedonian Christian
+L|boys|TAPPS 1A District 6|9f28ca8b|kingsville/presbyterian-pan-american|Presbyterian Pan American
+L|boys|TAPPS 1A District 6|6b5a2228|brownsville/first-baptist|First Baptist
+L|boys|TAPPS 1A District 6|b0b76c4e|edinburg/harvest-christian|Harvest Christian
+L|boys|TAPPS 1A District 6|14bd02cf|mission/juan-diego-academy|Juan Diego Academy
+L|boys|TAPPS 1A District 6|cef48044|mcallen/south-texas-christian-academy-panthers|South Texas Christian Academy
+L|boys|TAPPS 1A District 7|240688d4|corpus-christi/annapolis-christian-academy-warriors|Annapolis Christian Academy
+L|boys|TAPPS 1A District 7|68359232|victoria/faith-academy-cougars|Faith Academy
+L|boys|TAPPS 1A District 7|646ebfaf|san-antonio/gateway-christian-eagles|Gateway Christian
+L|boys|TAPPS 1A District 7|c7bd91eb|san-marcos/hill-country-christian-rams|Hill Country Christian
+L|boys|TAPPS 1A District 7|cec12460|universal-city/first-baptist-academy-eagles|First Baptist Academy
+L|boys|TAPPS 1A District 7|b6e54802|san-antonio/legacy-christian-academy-rams|Legacy Christian Academy
+L|boys|TAPPS 1A District 7|933d34b9|san-antonio/river-city-believers-academy-soldiers|River City Believers Academy
+L|boys|TAPPS 1A District 8|9d3e5490|kingwood/the-covenant-preparatory-school-knights|The Covenant Preparatory School
+L|boys|TAPPS 1A District 8|ca943d19|humble/humble-christian-cougars|Humble Christian
+L|boys|TAPPS 1A District 8|90501aa5|spring/founders-christian-falcons|Founders Christian
+L|boys|TAPPS 1A District 8|a76f232f|cypress/covenant-academy-patriots|Covenant Academy
+L|boys|TAPPS 1A District 8|818cb585|cypress/second-baptist-university-model-eagles|Second Baptist University-Model
+L|boys|TAPPS 1A District 9|3a3722bf|angleton/angleton-christian-warriors|Angleton Christian
+L|boys|TAPPS 2A District 1|e006a77a|lubbock/all-saints-episcopal-school-patriots|All Saints Episcopal School
+L|boys|TAPPS 2A District 1|edfcb165|lubbock/southcrest-christian|Southcrest Christian
+L|boys|TAPPS 2A District 1|34ee72f2|lubbock/kingdom-prep-academy-warriors|Kingdom Prep Academy
+L|boys|TAPPS 2A District 1|794b6dca|midland/holy-cross-crusaders|Holy Cross
+L|boys|TAPPS 2A District 2|19b316ea|azle/azle-christian-crusaders|Azle Christian
+L|boys|TAPPS 2A District 2|58c1d4da|fort-worth/mercy-culture-prep-royals|Mercy Culture Prep
+L|boys|TAPPS 2A District 2|bfcdb0f3|fort-worth/bethesda-christian-lions|Bethesda Christian
+L|boys|TAPPS 2A District 2|e73f31cb|muenster/sacred-heart-tigers|Sacred Heart
+L|boys|TAPPS 2A District 2|6c332af2|decatur/victory-christian-academy-patriots|Victory Christian Academy
+L|boys|TAPPS 2A District 2|1039c12c|kennedale/fellowship-academy-mustangs|Fellowship Academy
+L|boys|TAPPS 2A District 2|fb1853cf|watauga/harvest-christian-saints|Harvest Christian
+L|boys|TAPPS 2A District 3|d46425fe|longview/longview-christian|Longview Christian
+L|boys|TAPPS 2A District 3|a93077e8|red-oak/ovilla-christian-eagles|Ovilla Christian
+L|boys|TAPPS 2A District 3|c8215255|dallas/cambridge-lions|Cambridge
+L|boys|TAPPS 2A District 3|9785559a|longview/christian-heritage-sentinels|Christian Heritage
+L|boys|TAPPS 2A District 3|d167fa5c|richardson/north-dallas-adventist-academy-sentinals|North Dallas Adventist Academy
+L|boys|TAPPS 2A District 3|9109ca8a|dallas/alcuin-hawks|Alcuin
+L|boys|TAPPS 2A District 4|ca052c42|round-rock/concordia-cardinals|Concordia
+L|boys|TAPPS 2A District 4|bb900916|austin/austin-waldorf-roadrunners|Austin Waldorf
+L|boys|TAPPS 2A District 4|f9a886ea|waco/bishop-reicher-catholic-cougars|Bishop Reicher Catholic
+L|boys|TAPPS 2A District 4|20ec10ab|bryan/allen-academy-rams|Allen Academy
+L|boys|TAPPS 2A District 4|3e845c8d|cedar-park/summit-christian-academy-eagles|Summit Christian Academy
+L|boys|TAPPS 2A District 4|70e74258|killeen/memorial-christian-academy-warriors|Memorial Christian Academy
+L|boys|TAPPS 2A District 4|9702c225|bryan/st-joseph-catholic-eagles|St. Joseph Catholic
+L|boys|TAPPS 2A District 5|7a5dff60|missouri-city/divine-savior-academy-sienna-rays|Divine Savior Academy - Sienna
+L|boys|TAPPS 2A District 5|bbf663fa|shiner/st-paul-cardinals|St. Paul
+L|boys|TAPPS 2A District 5|62d60a0e|hallettsville/sacred-heart-indians|Sacred Heart
+L|boys|TAPPS 2A District 5|9ab1ec54|houston/school-of-the-woods-wildcats|School of the Woods
+L|boys|TAPPS 2A District 5|5656a487|cypress/houston-adventist-academy|Houston Adventist Academy
+L|boys|TAPPS 2A District 6|f5396522|galveston/oconnell-buccaneers|O'Connell
+L|boys|TAPPS 2A District 6|2665e7e9|houston/briarwood-mustangs|Briarwood
+L|boys|TAPPS 2A District 6|b23080a2|lake-jackson/brazosport-christian-eagles|Brazosport Christian
+L|boys|TAPPS 2A District 6|3acd7115|baytown/baytown-christian-bulldogs|Baytown Christian
+L|boys|TAPPS 2A District 6|8ea3d6a4|conroe/calvary-baptist-eagles|Calvary Baptist
+L|boys|TAPPS 3A District 1|99559398|abilene/abilene-christian-panthers|Abilene Christian
+L|boys|TAPPS 3A District 1|7fd74242|denton/calvary-academy-lions|Calvary Academy
+L|boys|TAPPS 3A District 1|472e5d50|crowley/nazarene-christian-academy-lions|Nazarene Christian Academy
+L|boys|TAPPS 3A District 1|cfdc0021|weatherford/weatherford-christian-lions|Weatherford Christian
+L|boys|TAPPS 3A District 1|05c4103a|arlington/burton-adventist-academy-angels|Burton Adventist Academy
+L|boys|TAPPS 3A District 1|b9a858f5|fort-worth/christian-life-preparatory-knights|Christian Life Preparatory
+L|boys|TAPPS 3A District 1|a7adf9ea|gainesville/lone-star-north|Lone Star North
+L|boys|TAPPS 3A District 1|e5a6aa34|dallas/temple-christian-blazers|Temple Christian
+L|boys|TAPPS 3A District 2|8109dbc0|dallas/lakehill-prep-warriors|Lakehill Prep
+L|boys|TAPPS 3A District 2|76a5f286|dallas/first-baptist-saints|First Baptist
+L|boys|TAPPS 3A District 2|eb2ac5c9|dallas/yavneh-academy-bulldogs|Yavneh Academy
+L|boys|TAPPS 3A District 2|36f1ca8a|irving/highlands-blazers|Highlands
+L|boys|TAPPS 3A District 2|ce33f95e|dallas/dallas-international|Dallas International
+L|boys|TAPPS 3A District 2|fde8af61|waco/valor-preparatory-academy-knights|Valor Preparatory Academy
+L|boys|TAPPS 3A District 3|3fe3d3d0|wylie/wylie-prep-academy-patriots|Wylie Prep Academy
+L|boys|TAPPS 3A District 3|9ea2b8bd|tyler/bishop-gorman-crusaders|Bishop Gorman
+L|boys|TAPPS 3A District 3|686fabb3|garland/garland-christian-academy-swords|Garland Christian Academy
+L|boys|TAPPS 3A District 3|925bbc22|lucas/lucas-christian-academy-warriors|Lucas Christian Academy
+L|boys|TAPPS 3A District 3|9b0575d8|mckinney/cornerstone-christian-academy-warriors|Cornerstone Christian Academy
+L|boys|TAPPS 3A District 4|5096bfd1|san-antonio/lutheran-mustangs|Lutheran
+L|boys|TAPPS 3A District 4|dfc29e3e|austin/san-juan-diego-catholic-saints|San Juan Diego Catholic
+L|boys|TAPPS 3A District 4|9ef6ddba|bulverde/bracken-christian-warriors|Bracken Christian
+L|boys|TAPPS 3A District 4|9a1e401e|marble-falls/faith-academy-flames|Faith Academy
+L|boys|TAPPS 3A District 4|db89a8ac|san-marcos/san-marcos-academy-bears|San Marcos Academy
+L|boys|TAPPS 3A District 4|1fb9606e|temple/central-texas-christian-lions|Central Texas Christian
+L|boys|TAPPS 3A District 4|94056501|san-antonio/keystone-cobras|Keystone
+L|boys|TAPPS 3A District 5|c49e5671|tomball/rosehill-christian-eagles|Rosehill Christian
+L|boys|TAPPS 3A District 5|d314e2d4|spring/providence-classical-paladins|Providence Classical
+L|boys|TAPPS 3A District 5|22b31822|houston/westbury-christian-wildcats|Westbury Christian
+L|boys|TAPPS 3A District 5|e29106f7|houston/northland-christian-cougars|Northland Christian
+L|boys|TAPPS 3A District 5|e8d3cf93|beaumont/legacy-christian-academy-warriors|Legacy Christian Academy
+L|boys|TAPPS 3A District 5|6907e825|huntsville/alpha-omega-academy-lions|Alpha Omega Academy
+L|boys|TAPPS 3A District 5|42b9f977|beaumont/cathedral-christian-warriors|Cathedral Christian
+L|boys|TAPPS 3A District 5|e8ad5834|giddings/giddings-lonestar-southeast-indians|Giddings Lonestar Southeast
+L|boys|TAPPS 4A District 1|bd271d7b|lubbock/lubbock-christian-eagles|Lubbock Christian
+L|boys|TAPPS 4A District 1|8cea4695|lubbock/trinity-christian-lions|Trinity Christian
+L|boys|TAPPS 4A District 1|1e166fb4|midland/trinity-chargers|Trinity
+L|boys|TAPPS 4A District 1|3b2b09f5|midland/midland-classical-academy-knights|Midland Classical Academy
+L|boys|TAPPS 4A District 1|1a9c8239|willow-park/trinity-christian-eagles|Trinity Christian
+L|boys|TAPPS 4A District 1|ff1dc48d|fort-worth/covenant-classical-cavaliers|Covenant Classical
+L|boys|TAPPS 4A District 2|bf457af0|colleyville/covenant-christian-cougars|Covenant Christian
+L|boys|TAPPS 4A District 2|5848b61f|fort-worth/lake-country-christian-eagles|Lake Country Christian
+L|boys|TAPPS 4A District 2|98cd3931|carrollton/prince-of-peace-eagles|Prince of Peace
+L|boys|TAPPS 4A District 2|d94c0f1d|keene/chisholm-trail-academy-blazers|Chisholm Trail Academy
+L|boys|TAPPS 4A District 2|13a06156|arlington/pantego-christian-panthers|Pantego Christian
+L|boys|TAPPS 4A District 2|f122ded9|flower-mound/coram-deo-academy-lions|Coram Deo Academy
+L|boys|TAPPS 4A District 3|3aabfe7c|dallas/covenant-knights|Covenant
+L|boys|TAPPS 4A District 3|5777d7b8|tyler/all-saints-episcopal-trojans|All Saints Episcopal
+L|boys|TAPPS 4A District 3|b83fcfeb|plano/coram-deo-academy-lions|Coram Deo Academy
+L|boys|TAPPS 4A District 3|a200d015|dallas/shelton-chargers|Shelton
+L|boys|TAPPS 4A District 3|1ce2d72b|mesquite/dallas-christian-chargers|Dallas Christian
+L|boys|TAPPS 4A District 3|fd5515a5|rockwall/heritage-christian-eagles|Heritage Christian
+L|boys|TAPPS 4A District 4|0c22c784|waco/vanguard-college-prep-vikings|Vanguard College Prep
+L|boys|TAPPS 4A District 4|86e9f7c8|waco/live-oak-classical-falcons|Live Oak Classical
+L|boys|TAPPS 4A District 4|5b6e216b|austin/veritas-academy-defenders|Veritas Academy
+L|boys|TAPPS 4A District 4|c783d585|bryan/brazos-christian-eagles|Brazos Christian
+L|boys|TAPPS 4A District 4|52c6c512|round-rock/round-rock-christian-academy-crusaders|Round Rock Christian Academy
+L|boys|TAPPS 4A District 4|eacbda92|austin/texas-school-for-the-deaf-rangers|Texas School for the Deaf
+L|boys|TAPPS 4A District 5|349a0ad0|boerne/geneva-eagles|Geneva
+L|boys|TAPPS 4A District 5|197f14c5|san-antonio/the-christian-school-at-castle-hills-eagles|The Christian School at Castle Hills
+L|boys|TAPPS 4A District 5|a96a2141|new-braunfels/new-braunfels-christian-academy-wildcats|New Braunfels Christian Academy
+L|boys|TAPPS 4A District 5|ac8b5b94|san-antonio/holy-cross-knights|Holy Cross
+L|boys|TAPPS 4A District 5|8608a39c|corpus-christi/incarnate-word-academy-angels|Incarnate Word Academy
+L|boys|TAPPS 4A District 5|5e71fcd3|corpus-christi/john-paul-ii-centurions|John Paul II
+L|boys|TAPPS 4A District 6|02d7934e|houston/st-thomas-episcopal-saints|St. Thomas Episcopal
+L|boys|TAPPS 4A District 6|a9332364|league-city/bay-area-christian-broncos|Bay Area Christian
+L|boys|TAPPS 4A District 6|626b31ef|conroe/covenant-christian-cougars|Covenant Christian
+L|boys|TAPPS 4A District 6|07d6dbed|houston/st-francis-episcopal-wolves|St. Francis Episcopal
+L|boys|TAPPS 4A District 6|00038126|pasadena/first-baptist-christian-warriors|First Baptist Christian
+L|boys|TAPPS 5A District 1|36d002d1|fort-worth/southwest-christian-school-eagles|Southwest Christian School
+L|boys|TAPPS 5A District 1|2c505ced|grapevine/grapevine-faith-christian-lions|Grapevine Faith Christian
+L|boys|TAPPS 5A District 1|4b846568|north-richland-hills/fort-worth-christian-cardinals|Fort Worth Christian
+L|boys|TAPPS 5A District 1|9f989c39|arlington/grace-prep-lions|Grace Prep
+L|boys|TAPPS 5A District 1|08079403|midland/midland-christian-mustangs|Midland Christian
+L|boys|TAPPS 5A District 1|776e1b74|fort-worth/all-saints-saints|All Saints
+L|boys|TAPPS 5A District 1|0640407f|the-woodlands/the-woodlands-christian-academy-warriors|The Woodlands Christian Academy
+L|boys|TAPPS 5A District 1|9ceca5c9|beaumont/kelly-catholic-bulldogs|Kelly Catholic
+L|boys|TAPPS 5A District 1|d9aa8bcb|magnolia/legacy-prep-christian-academy-lions|Legacy Prep Christian Academy
+L|boys|TAPPS 5A District 1|c00b5b3d|spring/frassati-catholic-falcons|Frassati Catholic
+L|boys|TAPPS 5A District 2|17439ec8|mckinney/mckinney-christian-academy-mustangs|McKinney Christian Academy
+L|boys|TAPPS 5A District 2|667fec53|bullard/brook-hill-guard|Brook Hill
+L|boys|TAPPS 5A District 2|562eeaea|dallas/bishop-dunne-falcons|Bishop Dunne
+L|boys|TAPPS 5A District 2|e1fecb4d|tyler/grace-community-cougars|Grace Community
+L|boys|TAPPS 5A District 2|90c11ac1|dallas/cristo-rey-dallas-college-prep|Cristo Rey Dallas College Prep
+L|boys|TAPPS 5A District 2|c3222e4d|garland/brighter-horizons-academy-stars|Brighter Horizons Academy
+L|boys|TAPPS 5A District 3|1641c44e|austin/hyde-park-panthers|Hyde Park
+L|boys|TAPPS 5A District 3|836a0cd1|austin/brentwood-christian-bears|Brentwood Christian
+L|boys|TAPPS 5A District 3|acbbe0e1|austin/hill-country-christian-school-of-austin-knights|Hill Country Christian School of Austin
+L|boys|TAPPS 5A District 3|9e128bdc|austin/regents-knights|Regents
+L|boys|TAPPS 5A District 4|8c096e8f|laredo/st-augustine-knights|St. Augustine
+L|boys|TAPPS 5A District 4|27a69e2f|san-antonio/st-anthony-yellowjackets|St. Anthony
+L|boys|TAPPS 5A District 4|4f1b40ba|san-antonio/san-antonio-christian-lions|San Antonio Christian
+L|boys|TAPPS 5A District 4|4d7f84d4|brownsville/st-joseph-academy-bloodhounds|St. Joseph Academy
+L|boys|TAPPS 5A District 5|a0623466|victoria/st-joseph-flyers|St. Joseph
+L|boys|TAPPS 5A District 5|8f3c03df|houston/cypress-christian-warriors|Cypress Christian
+L|boys|TAPPS 5A District 5|2c6be654|sugar-land/fort-bend-christian-academy-eagles|Fort Bend Christian Academy
+L|boys|TAPPS 5A District 5|7a5b2cce|houston/second-baptist-eagles|Second Baptist
+L|boys|TAPPS 5A District 5|08c3914f|houston/emery-weiner|Emery/Weiner
+L|boys|TAPPS 5A District 5|a8c93b05|sugar-land/logos-prep-academy-lions|Logos Prep Academy
+L|boys|TAPPS 5A District 5|5840d99e|san-antonio/providence-catholic-provets|Providence Catholic
+L|boys|TAPPS 6A District 1|fdebedfd|addison/trinity-christian-trojans|Trinity Christian
+L|boys|TAPPS 6A District 1|d0268f8e|argyle/liberty-christian-warriors|Liberty Christian
+L|boys|TAPPS 6A District 1|e10f1a67|dallas/parish-episcopal-panthers|Parish Episcopal
+L|boys|TAPPS 6A District 1|a32ceff1|fort-worth/nolan-catholic-vikings|Nolan Catholic
+L|boys|TAPPS 6A District 2|389a2397|plano/john-paul-ii-cardinals|John Paul II
+L|boys|TAPPS 6A District 2|d978f4b8|plano/prestonwood-christian-lions|Prestonwood Christian
+L|boys|TAPPS 6A District 2|f24e9c8c|dallas/bishop-lynch-friars|Bishop Lynch
+L|boys|TAPPS 6A District 2|6e4d8c1c|frisco/legacy-christian-academy-eagles|Legacy Christian Academy
+L|boys|TAPPS 6A District 3|e04d8903|san-antonio/central-catholic-buttons|Central Catholic
+L|boys|TAPPS 6A District 3|d8909397|austin/st-michaels-warriors|St. Michael's
+L|boys|TAPPS 6A District 3|de239b8c|san-antonio/antonian-prep-apaches|Antonian Prep
+L|boys|TAPPS 6A District 3|bb57cf0a|austin/savio-eagles|Savio
+L|boys|TAPPS 6A District 4|576ba5ab|houston/st-thomas-catholic-eagles|St. Thomas Catholic
+L|boys|TAPPS 6A District 4|ad88b6bc|tomball/concordia-lutheran-crusaders|Concordia Lutheran
+L|boys|TAPPS 6A District 4|33e7d954|houston/village-vikings|Village
+L|boys|TAPPS 6A District 4|b118f000|houston/lutheran-south-academy-pioneers|Lutheran South Academy
+L|boys|TAPPS 6A District 4|3a0d0145|katy/st-john-xxiii-lions|St. John XXIII
+L|boys|TAPPS 6A District 4|fa8fbda2|houston/st-pius-x-panthers|St. Pius X
+L|boys|TCAF District 1|8d9b43fa|joshua/joshua-christian-knights|Joshua Christian
+L|boys|TCAF District 1|675c8145|perrin/grace-christian-academy-colts|Grace Christian Academy
+L|boys|TCAF District 1|9f4807d3|arlington/st-pauls-prep-lions|St. Paul's Prep
+L|boys|TCAF District 1|cf0692b2|dallas/dallas-academy-bulldogs|Dallas Academy
+L|boys|TCAF District 1|2501c4c5|fort-worth/cristo-rey-fort-worth-lions|Cristo Rey Fort Worth
+L|boys|TCAF District 1|c34c4978|arlington/flint-academy-falcons|Flint Academy
+L|boys|TCAF District 1|fe75cabf|haslet/heritage-christian-academy-lions|Heritage Christian Academy
+L|boys|TCAF District 2|4ab4b02b|lewisville/lakeland-christian-academy-lions|Lakeland Christian Academy
+L|boys|TCAF District 2|ae36250c|dallas/coram-deo-academy-rhetoric-lions|Coram Deo Academy Rhetoric
+L|boys|TCAF District 2|3dc8a89d|irving/faustina-academy-falcons|Faustina Academy
+L|boys|TCAF District 3|cc3f7c5d|bartonville/harvest-christian-academy-saints|Harvest Christian Academy
+L|boys|TCAF District 3|ccc417f2|paris/trinity-christian-academy-warriors|Trinity Christian Academy
+L|boys|TCAF District 3|733d9552|dallas/lakewood-presbyterian-knights|Lakewood Presbyterian
+L|boys|TCAF District 3|1a8eeba1|plano/faith-lutheran-lions|Faith Lutheran
+L|boys|TCAF District 4|7e8a1e39|belton/providence-prep-rams|Providence Prep
+L|boys|TCAF District 4|7b29342d|georgetown/grace-academy|Grace Academy
+L|boys|TCAF District 4|4f26276c|waco/methodist-childrens-home-bulldogs|Methodist Children's Home
+L|boys|TCAF District 4|56730c3b|taylor/st-marys-rams|St. Mary's
+L|boys|TCAF District 4|33cbfa7f|leander/sterling-classical-soldiers|Sterling Classical
+L|boys|TCAF District 5|84eecf69|el-paso/immanuel-christian-warriors|Immanuel Christian
+L|boys|TCAL|6531e480|bryan/cornerstone-christian-academy|Cornerstone Christian Academy
+L|boys|TCAL|6432597b|houston/banff-bears|Banff
+L|boys|TCAL|909b5d08|houston/beta-academy-fighters|Beta Academy
+L|boys|TCAL|9d756e68|port-arthur/bob-hope-eagles|Bob Hope
+L|boys|TCAL|894a6b47|universal-city/calvary-chapel-christian-academy-archangels|Calvary Chapel Christian Academy
+L|boys|TCAL|e5197ebd|orange/community-christian-lions|Community Christian
+L|boys|TCAL|1449efc9|houston/cristo-rey-jesuit-lions|Cristo Rey Jesuit
+L|boys|TCAL|9820a607|san-antonio/davinci-academy-lions|DaVinci Academy
+L|boys|TCAL|c46155b9|fairfield/faith-academy-of-freestone-warriors|Faith Academy of Freestone
+L|boys|TCAL|15543921|sherman/grayson-christian|Grayson Christian
+L|boys|TCAL|ca943d19|humble/humble-christian-cougars|Humble Christian
+L|boys|TCAL|bba377ed|kingwood/kingwood-christian-life-center-academy-cougars|Kingwood Christian Life Center Academy
+L|boys|TCAL|2b6ee0d1|seguin/lifegate-christian-falcons|Lifegate Christian
+L|boys|TCAL|548a19dd|port-arthur/lighthouse-homeschool-lions|Lighthouse HomeSchool
+L|boys|TCAL|d9dc526b|marshall/marshall-christian-academy-guardians|Marshall Christian Academy
+L|boys|TCAL|7e9cfeac|san-antonio/mccauley-christian-academy-warriors|McCauley Christian Academy
+L|boys|TCAL|71aec2fb|waxahachie/mercy-prep-academy-royals|Mercy Prep Academy
+L|boys|TCAL|9ab1ec54|houston/school-of-the-woods-wildcats|School of the Woods
+L|boys|TCAL|bf555ae0|spring/spring-baptist-academy-royals|Spring Baptist Academy
+L|boys|TCAL|141136e3|bryan/still-creek-christian-colts|Still Creek Christian
+L|boys|TCAL|be1195cb|houston/texas-christian-tigers|Texas Christian
+L|boys|TCAL|c6730e50|cypress/the-connection-school-of-houston-bears|The Connection School of Houston
+L|boys|TCAL|13fff1e8|the-woodlands/true-north-knights|True North
+L|boys|TCAL|d3d9d1de|boerne/vanguard-christian-knights|Vanguard Christian
+L|boys|TCAL|984de078|beaumont/veritas-classical-academy-lions|Veritas Classical Academy
+L|boys|TCAL 1A Region 3 District 4|ff819d7d|pasadena/faith-christian-saints|Faith Christian
+L|boys|TCAL 1A Region 4 District 10|7e9cfeac|san-antonio/mccauley-christian-academy-warriors|McCauley Christian Academy
+L|boys|TCAL 6A|511ac99f|rockwall/bigtyme-prep-academy-bears|BigTyme Prep Academy
+L|boys|TCAL 6A|4e4786ce|desoto/kingdom-collegiate-academy|Kingdom Collegiate Academy
+L|boys|TCAL 6A|2a0563b4|irving/dynamic-prep|Dynamic Prep
+L|boys|TCAL 6A|76f9f256|dallas/oak-cliff-faith-family-academy-eagles|Oak Cliff Faith Family Academy
+L|boys|TCAL 6A|bdc7d4ae|marshall/prosper-prep|Prosper Prep
+L|boys|TCAL 6A|f3fe9b05|arlington/rw-goines-stem-academy|R.W. Goines Stem Academy
+L|boys|TCAL 6A|c2a86890|austin/texas-lions-academy-lions|Texas Lions Academy
+L|boys|TCSAAL|19f27531|cedar-hill/newman-international-academy-warriors|Newman International Academy
+L|boys|TCSAAL|58064169|frisco/leadership-prep-lions|Leadership Prep
+L|boys|TCSAAL|b8ba8e6a|harlingen/marine-military-academy-leathernecks|Marine Military Academy
+L|boys|TCSAAL|a374176c|schertz/founders-classical-academy-hoplites|Founders Classical Academy
+L|boys|TCSAAL|cc926ee0|pflugerville/harmony-science-academy-tigers|Harmony Science Academy
+L|boys|TCSAAL|192d9b46|arlington/iltexas-arlington-eagles|ILTexas Arlington
+L|boys|TCSAAL|b69e884a|spring/legacy-school-of-sport-sciences-maroon-titans|Legacy School of Sport Sciences Maroon
+L|boys|TCSAAL|f522b4cb|houston/kipp-sunnyside|KIPP Sunnyside
+L|boys|TCSAAL|8fa1635f|fort-worth/international-leadership-of-texas-keller-eagles|International Leadership of Texas Keller
+L|boys|TCSAAL|4583e3df|richmond/international-leadership-of-texas-katy-westpark-eagles|International Leadership of Texas Katy Westpark
+L|boys|TCSAAL|540aeaad|san-antonio/jubilee-lake-view-university-prep-rams|Jubilee Lake View University Prep
+L|boys|TCSAAL|0c3b3afe|san-antonio/kipp-university-prep-state-of-texas|KIPP University Prep
+L|boys|TCSAAL|4a2faecd|garland/international-leadership-of-texas-garland-eagles|International Leadership of Texas Garland
+L|boys|TCSAAL|70ea3b7a|dallas/atlas-prep|Atlas Prep
+L|boys|TCSAAL|4eb51011|fort-worth/uplift-ascend-prep-eagles|Uplift Ascend Prep
+L|boys|TCSAAL|18a6be09|irving/uplift-infinity-prep|Uplift Infinity Prep
+L|boys|TCSAAL|1ca34e47|san-antonio/idea-judson-college-prep-cheetah|IDEA Judson College Prep
+L|boys|TCSAAL|65a6e9d7|houston/kipp-houston-kerberos|KIPP Houston
+L|boys|TCSAAL|c82a9edf|fort-worth/uplift-mighty-prep-lions|Uplift Mighty Prep
+L|boys|TCSAAL|f5ee8b61|arlington/newman-international-academy-warriors|Newman International Academy
+L|boys|TCSAAL|45962d0a|grand-prairie/advantage-academy-eagles|Advantage Academy
+L|boys|TCSAAL|7ccfe446|irving/great-hearts-irving-mustangs|Great Hearts Irving
+L|boys|TCSAAL|119e0d2b|leakey/brune|Brune
+L|boys|TCSAAL|ad501f5e|el-paso/da-vinci-dragons|Da Vinci
+L|boys|TCSAAL|cfae71cd|austin/east-austin-college-prep|East Austin College Prep
+L|girls|Southwest Prep - North|6ec7ad4d|dallas/hockaday-daisies|Hockaday
+L|girls|Southwest Prep - North|343c815e|addison/greenhill-hornets|Greenhill
+L|girls|Southwest Prep - North|06cee289|fort-worth/fort-worth-country-day-falcons|Fort Worth Country Day
+L|girls|Southwest Prep - North|10dfc2f0|austin/st-andrews-highlanders|St. Andrew's
+L|girls|Southwest Prep - North|f73107bd|austin/st-stephens-episcopal-spartans|St. Stephen's Episcopal
+L|girls|Southwest Prep - North|db3bf5da|fort-worth/trinity-valley-trojans|Trinity Valley
+L|girls|Southwest Prep - North|82079ff8|dallas/episcopal-school-of-dallas-eagles|Episcopal School of Dallas
+L|girls|Southwest Prep - North|9c648b8b|arlington/oakridge-owls|Oakridge
+L|girls|Southwest Prep - South|31d78fa7|houston/the-awty-international-rams|The Awty International
+L|girls|Southwest Prep - South|aea0faaf|the-woodlands/cooper-dragons|Cooper
+L|girls|Southwest Prep - South|5e99d711|houston/houston-christian-mustangs|Houston Christian
+L|girls|Southwest Prep - South|5b73808d|bellaire/episcopal-knights|Episcopal
+L|girls|Southwest Prep - South|1a1233a9|houston/kinkaid-falcons|Kinkaid
+L|girls|Southwest Prep - South|f0f64269|houston/st-johns-mavericks|St. John's
+L|girls|Southwest Prep - South|374962f8|houston/duchesne-academy-of-the-sacred-heart-chargers|Duchesne Academy of the Sacred Heart
+L|girls|TAIAO - North|d41c2bf4|longview/east-texas-homeschool-sports-chargers|East Texas Homeschool Sports
+L|girls|TAIAO - North|aea8925c|sulphur-springs/christian-home-educators-knights|Christian Home Educators
+L|girls|TAIAO - North|b8a0e51c|midland/midland-texas-leadership-charter-academy-eagles|Midland Texas Leadership Charter Academy
+L|girls|TAIAO - North|846ed0cb|stephenville/stephenville-faith-knights|Stephenville FAITH
+L|girls|TAIAO - South|2afeed59|bulverde/gloria-deo-academy-lions|Gloria Deo Academy
+L|girls|TAIAO - South|428595e4|waco/texas-wind|Texas Wind
+L|girls|TAIAO - South|fedf831b|adkins/salem-sayers-baptist-academy|Salem Sayers Baptist Academy
+L|girls|TAPPS 1A District 1|f83d73a2|amarillo/accelerate-christian-warriors|Accelerate Christian
+L|girls|TAPPS 1A District 1|41a88e02|el-paso/jesus-chapel-chargers|Jesus Chapel
+L|girls|TAPPS 1A District 1|cf289771|odessa/first-odessa-christian-academy|First Odessa Christian Academy
+L|girls|TAPPS 1A District 1|d5991804|el-paso/radford|Radford
+L|girls|TAPPS 1A District 2|19b316ea|azle/azle-christian-crusaders|Azle Christian
+L|girls|TAPPS 1A District 2|1e65eb7f|sherman/texoma-christian-eagles|Texoma Christian
+L|girls|TAPPS 1A District 2|a7479109|granbury/cornerstone-christian-academy-crusaders|Cornerstone Christian Academy
+L|girls|TAPPS 1A District 2|d880a262|wichita-falls/christ-academy-warriors|Christ Academy
+L|girls|TAPPS 1A District 3|c5502889|rockwall/providence-academy-lions|Providence Academy
+L|girls|TAPPS 1A District 3|90bd5e11|waxahachie/waxahachie-prep-warriors|Waxahachie Prep
+L|girls|TAPPS 1A District 3|d1382e41|dallas/fairhill-falcons|Fairhill
+L|girls|TAPPS 1A District 4|f03dda1f|longview/trinity-school-of-texas-titans|Trinity School of Texas
+L|girls|TAPPS 1A District 4|6ee1d140|nacogdoches/regents-academy-eagles|Regents Academy
+L|girls|TAPPS 1A District 4|3373e104|nacogdoches/st-boniface-catholic-classical|St. Boniface Catholic Classical
+L|girls|TAPPS 1A District 4|d6400093|longview/st-marys|St. Mary's
+L|girls|TAPPS 1A District 5|cef48044|mcallen/south-texas-christian-academy-panthers|South Texas Christian Academy
+L|girls|TAPPS 1A District 5|b0b76c4e|edinburg/harvest-christian|Harvest Christian
+L|girls|TAPPS 1A District 5|d3ebefce|alamo/macedonian-christian|Macedonian Christian
+L|girls|TAPPS 1A District 5|240688d4|corpus-christi/annapolis-christian-academy-warriors|Annapolis Christian Academy
+L|girls|TAPPS 1A District 5|14bd02cf|mission/juan-diego-academy|Juan Diego Academy
+L|girls|TAPPS 1A District 5|9f28ca8b|kingsville/presbyterian-pan-american|Presbyterian Pan American
+L|girls|TAPPS 1A District 6|c7bd91eb|san-marcos/hill-country-christian-rams|Hill Country Christian
+L|girls|TAPPS 1A District 6|cec12460|universal-city/first-baptist-academy-eagles|First Baptist Academy
+L|girls|TAPPS 1A District 6|497f2f87|austin/austin-classical-mustangs|Austin Classical
+L|girls|TAPPS 1A District 6|bf2ee8d1|san-angelo/cornerstone-christian-lions|Cornerstone Christian
+L|girls|TAPPS 1A District 6|96eda166|fredericksburg/heritage-christian-eagles|Heritage Christian
+L|girls|TAPPS 1A District 6|b6e54802|san-antonio/legacy-christian-academy-rams|Legacy Christian Academy
+L|girls|TAPPS 1A District 6|af482b21|bulverde/living-rock-academy-bobcat|Living Rock Academy
+L|girls|TAPPS 1A District 6|cf0214d4|kerrville/our-lady-of-the-hills-hawks|Our Lady of the Hills
+L|girls|TAPPS 1A District 6|933d34b9|san-antonio/river-city-believers-academy-soldiers|River City Believers Academy
+L|girls|TAPPS 1A District 7|9d3e5490|kingwood/the-covenant-preparatory-school-knights|The Covenant Preparatory School
+L|girls|TAPPS 1A District 7|ac4d6a68|houston/second-baptist-university-model-eagles|Second Baptist University-Model
+L|girls|TAPPS 1A District 7|818cb585|cypress/second-baptist-university-model-eagles|Second Baptist University-Model
+L|girls|TAPPS 1A District 7|90501aa5|spring/founders-christian-falcons|Founders Christian
+L|girls|TAPPS 1A District 7|5aa1649f|bellville/faith-academy-knights|Faith Academy
+L|girls|TAPPS 1A District 7|a76f232f|cypress/covenant-academy-patriots|Covenant Academy
+L|girls|TAPPS 1A District 7|58d848ea|conroe/lifestyle-christian-victors|Lifestyle Christian
+L|girls|TAPPS 1A District 8|6ee713b7|houston/beren-academy|Beren Academy
+L|girls|TAPPS 1A District 8|3acd7115|baytown/baytown-christian-bulldogs|Baytown Christian
+L|girls|TAPPS 1A District 8|3a3722bf|angleton/angleton-christian-warriors|Angleton Christian
+L|girls|TAPPS 1A District 8|7a5dff60|missouri-city/divine-savior-academy-sienna-rays|Divine Savior Academy - Sienna
+L|girls|TAPPS 1A District 8|c05e70f8|houston/family-christian-warriors|Family Christian
+L|girls|TAPPS 1A District 8|a7711e11|houston/grace-christian-academy-eagles|Grace Christian Academy
+L|girls|TAPPS 1A District 8|1d4a00b9|alvin/living-stones-christian-lions|Living Stones Christian
+L|girls|TAPPS 2A District 1|794b6dca|midland/holy-cross-crusaders|Holy Cross
+L|girls|TAPPS 2A District 1|f4b8f7a6|amarillo/holy-cross-catholic-academy-mustangs|Holy Cross Catholic Academy
+L|girls|TAPPS 2A District 1|f72a2b21|amarillo/san-jacinto-christian-academy-patriots|San Jacinto Christian Academy
+L|girls|TAPPS 2A District 1|e006a77a|lubbock/all-saints-episcopal-school-patriots|All Saints Episcopal School
+L|girls|TAPPS 2A District 1|65eef000|lubbock/christ-the-king-cathedral-golden-lions|Christ the King Cathedral
+L|girls|TAPPS 2A District 1|b3b4da71|amarillo/ascension-academy-cardinals|Ascension Academy
+L|girls|TAPPS 2A District 1|34ee72f2|lubbock/kingdom-prep-academy-warriors|Kingdom Prep Academy
+L|girls|TAPPS 2A District 1|edfcb165|lubbock/southcrest-christian|Southcrest Christian
+L|girls|TAPPS 2A District 2|6c332af2|decatur/victory-christian-academy-patriots|Victory Christian Academy
+L|girls|TAPPS 2A District 2|b2fbb269|weatherford/victory-baptist-academy-patriots|Victory Baptist Academy
+L|girls|TAPPS 2A District 2|bfcdb0f3|fort-worth/bethesda-christian-lions|Bethesda Christian
+L|girls|TAPPS 2A District 2|e66c26a2|keller/harvest-christian-academy-saints|Harvest Christian Academy
+L|girls|TAPPS 2A District 2|472e5d50|crowley/nazarene-christian-academy-lions|Nazarene Christian Academy
+L|girls|TAPPS 2A District 2|e73f31cb|muenster/sacred-heart-tigers|Sacred Heart
+L|girls|TAPPS 2A District 2|c45e2811|wichita-falls/wichita-christian-stars|Wichita Christian
+L|girls|TAPPS 2A District 2|58c1d4da|fort-worth/mercy-culture-prep-royals|Mercy Culture Prep
+L|girls|TAPPS 2A District 3|c8215255|dallas/cambridge-lions|Cambridge
+L|girls|TAPPS 2A District 3|a93077e8|red-oak/ovilla-christian-eagles|Ovilla Christian
+L|girls|TAPPS 2A District 3|686fabb3|garland/garland-christian-academy-swords|Garland Christian Academy
+L|girls|TAPPS 2A District 3|9109ca8a|dallas/alcuin-hawks|Alcuin
+L|girls|TAPPS 2A District 3|d167fa5c|richardson/north-dallas-adventist-academy-sentinals|North Dallas Adventist Academy
+L|girls|TAPPS 2A District 3|8f65ab03|prosper/prestonwood-christian-north|Prestonwood Christian North
+L|girls|TAPPS 2A District 4|9785559a|longview/christian-heritage-sentinels|Christian Heritage
+L|girls|TAPPS 2A District 4|d46425fe|longview/longview-christian|Longview Christian
+L|girls|TAPPS 2A District 4|b2cec86d|greenville/greenville-christian-eagles|Greenville Christian
+L|girls|TAPPS 2A District 4|b42b9786|poetry/poetry-community-christian-pioneer|Poetry Community Christian
+L|girls|TAPPS 2A District 5|bb900916|austin/austin-waldorf-roadrunners|Austin Waldorf
+L|girls|TAPPS 2A District 5|fde8af61|waco/valor-preparatory-academy-knights|Valor Preparatory Academy
+L|girls|TAPPS 2A District 5|f9a886ea|waco/bishop-reicher-catholic-cougars|Bishop Reicher Catholic
+L|girls|TAPPS 2A District 5|8c6660da|temple/holy-trinity-catholic-celtics|Holy Trinity Catholic
+L|girls|TAPPS 2A District 6|62d60a0e|hallettsville/sacred-heart-indians|Sacred Heart
+L|girls|TAPPS 2A District 6|bbf663fa|shiner/st-paul-cardinals|St. Paul
+L|girls|TAPPS 2A District 6|9ef6ddba|bulverde/bracken-christian-warriors|Bracken Christian
+L|girls|TAPPS 2A District 6|68359232|victoria/faith-academy-cougars|Faith Academy
+L|girls|TAPPS 2A District 7|5656a487|cypress/houston-adventist-academy|Houston Adventist Academy
+L|girls|TAPPS 2A District 7|9702c225|bryan/st-joseph-catholic-eagles|St. Joseph Catholic
+L|girls|TAPPS 2A District 7|20ec10ab|bryan/allen-academy-rams|Allen Academy
+L|girls|TAPPS 2A District 7|8ea3d6a4|conroe/calvary-baptist-eagles|Calvary Baptist
+L|girls|TAPPS 2A District 7|a47a1ced|katy/faith-west-academy-eagles|Faith West Academy
+L|girls|TAPPS 2A District 8|b23080a2|lake-jackson/brazosport-christian-eagles|Brazosport Christian
+L|girls|TAPPS 2A District 8|2665e7e9|houston/briarwood-mustangs|Briarwood
+L|girls|TAPPS 2A District 8|f5396522|galveston/oconnell-buccaneers|O'Connell
+L|girls|TAPPS 2A District 8|e10a63f4|highlands/chinquapin-prep-burrs|Chinquapin Prep
+L|girls|TAPPS 3A District 1|7fd74242|denton/calvary-academy-lions|Calvary Academy
+L|girls|TAPPS 3A District 1|1039c12c|kennedale/fellowship-academy-mustangs|Fellowship Academy
+L|girls|TAPPS 3A District 1|05c4103a|arlington/burton-adventist-academy-angels|Burton Adventist Academy
+L|girls|TAPPS 3A District 1|99559398|abilene/abilene-christian-panthers|Abilene Christian
+L|girls|TAPPS 3A District 1|b9a858f5|fort-worth/christian-life-preparatory-knights|Christian Life Preparatory
+L|girls|TAPPS 3A District 1|5848b61f|fort-worth/lake-country-christian-eagles|Lake Country Christian
+L|girls|TAPPS 3A District 1|ff1dc48d|fort-worth/covenant-classical-cavaliers|Covenant Classical
+L|girls|TAPPS 3A District 1|cfdc0021|weatherford/weatherford-christian-lions|Weatherford Christian
+L|girls|TAPPS 3A District 2|36f1ca8a|irving/highlands-blazers|Highlands
+L|girls|TAPPS 3A District 2|76a5f286|dallas/first-baptist-saints|First Baptist
+L|girls|TAPPS 3A District 2|eb2ac5c9|dallas/yavneh-academy-bulldogs|Yavneh Academy
+L|girls|TAPPS 3A District 2|8109dbc0|dallas/lakehill-prep-warriors|Lakehill Prep
+L|girls|TAPPS 3A District 2|ce33f95e|dallas/dallas-international|Dallas International
+L|girls|TAPPS 3A District 3|b0a62eec|dallas/dallas-lutheran-lions|Dallas Lutheran
+L|girls|TAPPS 3A District 3|9b0575d8|mckinney/cornerstone-christian-academy-warriors|Cornerstone Christian Academy
+L|girls|TAPPS 3A District 3|925bbc22|lucas/lucas-christian-academy-warriors|Lucas Christian Academy
+L|girls|TAPPS 3A District 3|3fe3d3d0|wylie/wylie-prep-academy-patriots|Wylie Prep Academy
+L|girls|TAPPS 3A District 3|fd5515a5|rockwall/heritage-christian-eagles|Heritage Christian
+L|girls|TAPPS 3A District 4|86e9f7c8|waco/live-oak-classical-falcons|Live Oak Classical
+L|girls|TAPPS 3A District 4|5096bfd1|san-antonio/lutheran-mustangs|Lutheran
+L|girls|TAPPS 3A District 4|9a1e401e|marble-falls/faith-academy-flames|Faith Academy
+L|girls|TAPPS 3A District 4|dfc29e3e|austin/san-juan-diego-catholic-saints|San Juan Diego Catholic
+L|girls|TAPPS 3A District 4|1fb9606e|temple/central-texas-christian-lions|Central Texas Christian
+L|girls|TAPPS 3A District 4|94056501|san-antonio/keystone-cobras|Keystone
+L|girls|TAPPS 3A District 4|db89a8ac|san-marcos/san-marcos-academy-bears|San Marcos Academy
+L|girls|TAPPS 3A District 5|6907e825|huntsville/alpha-omega-academy-lions|Alpha Omega Academy
+L|girls|TAPPS 3A District 5|e8d3cf93|beaumont/legacy-christian-academy-warriors|Legacy Christian Academy
+L|girls|TAPPS 3A District 5|d314e2d4|spring/providence-classical-paladins|Providence Classical
+L|girls|TAPPS 3A District 5|39b6aaf3|houston/xavier-academy-falcons|Xavier Academy
+L|girls|TAPPS 4A District 1|8cea4695|lubbock/trinity-christian-lions|Trinity Christian
+L|girls|TAPPS 4A District 1|bd271d7b|lubbock/lubbock-christian-eagles|Lubbock Christian
+L|girls|TAPPS 4A District 1|1a9c8239|willow-park/trinity-christian-eagles|Trinity Christian
+L|girls|TAPPS 4A District 1|3b2b09f5|midland/midland-classical-academy-knights|Midland Classical Academy
+L|girls|TAPPS 4A District 2|3aabfe7c|dallas/covenant-knights|Covenant
+L|girls|TAPPS 4A District 2|13a06156|arlington/pantego-christian-panthers|Pantego Christian
+L|girls|TAPPS 4A District 2|bf457af0|colleyville/covenant-christian-cougars|Covenant Christian
+L|girls|TAPPS 4A District 2|b83fcfeb|plano/coram-deo-academy-lions|Coram Deo Academy
+L|girls|TAPPS 4A District 2|d94c0f1d|keene/chisholm-trail-academy-blazers|Chisholm Trail Academy
+L|girls|TAPPS 4A District 2|98cd3931|carrollton/prince-of-peace-eagles|Prince of Peace
+L|girls|TAPPS 4A District 3|1ce2d72b|mesquite/dallas-christian-chargers|Dallas Christian
+L|girls|TAPPS 4A District 3|a200d015|dallas/shelton-chargers|Shelton
+L|girls|TAPPS 4A District 3|17439ec8|mckinney/mckinney-christian-academy-mustangs|McKinney Christian Academy
+L|girls|TAPPS 4A District 3|5777d7b8|tyler/all-saints-episcopal-trojans|All Saints Episcopal
+L|girls|TAPPS 4A District 3|9ea2b8bd|tyler/bishop-gorman-crusaders|Bishop Gorman
+L|girls|TAPPS 4A District 4|5b6e216b|austin/veritas-academy-defenders|Veritas Academy
+L|girls|TAPPS 4A District 4|c783d585|bryan/brazos-christian-eagles|Brazos Christian
+L|girls|TAPPS 4A District 4|eacbda92|austin/texas-school-for-the-deaf-rangers|Texas School for the Deaf
+L|girls|TAPPS 4A District 4|52c6c512|round-rock/round-rock-christian-academy-crusaders|Round Rock Christian Academy
+L|girls|TAPPS 4A District 4|0c22c784|waco/vanguard-college-prep-vikings|Vanguard College Prep
+L|girls|TAPPS 4A District 4|ca052c42|round-rock/concordia-cardinals|Concordia
+L|girls|TAPPS 4A District 5|8608a39c|corpus-christi/incarnate-word-academy-angels|Incarnate Word Academy
+L|girls|TAPPS 4A District 5|197f14c5|san-antonio/the-christian-school-at-castle-hills-eagles|The Christian School at Castle Hills
+L|girls|TAPPS 4A District 5|a96a2141|new-braunfels/new-braunfels-christian-academy-wildcats|New Braunfels Christian Academy
+L|girls|TAPPS 4A District 5|349a0ad0|boerne/geneva-eagles|Geneva
+L|girls|TAPPS 4A District 5|5e71fcd3|corpus-christi/john-paul-ii-centurions|John Paul II
+L|girls|TAPPS 4A District 5|ac8b5b94|san-antonio/holy-cross-knights|Holy Cross
+L|girls|TAPPS 4A District 6|07d6dbed|houston/st-francis-episcopal-wolves|St. Francis Episcopal
+L|girls|TAPPS 4A District 6|c49e5671|tomball/rosehill-christian-eagles|Rosehill Christian
+L|girls|TAPPS 4A District 6|626b31ef|conroe/covenant-christian-cougars|Covenant Christian
+L|girls|TAPPS 4A District 6|00038126|pasadena/first-baptist-christian-warriors|First Baptist Christian
+L|girls|TAPPS 4A District 6|e29106f7|houston/northland-christian-cougars|Northland Christian
+L|girls|TAPPS 4A District 6|22b31822|houston/westbury-christian-wildcats|Westbury Christian
+L|girls|TAPPS 5A District 1|9f989c39|arlington/grace-prep-lions|Grace Prep
+L|girls|TAPPS 5A District 1|08079403|midland/midland-christian-mustangs|Midland Christian
+L|girls|TAPPS 5A District 1|4b846568|north-richland-hills/fort-worth-christian-cardinals|Fort Worth Christian
+L|girls|TAPPS 5A District 1|36d002d1|fort-worth/southwest-christian-school-eagles|Southwest Christian School
+L|girls|TAPPS 5A District 1|2c505ced|grapevine/grapevine-faith-christian-lions|Grapevine Faith Christian
+L|girls|TAPPS 5A District 1|776e1b74|fort-worth/all-saints-saints|All Saints
+L|girls|TAPPS 5A District 1|f122ded9|flower-mound/coram-deo-academy-lions|Coram Deo Academy
+L|girls|TAPPS 5A District 2|1641c44e|austin/hyde-park-panthers|Hyde Park
+L|girls|TAPPS 5A District 2|c3222e4d|garland/brighter-horizons-academy-stars|Brighter Horizons Academy
+L|girls|TAPPS 5A District 2|836a0cd1|austin/brentwood-christian-bears|Brentwood Christian
+L|girls|TAPPS 5A District 2|667fec53|bullard/brook-hill-guard|Brook Hill
+L|girls|TAPPS 5A District 2|90c11ac1|dallas/cristo-rey-dallas-college-prep|Cristo Rey Dallas College Prep
+L|girls|TAPPS 5A District 2|e1fecb4d|tyler/grace-community-cougars|Grace Community
+L|girls|TAPPS 5A District 2|9e128bdc|austin/regents-knights|Regents
+L|girls|TAPPS 5A District 2|562eeaea|dallas/bishop-dunne-falcons|Bishop Dunne
+L|girls|TAPPS 5A District 3|4d7f84d4|brownsville/st-joseph-academy-bloodhounds|St. Joseph Academy
+L|girls|TAPPS 5A District 3|33ab004d|san-antonio/saint-marys-hall-barons|Saint Mary's Hall
+L|girls|TAPPS 5A District 3|5840d99e|san-antonio/providence-catholic-provets|Providence Catholic
+L|girls|TAPPS 5A District 3|27a69e2f|san-antonio/st-anthony-yellowjackets|St. Anthony
+L|girls|TAPPS 5A District 3|8c096e8f|laredo/st-augustine-knights|St. Augustine
+L|girls|TAPPS 5A District 3|35ad9fb9|new-braunfels/john-paul-ii-guardians|John Paul II
+L|girls|TAPPS 5A District 3|4f1b40ba|san-antonio/san-antonio-christian-lions|San Antonio Christian
+L|girls|TAPPS 5A District 3|acbbe0e1|austin/hill-country-christian-school-of-austin-knights|Hill Country Christian School of Austin
+L|girls|TAPPS 5A District 4|7a5b2cce|houston/second-baptist-eagles|Second Baptist
+L|girls|TAPPS 5A District 4|2c6be654|sugar-land/fort-bend-christian-academy-eagles|Fort Bend Christian Academy
+L|girls|TAPPS 5A District 4|a9332364|league-city/bay-area-christian-broncos|Bay Area Christian
+L|girls|TAPPS 5A District 4|a8c93b05|sugar-land/logos-prep-academy-lions|Logos Prep Academy
+L|girls|TAPPS 5A District 5|0640407f|the-woodlands/the-woodlands-christian-academy-warriors|The Woodlands Christian Academy
+L|girls|TAPPS 5A District 5|a0623466|victoria/st-joseph-flyers|St. Joseph
+L|girls|TAPPS 5A District 5|c00b5b3d|spring/frassati-catholic-falcons|Frassati Catholic
+L|girls|TAPPS 5A District 5|9ceca5c9|beaumont/kelly-catholic-bulldogs|Kelly Catholic
+L|girls|TAPPS 5A District 5|d9aa8bcb|magnolia/legacy-prep-christian-academy-lions|Legacy Prep Christian Academy
+L|girls|TAPPS 5A District 5|8f3c03df|houston/cypress-christian-warriors|Cypress Christian
+L|girls|TAPPS 6A District 1|d0268f8e|argyle/liberty-christian-warriors|Liberty Christian
+L|girls|TAPPS 6A District 1|fdebedfd|addison/trinity-christian-trojans|Trinity Christian
+L|girls|TAPPS 6A District 1|e10f1a67|dallas/parish-episcopal-panthers|Parish Episcopal
+L|girls|TAPPS 6A District 1|a32ceff1|fort-worth/nolan-catholic-vikings|Nolan Catholic
+L|girls|TAPPS 6A District 2|389a2397|plano/john-paul-ii-cardinals|John Paul II
+L|girls|TAPPS 6A District 2|d978f4b8|plano/prestonwood-christian-lions|Prestonwood Christian
+L|girls|TAPPS 6A District 2|eed13c83|dallas/ursuline-academy-bears|Ursuline Academy
+L|girls|TAPPS 6A District 2|f24e9c8c|dallas/bishop-lynch-friars|Bishop Lynch
+L|girls|TAPPS 6A District 2|6e4d8c1c|frisco/legacy-christian-academy-eagles|Legacy Christian Academy
+L|girls|TAPPS 6A District 3|bb57cf0a|austin/savio-eagles|Savio
+L|girls|TAPPS 6A District 3|af192c07|san-antonio/tmi-episcopal-panthers|TMI-Episcopal
+L|girls|TAPPS 6A District 3|de239b8c|san-antonio/antonian-prep-apaches|Antonian Prep
+L|girls|TAPPS 6A District 3|4b454b07|san-antonio/incarnate-word-shamrocks|Incarnate Word
+L|girls|TAPPS 6A District 3|d8909397|austin/st-michaels-warriors|St. Michael's
+L|girls|TAPPS 6A District 4|3a0d0145|katy/st-john-xxiii-lions|St. John XXIII
+L|girls|TAPPS 6A District 4|44acfa90|houston/st-agnes-academy-tigers|St. Agnes Academy
+L|girls|TAPPS 6A District 4|33e7d954|houston/village-vikings|Village
+L|girls|TAPPS 6A District 4|ad88b6bc|tomball/concordia-lutheran-crusaders|Concordia Lutheran
+L|girls|TAPPS 6A District 4|b118f000|houston/lutheran-south-academy-pioneers|Lutheran South Academy
+L|girls|TAPPS 6A District 4|fa8fbda2|houston/st-pius-x-panthers|St. Pius X
+L|girls|TAPPS 6A District 4|0e64931a|houston/incarnate-word-academy-falcons|Incarnate Word Academy
+L|girls|TCAF District 1|675c8145|perrin/grace-christian-academy-colts|Grace Christian Academy
+L|girls|TCAF District 1|9f4807d3|arlington/st-pauls-prep-lions|St. Paul's Prep
+L|girls|TCAF District 1|2501c4c5|fort-worth/cristo-rey-fort-worth-lions|Cristo Rey Fort Worth
+L|girls|TCAF District 1|8d9b43fa|joshua/joshua-christian-knights|Joshua Christian
+L|girls|TCAF District 1|59df5827|mineral-wells/community-christian-warriors|Community Christian
+L|girls|TCAF District 1|fe75cabf|haslet/heritage-christian-academy-lions|Heritage Christian Academy
+L|girls|TCAF District 3|ccc417f2|paris/trinity-christian-academy-warriors|Trinity Christian Academy
+L|girls|TCAF District 3|3dc8a89d|irving/faustina-academy-falcons|Faustina Academy
+L|girls|TCAF District 3|733d9552|dallas/lakewood-presbyterian-knights|Lakewood Presbyterian
+L|girls|TCAF District 3|1a8eeba1|plano/faith-lutheran-lions|Faith Lutheran
+L|girls|TCAF District 4|4f26276c|waco/methodist-childrens-home-bulldogs|Methodist Children's Home
+L|girls|TCAF District 4|7b29342d|georgetown/grace-academy|Grace Academy
+L|girls|TCAF District 4|56730c3b|taylor/st-marys-rams|St. Mary's
+L|girls|TCAL|32c5ee89|dallas/legion-preparatory-academy-bulldawgs|Legion Preparatory Academy
+L|girls|TCAL|9d756e68|port-arthur/bob-hope-eagles|Bob Hope
+L|girls|TCAL|0d4488fa|san-antonio/cornerstone-christian-warriors|Cornerstone Christian
+L|girls|TCAL|6531e480|bryan/cornerstone-christian-academy|Cornerstone Christian Academy
+L|girls|TCAL|1449efc9|houston/cristo-rey-jesuit-lions|Cristo Rey Jesuit
+L|girls|TCAL|9820a607|san-antonio/davinci-academy-lions|DaVinci Academy
+L|girls|TCAL|c46155b9|fairfield/faith-academy-of-freestone-warriors|Faith Academy of Freestone
+L|girls|TCAL|ff819d7d|pasadena/faith-christian-saints|Faith Christian
+L|girls|TCAL|15543921|sherman/grayson-christian|Grayson Christian
+L|girls|TCAL|a8c30be6|houston/kipp-generations-collegiate-jaguars|KIPP Generations Collegiate
+L|girls|TCAL|2b6ee0d1|seguin/lifegate-christian-falcons|Lifegate Christian
+L|girls|TCAL|7e9cfeac|san-antonio/mccauley-christian-academy-warriors|McCauley Christian Academy
+L|girls|TCAL|71aec2fb|waxahachie/mercy-prep-academy-royals|Mercy Prep Academy
+L|girls|TCAL|14b7a5f5|san-antonio/prep-student-academic-training|Prep Student Academic Training
+L|girls|TCAL|bdc7d4ae|marshall/prosper-prep|Prosper Prep
+L|girls|TCAL|9ab1ec54|houston/school-of-the-woods-wildcats|School of the Woods
+L|girls|TCAL 1A Region III District 4|ff819d7d|pasadena/faith-christian-saints|Faith Christian
+L|girls|TCAL 1A Region III District 4|e5197ebd|orange/community-christian-lions|Community Christian
+L|girls|TCAL 1A Region III District 4|bf555ae0|spring/spring-baptist-academy-royals|Spring Baptist Academy
+L|girls|TCAL 1A Region III District 4|141136e3|bryan/still-creek-christian-colts|Still Creek Christian
+L|girls|TCAL 1A Region III District 4|13fff1e8|the-woodlands/true-north-knights|True North
+L|girls|TCAL 1A Region IV District 10|7e9cfeac|san-antonio/mccauley-christian-academy-warriors|McCauley Christian Academy
+L|girls|TCSAAL|cc926ee0|pflugerville/harmony-science-academy-tigers|Harmony Science Academy
+L|girls|TCSAAL|4a2faecd|garland/international-leadership-of-texas-garland-eagles|International Leadership of Texas Garland
+L|girls|TCSAAL|65a6e9d7|houston/kipp-houston-kerberos|KIPP Houston
+L|girls|TCSAAL|e3c0481b|sugarland/kipp-academy-west|Kipp Academy West
+L|girls|TCSAAL|8fa1635f|fort-worth/international-leadership-of-texas-keller-eagles|International Leadership of Texas Keller
+L|girls|TCSAAL|58064169|frisco/leadership-prep-lions|Leadership Prep
+L|girls|TCSAAL|ad501f5e|el-paso/da-vinci-dragons|Da Vinci
+L|girls|TCSAAL|cfae71cd|austin/east-austin-college-prep|East Austin College Prep
+L|girls|TCSAAL|cacad210|el-paso/el-paso-leadership-academy-east-leaders|El Paso Leadership Academy East
+L|girls|TCSAAL|a374176c|schertz/founders-classical-academy-hoplites|Founders Classical Academy
+L|girls|TCSAAL|6206706c|elsa/idea-elsa-college-prep-badgers|IDEA ELSA College Prep
+L|girls|TCSAAL|5a24d50b|san-antonio/idea-ewing-halsell-pioneers|Idea Ewing Halsell
+L|girls|TCSAAL|192d9b46|arlington/iltexas-arlington-eagles|ILTexas Arlington
+L|girls|TCSAAL|2f119dd7|college-station/international-leadership-of-texas-aggieland-eagles|International Leadership of Texas Aggieland
+L|girls|TCSAAL|75c8f9b5|desoto/international-leadership-of-texas-lancaster-desoto-eagles|International Leadership of Texas Lancaster-DeSoto
+L|girls|TCSAAL|534331f8|san-antonio/kipp-somos-collegiate-tigers|KIPP Somos Collegiate
+L|girls|TCSAAL|0c3b3afe|san-antonio/kipp-university-prep-state-of-texas|KIPP University Prep
+L|girls|TCSAAL|f5ee8b61|arlington/newman-international-academy-warriors|Newman International Academy
+L|girls|TCSAAL|19f27531|cedar-hill/newman-international-academy-warriors|Newman International Academy
+L|girls|TCSAAL|29730ed1|san-antonio/san-antonio-steam-academy-pirates|San Antonio S.T.E.A.M. Academy
+L|girls|TCSAAL|7ed36113|dallas/ume-preparatory-academy-eagles|UME Preparatory Academy

@@ -35,7 +35,17 @@
   `auto-suffix` (UIL short name, e.g. "Pasadena Rayburn" → Sam Rayburn), `manual` (overrides.csv), `none`.
 
 ## Private schools
-`capture/private_divisions.js` (run in the built-in browser) reads MaxPreps' division-filtered scoreboards for
+**Districts (MaxPreps rosters, preferred).** `snapshots/directory/private_leagues_2026-27.txt` holds every private
+league MaxPreps lists for 2026–27 Texas basketball, boys and girls (TAPPS 1A–6A districts, Southwest Prep North and
+South, TAIAO, TCAF districts, TCAL, TCSAAL, HCAL), read from each league's standings page. `directory/leagues.py` gives
+each roster school its league as `district_boys` / `district_girls` and the association as its class for that gender
+(Southwest Prep = SPC). This outranks the scoreboard scan below. A UIL school with a real UIL basketball district keeps
+it; a UIL name match with no basketball district is dropped for the league (The Awty International had been matched to
+"H International"). Roster schools not yet in `schools.csv` are added. `python3 directory/leagues.py` applies the
+rosters in place; `build.py` does the same during a full build. The ratings use the per-gender district. Re-read the
+rosters each season (or when MaxPreps realigns) the same way.
+
+**Divisions (scoreboard scan, fallback).** `capture/private_divisions.js` (run in the built-in browser) reads MaxPreps' division-filtered scoreboards for
 TAPPS 1A–6A, SPC, TCAL, TCSAAL, TAIAO and TCAF on several dates. A school is placed in a division, per gender,
 when every one of its games on those dates appears on that division's page and there were at least 3 games.
 Result: `snapshots/directory/private_divisions_2026-27.txt`. Schools not yet placed show as

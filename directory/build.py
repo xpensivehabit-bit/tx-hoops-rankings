@@ -15,6 +15,7 @@ import csv, re, sqlite3, collections, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from geo import load_city_county, norm_city, metro_of
 import metros as mp_metros
+import leagues as mp_leagues
 
 DEBUG = {}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -216,6 +217,8 @@ def main():
                 row['match'] = 'private-division'
         out.append(row)
 
+    # private-school districts and classes from MaxPreps' league rosters (directory/leagues.py)
+    mp_leagues.apply(out, cc)
     # metros as MaxPreps draws them (the county-based metro above is only used to score name matches)
     mp_metros.assign(out, mp_metros.overrides())
     with open(ROOT / 'data/schools.csv', 'w', newline='', encoding='utf-8') as f:

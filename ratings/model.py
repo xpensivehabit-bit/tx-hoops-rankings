@@ -141,7 +141,7 @@ def table(gender, asof=None, db=None, **params):
         if x['n'] < p['min_games']:
             continue
         rows.append({'team_key': t, 'name': s.get('name', t), 'city': s.get('city', ''), 'county': s.get('county', ''),
-                     'metro': s.get('metro', ''), 'class': cls, 'district': s.get('district', ''), 'region': s.get('region', ''),
+                     'metro': s.get('metro', ''), 'class': cls, 'district': s.get('district_' + gender) or s.get('district', ''), 'region': s.get('region', ''),
                      'rating': round(rt, 2), 'sos': round(float(np.mean([ratings[o] for o in x['opp']])), 2),
                      'wins': x['w'], 'losses': x['l'], 'games': gp,
                      'avg_margin': round((x['pf'] - x['pa']) / x['n'], 1) if x['n'] else 0.0})
