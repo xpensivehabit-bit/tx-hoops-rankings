@@ -13,10 +13,13 @@ rankings page; share it only inside VYPE.
   `data/benchmarks/tabc_*.csv` and `data/review/discrepancies_*.csv`. The pages only read those files.
 - Hosting: the private Claude artifact "Texas Hoops Rankings",
   https://claude.ai/artifact/HrouysAFWqZsiLoCvasfum (slug 88869321-c644-40ec-8eac-f4ebab54310c).
-  The daily run (RUNBOOK step 6) republishes both pages' data files after each capture, and the same
-  rankings files to the Rankings tab of the VYPE Homepage (https://claude.ai/artifact/W8DynE44nf9SniH1TcsZ8K).
-  That tab carries its own copy of `index.html` (paths under `hoops/`), so a change to `site/index.html`
-  reaches the Homepage only when that copy is synced by hand.
+  Every capture run (RUNBOOK step 6: the 5:40 AM run and any run started from the Homepage's Refresh tab)
+  republishes both pages' data files, publishes `site/index.html` as the rankings page, and rebuilds the
+  Rankings tab of the VYPE Homepage (https://claude.ai/artifact/W8DynE44nf9SniH1TcsZ8K) from it.
+- `site/index.html` is the only copy to edit. The Homepage tab is generated from it by `site/homepage_tab.py`:
+  data paths under `hoops/`, views switched in the tab instead of the URL hash, CSS scoped to the tab, and the
+  Homepage's masthead style. If an edit breaks one of those fixed substitutions the script stops with an error
+  and the run leaves the Homepage tab's layout as it was (and says so); fix the substitution list in the script.
 - Views are linkable: `#boys-6a`, `#girls-state-houston`, `#boys-5a-dfw`, `#boys-state-austin`, `#girls-6a-sanantonio`, `#girls-about` (older `#boys-houston` links still work).
 - To try it locally: `cd site && python3 -m http.server`, then open http://localhost:8000.
 

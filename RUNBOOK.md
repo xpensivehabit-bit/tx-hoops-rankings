@@ -64,19 +64,25 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
 Before step 2, run `git log -1 --format=%cI origin/main`. If the last commit is under 20 minutes old and
 says `Capture in progress`, another run is working: stop and report. Right after planning, push an empty
 commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
-6. **Refresh the pages.** They show only what `site/build.py` wrote. After the push, update each page's data
-   files below and nothing else (page layouts are changed by hand, never by this run):
+6. **Refresh the pages.** This step runs on every run, the 5:40 AM one and any run started from the Refresh
+   button on the VYPE Homepage's Refresh tab (that button fires this same scheduled task). `site/index.html` in
+   the repo is the one source for the rankings page's layout: each run puts it on both the Rankings page and the
+   Homepage's Rankings tab, so a change pushed to `site/index.html` reaches both the next morning or on the
+   next Refresh. After the push, update the pages below and nothing else:
    - **Rankings page** "VYPE Texas Hoops Rankings" (`https://claude.ai/artifact/HrouysAFWqZsiLoCvasfum`,
-     slug `88869321-c644-40ec-8eac-f4ebab54310c`): `data/meta.json`, `data/boys.json`, `data/girls.json`,
-     `data/games_boys.json`, `data/games_girls.json`, each from `site/data/`.
+     slug `88869321-c644-40ec-8eac-f4ebab54310c`): the page itself from `site/index.html`, plus
+     `data/meta.json`, `data/boys.json`, `data/girls.json`, `data/games_boys.json`, `data/games_girls.json`,
+     each from `site/data/`.
    - **Internal TABC check** "TABC Check (internal)" (`https://claude.ai/artifact/QwTXRMKwntqyZHo5CF2yfN`,
      slug `c1dcb2f5-0677-4bc3-975a-2bc31d5e6379`): `data/review.json` from `site/review/data/`.
      TABC data goes only to this page, never to the rankings page.
    - **VYPE Homepage, Rankings tab** (`https://claude.ai/artifact/W8DynE44nf9SniH1TcsZ8K`,
      slug `ebdb39e1-99bf-49bd-8592-dee392588468`, shared with named people): the same five files from
      `site/data/`, served there as `hoops/data/meta.json`, `hoops/data/boys.json`, `hoops/data/girls.json`,
-     `hoops/data/games_boys.json`, `hoops/data/games_girls.json`. Other desks share this page and publish
-     their own files to it: send only these five, never remove or change anything else.
+     `hoops/data/games_boys.json`, `hoops/data/games_girls.json`; and its Rankings tab's page code, rebuilt
+     from `site/index.html` by `site/homepage_tab.py` (step 2b below). Other desks share this page and publish
+     their own files to it: send only these five files plus the page with only its Rankings tab changed; never
+     remove or change anything else.
 
    **How to publish.** Scheduled runs don't have the `mcp__claude-artifacts__` tools; they have the built-in
    `Artifact` tool (tested 11/29 on the Homepage: other files kept, page unchanged). For each page, one at a time:
@@ -85,13 +91,21 @@ commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
    2. `python3 site/unwrap_page.py <that saved file> .publish/<page>.html` (e.g. `.publish/homepage.html`).
       The built-in tool wraps every page it publishes in an extra outer document; this strips those layers so
       they don't pile up day after day. If it exits with an error, skip this page and say so in the report.
-   3. `Artifact` publish with `url`, `file_path` = `.publish/<page>.html` (required: a publish of `files`
+      For the Rankings page, skip this unwrap: its `file_path` is `site/index.html` itself.
+   2b. Homepage only: `python3 site/homepage_tab.py .publish/homepage.html site/index.html`. It replaces only
+      the Rankings tab (its `<template id="t-rankings">` and `VYPE.def("rankings")` script) with the current
+      `site/index.html`, adapted for the tab, and prints `tab: updated` or `tab: unchanged`. If it exits with an
+      error, re-run `unwrap_page.py` so `.publish/homepage.html` is the live page untouched, publish the data
+      files with it as usual, and say in the report that the Homepage tab's layout wasn't updated.
+   3. `Artifact` publish with `url`, `file_path` = `site/index.html` for the Rankings page or
+      `.publish/<page>.html` for the others (required: a publish of `files`
       alone is refused), and `files` mapping each served path above to its local file, for the Homepage
       `{"hoops/data/meta.json": "site/data/meta.json", "hoops/data/boys.json": "site/data/boys.json", ...}`.
       Every source file must be inside the working directory (the clone); copy it there first if not.
       Files left out are kept. If a publish is refused because the page changed meanwhile, start again at
-      1 once. Never pass `force`, `title`, `icon`, `capabilities` or `contract`, never map a path to `null`,
-      and never publish `site/index.html` or any edited copy of the page.
+      1 once. Never pass `force`, `title`, `icon`, `capabilities` or `contract`, and never map a path to
+      `null`. The only page edits a run makes are the two above: `site/index.html` as the Rankings page, and
+      the Rankings tab inside the Homepage via `homepage_tab.py`.
    4. Check: `Artifact` with `action: "list"`, `scope: "files"` and the page's `url`: every file you sent
       must show the new sha256, and the page's other files must still be there (for the Homepage about 84
       files, including `index.html`, `thumbs/` and `styles/`).
