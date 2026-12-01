@@ -16,7 +16,7 @@ import model  # noqa: E402
 
 UIL = ['6A', '5A', '4A', '3A', '2A', '1A']
 TEAM_COLS = ['key', 'name', 'city', 'class', 'district', 'region', 'metro', 'county', 'rank_state', 'rank_class',
-             'rank_metro', 'rating', 'sos', 'wins', 'losses', 'avg_margin', 'last5', 'prev_state', 'week_state']
+             'rank_metro', 'rating', 'sos', 'wins', 'losses', 'avg_margin', 'last5', 'prev_state', 'week_state', 'mp']
 HIST_DAYS = 21      # rank history kept per gender (data/rank_history_<gender>.csv)
 HIST_COLS = ['date', 'team_key', 'rank_state', 'rank_class', 'rank_metro']
 GAME_COLS = ['date', 'k1', 't1', 's1', 'k2', 't2', 's2', 'status']
@@ -104,8 +104,22 @@ def rank_history(gender, current):
     return by, t
 
 
+def maxpreps_paths():
+    # team key -> 'city-slug/team-slug' from the newest verified MaxPreps school list (snapshots/directory);
+    # the page links a team name to https://www.maxpreps.com/tx/<path>/basketball/ (girls: .../basketball/girls/),
+    # MaxPreps' current-season team page
+    files = sorted((ROOT / 'snapshots/directory').glob('maxpreps_*.txt'))
+    out = {}
+    for l in open(files[-1], encoding='utf-8') if files else []:
+        p = l.rstrip('\n').split('|')
+        if p[0] == 'D' and len(p) >= 4:
+            out[p[1]] = p[2] + '/' + p[3]
+    return out
+
+
 def build(gender):
     games = games_for(gender)
+    mp = maxpreps_paths()
     l5 = last5(games)
     teams = []
     for r in csv.DictReader(open(ROOT / f'data/ratings_{gender}.csv', encoding='utf-8')):
@@ -123,7 +137,7 @@ def build(gender):
     wk = (datetime.date.fromisoformat(t) - datetime.timedelta(days=7)).isoformat()
     week_d = max((d for d in dates if d <= wk), default='')
     for x in teams:
-        x += [hist[prev_d].get(x[0]) if prev_d else None, hist[week_d].get(x[0]) if week_d else None]
+        x += [hist[prev_d].get(x[0]) if prev_d else None, hist[week_d].get(x[0]) if week_d else None, mp.get(x[0], '')]
     decided = [g for g in games if g[7] == 'F' and g[3] is not None]
     info = {'gender': gender, 'teams_ranked': len(teams), 'games': len(decided),
             'games_no_score': sum(1 for g in games if g[7] != 'F'),

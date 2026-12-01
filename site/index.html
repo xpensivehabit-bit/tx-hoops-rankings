@@ -49,7 +49,7 @@ td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 #view tbody tr{cursor:pointer}#view tbody tr:hover{background:var(--card)}
 .r{text-align:right;white-space:nowrap}.rk2{font-family:"Barlow Condensed",sans-serif;font-size:22px;font-weight:700;width:4.4em}
 .mv{display:inline-block;min-width:2.6em;margin-left:6px;font:600 12px/1 Inter,system-ui,sans-serif;text-align:left;vertical-align:3px;white-space:nowrap}.mv.up{color:light-dark(#1A7A3C,#4cc47a)}.mv.dn{color:var(--red-ink)}.mv.eq{color:var(--mute)}.mv.nw{color:var(--mute);font-size:10px;letter-spacing:.06em}td.wk .mv{margin-left:0;font-size:13px;vertical-align:0;min-width:0}@media(max-width:700px){.rk2{width:3.6em}.mv{margin-left:3px;min-width:0}}.pod .mv{display:block;margin:6px 0 0;font-size:13px}
-.tm b{display:block;font-weight:600}.tm small{color:var(--mute);font-size:13px}
+.tm b{display:block;font-weight:600}a.mp{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}a.mp:hover{text-decoration-color:currentColor}.pod:focus-visible{outline:2px solid var(--red-ink);outline-offset:2px}.tm small{color:var(--mute);font-size:13px}
 .rt{display:flex;align-items:center;gap:8px;justify-content:flex-end;white-space:nowrap}.rt .meter{width:64px}
 .l5{display:inline-flex;gap:3px}.l5 i{width:10px;height:10px;border-radius:2px;background:var(--line)}.l5 i.w{background:var(--win)}
 .more{display:block;margin:18px auto 0;font:600 15px Inter,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:999px;padding:12px 26px;cursor:pointer}
@@ -170,6 +170,9 @@ function applyF(rows){
   });
 }
 const mvH=(n,label)=>n==null?`<span class="mv nw" title="${label}: not ranked then">NEW</span>`:n>0?`<span class="mv up" title="${label}: up ${n}">▲${n}</span>`:n<0?`<span class="mv dn" title="${label}: down ${-n}">▼${-n}</span>`:`<span class="mv eq" title="${label}: no change">–</span>`;
+// a team's name links to its MaxPreps page for the current season (boys or girls, matching the page)
+const mpUrl=t=>t.mp?`https://www.maxpreps.com/tx/${t.mp}/basketball/${S.g==='girls'?'girls/':''}`:'';
+const nameH=t=>{const u=mpUrl(t);return u?`<a class="mp" href="${esc(u)}" target="_blank" rel="noopener" title="Open ${esc(t.name)} on MaxPreps">${esc(t.name)}</a>`:esc(t.name)};
 const l5=s=>`<span class="l5" aria-label="Last five: ${esc(s)}">${[...(s||'')].map(c=>`<i class="${c==='W'?'w':''}"></i>`).join('')}</span>`;
 
 function rankView(D,list){
@@ -180,10 +183,10 @@ function rankView(D,list){
   const inf=D.info||{},md=s=>s?new Date(s+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):'';
   const L1='Since the last update'+(inf.prev_date?' ('+md(inf.prev_date)+')':''),L7='Last 7 days'+(inf.week_date?' (since '+md(inf.week_date)+')':'');
   let h=`<div class="vh"><h2>${g} · ${esc(title)}</h2><div class="sub">${esc(sub)} · ${shown.length.toLocaleString()} ${shown.length===1?'team':'teams'}${inf.prev_date?` · ▲▼ by the rank: change since the last update, ${esc(md(inf.prev_date))}`:''}</div></div>`;
-  if(top.length)h+=`<div class="podium">${top.map(t=>`<button class="pod" data-k="${esc(t.key)}"><span class="rk num">${t.vr}${mvH(t.mv,L1)}</span><b>${esc(t.name)}</b><span>${t.wins}-${t.losses} · ${esc(t.class)}${t.district?' · '+esc(t.district):''} · rating ${t.rating.toFixed(1)}</span><div class="meter"><i style="width:${pct(t.rating)}%"></i></div></button>`).join('')}</div>`;
+  if(top.length)h+=`<div class="podium">${top.map(t=>`<div class="pod" role="button" tabindex="0" data-k="${esc(t.key)}"><span class="rk num">${t.vr}${mvH(t.mv,L1)}</span><b>${nameH(t)}</b><span>${t.wins}-${t.losses} · ${esc(t.class)}${t.district?' · '+esc(t.district):''} · rating ${t.rating.toFixed(1)}</span><div class="meter"><i style="width:${pct(t.rating)}%"></i></div></div>`).join('')}</div>`;
   if(!shown.length)return h+`<p class="empty">No teams match that search.</p>`;
   h+=`<div class="scroll"><table><thead><tr><th class="r">#</th><th>Team</th><th class="r" title="${esc(L7)}"><span class="hide-s">Last </span>7 days</th>${showCls?'<th class="hide-s">Class</th>':''}<th class="r">W-L</th><th class="r">Rating</th><th class="r hide-s">SOS</th><th class="r hide-s">Margin</th><th class="hide-s">Last 5</th></tr></thead><tbody>`;
-  h+=shown.slice(0,S.n).map(t=>`<tr data-k="${esc(t.key)}"><td class="r rk2">${t.vr}${mvH(t.mv,L1)}</td><td class="tm"><b>${esc(t.name)}</b><small>${showCls?'<span class="show-s">'+esc(t.class)+' · </span>':''}${esc(t.city)}${t.district?' · '+esc(t.district):''}${t.metro&&!S.m?' · '+esc(t.metro):''}</small></td><td class="r wk">${mvH(t.wk,L7)}</td>${showCls?`<td class="hide-s">${esc(t.class)}</td>`:''}<td class="r">${t.wins}-${t.losses}</td><td><div class="rt">${t.rating.toFixed(1)}<div class="meter"><i style="width:${pct(t.rating)}%"></i></div></div></td><td class="r hide-s">${fmt1(t.sos)}</td><td class="r hide-s">${fmt1(t.avg_margin)}</td><td class="hide-s">${l5(t.last5)}</td></tr>`).join('');
+  h+=shown.slice(0,S.n).map(t=>`<tr data-k="${esc(t.key)}"><td class="r rk2">${t.vr}${mvH(t.mv,L1)}</td><td class="tm"><b>${nameH(t)}</b><small>${showCls?'<span class="show-s">'+esc(t.class)+' · </span>':''}${esc(t.city)}${t.district?' · '+esc(t.district):''}${t.metro&&!S.m?' · '+esc(t.metro):''}</small></td><td class="r wk">${mvH(t.wk,L7)}</td>${showCls?`<td class="hide-s">${esc(t.class)}</td>`:''}<td class="r">${t.wins}-${t.losses}</td><td><div class="rt">${t.rating.toFixed(1)}<div class="meter"><i style="width:${pct(t.rating)}%"></i></div></div></td><td class="r hide-s">${fmt1(t.sos)}</td><td class="r hide-s">${fmt1(t.avg_margin)}</td><td class="hide-s">${l5(t.last5)}</td></tr>`).join('');
   h+=`</tbody></table></div>`;
   if(shown.length>S.n)h+=`<button class="more" id="more">Show ${Math.min(50,shown.length-S.n)} more (${shown.length-S.n} left)</button>`;
   return h;
@@ -215,7 +218,7 @@ async function render(){
 async function openTeam(k){
   const D=await load(S.g),t=D.byKey[k],p=$('dpanel');
   if(!t)return;
-  p.innerHTML=`<button class="x" id="xb">Close</button><h2 id="dt">${esc(t.name)}</h2><div style="color:var(--mute)">${esc(t.city)} · ${esc(t.class)}${t.district?' · District '+esc(t.district):''}${t.metro?' · '+esc(t.metro):''}</div>
+  p.innerHTML=`<button class="x" id="xb">Close</button><h2 id="dt">${nameH(t)}</h2><div style="color:var(--mute)">${esc(t.city)} · ${esc(t.class)}${t.district?' · District '+esc(t.district):''}${t.metro?' · '+esc(t.metro):''}</div>
   <div class="stats"><div><span class="num">${t.wins}-${t.losses}</span><small>Record</small></div><div><span class="num">${t.rating.toFixed(1)}</span><small>Rating</small></div><div><span class="num">${t.rank_class}</span><small>In ${esc(t.class)}</small></div><div><span class="num">${t.rank_state}</span><small>Statewide</small></div></div>
   <p>${t.rank_metro?`#${t.rank_metro} in ${esc((METRO_BY_KEY[t.metro]||[0,0,0,t.metro])[3])} · `:''}SOS ${fmt1(t.sos)} · margin ${fmt1(t.avg_margin)}</p>
   <h3 style="margin:22px 0 6px">Games</h3><div id="glog"><p class="empty">Loading games…</p></div>`;
@@ -230,11 +233,12 @@ function show(){const d=$('drawer');d.classList.add('open');d.setAttribute('aria
 function hide(){const d=$('drawer');d.classList.remove('open');d.setAttribute('aria-hidden','true')}
 
 document.addEventListener('click',e=>{
+  if(e.target.closest('a.mp'))return;
   const op=e.target.closest('a.op');if(op){e.preventDefault();openTeam(op.dataset.k);return}
   const r=e.target.closest('#view [data-k]');if(r)openTeam(r.dataset.k);
 });
 $('bk').onclick=hide;
-document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();const pd=e.target.closest&&e.target.closest('.pod[data-k]');if(pd&&(e.key==='Enter'||e.key===' ')&&!e.target.closest('a.mp')){e.preventDefault();openTeam(pd.dataset.k)}});
 $('sg').onchange=()=>go($('sg').value,S.v,S.m);
 $('sv').onchange=()=>go(S.g,$('sv').value,S.m);
 $('sm').onchange=()=>go(S.g,S.v==='about'?S.last:S.v,$('sm').value);
