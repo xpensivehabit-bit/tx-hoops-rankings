@@ -144,8 +144,8 @@
       }
       p.slices++;
     }
-    // MaxPreps sometimes lists a game statewide that no slice carries (e.g. two schools with no division, metro or association):
-    // keep those few from the statewide page; many missing means the slices themselves came back short.
+    // MaxPreps lists some games statewide that no slice carries (e.g. two schools with no division, metro or association):
+    // keep them from the statewide page.
     const missing = [...p.games.keys()].filter(k => !games.has(k));
     for (const k of missing) games.set(k, p.games.get(k));
     for (const [k, v] of p.teams) if (!teams.has(k)) teams.set(k, v);
