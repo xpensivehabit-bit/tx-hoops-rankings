@@ -8,7 +8,8 @@
 // Check: C|chunkIndex|rowCount|fnv32                                 (fnv32 over the chunk's lines joined by \n)
 // Gone:  R|gameKey   (delta only: a game this browser sent for this date that is no longer on MaxPreps)
 // Busy days: MaxPreps lists at most 500 games per scoreboard page. When a date's page shows 490 or more, the date is read
-// again as one page per region filter (UIL Regions I-IV, each private league, Freelance), and the pages are combined.
+// again as one page per Division filter (UIL 1A-6A and each private-league division), and the pages are combined.
+// (Until 12/02/2026 MaxPreps had a region filter, #section_filter; it was removed, so slices now use #division_filter.)
 // Each slice must be under 500, or extract returns ERR. Up to 3 statewide games that no slice carries are kept from the
 // statewide page; more than that returns ERR (the slices came back short).
 (() => {
@@ -86,7 +87,7 @@
     if (!doc.querySelector('p.summary') && !doc.querySelector('li.c')) return 'ERR|not a scoreboard page (blocked or changed?)';
     return doc;
   }
-  // One date's games: the statewide page, or, when it is at the 500-game cap, every region slice combined.
+  // One date's games: the statewide page, or, when it is at the 500-game cap, every division slice combined.
   async function loadDay(date, gender) {
     const path = gender === 'girls' ? '/tx/basketball/girls/scores/' : '/tx/basketball/scores/';
     const doc = await getDoc(path + '?date=' + date);
@@ -96,12 +97,21 @@
     // MaxPreps' cap is not always exactly 500 (12/01: a 663-game day showed "499 games"), so slice near the cap too
     if (p.redirectedTo || p.games.size < CAP - NEAR_CAP) return p;
     const qsb = doc.querySelector('#division_filter option[data-qsb]')?.getAttribute('data-qsb');
-    const secs = [...doc.querySelectorAll('#section_filter option')].filter(o => o.value).map(o => [o.textContent.trim(), o.value]);
-    if (!qsb || !secs.length) return 'ERR|busy day but the region filter is missing (page changed?)';
+    // each option names its own query parameter (data-qsn; else the filter's, statedivisionid). The private divisions are
+    // listed twice, once without their own data-qsn (those 404) and once with sectiondivisionid: per name, keep the latter.
+    const qsn0 = doc.querySelector('#division_filter')?.closest('[data-qsn]')?.getAttribute('data-qsn') || 'statedivisionid';
+    const byName = new Map();
+    for (const o of doc.querySelectorAll('#division_filter option')) {
+      if (!o.value) continue;
+      const name = o.textContent.trim(), own = o.getAttribute('data-qsn');
+      if (!byName.has(name) || own) byName.set(name, [name, own || qsn0, o.value]);
+    }
+    const secs = [...byName.values()];
+    if (!qsb || !secs.length) return 'ERR|busy day but the division filter is missing (page changed?)';
     const games = new Map(), teams = new Map();
-    for (const [name, id] of secs) {
+    for (const [name, qsn, id] of secs) {
       await sleep(1200);
-      const d = await getDoc('/list/schedules_scores.aspx?' + qsb + '&sectionid=' + id + '&date=' + date);
+      const d = await getDoc('/list/schedules_scores.aspx?' + qsb + '&' + qsn + '=' + id + '&date=' + date);
       if (typeof d === 'string') return d + ' (slice ' + name + ')';
       const s = parsePage(d, date, gender);
       if (s.redirectedTo) continue;   // no games in this slice on this date
@@ -110,10 +120,10 @@
       for (const [k, v] of s.teams) teams.set(k, v);
       p.slices++;
     }
-    // MaxPreps sometimes lists a game statewide that no section carries (e.g. two schools with no league):
+    // MaxPreps sometimes lists a game statewide that no division carries (e.g. two schools with no division):
     // keep those few from the statewide page; many missing means the slices themselves came back short.
     const missing = [...p.games.keys()].filter(k => !games.has(k));
-    if (missing.length > SW_ONLY_MAX) return 'ERR|region slices missed ' + missing.length + ' games from the statewide page';
+    if (missing.length > SW_ONLY_MAX) return 'ERR|division slices missed ' + missing.length + ' games from the statewide page';
     for (const k of missing) games.set(k, p.games.get(k));
     for (const [k, v] of p.teams) if (!teams.has(k)) teams.set(k, v);
     return { date, gender, summaryCount: p.summaryCount, games, teams, slices: p.slices };
