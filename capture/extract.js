@@ -7,9 +7,10 @@
 // Team:  T|teamKey|name (teamKey = first 8 hex of MaxPreps schoolId)                                  (only teams this browser has not sent before)
 // Check: C|chunkIndex|rowCount|fnv32                                 (fnv32 over the chunk's lines joined by \n)
 // Gone:  R|gameKey   (delta only: a game this browser sent for this date that is no longer on MaxPreps)
-// Busy days: MaxPreps lists at most 500 games per scoreboard page. When a date's page shows 500, the date is read
+// Busy days: MaxPreps lists at most 500 games per scoreboard page. When a date's page shows 490 or more, the date is read
 // again as one page per region filter (UIL Regions I-IV, each private league, Freelance), and the pages are combined.
-// Each slice must be under 500 and together they must contain every game on the statewide page, or extract returns ERR.
+// Each slice must be under 500, or extract returns ERR. Up to 3 statewide games that no slice carries are kept from the
+// statewide page; more than that returns ERR (the slices came back short).
 (() => {
   const LS_SENT = 'vype_sent_v1', LS_TEAMS = 'vype_teams_v1', LS_PEND = 'vype_pending_v1';
   const CHUNK = 300;
@@ -77,7 +78,7 @@
     return { date, gender, summaryCount: m ? +m[1] : null, games, teams };
   }
 
-  const CAP = 500, sleep = ms => new Promise(r => setTimeout(r, ms));
+  const CAP = 500, NEAR_CAP = 10, SW_ONLY_MAX = 3, GONE_MAX = 20, sleep = ms => new Promise(r => setTimeout(r, ms));
   async function getDoc(url) {
     const res = await fetch(url, { credentials: 'include' });
     if (!res.ok) return 'ERR|http ' + res.status;
@@ -92,7 +93,8 @@
     if (typeof doc === 'string') return doc;
     const p = parsePage(doc, date, gender);
     p.slices = 0;
-    if (p.redirectedTo || p.games.size < CAP) return p;
+    // MaxPreps' cap is not always exactly 500 (12/01: a 663-game day showed "499 games"), so slice near the cap too
+    if (p.redirectedTo || p.games.size < CAP - NEAR_CAP) return p;
     const qsb = doc.querySelector('#division_filter option[data-qsb]')?.getAttribute('data-qsb');
     const secs = [...doc.querySelectorAll('#section_filter option')].filter(o => o.value).map(o => [o.textContent.trim(), o.value]);
     if (!qsb || !secs.length) return 'ERR|busy day but the region filter is missing (page changed?)';
@@ -108,8 +110,11 @@
       for (const [k, v] of s.teams) teams.set(k, v);
       p.slices++;
     }
-    const missing = [...p.games.keys()].filter(k => !games.has(k)).length;
-    if (missing) return 'ERR|region slices missed ' + missing + ' games from the statewide page';
+    // MaxPreps sometimes lists a game statewide that no section carries (e.g. two schools with no league):
+    // keep those few from the statewide page; many missing means the slices themselves came back short.
+    const missing = [...p.games.keys()].filter(k => !games.has(k));
+    if (missing.length > SW_ONLY_MAX) return 'ERR|region slices missed ' + missing.length + ' games from the statewide page';
+    for (const k of missing) games.set(k, p.games.get(k));
     for (const [k, v] of p.teams) if (!teams.has(k)) teams.set(k, v);
     return { date, gender, summaryCount: p.summaryCount, games, teams, slices: p.slices };
   }
@@ -135,6 +140,9 @@
       }
       const onPage = new Set([...p.games.values()].map(r => r.split('|')[1]));
       if (!full) for (const gk of Object.keys(prev)) if (!onPage.has(gk)) lines.push('R|' + gk);
+      // a large share of a day's games vanishing at once means a short (capped or partial) page, not real removals
+      const gone = lines.filter(l => l.startsWith('R|')).length;
+      if (gone > GONE_MAX && gone > Object.keys(prev).length / 10) return 'ERR|' + gone + ' of ' + Object.keys(prev).length + ' games would be removed (page capped or incomplete?)';
       const newTeams = [];
       for (const [tk, t] of p.teams) if (full || !seen[tk]) newTeams.push(['T', tk, t.name].join('|'));
       const all = newTeams.concat(lines);

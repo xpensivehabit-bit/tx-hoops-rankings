@@ -39,13 +39,17 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
    1. `await __vype.extract({date: '<date>', gender: '<gender>', full: <true if full>})` → a header line
       `H|batch|date|gender|pageGames|summaryCount|gameRows|teamRows|chunks|mode|keysFnv|slices=N`.
       - `ERR|...` → stop the run (see ground rules).
-      - **Busy days.** A MaxPreps scoreboard page shows at most 500 games. When a date has 500, the extractor
+      - **Busy days.** A MaxPreps scoreboard page shows at most 500 games (sometimes it reports 499 at the cap).
+        When a date shows 490 or more, the extractor
         loads it again one section at a time (`slices=N`, N section pages ~1 s apart) and joins them; it
-        returns `ERR|...` if a section is itself at 500 or the sections miss a statewide game. `slices=0` is a
+        returns `ERR|...` if a section is itself at 500 or the sections miss more than 3 statewide games (up to 3
+        games that no section carries, such as two schools with no league, are kept from the statewide page). `slices=0` is a
         normal day. On a busy day `summaryCount` stays 500 and `pageGames` is the real count; that's expected.
       - Delta captures also carry `R|<gameKey>` rows for games the browser sent before that are no longer on
         the date's scoreboard; `ingest.py` marks them removed (only while the game is still filed under that
-        date, so a game MaxPreps moved to another day is updated there instead).
+        date, so a game MaxPreps moved to another day is updated there instead). If more than 20 games and more
+        than a tenth of the date would come back as `R|` at once, extract returns `ERR|...` instead: that is a short
+        page, not real removals.
    2. Write the header as the first line of `snapshots/<YYYY-MM-DD>/<gender>_<batch>.txt`.
    3. For `i` = 0 … chunks−1: run `__vype.chunk(i)` and append its text, unchanged, to that file
       (a quoted heredoc such as `cat >> FILE <<'EOF_CHUNK'` keeps every character). Then run
