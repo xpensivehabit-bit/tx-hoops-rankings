@@ -236,7 +236,7 @@ abc76ec6,Burnet,girls boys,2026-11-29T21:57:07+00:00
 dabc955c,C.H. Yoe,boys girls,2026-11-29T21:54:32+00:00
 894a6b47,CCCA,boys,2026-11-29T23:19:44+00:00
 f0fde8bd,CCVM,boys girls,2026-11-29T15:52:32+00:00
-6712f4de,CHAAMP HomeSchool,boys,2026-11-29T22:00:58+00:00
+6712f4de,CHAAMP HomeSchool,boys girls,2026-11-29T22:00:58+00:00
 57033f1b,CHSA HomeSchool Maroon,boys girls,2026-11-29T21:53:46+00:00
 1884e1c3,CHSM,boys,2026-11-29T23:20:12+00:00
 2af99662,Caddo,girls,2026-11-29T23:21:36+00:00
@@ -766,7 +766,7 @@ a9ea4d9b,Hebron,boys girls,2026-11-29T15:52:32+00:00
 fc403b0b,Hereford,boys girls,2026-11-29T15:52:32+00:00
 e30db99e,Heritage,boys girls,2026-11-29T15:52:32+00:00
 fd5515a5,Heritage Christian,boys,2026-11-29T15:52:32+00:00
-de8433ff,Heritage Christian Athletics,boys,2026-11-29T22:00:58+00:00
+de8433ff,Heritage Christian Athletics,boys girls,2026-11-29T22:00:58+00:00
 8948d7ec,Hermleigh,boys girls,2026-11-29T15:52:32+00:00
 d8c00537,Hicks,boys,2026-11-29T21:54:32+00:00
 f92b6758,Hico,girls boys,2026-11-29T21:59:11+00:00
@@ -839,6 +839,7 @@ c0c54ea3,IDEA Rise College Prep,boys,2026-11-29T23:23:05+00:00
 320de46f,IDEA Round Rock Tech,boys,2026-11-29T23:26:11+00:00
 584221c5,IDEA Rundberg,boys,2026-11-29T23:30:21+00:00
 3c7e08ad,IDEA San Benito,boys,2026-12-01T13:04:03+00:00
+d7ca1894,IDEA South Flores,boys,2026-12-02T03:20:11+00:00
 5ba338bf,IDEA Sports Park,boys,2026-11-29T15:52:32+00:00
 0728c660,IDEA Weslaco Pike,boys,2026-11-29T22:00:58+00:00
 8f1398e3,IDEAMPCP,boys,2026-11-30T00:05:12+00:00
@@ -904,7 +905,7 @@ bb06b35d,Jefferson,boys,2026-11-29T15:52:32+00:00
 389a2397,John Paul II,boys girls,2026-11-29T15:52:32+00:00
 5e71fcd3,John Paul II,boys,2026-11-29T15:52:32+00:00
 70eeef3f,Johnson,boys girls,2026-11-29T15:52:32+00:00
-b7b35422,Johnson,boys,2026-11-29T15:52:32+00:00
+b7b35422,Johnson,boys girls,2026-11-29T15:52:32+00:00
 d67b0711,Johnson City,girls boys,2026-11-29T21:57:07+00:00
 3eccfd09,Jones,girls,2026-11-29T21:57:07+00:00
 c49a0b98,Jonesboro,boys girls,2026-11-29T15:52:32+00:00
@@ -965,7 +966,7 @@ e3c0481b,Kipp Academy West,girls,2026-11-29T23:19:28+00:00
 782a44f1,Klondike,girls boys,2026-11-29T21:57:07+00:00
 61e648c1,Knippa,boys girls,2026-11-29T15:52:32+00:00
 c3c29859,Knox City,girls,2026-11-29T21:59:11+00:00
-85b15933,Kopperl,boys,2026-11-29T22:00:58+00:00
+85b15933,Kopperl,boys girls,2026-11-29T22:00:58+00:00
 06829c18,Kountze,boys,2026-11-29T15:52:32+00:00
 7cf03708,Kress,girls,2026-11-29T21:59:11+00:00
 7cdbf1a0,Krum,boys girls,2026-11-29T15:52:32+00:00
@@ -1024,7 +1025,7 @@ e35373c7,Lebanon Trail,boys girls,2026-11-29T15:52:32+00:00
 97f20acf,Lee,boys girls,2026-11-29T15:52:32+00:00
 2be2184b,Lefors,boys,2026-11-29T22:00:58+00:00
 95c592de,Legacy,boys girls,2026-11-29T15:52:32+00:00
-7b7cf448,Legacy Academy,boys,2026-11-29T22:04:53+00:00
+7b7cf448,Legacy Academy,boys girls,2026-11-29T22:04:53+00:00
 6e4d8c1c,Legacy Christian Academy,girls,2026-11-29T23:19:15+00:00
 b6e54802,Legacy Christian Academy,boys,2026-11-29T23:19:44+00:00
 e8d3cf93,Legacy Christian Academy,boys girls,2026-11-29T15:52:32+00:00
@@ -1071,7 +1072,7 @@ bfc4a6a7,Littlefield,boys,2026-11-29T22:00:58+00:00
 88a8307a,Lockney,girls boys,2026-11-29T21:59:11+00:00
 a8c93b05,Logos Prep Academy,boys,2026-11-29T15:52:32+00:00
 8681869e,Lohn,girls,2026-11-29T21:59:11+00:00
-be305967,Lometa,girls,2026-11-29T23:22:41+00:00
+be305967,Lometa,girls boys,2026-11-29T23:22:41+00:00
 41e931ec,London,boys girls,2026-11-29T15:52:32+00:00
 1e63bfb4,Lone Oak,boys girls,2026-11-29T15:52:32+00:00
 51e1d104,Lone Star,boys girls,2026-11-29T15:52:32+00:00
@@ -1456,7 +1457,7 @@ e74bd9fa,Ray,boys girls,2026-11-29T15:52:32+00:00
 f6ec707a,Reagan,boys girls,2026-11-29T15:52:32+00:00
 20bd10d9,Reagan County,boys,2026-11-29T15:52:32+00:00
 6edfa2e8,Red Oak,boys girls,2026-11-29T15:52:32+00:00
-584d6af3,Red River,boys,2026-11-29T15:52:32+00:00
+584d6af3,Red River,boys girls,2026-11-29T15:52:32+00:00
 9f3a5219,Redwater,boys girls,2026-11-29T15:52:32+00:00
 5b95ec09,Reedy,boys girls,2026-11-29T15:52:32+00:00
 ebfda25c,Reeves,boys,2026-11-29T21:54:32+00:00
@@ -1539,7 +1540,7 @@ aa80daaa,Sachse,boys,2026-11-29T15:52:32+00:00
 62d60a0e,Sacred Heart,boys,2026-11-29T23:55:03+00:00
 e73f31cb,Sacred Heart,girls,2026-11-29T21:57:07+00:00
 5546f43b,Saginaw,boys,2026-11-29T23:50:19+00:00
-fea8d21f,Saginaw,girls,2026-11-29T23:21:36+00:00
+fea8d21f,Saginaw,girls boys,2026-11-29T23:21:36+00:00
 19f276da,Saint Jo,boys girls,2026-11-29T15:52:32+00:00
 33ab004d,Saint Mary's Hall,boys,2026-11-29T15:52:32+00:00
 bd4dd10c,Salado,boys girls,2026-11-29T15:52:32+00:00
@@ -1583,6 +1584,7 @@ afd064a9,Santo,boys girls,2026-11-29T15:52:32+00:00
 bb57cf0a,Savio,boys,2026-11-29T23:20:12+00:00
 ef2e3181,Savoy,girls boys,2026-11-29T21:59:11+00:00
 47b461b3,Scarborough,girls,2026-11-29T23:49:06+00:00
+41c331ca,Scenic Hills Christian Academy,boys,2026-12-02T03:20:11+00:00
 9ab1ec54,School of the Woods,boys,2026-11-29T23:19:44+00:00
 17b9da73,Schulenburg,boys girls,2026-11-29T15:52:32+00:00
 c0eb2460,Science and Tech,boys girls,2026-11-29T23:23:51+00:00
@@ -1610,7 +1612,7 @@ e179cae5,Shiner,girls,2026-11-29T21:57:07+00:00
 6b86c6f0,Shoemaker,boys girls,2026-11-29T15:52:32+00:00
 f4389603,Shreveport HomeSchool Sports,boys,2026-11-29T22:04:53+00:00
 9bef1695,Sidney,girls,2026-11-29T22:07:54+00:00
-51dfbd8a,Sierra Blanca,girls,2026-11-29T23:56:53+00:00
+51dfbd8a,Sierra Blanca,girls boys,2026-11-29T23:56:53+00:00
 7aef9350,Silsbee,boys girls,2026-11-29T21:53:46+00:00
 aeed0f27,Silverton,boys,2026-11-29T15:52:32+00:00
 6c83c3aa,Singer,boys,2026-11-29T21:54:32+00:00
@@ -1814,7 +1816,7 @@ d4f668a7,University,boys girls,2026-11-29T15:52:32+00:00
 4e277736,Uplift Elevate Prep,boys,2026-11-29T15:52:32+00:00
 b3e9b534,Uplift Grand Preparatory,boys,2026-11-29T23:26:36+00:00
 18a6be09,Uplift Infinity Prep,boys,2026-11-29T23:52:48+00:00
-c82a9edf,Uplift Mighty Prep,boys,2026-11-29T23:20:12+00:00
+c82a9edf,Uplift Mighty Prep,boys girls,2026-11-29T23:20:12+00:00
 eed13c83,Ursuline Academy,girls,2026-11-29T21:57:07+00:00
 f88dd2c5,Utopia,girls boys,2026-11-29T21:59:11+00:00
 e53e917c,Uvalde,boys girls,2026-11-29T15:52:32+00:00
@@ -1840,7 +1842,7 @@ e5680c9d,Vanguard Academy Mozart,boys,2026-11-29T23:55:03+00:00
 2d1780d7,Vanguard Academy Rembrandt,girls,2026-11-29T23:21:36+00:00
 d3d9d1de,Vanguard Christian,boys,2026-11-30T00:05:12+00:00
 0c22c784,Vanguard College Prep,boys girls,2026-11-29T15:52:32+00:00
-e5ab34f5,Vanguard Van Gogh,boys,2026-11-29T23:55:03+00:00
+e5ab34f5,Vanguard Van Gogh,boys girls,2026-11-29T23:55:03+00:00
 23bae8a4,Varsity Opponent,boys girls,2026-11-29T15:52:32+00:00
 7964636a,Vega,boys girls,2026-11-29T15:52:32+00:00
 a991f7b5,Vela,girls,2026-11-29T21:55:00+00:00

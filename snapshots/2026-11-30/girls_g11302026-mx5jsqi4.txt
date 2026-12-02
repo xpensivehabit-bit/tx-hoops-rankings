@@ -1,0 +1,22 @@
+H|g11302026-mx5jsqi4|11/30/2026|girls|33|33|7|13|1|delta|ed34703e|slices=0
+T|dd7f6cd3|Steele
+T|0797bfcd|Brandeis
+T|b7b35422|Johnson
+T|bb85ebc9|East Central
+T|584d6af3|Red River
+T|6c332af2|Victory Christian Academy
+T|6712f4de|CHAAMP HomeSchool
+T|7b7cf448|Legacy Academy
+T|de8433ff|Heritage Christian Athletics
+T|9f4807d3|St. Paul's Prep
+T|d4bb483e|Brewer
+T|e4b144de|Cy-Fair
+T|4e0f41d4|Kingwood Park
+G|639f59d06ab5|dd7f6cd3|65|0797bfcd|36|F
+G|4e00d00394e0|b7b35422|45|bb85ebc9|54|F
+G|05f8e7dda4c0|584d6af3|25|6c332af2|57|F
+G|64077cf4b706|6712f4de|49|7b7cf448|51|F
+G|7d12df03c491|de8433ff|19|9f4807d3|57|F
+G|ba87f82d8776|d4bb483e|61|4e1fe669|28|F
+G|a97b2b7ba209|e4b144de|24|4e0f41d4|41|F
+C|0|20|2edd6593

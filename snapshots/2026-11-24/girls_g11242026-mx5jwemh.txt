@@ -1,0 +1,79 @@
+H|g11242026-mx5jwemh|11/24/2026|girls|430|430|35|38|1|delta|bcf93b71|slices=0
+T|f76f6b08|West Oso
+T|99ecac44|Chilton
+T|2fbcd826|Oglesby
+T|d8af3744|Langham Creek
+T|32870375|Alief Taylor
+T|8abfc59f|Miller
+T|5ca991db|Veterans Memorial
+T|c60e5acd|Donna
+T|63c0c7fd|Sterling
+T|e3eeb2ac|Springtown
+T|24c5d4d2|Sanger
+T|20bda3c3|Pace
+T|01471a3d|Valliant
+T|5b95ec09|Reedy
+T|df6a18a1|Newman Smith
+T|4bf1a13b|Rising Star
+T|04857524|Bluff Dale
+T|4a1e4cd2|Coronado
+T|2487eec4|Muenster
+T|54b389da|Joaquin
+T|6d1a9a0a|Elysian Fields
+T|6606a160|Cotton Center
+T|d297e2af|Hart
+T|d45fe67b|Port Neches-Groves
+T|e88f853d|Splendora
+T|4d4ff908|Moulton
+T|178ee878|Palacios
+T|d19d4a63|Timber Creek
+T|27b6155e|Banquete
+T|4b9fcf10|Ingleside
+T|d60196bd|Miles
+T|b967a52c|Menard
+T|babcad38|Karnes City
+T|2a824672|Gregory-Portland
+T|f4cb84a3|Lakeview Centennial
+T|929d283d|Arp
+T|1378d680|Hawkins
+T|92202ed7|East Bernard
+G|8ff2042687ef|f76f6b08|45|23df4593|27|F
+G|f0bf3232ece4|c37f2374|44|75d39acf|20|F
+G|ef7dc86f90b6|99ecac44|49|2fbcd826|19|F
+G|f064344f443c|d8af3744|31|32870375|34|F
+G|084b10207237|23bae8a4|33|8abfc59f|35|F
+G|0837151c5e01|5ca991db|37|c60e5acd|51|F
+G|e142f79050d2|6162d4cc|38|63c0c7fd|44|F
+G|efa61533c6f2|48542933|26|841dd2cd|66|F
+G|084aeac2049c|e3eeb2ac|49|24c5d4d2|43|F
+G|75c455ce9ab5|bd8a8def|27|6edfa2e8|59|F
+G|80adf44b7a00|20bda3c3|42|96e31ae8|18|F
+G|ad636dead052|01471a3d|33|3c01ff57|59|F
+G|084e3f2d8a9c|5b95ec09|44|0bad373d|39|F
+G|f022d36077d7|2ca3712c|57|df6a18a1|54|F
+G|f6685323dac2|4bf1a13b|34|04857524|18|F
+G|ef9e94f27761|b77331da|6|34cc3bac|69|F
+G|9f862b3a913f|4a1e4cd2|40|e1ac5d72|45|F
+G|8fc81fd1a652|f574c035|48|536af9fc|27|F
+G|805235fce4a8|2487eec4|70|d0d412a5|29|F
+G|97eff8cf3c4d|92377b02|48|9efb114d|35|F
+G|efadf1c353e8|54b389da|72|6d1a9a0a|27|F
+G|f625730acae3|6606a160||d297e2af||M
+G|e19bf34809cb|d45fe67b|30|e88f853d|60|F
+G|7128d41a915f|4d4ff908|46|178ee878|23|F
+G|9733fe1c2bfe|8a35dd4f|43|2487eec4|52|F
+G|ef73c3516400|d19d4a63|51|ffa488aa|26|F
+G|ecd1ac9e87fe|27b6155e|30|4b9fcf10|35|F
+G|75ee88b949ab|d60196bd|41|b967a52c|37|F
+G|ef67952967fb|740dd607|46|babcad38|28|F
+G|f084e26e50c3|2a824672|39|3eccfd09|52|F
+G|9173220d6af5|f4cb84a3|1|9f4777ec|F|F
+G|9132d7ea6ab7|929d283d|19|1378d680|58|F
+G|efdc1e82c4f8|e3a797fa|37|92202ed7|65|F
+G|e1c189d14a37|b83fcfeb|46|e73f31cb|30|F
+G|9ff2eccf6026|u:Concho Valley HomeSchool|22|u:Non Varsity Opponent|26|F
+U|9ff2eccf6026|4fc9dcd1,1d84f298
+R|713f56896979
+R|8f0155dc5fc3
+R|9fa764a7b807
+C|0|77|d8f3a6ec

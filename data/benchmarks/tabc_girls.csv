@@ -150,7 +150,7 @@ class,rank,tabc_name,wins,losses,team_key,our_name,match_score,match,alternative
 1A,24,Spur,5,4,2f343f54,Spur,1.25,auto,Spurger (Spurger); Sulphur Bluff (Sulphur Bluff)
 1A,25,Whitharral,5,3,916905e5,Whitharral,1.25,auto,Harrold (Harrold); Whiteface (Whiteface)
 TAPPS 6A/SPC 4A,1,Houston Christian,8,0,5e99d711,Houston Christian,1.25,auto,Texas Christian (Houston); Family Christian (Houston)
-TAPPS 6A/SPC 4A,2,Kinkaid – Houston,4,4,1a1233a9,Kinkaid,1.25,auto,KIPP East End (Houston); King's Academy (Tyler)
+TAPPS 6A/SPC 4A,2,Kinkaid – Houston,4,4,1a1233a9,Kinkaid,1.25,auto,KIPP Sunnyside (Houston); KIPP East End (Houston)
 TAPPS 6A/SPC 4A,3,St. John XXIII – Katy,9,0,3a0d0145,St. John XXIII,1.25,auto,St. John's (Houston); St. Joseph (Victoria)
 TAPPS 6A/SPC 4A,4,Greenhill- Addison,8,1,343c815e,Greenhill,1.25,auto,Fairhill (Dallas); Greenville Christian (Greenville)
 TAPPS 6A/SPC 4A,5,John Paul II – Plano,10,2,389a2397,John Paul II,1.25,auto,John Paul II (New Braunfels); John Paul II (Corpus Christi)
@@ -184,7 +184,7 @@ TAPPS 3A,2,First Baptist-Dallas,5,2,76a5f286,First Baptist,0.89,auto,First Bapti
 TAPPS 3A,3,Valor-Waco,3,1,fde8af61,Valor Preparatory Academy,1.0,manual,
 TAPPS 3A,4,Rosehill-Tomball,8,2,c49e5671,Rosehill Christian,1.0,manual,
 TAPPS 3A,5,Lutheran-San Antonio,6,3,5096bfd1,Lutheran,1.0,manual,
-TAPPS 3A,6,Bracken Christian-Bulverde,5,4,9ef6ddba,Bracken Christian,0.89,auto,Grace Christian Academy (Perrin); Lakeland Christian Academy (Lewisville)
+TAPPS 3A,6,Bracken Christian-Bulverde,5,4,9ef6ddba,Bracken Christian,0.89,auto,Grace Christian Academy (Perrin); Grace Christian Academy (Houston)
 TAPPS 3A,7,Bishop Gorman-Tyler,0,2,9ea2b8bd,Bishop Gorman,0.91,auto,Bishop Dunne (Dallas); Bishop Lynch (Dallas)
 TAPPS 3A,8,Faith-Marble Falls,1,2,9a1e401e,Faith Academy,1.0,manual,
 TAPPS 3A,9,Lucas Christian Academy,4,1,925bbc22,Lucas Christian Academy,1.25,auto,Dallas Christian Academy (Dallas); Legacy Christian Academy (Frisco)
@@ -194,20 +194,20 @@ TAPPS 2A,2,St. Paul Catholic-Shiner,6,1,9702c225,St. Joseph Catholic,0.68,review
 TAPPS 2A,3,Ovilla Christian-Red Oak,4,0,a93077e8,Ovilla Christian,0.9,auto,Rosehill Christian (Tomball); Dallas Christian (Mesquite)
 TAPPS 2A,4,Sacred Heart-Hallletsville,3,0,62d60a0e,Sacred Heart,0.63,review,Sacred Heart (Muenster); Great Hearts Western Hills (San Antonio)
 TAPPS 2A,5,Christian Heritage-Longview,6,2,9785559a,Christian Heritage,0.9,auto,Christian Heritage (); Christian Home Educators (Sulphur Springs)
-TAPPS 2A,6,Bethesda Christian-Ft. Worth,4,2,bfcdb0f3,Bethesda Christian,0.8,auto,Prestonwood Christian North (Prosper); Weatherford Christian (Weatherford)
+TAPPS 2A,6,Bethesda Christian-Ft. Worth,4,2,bfcdb0f3,Bethesda Christian,0.8,auto,Prestonwood Christian North (Prosper); Cathedral Christian (Beaumont)
 TAPPS 2A,7,Longview Christian,6,3,d46425fe,Longview Christian,1.25,auto,Christian Heritage (Longview); Ovilla Christian (Red Oak)
 TAPPS 2A,8,Azle Christian,2,0,19b316ea,Azle Christian,1.25,auto,Abilene Christian (Abilene); Angleton Christian (Angleton)
 TAPPS 2A,9,Holy Cross-Midland,3,0,794b6dca,Holy Cross,0.81,auto,Holy Cross (San Antonio); Holy Cross Catholic Academy (Amarillo)
 TAPPS 2A,10,Brazosport Christian-Lake Jackson),2,1,b23080a2,Brazosport Christian,0.85,auto,Brazos Christian (Bryan); Cornerstone Christian Academy (Bryan)
 TAPPS 2A,10,Second Baptist-UM Memorial,2,1,818cb585,Second Baptist University-Model,0.7,review,Second Baptist University-Model (Houston); Second Baptist (Houston)
-TAPPS 1A,1,San Jacinto Christian-Amarillo,6,0,f72a2b21,San Jacinto Christian Academy,0.91,auto,San Antonio Christian (San Antonio); Panhandle Christian Home Educators (Amarillo)
-TAPPS 1A,2,Harvest Christian-Edinburg,10,2,b0b76c4e,Harvest Christian,0.89,auto,Harvest Christian Academy (Bartonville); Harvest Christian Academy (Keller)
+TAPPS 1A,1,San Jacinto Christian-Amarillo,6,0,f72a2b21,San Jacinto Christian Academy,0.91,auto,San Antonio Christian (San Antonio); San Angelo Christian (San Angelo)
+TAPPS 1A,2,Harvest Christian-Edinburg,10,2,b0b76c4e,Harvest Christian,0.89,auto,Harvest Christian (Watauga); Harvest Christian Academy (Bartonville)
 TAPPS 1A,3,Texoma Christian- Sherman,3,0,1e65eb7f,Texoma Christian,1.25,auto,Texas Christian (Houston); Temple Christian (Fort Worth)
 TAPPS 1A,4,Providence Academy-Royse City,6,2,c5502889,Providence Academy,1.0,manual,
-TAPPS 1A,5,Holy Cross Catholic-Amarillo,6,0,f4b8f7a6,Holy Cross Catholic Academy,0.9,auto,Bishop Reicher Catholic (Waco); Frassati Catholic (Spring)
+TAPPS 1A,5,Holy Cross Catholic-Amarillo,6,0,f4b8f7a6,Holy Cross Catholic Academy,0.9,auto,Holy Trinity Catholic (Temple); Bishop Reicher Catholic (Waco)
 TAPPS 1A,6,Victory Baptist-Weatherford,5,1,b2fbb269,Victory Baptist Academy,1.0,manual,
-TAPPS 1A,7,Humble Christian,4,2,ca943d19,Humble Christian,1.25,auto,Temple Christian (Fort Worth); Azle Christian (Azle)
+TAPPS 1A,7,Humble Christian,4,2,ca943d19,Humble Christian,1.25,auto,Temple Christian (Fort Worth); Temple Christian (Dallas)
 TAPPS 1A,8,Covenant Prep-Kingswood,3,0,9d3e5490,The Covenant Preparatory School,0.74,review,Chinquapin Prep (Highlands); Providence Prep (Belton)
-TAPPS 1A,9,Legacy Christian-San Antonio,2,0,6e4d8c1c,Legacy Christian Academy,0.73,review,Legacy Christian Academy (Beaumont); McCauley Christian Academy (San Antonio)
+TAPPS 1A,9,Legacy Christian-San Antonio,2,0,b6e54802,Legacy Christian Academy,0.83,auto,Legacy Christian Academy (Frisco); Legacy Christian Academy (Beaumont)
 TAPPS 1A,10,Berean Christian-Katy,2,1,a9332364,Bay Area Christian,0.72,review,Bethesda Christian (Fort Worth); Brazos Christian (Bryan)
 TAPPS 1A,10,Hill Country Christian-San Marcos,2,1,c7bd91eb,Hill Country Christian,0.9,auto,Hill Country Christian School of Austin (Austin); Lake Country Christian (Fort Worth)

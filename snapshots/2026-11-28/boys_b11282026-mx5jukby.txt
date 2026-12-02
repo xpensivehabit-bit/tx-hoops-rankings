@@ -1,0 +1,8 @@
+H|b11282026-mx5jukby|11/28/2026|boys|136|136|2|3|1|delta|11c5bb5c|slices=0
+T|b157e873|Richland
+T|2c92069e|Boswell
+T|95c592de|Legacy
+G|ce8146f23297|b157e873|46|2c92069e|32|F
+G|ceced3ef2592|95c592de|42|d4bb483e|40|F
+R|792177ea86b2
+C|0|6|137bdd89

@@ -1,0 +1,8 @@
+H|g11282026-mx5jua5x|11/28/2026|girls|63|63|2|4|1|delta|8bb28e5a|slices=0
+T|fcaf3aa2|Crandall
+T|a8a883aa|Stony Point
+T|e4827d31|Wylie
+T|c4703c75|Wagner
+G|ab4b73b6b359|fcaf3aa2|59|a8a883aa|34|F
+G|abfa2b78950c|e4827d31|49|c4703c75|52|F
+C|0|6|c88968ac

@@ -61,7 +61,7 @@ class,rank,tabc_name,wins,losses,team_key,our_name,match_score,match,alternative
 4A,10,Davenport,3,1,032ffe24,Davenport,1.15,auto,Bridgeport (Bridgeport); Brazosport (Freeport)
 4A,11,Kennedale,4,0,094645c9,Kennedale,1.25,auto,Lindale (Lindale); Needville (Needville)
 4A,12,West Plains,2,1,fa11b3de,West Plains,1.15,auto,Western Hills (Fort Worth); West Orange-Stark (Orange)
-4A,13,EP Andress,2,1,7b42da43,Andress,1.25,auto,Austin (El Paso); Da Vinci (El Paso)
+4A,13,EP Andress,2,1,7b42da43,Andress,1.25,auto,Austin (El Paso); Bowie (El Paso)
 4A,14,Austin LBJ,3,5,cc4e57f7,LBJ Austin,1.0,manual,
 4A,15,Brock,1,3,0e1ad0e3,Brock,1.25,auto,Benbrook (Benbrook); Fort Stockton (Fort Stockton)
 4A,16,Paris,1,1,440124c0,Paris,1.25,auto,Pearsall (Pearsall); North Lamar (Paris)
@@ -157,7 +157,7 @@ TAPPS 6A/SPC 4A,5,St. Mark’s School of Texas – Dallas,2,3,ed60837c,St. Mark'
 TAPPS 6A/SPC 4A,6,Addison Trinity Christian,7,2,fdebedfd,Trinity Christian,1.25,auto,Trinity Christian (Willow Park); Trinity Christian (Lubbock)
 TAPPS 6A/SPC 4A,7,Dallas Bishop Lynch,6,4,f24e9c8c,Bishop Lynch,1.25,auto,Bishop Dunne (Dallas); Shelton (Dallas)
 TAPPS 6A/SPC 4A,8,San Antonio Central Catholic,8,3,e04d8903,Central Catholic,1.25,auto,Providence Catholic (San Antonio); St. Anthony (San Antonio)
-TAPPS 6A/SPC 4A,9,San Antonio Antonian Prep,5,5,de239b8c,Antonian Prep,1.25,auto,KIPP University Prep (San Antonio); Incarnate Word (San Antonio)
+TAPPS 6A/SPC 4A,9,San Antonio Antonian Prep,5,5,de239b8c,Antonian Prep,1.25,auto,KIPP University Prep (San Antonio); IDEA Judson College Prep (San Antonio)
 TAPPS 6A/SPC 4A,10,Plano John Paul II,9,4,389a2397,John Paul II,1.25,auto,John Paul II (New Braunfels); John Paul II (Corpus Christi)
 TAPPS 5A/SPC 3A,1,Houston Second Baptist,4,3,7a5b2cce,Second Baptist,1.25,auto,Second Baptist University-Model (Houston); St. Pius X (Houston)
 TAPPS 5A/SPC 3A,2,Arlington Grace Prep,10,5,9f989c39,Grace Prep,1.25,auto,St. Paul's Prep (Arlington); Antonian Prep (San Antonio)

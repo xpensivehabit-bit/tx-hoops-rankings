@@ -1,0 +1,52 @@
+H|b11242026-mx5jx6nt|11/24/2026|boys|477|477|31|17|1|delta|05ae5322|slices=0
+T|fea8d21f|Saginaw
+T|110b97ab|Bowie
+T|9a96c998|Harrold
+T|5a956896|Paducah
+T|dba99dab|Austin Achieve
+T|2702ded0|Tivy
+T|53e9b6fe|Hudson
+T|9f3a5219|Redwater
+T|b96ae312|Mullin
+T|0a718d53|Evant
+T|672d137c|Western Hills
+T|e8e31b3e|Terry
+T|b6d83e40|Bridgeland
+T|12b8c8e1|Bowie
+T|5b6e216b|Veritas Academy
+T|258eb155|Franklin Parish
+T|19103445|Caney Creek
+G|3384d27155da|25344d3c|58|934fa0e4|40|F
+G|deaa1666dce3|fea8d21f|73|110b97ab|47|F
+G|d3ee1f2ab03e|9a96c998|51|5a956896|67|F
+G|0af9c9d2378d|dba99dab|44|c683ffae|87|F
+G|dde530b27bbc|9c4be553|54|2702ded0|44|F
+G|0a9e8e3a16eb|53e9b6fe|45|b03b0e8c|80|F
+G|a367649a36c9|b8f03fd1|32|62c81f00|74|F
+G|dde30f04c5d9|e8b3797e|30|5c18d170|47|F
+G|1837dcf1c5e1|c9ab2215|55|cd55b9aa|65|F
+G|de117bfd99a5|629fea1d|54|d5f522b2|58|F
+G|0a9f533b2add|9f3a5219|37|cf398af9|40|F
+G|18bf96268f7f|1aa7d810|53|bd4dd10c|73|F
+G|33f7a602cdc8|49748ca3|79|289a6016|75|F
+G|d3d68fa19e3d|e3eeb2ac|22|fdf9f6b0|68|F
+G|0aef7a54f28c|b96ae312|45|0a718d53|26|F
+G|2eadea01f8de|a0a0f450|51|a9db6148|39|F
+G|a3cc97a7682a|eb0a7251|49|e4827d31|78|F
+G|de2ce62a6db8|672d137c|F|4cabb235|1|F
+G|ded5b81b9a22|b3d530ff|87|53e9b6fe|64|F
+G|de10bdfe6e5c|e8e31b3e|51|ecec0419|47|F
+G|33b4a9bd52de|23bae8a4|55|9d3e5490|53|F
+G|ddc1e57cb7ef|db922f92|53|b6d83e40|61|F
+G|a34d42cf4528|12b8c8e1|34|921999b5|46|F
+G|bb10cf43f32a|5b6e216b|50|9820a607|60|F
+G|33a8921c3c10|61345212|38|9684836a|54|F
+G|0a7c86a89aa0|5da6dd1c|32|79449fe6|47|F
+G|fef91cfe4810|77bbf87a|43|acf88208|50|F
+G|fe0b8c453e06|258eb155||0e9106ab||M
+G|bb95e0b330cc|e88f853d|56|19103445|58|F
+G|33eba1b594f0|448edc27|68|658dab8d|51|F
+G|debf4be69c68|63db2671|72|4b415aa7|39|F
+R|2e72ab5638c6
+R|dd83020740f8
+C|0|50|3942c150

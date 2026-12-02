@@ -1,0 +1,28 @@
+H|b11302026-mx5jtbfg|11/30/2026|boys|51|51|11|13|1|delta|c542c5c5|slices=0
+T|9820a607|DaVinci Academy
+T|cc925715|New Braunfels Thunder
+T|c8215255|Cambridge
+T|d1ad237b|Clariden
+T|cc3f7c5d|Harvest Christian Academy
+T|ca34546f|Holy Cross Christian Academy
+T|0664c05c|Crowell
+T|9b751eeb|Hampton Prep
+T|19f27531|Newman International Academy
+T|d81fbe77|Pearce
+T|761e1afd|Lovejoy
+T|ca1c2e5b|Stafford
+T|2bcf80ae|Worthing
+G|8a93c2735f3a|789565ee|71|9aec9c81|62|F
+G|ec6c537aa33b|9820a607|60|cc925715|41|F
+G|e411981aa3d3|c8215255|47|d1ad237b|39|F
+G|7d9c6b6b8f8c|cc3f7c5d|54|ca34546f|16|F
+G|f75658e0d8dc|4fc9dcd1|20|0664c05c|47|F
+G|f0df5ed95c42|9b751eeb|26|19f27531|36|F
+G|cd5be42ba361|6712f4de|54|7b7cf448|77|F
+G|ecb7b6c1e73b|5ce3c70f|33|fe87bfbf|42|F
+G|8de940385bde|d81fbe77|53|761e1afd|74|F
+G|922d308a6418|ca1c2e5b|57|2bcf80ae|67|F
+G|4b34263da831|u:Varsity Opponent|43|u:ACPA|54|F
+U|4b34263da831|f2e55ea5,23bae8a4
+R|ebc8b874be3e
+C|0|26|c1589562

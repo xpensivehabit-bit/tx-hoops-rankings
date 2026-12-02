@@ -1,0 +1,6 @@
+H|b11182026-mx5k5izk|11/18/2026|boys|18|18|2|2|1|delta|a650d6e4|slices=0
+T|d7ca1894|IDEA South Flores
+T|41c331ca|Scenic Hills Christian Academy
+G|1d251f4af406|23bae8a4|26|9b751eeb|104|F
+G|1d14c2470022|d7ca1894||41c331ca||M
+C|0|4|576b9ab8
