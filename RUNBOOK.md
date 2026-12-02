@@ -41,10 +41,14 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
       - `ERR|...` → stop the run (see ground rules).
       - **Busy days.** A MaxPreps scoreboard page shows at most 500 games (sometimes it reports 499 at the cap).
         When a date shows 490 or more, the extractor
-        loads it again one section at a time (`slices=N`, N section pages ~1 s apart) and joins them; it
-        returns `ERR|...` if a section is itself at 500 or the sections miss more than 3 statewide games (up to 3
-        games that no section carries, such as two schools with no league, are kept from the statewide page). `slices=0` is a
-        normal day. On a busy day `summaryCount` stays 500 and `pageGames` is the real count; that's expected.
+        loads it again one slice at a time (`slices=N`, ~1 s apart) and joins them: every Division (UIL 1A-6A and
+        the private divisions), every Metro, and every Association that is under the cap (MaxPreps removed the
+        region filter the extractor used until 12/02/2026). A busy day takes about 45 page loads and 90 s, longer
+        than one browser tool call allows: start `extract`/`seed` without waiting (store the promise's result in a
+        page variable) and read the result a minute or two later. It returns `ERR|...` if a division or metro slice
+        is itself at the cap, or if the slices miss more than 10 statewide games (up to 10 games that no filter lists,
+        such as charter schools with no division, are kept from the statewide page; the error names them). `slices=0`
+        is a normal day. On a busy day `summaryCount` stays 500 and `pageGames` is the real count; that's expected.
       - Delta captures also carry `R|<gameKey>` rows for games the browser sent before that are no longer on
         the date's scoreboard; `ingest.py` marks them removed (only while the game is still filed under that
         date, so a game MaxPreps moved to another day is updated there instead). If more than 20 games and more
