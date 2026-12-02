@@ -1,0 +1,34 @@
+H|g12012026-mx65tfza|12/01/2026|girls|648|500|11|21|1|delta|a7d5dfb7|slices=44
+T|04857524|Bluff Dale
+T|877bb13a|Cranfills Gap
+T|3c787125|Canadian
+T|f4408aa0|Gruver
+T|a1f3294a|Shallowater
+T|7964636a|Vega
+T|5351023e|Raymondville
+T|18c40063|IDEA Robindale
+T|e37fd22c|Trinity Leadership
+T|aaf47641|Sam Houston
+T|531ba8c8|Boling
+T|fb1011a8|Bellville
+T|1b439bbd|Lumberton
+T|49ea89c0|Hargrave
+T|ce271035|Rowlett
+T|bba7da7b|Flower Mound
+T|e148873a|Martin
+T|2e2af98d|Mansfield
+T|329f287d|Plainview Classical Academy
+T|f83d73a2|Accelerate Christian
+T|562da961|Father Yermo
+G|64a864eb7e57|04857524||877bb13a||M
+G|2cc0cf4129a4|3c787125|18|f4408aa0|51|F
+G|0925004fd145|a1f3294a|39|7964636a|27|F
+G|2c8348f35086|5351023e||18c40063||M
+G|09201b7be9c3|e37fd22c|10|aaf47641|36|F
+G|090c2669686a|531ba8c8||fb1011a8||M
+G|64d07fe2ec08|1b439bbd|58|49ea89c0|19|F
+G|2c643d4d59ac|ce271035|28|bba7da7b|50|F
+G|0f473f2aaf7d|e148873a|35|2e2af98d|53|F
+G|09910281a2db|329f287d||f83d73a2||M
+G|2c66ce007b2d|84eecf69||562da961||?pregame
+C|0|32|e431980c

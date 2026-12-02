@@ -292,7 +292,7 @@ de9f918a,Centerville,girls boys,2026-11-29T21:59:11+00:00
 e04d8903,Central Catholic,boys,2026-11-29T15:52:32+00:00
 e13f521f,Central Christian Academy,boys,2026-12-01T13:04:03+00:00
 b03b0e8c,Central Heights,boys girls,2026-11-29T15:52:32+00:00
-1fb9606e,Central Texas Christian,girls,2026-11-29T23:28:32+00:00
+1fb9606e,Central Texas Christian,girls boys,2026-11-29T23:28:32+00:00
 7ce78471,Cesar E. Chavez,boys,2026-11-29T15:52:32+00:00
 59afadf6,Channelview,boys girls,2026-11-29T15:52:32+00:00
 04bf0891,Chaparral,boys girls,2026-11-29T15:52:32+00:00
@@ -307,7 +307,7 @@ ce3928dc,Cherokee,girls,2026-11-29T21:57:07+00:00
 b12af79d,Chico,boys girls,2026-11-29T15:52:32+00:00
 8563cd02,Childress,boys girls,2026-11-29T15:52:32+00:00
 6c3f2ea6,Chillicothe,boys girls,2026-11-29T15:52:32+00:00
-99ecac44,Chilton,girls,2026-11-29T21:57:07+00:00
+99ecac44,Chilton,girls boys,2026-11-29T21:57:07+00:00
 5a9ab198,China Spring,boys girls,2026-11-29T15:52:32+00:00
 df400462,Chireno,boys girls,2026-11-29T15:52:32+00:00
 3abc63e6,Chisholm Trail,girls,2026-11-29T21:57:07+00:00
@@ -528,7 +528,7 @@ d111888b,Eisenhower,boys girls,2026-11-29T21:55:15+00:00
 74f40ac5,El Dorado,girls boys,2026-11-29T21:59:11+00:00
 304c9f0c,El Paso,boys,2026-11-29T22:00:58+00:00
 8a95a9a1,El Paso HomeSchool,girls boys,2026-11-29T21:59:11+00:00
-4364da37,Eldorado,girls,2026-11-29T21:59:11+00:00
+4364da37,Eldorado,girls boys,2026-11-29T21:59:11+00:00
 9e324432,Electra,boys girls,2026-11-29T15:52:32+00:00
 86d83ae5,Elgin,boys girls,2026-11-29T15:52:32+00:00
 1b2384a5,Elkhart,girls boys,2026-11-29T21:59:11+00:00
@@ -564,6 +564,7 @@ b27ae76c,Falls City,girls,2026-11-29T21:57:07+00:00
 6d3e7c5c,Fannindel,girls,2026-11-29T21:57:07+00:00
 18d95aa7,Farmersville,boys girls,2026-11-29T15:52:32+00:00
 54d402cb,Farwell,girls boys,2026-11-29T21:57:07+00:00
+562da961,Father Yermo,girls,2026-12-02T13:26:47+00:00
 3dc8a89d,Faustina Academy,girls,2026-11-29T23:25:54+00:00
 179a82b6,Fayetteville,boys,2026-11-29T23:50:19+00:00
 1039c12c,Fellowship Academy,boys,2026-11-29T23:23:51+00:00
@@ -1137,7 +1138,7 @@ a25356b9,Madisonville,girls,2026-11-29T21:57:07+00:00
 eafce683,Malakoff,girls,2026-11-29T21:57:07+00:00
 a1140fe0,Manor,boys,2026-11-29T21:53:46+00:00
 4908fe37,Manor New Tech,boys,2026-11-29T22:00:58+00:00
-2e2af98d,Mansfield,boys,2026-11-29T21:53:46+00:00
+2e2af98d,Mansfield,boys girls,2026-11-29T21:53:46+00:00
 bd8a8def,Mansfield Legacy,boys girls,2026-11-29T21:55:15+00:00
 d6986ef1,Mansfield Summit,boys girls,2026-11-29T21:53:46+00:00
 ea5d461e,Mansfield Timberview,boys girls,2026-11-29T21:54:32+00:00
@@ -1278,7 +1279,7 @@ cc925715,New Braunfels Thunder,boys,2026-11-29T22:07:32+00:00
 1e606bbf,New Deal,girls boys,2026-11-29T21:59:11+00:00
 75b83cd6,New Diana,girls boys,2026-11-29T21:57:07+00:00
 62a58ab0,New Home,boys girls,2026-11-29T15:52:32+00:00
-e69ee923,New Summerfield,girls,2026-11-29T23:56:53+00:00
+e69ee923,New Summerfield,girls boys,2026-11-29T23:56:53+00:00
 480b2118,New Waverly,girls,2026-11-29T21:59:11+00:00
 7b408b05,New Way Christian Academy,boys,2026-11-30T00:05:12+00:00
 1855ceb8,Newcastle,girls,2026-11-29T21:57:07+00:00
@@ -1318,7 +1319,7 @@ e29106f7,Northland Christian,boys,2026-11-29T15:52:32+00:00
 9e95759e,Northshore,boys,2026-11-29T21:53:46+00:00
 6d07ee0f,Northside,boys,2026-11-29T15:52:32+00:00
 e472970f,Northside,girls,2026-12-02T03:38:33+00:00
-cf3d4d2d,Northwest,girls,2026-11-29T21:57:07+00:00
+cf3d4d2d,Northwest,girls boys,2026-11-29T21:57:07+00:00
 5553b25f,Nueces Canyon,girls boys,2026-11-29T21:59:11+00:00
 f5396522,O'Connell,boys girls,2026-11-29T15:52:32+00:00
 185b1317,O'Connor,boys girls,2026-11-29T15:52:32+00:00
@@ -1474,7 +1475,7 @@ c632b322,RSYWL,girls,2026-11-29T23:25:54+00:00
 5bf81819,Ranger,boys,2026-11-29T22:00:58+00:00
 d1cadbbc,Rankin,girls,2026-11-29T21:59:11+00:00
 e74bd9fa,Ray,boys girls,2026-11-29T15:52:32+00:00
-5351023e,Raymondville,boys,2026-11-29T15:52:32+00:00
+5351023e,Raymondville,boys girls,2026-11-29T15:52:32+00:00
 f6ec707a,Reagan,boys girls,2026-11-29T15:52:32+00:00
 20bd10d9,Reagan County,boys,2026-11-29T15:52:32+00:00
 6edfa2e8,Red Oak,boys girls,2026-11-29T15:52:32+00:00
@@ -1640,7 +1641,7 @@ aeed0f27,Silverton,boys,2026-11-29T15:52:32+00:00
 b5e8b58b,Sinton,girls boys,2026-11-29T21:57:07+00:00
 fffe1bd3,Skidmore-Tynan,girls boys,2026-11-29T21:57:07+00:00
 cc700fa7,Skyline,boys,2026-11-29T21:54:32+00:00
-a2302efc,Slaton,girls,2026-11-29T21:53:01+00:00
+a2302efc,Slaton,girls boys,2026-11-29T21:53:01+00:00
 15e9f526,Slidell,girls boys,2026-11-29T21:57:07+00:00
 26f87451,Slocum,boys girls,2026-11-29T15:52:32+00:00
 9c4be553,Smithson Valley,boys girls,2026-11-29T15:52:32+00:00
@@ -1733,7 +1734,7 @@ db922f92,Stratford,boys girls,2026-11-29T15:52:32+00:00
 6bffffd8,Sulphur,boys,2026-11-29T21:53:46+00:00
 2e6d7bd4,Sulphur Bluff,girls boys,2026-11-29T21:59:11+00:00
 016461cc,Sulphur Springs,boys girls,2026-11-29T15:52:32+00:00
-2eca2ffb,Summer Creek,girls,2026-11-29T21:53:01+00:00
+2eca2ffb,Summer Creek,girls boys,2026-11-29T21:53:01+00:00
 3e845c8d,Summit Christian Academy,boys,2026-11-29T23:30:21+00:00
 cdb40745,Summit International Prep,boys,2026-11-29T23:19:03+00:00
 41a01d6a,Sundown,girls,2026-11-29T21:57:07+00:00
@@ -1813,7 +1814,7 @@ e89ae7df,Trinity,girls boys,2026-11-29T21:57:07+00:00
 8cea4695,Trinity Christian,boys girls,2026-11-29T15:52:32+00:00
 fdebedfd,Trinity Christian,boys,2026-11-29T15:52:32+00:00
 ccc417f2,Trinity Christian Academy,boys girls,2026-11-29T15:52:32+00:00
-e37fd22c,Trinity Leadership,boys,2026-11-29T15:52:32+00:00
+e37fd22c,Trinity Leadership,boys girls,2026-11-29T15:52:32+00:00
 f03dda1f,Trinity School of Texas,girls boys,2026-11-29T23:25:54+00:00
 db3bf5da,Trinity Valley,girls boys,2026-11-29T21:59:11+00:00
 0d10bc31,Troup,boys girls,2026-11-29T15:52:32+00:00
@@ -1903,7 +1904,7 @@ b7d00c42,Wasatch Academy,boys,2026-12-01T13:14:33+00:00
 5c916530,Washington,boys girls,2026-11-29T15:52:32+00:00
 e2cec0a3,Washington-Marion,boys,2026-11-29T21:53:46+00:00
 feb49ca4,Waskom,boys,2026-11-29T22:00:58+00:00
-e83682d5,Water Valley,girls,2026-11-29T23:22:41+00:00
+e83682d5,Water Valley,girls boys,2026-11-29T23:22:41+00:00
 ee4981b9,Waxahachie,boys girls,2026-11-29T21:53:46+00:00
 90bd5e11,Waxahachie Prep,boys,2026-11-29T23:23:51+00:00
 b070e868,Wayside: Sci-Tech,boys,2026-11-29T23:20:12+00:00
