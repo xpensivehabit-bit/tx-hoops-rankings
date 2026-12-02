@@ -4,21 +4,36 @@ This runbook is for the scheduled run that keeps `data/master_games.sqlite` up t
 Texas varsity boys and girls basketball game on the MaxPreps scoreboard. Follow it step by step.
 The person who owns this is not watching. Never ask questions mid-run: finish what you can, then report.
 
+**A run always finishes.** The same task runs at 5:40 AM and whenever someone presses Refresh on the VYPE Homepage.
+Whatever happens during capture (a date errors, MaxPreps blocks, the browser is offline, not every game has a score
+yet), the run still does steps 5 and 6: rebuild from what the database holds, commit, push and republish the pages.
+A problem with one date skips that date only. The only reason to skip steps 5-6 is the one in step 1b (another run is
+capturing right now and will publish itself).
+
 ## Ground rules
 - **Browser:** use the built-in browser on the VYPE computer (tools `mcp__remote-devices__Claude_Browser__*`;
   load them all with one ToolSearch for `mcp__remote-devices__Claude_Browser__`, and read the
   `built-in-browser` skill first). If the browser can't be reached, the computer is asleep or the Claude app
-  is closed: stop, change nothing, and report that.
+  is closed: skip capture (steps 2-4), still do steps 5 and 6, and say so in the report.
 - **Be gentle with MaxPreps:** one scoreboard page per date and gender, one at a time. MaxPreps blocks
   automated requests from the cloud (403), so never fetch it from the shell. If a page comes back blocked,
-  shows a CAPTCHA or a sign-in wall, or `extract` returns `ERR|...`, **stop the run**. Do not retry it
-  another way and do not work around it. Commit what is already done and report.
+  shows a CAPTCHA or a sign-in wall, or `extract`/`seed` returns `ERR|http ...` or `ERR|not a scoreboard page`,
+  **stop capturing** (load no more MaxPreps pages this run; do not retry another way or work around it) and go
+  on to steps 5 and 6. Any other `ERR|...` affects that one job: skip it (no ingest, no ack), note it, and go on
+  to the next job.
 - **Never retype a row from memory.** Rows go from the browser's output into the snapshot file exactly as
   received. The chunk fingerprints prove the copy is exact; a mismatch means re-pull that chunk.
 - Times are Central (CT). Dates on MaxPreps are `MM/DD/YYYY`.
 
 ## Steps
 1. **Clone and read.** The repo is `xpensivehabit-bit/tx-hoops-rankings`. Work in its clone.
+   1b. **Is another run capturing?** `git fetch origin main` and `git log -1 --format='%cI %s' origin/main`. If that
+   commit is `Capture in progress` and under 30 minutes old, another run (the 5:40 run or an earlier Refresh) is using
+   the browser right now, and two runs sharing it corrupt each other's state. Do not open the browser and do not
+   commit; report "a capture is already running; it will rebuild and republish when it finishes" and end. Otherwise,
+   right after planning (step 3) push an empty commit `Capture in progress` (`git commit --allow-empty`, then push), and
+   push another one every ~20 minutes while capturing (before each busy-day job is a good moment) so a Refresh pressed
+   meanwhile sees it.
 2. **Open the scoreboard and install the extractor.** Open
    `https://www.maxpreps.com/tx/basketball/scores/` in a new built-in browser tab (`preview_start`).
    Run the full text of `capture/extract.js` with `javascript_tool` in that tab, exactly as written
@@ -38,17 +53,20 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
 4. **For each job, in order:**
    1. `await __vype.extract({date: '<date>', gender: '<gender>', full: <true if full>})` → a header line
       `H|batch|date|gender|pageGames|summaryCount|gameRows|teamRows|chunks|mode|keysFnv|slices=N`.
-      - `ERR|...` → stop the run (see ground rules).
+      - `ERR|...` → skip this job, or stop capturing if it is a block (see ground rules).
+      - Start it with `__vype.start('extract', {...})` (and `__vype.start('seed', {...})` in step 3) and read it with
+        `__vype.result()` a few seconds later (`running` means not yet): a busy day outlasts one browser tool call.
+        `result()` returns the header followed by every chunk.
       - **Busy days.** A MaxPreps scoreboard page shows at most 500 games (sometimes it reports 499 at the cap).
         When a date shows 490 or more, the extractor
         loads it again one slice at a time (`slices=N`, ~1 s apart) and joins them: every Division (UIL 1A-6A and
         the private divisions), every Metro, and every Association that is under the cap (MaxPreps removed the
-        region filter the extractor used until 12/02/2026). A busy day takes about 45 page loads and 90 s, longer
-        than one browser tool call allows: start `extract`/`seed` without waiting (store the promise's result in a
-        page variable) and read the result a minute or two later. It returns `ERR|...` if a division or metro slice
-        is itself at the cap, or if the slices miss more than 10 statewide games (up to 10 games that no filter lists,
-        such as charter schools with no division, are kept from the statewide page; the error names them). `slices=0`
-        is a normal day. On a busy day `summaryCount` stays 500 and `pageGames` is the real count; that's expected.
+        region filter the extractor used until 12/02/2026). A busy day takes about 45 page loads and 90 s. Statewide
+        games no slice carries are kept from the statewide page. The slices cannot see every school (no division and
+        outside every MaxPreps Texas metro, e.g. Marshall Christian Academy), so **a busy day never removes games**:
+        the extractor sends no `R|` rows and `ingest.py` ignores removals and `full` there (it reports them as
+        `removals_held`). Late scores, new games and changes on busy days are applied as usual. `slices=0` is a normal
+        day. On a busy day `summaryCount` stays 500 and `pageGames` is the real count; that's expected.
       - Delta captures also carry `R|<gameKey>` rows for games the browser sent before that are no longer on
         the date's scoreboard; `ingest.py` marks them removed (only while the game is still filed under that
         date, so a game MaxPreps moved to another day is updated there instead). If more than 20 games and more
@@ -63,7 +81,8 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
    4. `python3 capture/ingest.py data/master_games.sqlite FILE`
       - Prints JSON with `added`, `changed`, `complete`. An `error` means nothing was written: don't ack.
       - `complete: false` means the database and the page disagree about which games exist that day.
-        Do the same job once more with `full: true` right away.
+        Do the same job once more with `full: true` right away (normal days only; on a busy day `ingest` already
+        counts it complete when every game the slices saw is stored).
    5. Only after a clean ingest: `__vype.ack('<batch>')` → `ACK|<batch>`.
    6. **No row budget:** do every job the planner lists, every run: yesterday, the 13-day recheck
       (the 13 days before yesterday) and any waiting dates. Never defer a job to the next run for size.
@@ -88,9 +107,6 @@ The person who owns this is not watching. Never ask questions mid-run: finish wh
    database: report it, and the next run will see `SYNC|reset` and re-send. Any other push failure: say so
    in the report, same recovery.
 
-Before step 2, run `git log -1 --format=%cI origin/main`. If the last commit is under 20 minutes old and
-says `Capture in progress`, another run is working: stop and report. Right after planning, push an empty
-commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
 6. **Refresh the pages.** This step runs on every run, the 5:40 AM one and any run started from the Refresh
    button on the VYPE Homepage's Refresh tab (that button fires this same scheduled task). `site/index.html` in
    the repo is the one source for the rankings page's layout: each run puts it on both the Rankings page and the
@@ -140,7 +156,11 @@ commit `Capture in progress` (`git commit --allow-empty`) so later runs see it.
    If the `mcp__claude-artifacts__` tools are available instead (an interactive session), use
    `publish_files` with mode `patch`, `base_version` from `get_artifact` and `shared_live` set to the
    page's `read` value whenever that is not `owner`. Never use mode `replace`.
-   If publishing fails, the repo is still correct: say which pages weren't updated in the report.
+   The Homepage's `read` asks for every line of its saved page (~4,900 lines) to be read before a republish. A run
+   may hand the Homepage's steps 1-4 to a subagent with exactly these steps and the five file mappings (tested 12/02:
+   98 files before and after, page unchanged), so the run's own context stays small.
+   A page that fails to publish doesn't stop the others. If publishing fails, the repo is still correct: say which
+   pages weren't updated in the report.
 7. **Report** in 3–5 lines: dates captured per gender, games added and scores changed, games still missing
    a score, how many new dates are still waiting (the planner's last line), and anything that stopped the run.
 

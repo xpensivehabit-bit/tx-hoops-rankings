@@ -13,9 +13,12 @@
 // #section_filter, that covered every school; it was removed. Divisions alone miss schools with no division, such as
 // charters and homeschool teams, so metros and associations are added; from those, only games whose link is a Texas
 // game (/tx/...) are kept, because metros such as Wichita Falls & Lawton reach into Oklahoma and New Mexico.)
-// Each division and metro slice must be under the cap, or extract returns ERR. Up to 10 statewide games that no slice
-// carries are kept from the statewide page (12/01 boys: 5, all charter or small-academy schools no filter lists); more
-// than that returns ERR naming them (a slice came back short: a short slice loses dozens).
+// Statewide games that no slice carries are kept from the statewide page. The slices cannot see every school (no division
+// and outside every MaxPreps Texas metro, e.g. Marshall Christian), so a busy day NEVER sends removals (no R| rows; ingest
+// ignores them there too): a game missing from the slices is not proof it is gone. A slice at the cap is used as far as it
+// goes. Only a blocked page (http error, not a scoreboard) returns ERR.
+// Busy days take ~45 page loads (~90 s), longer than one browser tool call: __vype.start('extract'|'seed', args) runs it
+// in the background and __vype.result() returns 'running' or the result (with every chunk appended after a header).
 (() => {
   const LS_SENT = 'vype_sent_v1', LS_TEAMS = 'vype_teams_v1', LS_PEND = 'vype_pending_v1';
   const CHUNK = 300;
@@ -86,7 +89,7 @@
     return { date, gender, summaryCount: m ? +m[1] : null, games, teams, names, where };
   }
 
-  const CAP = 500, NEAR_CAP = 10, SW_ONLY_MAX = 10, GONE_MAX = 20, sleep = ms => new Promise(r => setTimeout(r, ms));
+  const CAP = 500, NEAR_CAP = 10, GONE_MAX = 20, sleep = ms => new Promise(r => setTimeout(r, ms));
   async function getDoc(url) {
     const res = await fetch(url, { credentials: 'include' });
     if (!res.ok) return 'ERR|http ' + res.status;
@@ -129,8 +132,9 @@
       if (typeof d === 'string') return d + ' (slice ' + name + ')';
       const s = parsePage(d, date, gender);
       if (s.redirectedTo) continue;   // no games in this slice on this date
-      // an association slice only adds games the others miss: the big ones (UIL, THSCA) are themselves capped, so skip them
-      if (s.games.size >= CAP - NEAR_CAP) { if (extra) continue; return 'ERR|slice ' + name + ' is also at the 500-game cap'; }
+      // an association slice only adds games the others miss: the big ones (UIL, THSCA) are themselves capped, so skip them;
+      // a capped division or metro slice is used as far as it goes (the day sends no removals, so nothing unseen is lost)
+      if (s.games.size >= CAP - NEAR_CAP) { if (extra) continue; p.capped = (p.capped || 0) + 1; }
       // metros and associations cross the state line (Wichita Falls & Lawton, Amarillo, El Paso): from those keep only
       // Texas games. A Texas school's game across the line still comes from its division slice or the statewide page.
       for (const [k, v] of s.games) {
@@ -143,15 +147,14 @@
     // MaxPreps sometimes lists a game statewide that no slice carries (e.g. two schools with no division, metro or association):
     // keep those few from the statewide page; many missing means the slices themselves came back short.
     const missing = [...p.games.keys()].filter(k => !games.has(k));
-    if (missing.length > SW_ONLY_MAX) return 'ERR|division, metro and association slices missed ' + missing.length + ' games from the statewide page: ' + missing.map(k => (p.names?.get(k) || k)).join('; ');
     for (const k of missing) games.set(k, p.games.get(k));
     for (const [k, v] of p.teams) if (!teams.has(k)) teams.set(k, v);
-    return { date, gender, summaryCount: p.summaryCount, games, teams, slices: p.slices };
+    return { date, gender, summaryCount: p.summaryCount, games, teams, slices: p.slices, swOnly: missing.length, capped: p.capped || 0 };
   }
   const bucketsOf = rows => { const b = {}; for (const r of [...rows].sort()) { const g = r.split('\n')[0]; (b[g.split('|')[1].slice(0, 2)] ||= []).push(g); } return b; };
   let day = null;   // last day loaded by seed(), reused by seedKeys()
 
-  let batch = null;
+  let batch = null, job = null;
   window.__vype = {
     // date 'MM/DD/YYYY' and gender 'boys'|'girls' fetch that scoreboard; omit both to read the open page
     async extract({ date = null, gender = null, full = false } = {}) {
@@ -169,7 +172,8 @@
         if (full || prev[gk] !== row) lines.push(...row.split('\n'));
       }
       const onPage = new Set([...p.games.values()].map(r => r.split('|')[1]));
-      if (!full) for (const gk of Object.keys(prev)) if (!onPage.has(gk)) lines.push('R|' + gk);
+      // busy (sliced) days never send removals: the slices cannot see every school
+      if (!full && !p.slices) for (const gk of Object.keys(prev)) if (!onPage.has(gk)) lines.push('R|' + gk);
       // a large share of a day's games vanishing at once means a short (capped or partial) page, not real removals
       const gone = lines.filter(l => l.startsWith('R|')).length;
       if (gone > GONE_MAX && gone > Object.keys(prev).length / 10) return 'ERR|' + gone + ' of ' + Object.keys(prev).length + ' games would be removed (page capped or incomplete?)';
@@ -226,6 +230,20 @@
       if (!day || day.k !== k || !sent[k]) return 'ERR|run seed() for this date first';
       for (const gk of keys) if (!(gk in sent[k])) sent[k][gk] = '?';
       return save(LS_SENT, sent) ? 'SEEDKEYS|' + date + '|' + gender + '|' + keys.length : 'ERR|storage';
+    },
+    // run extract/seed in the background (a busy day outlasts one browser tool call); read it with result()
+    start(fn, args) {
+      if (!['extract', 'seed'].includes(fn)) return 'ERR|start: extract or seed only';
+      job = { done: false, fn };
+      this[fn](args).then(r => { job = { done: true, r }; }, e => { job = { done: true, r: 'ERR|js ' + e }; });
+      return 'STARTED|' + fn;
+    },
+    result() {
+      if (!job) return 'ERR|nothing started';
+      if (!job.done) return 'running';
+      if (!job.r.startsWith('H|')) return job.r;
+      const n = +job.r.split('|')[8];
+      return [job.r, ...Array.from({ length: n }, (_, i) => this.chunk(i))].join('\n');
     },
     // the last batch this browser marked as sent; the run compares it with the database's captures
     state() { return 'STATE|' + (localStorage.getItem('vype_last_ack') || 'none') + '|' + Object.keys(load(LS_SENT)).length + ' dates|' + Object.keys(load(LS_TEAMS)).length + ' teams'; },

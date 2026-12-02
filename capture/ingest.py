@@ -55,7 +55,8 @@ def parse_capture(text: str):
         raise CaptureError(f'header has {len(h)} fields, expected 11')
     header = dict(batch_id=h[1], date=h[2], gender=h[3], page_games=int(h[4]),
                   summary_count=int(h[5]) if h[5] not in ('', 'null') else None,
-                  n_rows=int(h[6]), n_teams=int(h[7]), n_chunks=int(h[8]), mode=h[9], keys_fnv=h[10])
+                  n_rows=int(h[6]), n_teams=int(h[7]), n_chunks=int(h[8]), mode=h[9], keys_fnv=h[10],
+                  slices=int(h[11].split('=')[1]) if len(h) > 11 and h[11].startswith('slices=') else 0)
     chunks, cur = {}, []
     for l in lines[1:]:
         if l.startswith('C|'):
@@ -135,7 +136,14 @@ def ingest(db_path, cap_path):
                 con.execute('UPDATE games SET gender=?, game_date=?, team1_key=?, team1_label=?, team1_score=?, team2_key=?, team2_label=?, team2_score=?, status=?, last_changed=?, removed=0 WHERE game_key=?', (*new, now, gk))
                 con.execute('INSERT INTO game_changes VALUES (?,?,?,?,?)', (gk, now, json.dumps(old), json.dumps(new), header['batch_id']))
                 changed += 1
-        if header['mode'] == 'full':
+        # A busy day (slices > 0) is read in division/metro/association slices that cannot see every school (e.g. no
+        # division and outside every MaxPreps Texas metro), so a game missing from it proves nothing: never remove there.
+        sliced = header['slices'] > 0
+        held = 0
+        if sliced:
+            held = len(gone)
+            gone = []
+        if header['mode'] == 'full' and not sliced:
             # a full pull lists every game on the page: anything else for that date is gone from MaxPreps
             on_page = {g[1] for g in games}
             for (gk,) in con.execute('SELECT game_key FROM games WHERE gender=? AND game_date=? AND removed=0', (gender, gdate)).fetchall():
@@ -155,12 +163,15 @@ def ingest(db_path, cap_path):
         keys = [r[0] for r in con.execute('SELECT game_key FROM games WHERE gender=? AND game_date=? AND removed=0', (gender, gdate))]
         db_fnv = fnv(','.join(sorted(keys)))
         complete = int(db_fnv == header['keys_fnv'] and len(keys) == header['page_games'])
+        if sliced and not complete and len(keys) >= header['page_games']:
+            complete = 1   # every game the slices saw is stored; the extra stored games are ones the slices cannot see
         con.execute('INSERT OR REPLACE INTO captures VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)',
                     (header['batch_id'], gender, gdate, now, header['mode'], header['page_games'], header['summary_count'],
                      len(games), len(teams), header['keys_fnv'], db_fnv, complete, str(cap_path)))
     con.close()
     return dict(batch=header['batch_id'], gender=gender, date=gdate, added=added, changed=changed, removed=removed,
-                teams_new=len(teams), page_games=header['page_games'], db_games=len(keys), complete=bool(complete))
+                teams_new=len(teams), page_games=header['page_games'], db_games=len(keys), complete=bool(complete),
+                removals_held=held)
 
 
 if __name__ == '__main__':
