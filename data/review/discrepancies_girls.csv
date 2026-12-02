@@ -1,69 +1,70 @@
 class,team,tabc_rank,our_rank,tabc_record,our_record,our_rating,flags,team_key
-6A,Westlake,2,14,9-1,10-1,28.21,tabc_higher,001aabf6
-6A,Cypress Springs,6,29,8-3,9-3,25.01,tabc_higher,35d647be
-6A,Shadow Creek,11,30,6-3,7-3,24.87,tabc_higher,4a5796c8
-6A,Dawson,15,49,9-4,9-4,20.82,tabc_higher,34cc3bac
-6A,Braswell,16,48,6-1,7-1,20.83,tabc_higher,4d737300
-6A,Bell,17,36,14-0,15-0,22.75,tabc_higher,786208bd
-6A,Klein Collins,19,5,10-2,11-2,30.12,ours_higher,440703e6
-6A,Wylie East,20,52,9-3,9-3,20.51,tabc_higher,33e62773
-6A,Rock Hill,22,44,9-4,9-4,21.58,tabc_higher,ac4846ed
-6A,Lake Belton,23,61,11-1,11-1,19.52,tabc_higher,0b1597e7
-6A,Harlingen,24,38,9-1,9-1,22.59,tabc_higher,e45f8e5b
-6A,Guyer,unranked,6,,8-2,29.78,ours_higher,af3babf8
-5A,Lancaster,2,25,5-4,5-4,18.92,tabc_higher,1a6caeca
-5A,Ryan,3,20,7-2,9-2,19.79,tabc_higher,e90c17da
-5A,Frenship,10,37,5-3,5-3,16.17,tabc_higher,021ae453
-5A,Georgetown,11,32,10-0,11-0,16.88,tabc_higher,64b145cb
-5A,Lone Star,12,33,9-5,10-5,16.59,tabc_higher,51e1d104
-5A,Corpus Christi Veterans Memorial,14,38,12-3,12-3,16.04,tabc_higher,f0fde8bd
-5A,Midlothian Heritage,19,83,7-2,7-3,8.96,tabc_higher,3d69ea74
-5A,Crandall,20,8,9-3,10-3,23.52,ours_higher,fcaf3aa2
-5A,Glenn,22,47,5-4,6-4,15.09,tabc_higher,5416e04d
-5A,McCollum,23,35,12-2,12-2,16.49,tabc_higher,8e64dd04
-5A,Legacy,24,5,10-0,11-0,24.67,ours_higher,95c592de
-5A,Rowe,unranked,6,,11-3,24.63,ours_higher,9684836a
-5A,Liberty Hill,unranked,9,,7-3,23.34,ours_higher,8ad78532
-5A,Burges,unranked,10,,7-1,23.29,ours_higher,540b1cdb
-4A,Lincoln,2,18,4-5,4-6,14.43,tabc_higher,d919ca8f
-4A,Fredericksburg,5,42,7-4,7-5,11.36,tabc_higher,9214cc36
-4A,Lake Worth,9,30,14-0,14-0,12.51,tabc_higher,7ca50f74
+6A,Cypress Springs,6,30,8-3,9-3,25.16,tabc_higher,35d647be
+6A,Shadow Creek,11,29,6-3,7-3,25.19,tabc_higher,4a5796c8
+6A,Dawson,15,47,9-4,9-4,20.93,tabc_higher,34cc3bac
+6A,Braswell,16,48,6-1,7-1,20.89,tabc_higher,4d737300
+6A,Bell,17,36,14-0,15-0,23.43,tabc_higher,786208bd
+6A,Klein Collins,19,5,10-2,11-2,30.22,ours_higher,440703e6
+6A,Wylie East,20,51,9-3,9-3,20.58,tabc_higher,33e62773
+6A,Rock Hill,22,55,9-4,9-5,20.21,tabc_higher,ac4846ed
+6A,Lake Belton,23,60,11-1,11-1,19.82,tabc_higher,0b1597e7
+6A,Harlingen,24,38,9-1,9-1,22.66,tabc_higher,e45f8e5b
+6A,Guyer,unranked,6,,8-2,29.84,ours_higher,af3babf8
+5A,Lancaster,2,25,5-4,5-4,18.85,tabc_higher,1a6caeca
+5A,Ryan,3,20,7-2,9-2,19.89,tabc_higher,e90c17da
+5A,Richland,7,19,8-2,8-2,20.25,tabc_higher,c9ab2215
+5A,Frenship,10,38,5-3,5-3,16.25,tabc_higher,021ae453
+5A,Georgetown,11,33,10-0,11-0,16.96,tabc_higher,64b145cb
+5A,Lone Star,12,35,9-5,10-5,16.71,tabc_higher,51e1d104
+5A,Corpus Christi Veterans Memorial,14,40,12-3,12-3,16.11,tabc_higher,f0fde8bd
+5A,Midlothian Heritage,19,86,7-2,7-3,8.98,tabc_higher,3d69ea74
+5A,Crandall,20,8,9-3,10-3,23.56,ours_higher,fcaf3aa2
+5A,Glenn,22,50,5-4,6-4,15.12,tabc_higher,5416e04d
+5A,McCollum,23,36,12-2,12-2,16.62,tabc_higher,8e64dd04
+5A,Legacy,24,5,10-0,11-0,25.05,ours_higher,95c592de
+5A,Rowe,unranked,6,,11-3,24.71,ours_higher,9684836a
+5A,Liberty Hill,unranked,9,,7-3,23.42,ours_higher,8ad78532
+5A,Burges,unranked,10,,7-1,23.4,ours_higher,540b1cdb
+4A,Lincoln,2,18,4-5,4-6,14.5,tabc_higher,d919ca8f
+4A,Fredericksburg,5,41,7-4,7-5,11.38,tabc_higher,9214cc36
+4A,Lake Worth,9,30,14-0,14-0,12.55,tabc_higher,7ca50f74
 4A,North Lamar,12,37,3-1,4-1,11.85,tabc_higher,71370ca8
-4A,Ponder,18,32,7-3,8-3,12.19,tabc_higher,df51212e
-4A,Bullard,21,33,10-2,10-2,12.17,tabc_higher,8c6b258e
-4A,Hillsboro,24,38,5-2,6-2,11.57,tabc_higher,cd50b7d5
-4A,Lindale,unranked,10,,8-3,16.92,ours_higher,473ca6df
-3A,Central Heights,2,29,6-2,7-2,10.09,tabc_higher,b03b0e8c
-3A,Rains,5,42,6-2,6-3,7.57,tabc_higher,63dd93c9
-3A,Carrizo Springs,6,25,9-2,9-3,10.72,tabc_higher,d1f9fd2d
-3A,Lamesa,9,27,6-0,7-0,10.21,tabc_higher,e9043805
-3A,Cole,10,34,10-3,10-3,9.35,tabc_higher,740dd607
-3A,Sinton,11,64,4-1,5-1,4.88,tabc_higher,b5e8b58b
-3A,Dalhart,12,35,6-0,6-0,8.83,tabc_higher,2693b06c
-3A,Arp,16,71,8-3,9-3,3.82,tabc_higher,929d283d
-3A,Bushland,22,50,5-2,5-2,6.76,tabc_higher,90352165
-3A,West Oso,23,40,5-3,5-3,7.69,tabc_higher,f76f6b08
-3A,Columbus,24,99,3-3,4-3,0.59,tabc_higher,8c78f1c3
-3A,Fairfield,25,86,1-3,2-4,2.18,tabc_higher,8d22d4e0
-3A,Peaster,unranked,10,,8-2,14.58,ours_higher,e7ad4d9c
-2A,San Augustine,9,22,9-1,8-1,9.53,tabc_higher,7bb85f5a
-2A,Flatonia,16,138,0-0,0-1,-6.74,tabc_higher,be354c14
-2A,Ropes,17,58,3-0,4-0,3.39,tabc_higher,50694b54
-2A,Christoval,22,5,6-1,7-1,15.96,ours_higher,c4a25a19
-2A,Vega,23,55,4-1,4-1,3.95,tabc_higher,7964636a
-1A,Dodd City,4,21,3-0,3-0,2.86,tabc_higher,d88fdea4
-1A,Robert Lee,15,32,5-1,5-2,0.65,tabc_higher,f547fd9b
-1A,Claude,17,33,4-2,4-3,0.6,tabc_higher,e538c3a4
-1A,Bellevue,18,60,3-2,4-2,-3.54,tabc_higher,0a6694e9
-1A,Nueces Canyon,19,47,3-2,3-2,-1.44,tabc_higher,5553b25f
-1A,Borden County,21,91,2-2,2-2,-8.41,tabc_higher,068d65cb
-1A,Spur,24,77,5-4,5-4,-6.06,tabc_higher,2f343f54
-TAPPS 6A/SPC 4A,Kinkaid,2,6,4-4,5-4,17.31,order_gap,1a1233a9
-TAPPS 6A/SPC 4A,Cooper,9,5,6-0,6-0,17.87,order_gap,aea0faaf
-TAPPS 5A/SPC 3A,Midland Christian,2,8,3-1,3-1,13.06,order_gap,08079403
-TAPPS 5A/SPC 3A,St. Joseph Academy,9,1,5-1,9-3,23.98,order_gap,4d7f84d4
-TAPPS 3A,Abilene Christian,1,9,1-2,1-3,-9.74,order_gap,99559398
-TAPPS 2A,St. Joseph Catholic,2,10,6-1,3-6,-7.54,order_gap,9702c225
-TAPPS 2A,Holy Cross,9,4,3-0,3-0,2.95,order_gap,794b6dca
-TAPPS 1A,Texoma Christian,3,8,3-0,1-0,-2.52,order_gap,1e65eb7f
+4A,Ponder,18,31,7-3,8-3,12.38,tabc_higher,df51212e
+4A,Bullard,21,33,10-2,10-2,12.13,tabc_higher,8c6b258e
+4A,Hillsboro,24,38,5-2,6-2,11.6,tabc_higher,cd50b7d5
+4A,Lindale,unranked,10,,8-3,16.96,ours_higher,473ca6df
+3A,Central Heights,2,30,6-2,7-2,10.03,tabc_higher,b03b0e8c
+3A,Rains,5,45,6-2,6-3,7.26,tabc_higher,63dd93c9
+3A,Carrizo Springs,6,25,9-2,9-3,10.82,tabc_higher,d1f9fd2d
+3A,Lamesa,9,28,6-0,7-0,10.18,tabc_higher,e9043805
+3A,Cole,10,33,10-3,10-3,9.56,tabc_higher,740dd607
+3A,Sinton,11,64,4-1,5-1,4.92,tabc_higher,b5e8b58b
+3A,Dalhart,12,35,6-0,6-0,9.04,tabc_higher,2693b06c
+3A,Arp,16,72,8-3,9-3,3.8,tabc_higher,929d283d
+3A,Bushland,22,47,5-2,5-2,6.9,tabc_higher,90352165
+3A,West Oso,23,40,5-3,5-3,7.72,tabc_higher,f76f6b08
+3A,Columbus,24,98,3-3,4-3,0.59,tabc_higher,8c78f1c3
+3A,Fairfield,25,86,1-3,2-4,2.24,tabc_higher,8d22d4e0
+3A,Peaster,unranked,10,,8-2,14.7,ours_higher,e7ad4d9c
+2A,San Augustine,9,21,9-1,8-1,9.54,tabc_higher,7bb85f5a
+2A,Flatonia,16,139,0-0,0-1,-6.76,tabc_higher,be354c14
+2A,Ropes,17,58,3-0,4-0,3.35,tabc_higher,50694b54
+2A,Leon,18,42,3-0,3-1,6.81,tabc_higher,451d5a5b
+2A,Christoval,22,5,6-1,7-1,15.93,ours_higher,c4a25a19
+2A,Vega,23,56,4-1,4-1,3.66,tabc_higher,7964636a
+1A,Dodd City,4,21,3-0,3-0,2.91,tabc_higher,d88fdea4
+1A,Robert Lee,15,32,5-1,5-2,0.54,tabc_higher,f547fd9b
+1A,Claude,17,31,4-2,4-3,0.55,tabc_higher,e538c3a4
+1A,Bellevue,18,60,3-2,4-2,-3.63,tabc_higher,0a6694e9
+1A,Nueces Canyon,19,49,3-2,3-2,-1.64,tabc_higher,5553b25f
+1A,Borden County,21,90,2-2,2-2,-8.48,tabc_higher,068d65cb
+1A,Spur,24,76,5-4,5-5,-6.0,tabc_higher,2f343f54
+TAPPS 6A/SPC 4A,Kinkaid,2,6,4-4,5-4,17.43,order_gap,1a1233a9
+TAPPS 6A/SPC 4A,Cooper,9,5,6-0,6-0,17.85,order_gap,aea0faaf
+TAPPS 5A/SPC 3A,Midland Christian,2,8,3-1,3-1,13.1,order_gap,08079403
+TAPPS 5A/SPC 3A,St. Joseph Academy,9,1,5-1,9-3,24.0,order_gap,4d7f84d4
+TAPPS 3A,Abilene Christian,1,8,1-2,1-3,-9.79,order_gap,99559398
+TAPPS 2A,St. Joseph Catholic,2,10,6-1,3-6,-7.45,order_gap,9702c225
+TAPPS 2A,Holy Cross,9,4,3-0,3-0,2.78,order_gap,794b6dca
+TAPPS 1A,Texoma Christian,3,8,3-0,1-0,-2.57,order_gap,1e65eb7f
 TAPPS 1A,Legacy Christian Academy,9,,2-0,,,not_rated_yet,b6e54802
