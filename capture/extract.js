@@ -11,7 +11,8 @@
 // again as one page per Division (UIL 1A-6A, each private division), per Metro and per Association (those under the cap),
 // and the pages are combined (a game in several slices counts once). (Until 12/02/2026 MaxPreps had a region filter,
 // #section_filter, that covered every school; it was removed. Divisions alone miss schools with no division, such as
-// charters and homeschool teams, so metros and associations are added.)
+// charters and homeschool teams, so metros and associations are added; from those, only games whose link is a Texas
+// game (/tx/...) are kept, because metros such as Wichita Falls & Lawton reach into Oklahoma and New Mexico.)
 // Each division and metro slice must be under the cap, or extract returns ERR. Up to 10 statewide games that no slice
 // carries are kept from the statewide page (12/01 boys: 5, all charter or small-academy schools no filter lists); more
 // than that returns ERR naming them (a slice came back short: a short slice loses dozens).
@@ -41,7 +42,7 @@
     }
     const summary = clean(doc.querySelector('p.summary')?.textContent || '');
     const m = summary.match(/There (?:were|was|are|is) (\d+) games?/);
-    const games = new Map(), teams = new Map(), names = new Map();
+    const games = new Map(), teams = new Map(), names = new Map(), where = new Map();
     // MaxPreps answers a date with no games by showing another date's scoreboard (now: today's): check the page's own date.
     // The summary names it ("... on Sat, 11/28/2026." or "... today."); the title no longer carries a date.
     const todayCT = new Date().toLocaleDateString('en-US', { timeZone: 'America/Chicago', month: '2-digit', day: '2-digit', year: 'numeric' });
@@ -79,8 +80,10 @@
       if (unresolved) row += '\nU|' + cid.replace(/-/g, '').slice(0, 12) + '|' + spare.map(key).join(',');
       games.set(cid, row);
       names.set(cid, a.name + ' vs ' + b.name);
+      // the game link's first path part is the game's state (/tx/basketball/game/..., /ok/..., /nm/...)
+      where.set(cid, ((li.querySelector('a.c-c')?.getAttribute('href') || '').match(/maxpreps\.com\/([a-z]{2})\//) || [])[1] || '');
     }
-    return { date, gender, summaryCount: m ? +m[1] : null, games, teams, names };
+    return { date, gender, summaryCount: m ? +m[1] : null, games, teams, names, where };
   }
 
   const CAP = 500, NEAR_CAP = 10, SW_ONLY_MAX = 10, GONE_MAX = 20, sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -116,10 +119,11 @@
         if (!byName.has(name) || own) byName.set(name, [name, qsb + '&' + (own || set?.getAttribute('data-qsn')) + '=' + o.value]);
       }
       if (!byName.size || [...byName.values()].some(([, q]) => /^(null|undefined)|=undefined|&(null|undefined)=/.test(q))) return 'ERR|busy day but the ' + sel.slice(1) + ' is missing (page changed?)';
-      for (const [name, q] of byName.values()) secs.push([name, q, sel === '#association_filter']);
+      for (const [name, q] of byName.values()) secs.push([name, q, sel]);
     }
     const games = new Map(), teams = new Map();
-    for (const [name, q, extra] of secs) {
+    for (const [name, q, sel] of secs) {
+      const extra = sel === '#association_filter', texasOnly = sel !== '#division_filter';
       await sleep(1200);
       const d = await getDoc('/list/schedules_scores.aspx?' + q + '&date=' + date);
       if (typeof d === 'string') return d + ' (slice ' + name + ')';
@@ -127,8 +131,13 @@
       if (s.redirectedTo) continue;   // no games in this slice on this date
       // an association slice only adds games the others miss: the big ones (UIL, THSCA) are themselves capped, so skip them
       if (s.games.size >= CAP - NEAR_CAP) { if (extra) continue; return 'ERR|slice ' + name + ' is also at the 500-game cap'; }
-      for (const [k, v] of s.games) games.set(k, v);
-      for (const [k, v] of s.teams) teams.set(k, v);
+      // metros and associations cross the state line (Wichita Falls & Lawton, Amarillo, El Paso): from those keep only
+      // Texas games. A Texas school's game across the line still comes from its division slice or the statewide page.
+      for (const [k, v] of s.games) {
+        if (texasOnly && s.where.get(k) !== 'tx') continue;
+        games.set(k, v);
+        for (const f of [v.split('|')[2], v.split('|')[4]]) if (s.teams.has(f)) teams.set(f, s.teams.get(f));
+      }
       p.slices++;
     }
     // MaxPreps sometimes lists a game statewide that no slice carries (e.g. two schools with no division, metro or association):
