@@ -1,0 +1,16 @@
+H|b11282026-mx7i4h9r|11/28/2026|boys|134|134|8|4|1|delta|d33f8a08|slices=0
+T|5f1c0e07|Rancho Christian
+T|89a19843|Alexandria
+T|e751dde7|Douglass
+T|c26b14da|Istrouma
+G|2b3fa0bcd52e|5f1c0e07|47|7cb7e6a9|49|F
+G|939fb0dc940e|d001f84c|26|9b4e9869|60|F
+G|0bd4501c11e8|912dd3ea|43|7d7af44a|83|F
+G|0b3294ed7bcb|9b471dd2|69|ab5c531b|61|F
+G|0bcb81864bc8|89a19843|82|8a8898e5|62|F
+G|2b2734117856|e751dde7|37|316a1cd0|39|F
+G|0b84b0c1d8c6|59e8abc8|81|2c6be654|70|F
+G|881272e86bc1|c26b14da|44|07d6dbed|64|F
+R|42a67406dffa
+R|bbef48cd421f
+C|0|14|4f480752

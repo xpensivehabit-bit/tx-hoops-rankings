@@ -1,0 +1,7 @@
+H|b11302026-mx7i206w|11/30/2026|boys|51|51|3|1|1|delta|2654208a|slices=0
+T|113f4e42|Excel Christian Academy
+G|b964a0ee25b8|2f197e09|68|b6c18ae1|52|F
+G|c353795bf16c|b2cec86d|56|113f4e42|59|F
+G|1cee92c5fcb7|cc57c665|42|ff1dc48d|50|F
+R|0b6bd4c65754
+C|0|5|f5a2eb6f

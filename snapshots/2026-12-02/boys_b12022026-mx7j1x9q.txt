@@ -1,0 +1,24 @@
+H|b12022026-mx7j1x9q|12/02/2026|boys|17|17|17|2|1|delta|ee9f4324|slices=0
+T|b070e868|Wayside: Sci-Tech
+T|0564af94|Harmony Science Academy
+G|11854044e9d3|28399bff|58|e3d5d500|26|F
+G|dae1d9f3236b|2080a19f||562da961||M
+G|8c7cd21f8b9e|63111a5a|46|6474a9d3|26|F
+G|be08d9a0b468|e117ce43||7ce78471||M
+G|613b6aa1fb8a|9aec9c81||b070e868||M
+G|8e08c93905a3|bb57cf0a|52|10dfc2f0|80|F
+G|e93690ac3dea|229668b6||19f27531||M
+G|21c977ade902|cc57c665|22|36d002d1|88|F
+G|7c4792fd9921|u:South Texas Christian Academy||u:Presbyterian Pan American||M
+U|7c4792fd9921|9f28ca8b,cef48044
+G|848213c35bda|u:Atlas Prep|53|u:Uplift Heights|38|F
+U|848213c35bda|d92f772e,70ea3b7a
+G|af4b538e9cac|746dda3f||47b461b3||M
+G|8b9c1056184e|05364ca0||3a0d0145||M
+G|1bf7c6dfed7c|0564af94||4eb51011||M
+G|3394273f3ac2|9b751eeb|62|18a6be09|21|F
+G|139ddf942e08|23bae8a4||58064169||M
+G|c752ba9c09ce|u:Varsity Opponent||u:FFANG||M
+U|c752ba9c09ce|902016bb,23bae8a4
+G|47619e64f004|0cc2efc8|48|23bae8a4|17|F
+C|0|22|49d0a4b6

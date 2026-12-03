@@ -1,109 +1,111 @@
 class,team,tabc_rank,our_rank,tabc_record,our_record,our_rating,flags,team_key
-6A,Duncanville,2,80,3-3,3-3,16.96,tabc_higher,556cde7f
-6A,Allen,3,51,2-3,3-3,19.4,tabc_higher,0bad373d
-6A,Dawson,9,39,7-1,7-1,21.39,tabc_higher,34cc3bac
-6A,Lake Highlands,11,31,4-2,5-2,22.18,tabc_higher,4b731f39
-6A,Cypress Ranch,13,54,3-3,4-3,19.18,tabc_higher,926c1b16
-6A,Summer Creek,14,67,6-1,6-2,17.82,tabc_higher,2eca2ffb
-6A,Lake Ridge,15,34,5-3,6-3,22.03,tabc_higher,4e05ea4f
-6A,Strake Jesuit,17,35,8-1,9-1,21.71,tabc_higher,83473951
-6A,Horn,19,62,7-0,7-1,18.25,tabc_higher,2a8fbc98
-6A,Hebron,21,44,7-3,8-3,20.61,tabc_higher,a9ea4d9b
-6A,Walnut Grove,22,77,4-2,5-2,17.14,tabc_higher,0e9106ab
-6A,Rockwall-Heath,23,38,4-2,4-2,21.4,tabc_higher,67a5c354
-6A,Guyer,24,41,4-1,5-1,21.32,tabc_higher,af3babf8
-6A,Lake Travis,25,6,8-2,9-2,28.4,ours_higher,e095cff2
-6A,Clear Brook,unranked,3,,8-1,29.09,ours_higher,fa03ec47
-6A,Bowie,unranked,5,,9-1,28.42,ours_higher,5e20feac
-6A,Midway,unranked,9,,8-0,27.01,ours_higher,68a80fa7
-6A,Clear Lake,unranked,10,,10-1,26.87,ours_higher,536af9fc
-5A,Mansfield Summit,2,36,4-5,4-6,16.76,tabc_higher,d6986ef1
-5A,West Brook,4,27,6-2,6-2,18.39,tabc_higher,99c8416b
-5A,Mansfield Timberview,5,20,6-3,6-3,20.2,tabc_higher,ea5d461e
-5A,Veterans Memorial,9,59,5-0,5-1,14.28,tabc_higher,5987f6d0
-5A,Memorial,15,38,4-4,5-4,16.73,tabc_higher,c280124c
-5A,Almeta Crawford,19,32,3-4,6-4,17.5,tabc_higher,afa276f8
-5A,DeSoto,20,124,0-4,0-4,7.62,tabc_higher,9a075e03
-5A,Beaumont United,25,65,4-3,4-3,13.65,tabc_higher,f57549e0
-5A,Boerne,unranked,4,,4-1,25.34,ours_higher,314a23ff
-5A,Lubbock-Cooper,unranked,5,,7-1,24.88,ours_higher,e1ac5d72
-5A,Newman Smith,unranked,9,,10-0,22.89,ours_higher,df6a18a1
-4A,Kimball,3,101,0-5,0-6,0.98,tabc_higher,fb32d076
-4A,Liberty,4,46,0-2,1-2,7.57,tabc_higher,332f99b6
-4A,La Marque,7,43,3-0,3-0,8.16,tabc_higher,f88147c7
-4A,Yates,8,44,2-3,3-3,7.91,tabc_higher,256b8260
-4A,Wimberley,9,40,3-2,4-2,8.46,tabc_higher,4ccbc2a2
-4A,West Plains,12,93,2-1,0-1,1.96,tabc_higher,fa11b3de
-4A,Brock,15,64,1-3,1-3,5.28,tabc_higher,0e1ad0e3
-4A,Paris,16,45,1-1,1-1,7.83,tabc_higher,440124c0
-4A,Navasota,17,116,0-1,0-2,0.05,tabc_higher,3e1efaed
-4A,London,19,3,3-0,4-0,18.36,ours_higher,41e931ec
-4A,Hardin-Jefferson,20,7,6-3,7-3,16.61,ours_higher,8a8898e5
-4A,Farmersville,21,37,3-2,3-3,8.68,tabc_higher,18d95aa7
-4A,Stephenville,22,9,4-0,5-0,16.14,ours_higher,1e60baaa
-4A,Canyon,23,10,6-1,7-1,15.59,ours_higher,f245a6bc
-4A,Stafford,24,140,1-3,1-4,-2.31,tabc_higher,ca1c2e5b
-4A,Life Waxahachie,unranked,4,,5-0,17.82,ours_higher,45718c90
-4A,Jacksonville,unranked,8,,4-1,16.34,ours_higher,57767bc9
-3A,Paradise,1,23,3-0,3-0,5.33,tabc_higher,a0bcecca
-3A,Orangefield,5,27,1-1,1-2,4.9,tabc_higher,688f290c
-3A,Shallowater,6,56,1-0,1-0,0.9,tabc_higher,a1f3294a
+6A,Duncanville,2,82,3-3,3-3,17.19,tabc_higher,556cde7f
+6A,Allen,3,57,2-3,3-3,19.42,tabc_higher,0bad373d
+6A,Dawson,9,31,7-1,8-1,22.88,tabc_higher,34cc3bac
+6A,Lake Highlands,11,37,4-2,5-2,21.97,tabc_higher,4b731f39
+6A,Cypress Ranch,13,55,3-3,4-3,19.5,tabc_higher,926c1b16
+6A,Summer Creek,14,72,6-1,6-2,17.84,tabc_higher,2eca2ffb
+6A,Lake Ridge,15,36,5-3,6-3,22.27,tabc_higher,4e05ea4f
+6A,Strake Jesuit,17,33,8-1,9-1,22.45,tabc_higher,83473951
+6A,Horn,19,64,7-0,7-1,18.57,tabc_higher,2a8fbc98
+6A,Hebron,21,45,7-3,8-3,20.95,tabc_higher,a9ea4d9b
+6A,Walnut Grove,22,73,4-2,5-2,17.76,tabc_higher,0e9106ab
+6A,Rockwall-Heath,23,38,4-2,4-2,21.95,tabc_higher,67a5c354
+6A,Guyer,24,42,4-1,5-1,21.61,tabc_higher,af3babf8
+6A,Lake Travis,25,4,8-2,9-2,28.9,ours_higher,e095cff2
+6A,Clear Brook,unranked,3,,8-1,29.38,ours_higher,fa03ec47
+6A,Bowie,unranked,6,,9-1,28.68,ours_higher,5e20feac
+6A,Clear Lake,unranked,9,,10-1,27.38,ours_higher,536af9fc
+5A,Mansfield Summit,2,37,4-5,4-6,17.11,tabc_higher,d6986ef1
+5A,West Brook,4,26,6-2,6-2,18.85,tabc_higher,99c8416b
+5A,Mansfield Timberview,5,19,6-3,6-3,20.71,tabc_higher,ea5d461e
+5A,Lufkin,6,18,4-0,5-0,20.89,tabc_higher,e8601a8f
+5A,Veterans Memorial,9,55,5-0,5-1,14.7,tabc_higher,5987f6d0
+5A,Centennial,13,1,6-1,7-2,27.54,ours_higher,38f364bc
+5A,Memorial,15,41,4-4,5-4,16.87,tabc_higher,c280124c
+5A,Almeta Crawford,19,32,3-4,6-4,17.7,tabc_higher,afa276f8
+5A,DeSoto,20,128,0-4,0-4,7.76,tabc_higher,9a075e03
+5A,Medina Valley,21,7,9-0,9-0,23.36,ours_higher,3ba24937
+5A,Beaumont United,25,68,4-3,4-3,13.83,tabc_higher,f57549e0
+5A,Lubbock-Cooper,unranked,4,,7-1,25.21,ours_higher,e1ac5d72
+5A,Boerne,unranked,5,,4-1,24.71,ours_higher,314a23ff
+5A,Newman Smith,unranked,9,,10-0,22.99,ours_higher,df6a18a1
+4A,Kimball,3,103,0-5,0-6,1.29,tabc_higher,fb32d076
+4A,Liberty,4,48,0-2,1-2,7.62,tabc_higher,332f99b6
+4A,La Marque,7,47,3-0,3-1,7.64,tabc_higher,f88147c7
+4A,Yates,8,42,2-3,3-3,8.02,tabc_higher,256b8260
+4A,Wimberley,9,35,3-2,4-2,8.72,tabc_higher,4ccbc2a2
+4A,Kennedale,11,23,4-0,5-1,12.92,tabc_higher,094645c9
+4A,West Plains,12,93,2-1,0-1,2.06,tabc_higher,fa11b3de
+4A,Brock,15,63,1-3,1-3,5.45,tabc_higher,0e1ad0e3
+4A,Paris,16,43,1-1,1-1,7.97,tabc_higher,440124c0
+4A,Navasota,17,112,0-1,0-2,0.25,tabc_higher,3e1efaed
+4A,London,19,4,3-0,4-0,18.18,ours_higher,41e931ec
+4A,Hardin-Jefferson,20,7,6-3,7-3,16.83,ours_higher,8a8898e5
+4A,Farmersville,21,34,3-2,3-3,8.88,tabc_higher,18d95aa7
+4A,Stephenville,22,8,4-0,5-0,16.25,ours_higher,1e60baaa
+4A,Canyon,23,10,6-1,7-1,15.78,ours_higher,f245a6bc
+4A,Stafford,24,135,1-3,1-4,-1.82,tabc_higher,ca1c2e5b
+4A,Life Waxahachie,unranked,5,,5-0,17.72,ours_higher,45718c90
+4A,Jacksonville,unranked,9,,4-1,16.09,ours_higher,57767bc9
+3A,Paradise,1,21,3-0,4-0,5.91,tabc_higher,a0bcecca
+3A,Orangefield,5,24,1-1,1-2,5.69,tabc_higher,688f290c
+3A,Shallowater,6,58,1-0,1-0,0.97,tabc_higher,a1f3294a
 3A,Jefferson,7,,0-0,,,not_rated_yet,93ba4964
-3A,Slaton,8,45,0-0,1-0,2.19,tabc_higher,a2302efc
-3A,Village Tech,12,42,3-4,3-4,2.56,tabc_higher,de413dd4
-3A,Westwood,13,,0-0,,,not_rated_yet,2f161f84
-3A,Madison,15,173,0-5,0-7,-12.6,tabc_higher,d03e1aaf
-3A,Central Heights,16,3,5-0,5-0,14.81,ours_higher,b03b0e8c
-3A,Marion,17,82,3-3,4-3,-2.71,tabc_higher,6747ad4a
-3A,Holliday,18,71,2-2,2-2,-0.66,tabc_higher,8a35dd4f
-3A,Lorena,21,49,1-2,3-1,1.86,tabc_higher,b7fc40a8
-3A,East Chambers,23,41,2-1,3-1,2.58,tabc_higher,d1dbaa6b
-3A,Henrietta,24,138,1-3,1-3,-7.94,tabc_higher,9c7e823e
-3A,A Plus Academy,unranked,8,,4-0,10.0,ours_higher,fcdad7db
-3A,Compass Academy,unranked,9,,4-0,9.9,ours_higher,c90b9ec1
-3A,Anahuac,unranked,10,,4-0,9.55,ours_higher,f58d45d7
+3A,Slaton,8,49,0-0,1-0,2.23,tabc_higher,a2302efc
+3A,Village Tech,12,46,3-4,3-4,2.53,tabc_higher,de413dd4
+3A,Madison,15,175,0-5,0-7,-12.29,tabc_higher,d03e1aaf
+3A,Central Heights,16,3,5-0,5-0,14.89,ours_higher,b03b0e8c
+3A,Marion,17,86,3-3,4-3,-2.28,tabc_higher,6747ad4a
+3A,Holliday,18,68,2-2,2-2,0.3,tabc_higher,8a35dd4f
+3A,Trinity,19,32,4-1,4-2,4.8,tabc_higher,e89ae7df
+3A,Lorena,21,44,1-2,3-1,2.71,tabc_higher,b7fc40a8
+3A,East Chambers,23,48,2-1,3-1,2.39,tabc_higher,d1dbaa6b
+3A,Henrietta,24,136,1-3,1-3,-7.06,tabc_higher,9c7e823e
+3A,Anahuac,unranked,8,,5-0,11.57,ours_higher,f58d45d7
+3A,Compass Academy,unranked,9,,4-0,10.58,ours_higher,c90b9ec1
+3A,A Plus Academy,unranked,10,,4-0,10.33,ours_higher,fcdad7db
 2A,Gruver,2,,0-0,,,not_rated_yet,f4408aa0
-2A,Hawkins,3,27,1-0,2-0,1.69,tabc_higher,1378d680
-2A,Hearne,4,29,1-2,2-2,0.29,tabc_higher,3ad5fd96
+2A,Hawkins,3,24,1-0,2-0,1.56,tabc_higher,1378d680
+2A,Hearne,4,27,1-2,2-2,0.51,tabc_higher,3ad5fd96
 2A,San Augustine,6,,0-0,,,not_rated_yet,7bb85f5a
 2A,Panhandle,8,,0-0,,,not_rated_yet,fb17b652
 2A,Thorndale,13,,0-0,,,not_rated_yet,09f60ef6
 2A,Ropes,14,,0-0,,,not_rated_yet,50694b54
 2A,Wellington,16,,0-0,,,not_rated_yet,cdc456d9
 2A,Cisco,17,,0-0,,,not_rated_yet,f58cd087
-2A,Goldthwaite,18,101,1-2,1-2,-8.67,tabc_higher,08ffebb8
+2A,Goldthwaite,18,102,1-2,1-2,-8.6,tabc_higher,08ffebb8
 2A,Windthorst,19,,0-0,,,not_rated_yet,84a25c1f
-2A,Olton,20,39,1-1,2-1,-1.42,tabc_higher,91af814f
+2A,Olton,20,50,1-1,2-1,-2.25,tabc_higher,91af814f
 2A,Grapeland,21,,0-0,,,not_rated_yet,7ae4cfc2
-2A,Douglass,22,45,1-2,3-2,-2.3,tabc_higher,c9cc3acb
-2A,Agua Dulce,23,6,3-0,5-0,7.07,ours_higher,f6285e09
-2A,Forsan,25,37,4-1,5-1,-1.25,tabc_higher,d8716d93
-2A,Boles,unranked,5,,3-0,8.74,ours_higher,0c2c1fc4
-2A,Winters,unranked,7,,5-0,6.52,ours_higher,35448419
-2A,Meridian,unranked,8,,6-0,6.28,ours_higher,ed84ffea
-2A,Olney,unranked,9,,7-0,5.83,ours_higher,44c5ec75
-1A,Texline,3,15,3-2,3-2,0.45,tabc_higher,b99aa039
-1A,Brookeland,4,18,4-1,5-1,-0.66,tabc_higher,e7ec1db7
+2A,Douglass,22,55,1-2,3-2,-2.59,tabc_higher,c9cc3acb
+2A,Agua Dulce,23,7,3-0,5-0,6.73,ours_higher,f6285e09
+2A,Boles,unranked,5,,3-0,8.51,ours_higher,0c2c1fc4
+2A,Winters,unranked,6,,5-0,7.18,ours_higher,35448419
+2A,Meridian,unranked,8,,6-0,6.0,ours_higher,ed84ffea
+2A,Pioneer Tech & Arts Academy,unranked,9,,4-1,5.93,ours_higher,7380fad2
+1A,Brookeland,4,20,4-1,5-1,-0.93,tabc_higher,e7ec1db7
 1A,Jayton,6,,0-0,,,not_rated_yet,5d2ce3f8
 1A,Gordon,7,,0-0,,,not_rated_yet,a4a20760
-1A,Kennard,10,48,3-2,3-2,-6.58,tabc_higher,26eac6d5
-1A,Neches,11,38,3-5,4-5,-4.62,tabc_higher,df56bcdc
-1A,Avery,12,35,6-3,6-4,-4.18,tabc_higher,6af25790
-1A,Valley,15,,0-0,,,not_rated_yet,838c10d3
+1A,Kennard,10,49,3-2,3-2,-6.98,tabc_higher,26eac6d5
+1A,Neches,11,41,3-5,4-5,-4.74,tabc_higher,df56bcdc
+1A,Avery,12,37,6-3,6-4,-4.24,tabc_higher,6af25790
+1A,Valley,15,62,0-0,1-0,-8.82,tabc_higher,838c10d3
 1A,Milford,16,,0-0,,,not_rated_yet,2de603e7
-1A,Nazareth,19,119,1-1,1-2,-16.68,tabc_higher,be4e404c
-1A,Irion County,21,83,2-1,1-4,-12.56,tabc_higher,0523c679
-1A,Zavalla,22,1,5-1,5-1,8.6,ours_higher,60bd5c53
-1A,Midway,23,8,3-1,4-1,1.96,ours_higher,405e39bb
-1A,Whiteface,24,54,0-0,1-0,-7.3,tabc_higher,e60c8651
-1A,Bluff Dale,unranked,3,,3-0,4.85,ours_higher,04857524
-1A,Comstock,unranked,7,,2-0,2.05,ours_higher,24538cc9
-TAPPS 6A/SPC 4A,St. Michael's,2,6,6-4,6-4,15.16,order_gap,d8909397
-TAPPS 6A/SPC 4A,St. Mark's,5,10,2-3,2-3,8.22,order_gap,ed60837c
-TAPPS 6A/SPC 4A,Central Catholic,8,1,8-3,9-3,21.35,order_gap,e04d8903
-TAPPS 5A/SPC 3A,Episcopal School of Dallas,3,10,4-3,4-3,10.15,order_gap,82079ff8
-TAPPS 5A/SPC 3A,The Woodlands Christian Academy,8,4,2-2,2-2,17.74,order_gap,0640407f
-TAPPS 3A,Westbury Christian,2,9,2-0,2-3,-3.36,order_gap,22b31822
-TAPPS 3A,Yavneh Academy,4,8,2-5,2-6,-2.35,order_gap,eb2ac5c9
-TAPPS 3A,Abilene Christian,8,3,5-4,7-4,6.26,order_gap,99559398
-TAPPS 3A,Lucas Christian Academy,10,4,6-3,7-3,5.19,order_gap,925bbc22
+1A,Nazareth,19,121,1-1,1-2,-16.87,tabc_higher,be4e404c
+1A,Irion County,21,87,2-1,1-4,-12.71,tabc_higher,0523c679
+1A,Zavalla,22,1,5-1,5-1,8.28,ours_higher,60bd5c53
+1A,Midway,23,6,3-1,4-1,2.25,ours_higher,405e39bb
+1A,Whiteface,24,54,0-0,1-0,-7.61,tabc_higher,e60c8651
+1A,Bluff Dale,unranked,4,,3-0,4.5,ours_higher,04857524
+1A,Comstock,unranked,8,,2-0,1.27,ours_higher,24538cc9
+1A,Saltillo,unranked,10,,6-2,0.79,ours_higher,aed29181
+TAPPS 6A/SPC 4A,Houston Christian,1,5,6-2,5-3,17.43,order_gap,5e99d711
+TAPPS 6A/SPC 4A,St. Mark's,5,10,2-3,2-3,8.39,order_gap,ed60837c
+TAPPS 6A/SPC 4A,Central Catholic,8,1,8-3,9-3,21.72,order_gap,e04d8903
+TAPPS 5A/SPC 3A,Episcopal School of Dallas,3,9,4-3,4-3,10.87,order_gap,82079ff8
+TAPPS 5A/SPC 3A,TMI-Episcopal,9,5,6-4,6-5,16.17,order_gap,af192c07
+TAPPS 3A,Yavneh Academy,4,8,2-5,2-6,-2.23,order_gap,eb2ac5c9
+TAPPS 3A,Alpha Omega Academy,5,10,0-0,0-1,-10.13,order_gap,6907e825
+TAPPS 3A,Abilene Christian,8,2,5-4,7-4,6.17,order_gap,99559398
+TAPPS 3A,Lucas Christian Academy,10,3,6-3,7-3,4.98,order_gap,925bbc22

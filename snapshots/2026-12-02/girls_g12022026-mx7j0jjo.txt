@@ -1,0 +1,13 @@
+H|g12022026-mx7j0jjo|12/02/2026|girls|10|10|10|1|1|delta|e4d59245|slices=0
+T|4146e513|St. Bernard's
+G|43c893cf07c1|36d002d1|48|87734fb1|44|F
+G|3d7e68715517|eed13c83||6ec7ad4d||M
+G|3d8ce56c8f09|00000000||15b99622||M
+G|fa817ff45da9|aea0faaf||2c6be654||M
+G|3f9cd6d258a6|07d6dbed|40|b1209c81|42|F
+G|be05ee568dc9|4146e513|50|fa8fbda2|36|F
+G|00c43e8ae284|f522b4cb||23bae8a4||M
+G|8dddc58bd89a|0c9b88a5||a779a2c9||M
+G|3ed529097b8f|58064169|11|23bae8a4|49|F
+G|f5ff1cbd07d8|3adca98f|27|256b8260|71|F
+C|0|11|0b8b1d4f
