@@ -1,0 +1,131 @@
+H|g11202026-mx6ydlub|11/20/2026|girls|815|500|68|61|1|delta|76301d21|slices=44
+T|3f856a70|Randall
+T|e1eac7fb|Shamrock
+T|5428ff75|Sudan
+T|4adb148f|Maud
+T|3720bd45|Graford
+T|179a82b6|Fayetteville
+T|7ae4cfc2|Grapeland
+T|9201e0b1|Follett
+T|5accade2|White Deer
+T|61e648c1|Knippa
+T|9ef6ddba|Bracken Christian
+T|6c973f1f|Hubbard
+T|85b15933|Kopperl
+T|33698666|Calallen
+T|ce788490|Monte Alto
+T|c5bfd0a5|Centerville
+T|cf302cba|Como-Pickton
+T|5bc33aef|Henderson
+T|5aa1649f|Faith Academy
+T|2cef3090|Huntington
+T|f29f18b8|Mt. Enterprise
+T|445c3420|Yorktown
+T|cb1602f1|Idalou
+T|b5368a33|Millsap
+T|de413dd4|Village Tech
+T|d0cb5d07|Royal
+T|e66503ab|Sweeny
+T|cd50b7d5|Hillsboro
+T|561df485|Mexia
+T|731ae8c9|La Vernia
+T|eb9891a7|Katy
+T|c6ccda89|Midland Lee
+T|0c9b88a5|Community
+T|83059ad9|Ferris
+T|dae28d52|Arlington Heights
+T|fa3c2f49|Alvarado
+T|a1dd48c4|Goose Creek Memorial
+T|be659aa5|Willis
+T|c8567519|Mission Veterans Memorial
+T|b77331da|Alvin
+T|1e54cc6b|Samuell
+T|8d12a56a|Frisco
+T|ee068281|North Garland
+T|78b3b0c6|Hutto
+T|f52d232a|LASAA
+T|a9887370|The Woodlands
+T|e148873a|Martin
+T|a32ceff1|Nolan Catholic
+T|6d2d144e|Plano East
+T|bc0ed073|Bentonville West
+T|36d002d1|Southwest Christian School
+T|d19d4a63|Timber Creek
+T|ac4d6a68|SBUM
+T|3fe3d3d0|Wylie Prep Academy
+T|c8215255|Cambridge
+T|61b89839|Dallas Thunder
+T|7c8a4a4f|Georgia-Cumberland Academy
+T|9b0575d8|Cornerstone Christian Academy
+T|5848b61f|Lake Country Christian
+T|84eecf69|Immanuel Christian
+T|562da961|Father Yermo
+G|3e80da505f56|3f856a70|53|e1eac7fb|38|F
+G|29b34be0f711|51bf7cea|18|5428ff75|54|F
+G|2c540f10d9d3|09f1753f|27|52eeeaf7|41|F
+G|3ea349f4a1d0|7188d0d0|8|bb5eb106|65|F
+G|298e68754b2e|561833e5|25|4adb148f|29|F
+G|9af6c2e51f61|3720bd45|67|179a82b6|35|F
+G|82ec4e841dbb|7ae4cfc2|52|83d5b723|28|F
+G|9ae4d33517bb|9201e0b1|49|5accade2|55|F
+G|9aadffe1ffad|61e648c1|16|9ef6ddba|46|F
+G|9a8ecdd4410b|6c973f1f|43|85b15933|34|F
+G|2980a1d71cf3|fffe1bd3|40|33698666|47|F
+G|55c75a01b472|437befd3|45|08ffebb8|60|F
+G|730989fbede0|ce788490|22|5351023e|37|F
+G|92db48cbe732|c5bfd0a5|28|372aa92e|27|F
+G|9237f69d09b0|cf302cba|51|5bc33aef|65|F
+G|55e4be9a6c08|9caa33e5||5aa1649f||M
+G|9ae57c1e5e39|4cdba2a9|45|2cbe7421|53|F
+G|90df2612653b|2cef3090|41|f29f18b8|60|F
+G|6b78c9847b24|a0623466|59|445c3420|57|F
+G|007a345a5ac6|8c78f1c3|47|445c3420|63|F
+G|f673a134fcfe|001393ea|24|7949104d|53|F
+G|55337108874a|715d688c|40|e53e917c|38|F
+G|4a92137fdc69|3ad71b3a|50|3c8d3bbe|47|F
+G|796557575873|cb1602f1|45|6bc87bec|40|F
+G|29155b67472c|e1fecb4d|20|334f2bb7|56|F
+G|f4a375439d67|0b27c013|19|e13b4f56|41|F
+G|f4df855c2f72|715d688c|36|629fea1d|60|F
+G|f52482cb1507|b5368a33|2|de413dd4|F|F
+G|921c0905e58b|d0cb5d07|30|e66503ab|66|F
+G|4ac93a071602|cd50b7d5|65|561df485|15|F
+G|29403a33919f|29232257|25|731ae8c9|52|F
+G|00647a52ab69|257d34de|59|eb9891a7|36|F
+G|29773d19b890|afe91e8d|19|c1fbfb8d|47|F
+G|df46719a5116|288d4cda|50|33698666|44|F
+G|79f034bbebb1|f88147c7|52|4857189a|62|F
+G|3e8e07cb2b45|7bad2a6f|38|1cdb7c94|59|F
+G|73d545f8da0c|c6ccda89|53|f423dd09|33|F
+G|7388bc5f75b0|0c9b88a5|73|83059ad9|19|F
+G|9a8c30d5159e|731ae8c9|42|bf989c19|30|F
+G|92288930204c|dae28d52|61|fa3c2f49|63|F
+G|90b0ef140bc9|aaf47641|F|cad40472|1|F
+G|925678d8cbfc|2f9d779a|26|c45343b8|55|F
+G|297f8927d6db|565a907e|33|912dd3ea|56|F
+G|737a0087705d|a1dd48c4|34|be659aa5|52|F
+G|902179ece752|314a23ff|44|f5a92668|52|F
+G|296e3cc4c20b|4fe7d2d4|50|c8567519|31|F
+G|3eea7e18701a|68a80fa7|48|6a3aac06|44|F
+G|d6ae2f59c46f|a1dd48c4|43|b77331da|37|F
+G|2c1630c7c202|f4cb84a3|25|acf88208|32|F
+G|2982f89e60e5|5840d99e|33|3de0639a|70|F
+G|9a1d8f31da3d|1e54cc6b|41|8530c815|36|F
+G|f6d337f121f2|edfaac0b|27|b53ed77b|65|F
+G|2cb150988061|8d12a56a|36|ee068281|64|F
+G|904741f90738|78b3b0c6|54|f52d232a|45|F
+G|f4616ee61cfd|57033f1b|53|f956b89b|28|F
+G|79c2fc75af33|b77331da|21|a9887370|76|F
+G|908acd3cb60d|eb9891a7|47|8954684f|58|F
+G|29e70785c3d2|e148873a|50|a32ceff1|44|F
+G|d6e45a967649|6d2d144e|33|bc0ed073|54|F
+G|29316aba4acb|36d002d1|57|d19d4a63|43|F
+G|79832e85df6b|00000000||f1ff28b5||M
+G|731f44d58bee|ac4d6a68|21|62d60a0e|39|F
+G|00a2ca5273f2|3fe3d3d0||c8215255||M
+G|82ef2dceae33|61b89839|63|d46425fe|23|F
+G|4a344c18a662|d94c0f1d|32|7c8a4a4f|46|F
+G|3ed061206e8d|9b0575d8||5848b61f||M
+G|29fbeb46f4e4|4b846568|41|5777d7b8|36|F
+G|2c66ce007b2d|84eecf69||562da961||?pregame
+C|0|129|3803cb61

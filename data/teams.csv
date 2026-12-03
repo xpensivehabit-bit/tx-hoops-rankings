@@ -115,7 +115,7 @@ d874e33f,Barbers Hill,boys,2026-11-29T21:55:15+00:00
 790979ae,Bartlett,girls boys,2026-11-29T21:53:01+00:00
 ead184de,Bartow,boys,2026-11-29T21:53:46+00:00
 a03335a4,Bastrop,boys girls,2026-11-29T15:52:32+00:00
-a9332364,Bay Area Christian,boys,2026-11-29T15:52:32+00:00
+a9332364,Bay Area Christian,boys girls,2026-11-29T15:52:32+00:00
 4857189a,Bay City,boys girls,2026-11-29T15:52:32+00:00
 3acd7115,Baytown Christian,girls,2026-11-29T23:56:53+00:00
 f57549e0,Beaumont United,boys girls,2026-11-29T15:52:32+00:00
@@ -183,7 +183,7 @@ fedfb430,Borger,boys girls,2026-11-29T15:52:32+00:00
 d0d412a5,Bowie,boys girls,2026-11-29T15:52:32+00:00
 719ad308,Boyd,boys girls,2026-11-29T15:52:32+00:00
 292e191e,Boys Ranch,girls,2026-11-29T23:21:36+00:00
-9ef6ddba,Bracken Christian,boys,2026-11-29T22:00:58+00:00
+9ef6ddba,Bracken Christian,boys girls,2026-11-29T22:00:58+00:00
 db2da669,Brackenridge,boys girls,2026-11-29T15:52:32+00:00
 28225880,Brackett,girls boys,2026-11-29T21:59:11+00:00
 1cc2d6e0,Brady,girls boys,2026-11-29T21:57:07+00:00
@@ -254,7 +254,7 @@ d145ac84,Calvary Baptist Academy,boys,2026-11-29T21:53:46+00:00
 3796b07e,Calvary Christian Academy,boys,2026-11-29T21:53:46+00:00
 73515a42,Calvary Way Academy,boys,2026-11-29T23:52:48+00:00
 d47f11ef,Calvert,girls,2026-11-29T23:25:54+00:00
-c8215255,Cambridge,boys,2026-11-29T22:07:32+00:00
+c8215255,Cambridge,boys girls,2026-11-29T22:07:32+00:00
 60473937,Campbell,girls,2026-11-29T21:57:07+00:00
 3c787125,Canadian,girls,2026-11-29T21:57:07+00:00
 19103445,Caney Creek,boys girls,2026-11-29T15:52:32+00:00
@@ -566,7 +566,7 @@ b27ae76c,Falls City,girls,2026-11-29T21:57:07+00:00
 54d402cb,Farwell,girls boys,2026-11-29T21:57:07+00:00
 562da961,Father Yermo,girls,2026-12-02T13:26:47+00:00
 3dc8a89d,Faustina Academy,girls,2026-11-29T23:25:54+00:00
-179a82b6,Fayetteville,boys,2026-11-29T23:50:19+00:00
+179a82b6,Fayetteville,boys girls,2026-11-29T23:50:19+00:00
 1039c12c,Fellowship Academy,boys,2026-11-29T23:23:51+00:00
 4ff90ff3,Felt/Yarbrough,boys,2026-11-29T23:55:03+00:00
 83059ad9,Ferris,boys girls,2026-11-29T15:52:32+00:00
@@ -579,7 +579,7 @@ aaf46c53,Florence,boys girls,2026-11-29T15:52:32+00:00
 41061aea,Flour Bluff,boys girls,2026-11-29T15:52:32+00:00
 bba7da7b,Flower Mound,girls,2026-11-29T23:21:36+00:00
 21763f59,Floydada,boys girls,2026-11-29T15:52:32+00:00
-9201e0b1,Follett,boys,2026-11-29T22:00:58+00:00
+9201e0b1,Follett,boys girls,2026-11-29T22:00:58+00:00
 85895d85,Ford,boys girls,2026-11-29T15:52:32+00:00
 9d6b7ffc,Forest Lake Academy,boys,2026-11-30T00:01:20+00:00
 675bd2c2,Forestburg,boys girls,2026-11-29T15:52:32+00:00
@@ -666,7 +666,7 @@ fdf9f6b0,Godley,boys girls,2026-11-29T15:52:32+00:00
 2ed1fb6f,Good Samaritan HomeSchool,girls,2026-11-29T21:57:07+00:00
 aa72e10f,Goodrich,boys girls,2026-11-29T15:52:32+00:00
 faf79315,Goodwell,girls boys,2026-11-29T21:59:11+00:00
-a1dd48c4,Goose Creek Memorial,boys,2026-11-29T21:53:46+00:00
+a1dd48c4,Goose Creek Memorial,boys girls,2026-11-29T21:53:46+00:00
 a4a20760,Gordon,girls,2026-11-29T21:57:07+00:00
 402bccac,Gorman,boys girls,2026-11-29T15:52:32+00:00
 7b29342d,Grace Academy,boys,2026-11-29T23:19:03+00:00
@@ -867,11 +867,11 @@ c7f86030,ILTWLO,boys,2026-11-29T23:23:51+00:00
 333ab33d,INWHS,boys,2026-11-29T23:19:44+00:00
 a9a16afa,Idabel,girls,2026-11-29T21:59:11+00:00
 cb1602f1,Idalou,boys girls,2026-11-29T15:52:32+00:00
-bee2fa8b,Idea Academy,girls,2026-11-29T23:21:36+00:00
+bee2fa8b,Idea Academy,girls boys,2026-11-29T23:21:36+00:00
 0b27c013,Idea Brownsville,boys,2026-11-30T00:05:12+00:00
 5a24d50b,Idea Ewing Halsell,girls,2026-11-30T11:44:30+00:00
 f61da986,Idea Pflugerville,boys,2026-11-29T23:19:03+00:00
-84eecf69,Immanuel Christian,boys,2026-11-29T23:55:03+00:00
+84eecf69,Immanuel Christian,boys girls,2026-11-29T23:55:03+00:00
 4b454b07,Incarnate Word,girls,2026-11-29T21:57:07+00:00
 0e64931a,Incarnate Word Academy,girls,2026-11-29T23:19:56+00:00
 8608a39c,Incarnate Word Academy,girls boys,2026-11-29T21:57:07+00:00
@@ -1162,7 +1162,7 @@ a0a0f450,Martins Mill,boys girls,2026-11-29T15:52:32+00:00
 823c9b40,Mason,girls,2026-11-29T23:22:41+00:00
 92fefd57,Matagorda,boys,2026-11-29T23:55:03+00:00
 d89980d7,Mathis,boys girls,2026-11-29T21:54:32+00:00
-4adb148f,Maud,boys,2026-11-29T22:00:58+00:00
+4adb148f,Maud,boys girls,2026-11-29T22:00:58+00:00
 a48a5647,May,boys girls,2026-11-29T15:52:32+00:00
 6f5880cb,Mayde Creek,boys,2026-11-29T15:52:32+00:00
 358cb3c5,Mayfield,girls boys,2026-11-29T21:53:01+00:00
@@ -1230,7 +1230,7 @@ c8567519,Mission Veterans Memorial,boys girls,2026-11-29T15:52:32+00:00
 41acd295,Molina,boys girls,2026-11-29T15:52:32+00:00
 7995b72f,Monahans,boys girls,2026-11-29T15:52:32+00:00
 805ea8bf,Monarch Academy,boys,2026-11-30T11:42:55+00:00
-ce788490,Monte Alto,boys,2026-11-29T21:53:46+00:00
+ce788490,Monte Alto,boys girls,2026-11-29T21:53:46+00:00
 eb0a7251,Monterey,boys girls,2026-11-29T15:52:32+00:00
 d60711a7,Montgomery,boys girls,2026-11-29T15:52:32+00:00
 658dab8d,Montwood,boys girls,2026-11-29T15:52:32+00:00
@@ -1605,7 +1605,7 @@ eeec62a6,Sandy Creek,girls,2026-11-29T21:53:01+00:00
 afd064a9,Santo,boys girls,2026-11-29T15:52:32+00:00
 bb57cf0a,Savio,boys,2026-11-29T23:20:12+00:00
 ef2e3181,Savoy,girls boys,2026-11-29T21:59:11+00:00
-47b461b3,Scarborough,girls,2026-11-29T23:49:06+00:00
+47b461b3,Scarborough,girls boys,2026-11-29T23:49:06+00:00
 41c331ca,Scenic Hills Christian Academy,boys,2026-12-02T03:20:11+00:00
 9ab1ec54,School of the Woods,boys,2026-11-29T23:19:44+00:00
 17b9da73,Schulenburg,boys girls,2026-11-29T15:52:32+00:00
@@ -1623,7 +1623,7 @@ ec178cdb,Seguin,boys girls,2026-11-29T15:52:32+00:00
 4a5796c8,Shadow Creek,girls boys,2026-11-29T21:53:01+00:00
 911e2af7,Shady Acres Christian,boys,2026-11-29T23:55:03+00:00
 a1f3294a,Shallowater,boys girls,2026-11-29T15:52:32+00:00
-e1eac7fb,Shamrock,boys,2026-11-29T22:00:58+00:00
+e1eac7fb,Shamrock,boys girls,2026-11-29T22:00:58+00:00
 746dda3f,Sharpstown,boys,2026-11-29T15:52:32+00:00
 aab923b5,Sharyland,girls boys,2026-11-29T21:54:02+00:00
 c12d56d0,Shelbyville,boys girls,2026-11-29T15:52:32+00:00
@@ -1824,7 +1824,7 @@ db3bf5da,Trinity Valley,girls boys,2026-11-29T21:59:11+00:00
 f4d5b89b,Tuloso-Midway,boys girls,2026-11-29T15:52:32+00:00
 362898a4,Turner,boys girls,2026-11-29T15:52:32+00:00
 a0ac44ab,Tyler,boys girls,2026-11-29T15:52:32+00:00
-b3a9e303,Tyler Classical Academy,boys,2026-12-01T13:04:03+00:00
+b3a9e303,Tyler Classical Academy,boys girls,2026-12-01T13:04:03+00:00
 b8973f6f,Tyler HEAT,boys girls,2026-11-29T15:52:32+00:00
 67e3cacb,Tyler Legacy,boys girls,2026-11-29T15:52:32+00:00
 84e90bfc,Tyler Street Christian Academy,boys,2026-11-29T23:52:48+00:00
@@ -1885,7 +1885,7 @@ b2fbb269,Victory Baptist Academy,boys,2026-11-29T23:19:44+00:00
 6c332af2,Victory Christian Academy,girls,2026-11-30T11:44:30+00:00
 6128279b,Vidor,boys girls,2026-11-29T15:52:32+00:00
 33e7d954,Village,boys girls,2026-11-29T15:52:32+00:00
-de413dd4,Village Tech,boys,2026-11-29T15:52:32+00:00
+de413dd4,Village Tech,boys girls,2026-11-29T15:52:32+00:00
 574323d2,Vista Ridge,girls boys,2026-11-29T21:57:07+00:00
 68dce4da,WFFA,girls,2026-11-29T23:23:18+00:00
 dc99a26c,WINGS Homeschool Athletics,girls boys,2026-11-29T21:59:11+00:00
@@ -1958,7 +1958,7 @@ c45e2811,Wichita Christian,boys,2026-11-29T23:19:44+00:00
 b0f90f1b,Wildfire HSA,boys,2026-11-29T23:19:03+00:00
 c45dad56,Wildorado,boys,2026-11-29T15:52:32+00:00
 229668b6,Williams Prep,boys,2026-11-29T23:23:51+00:00
-be659aa5,Willis,boys,2026-11-29T15:52:32+00:00
+be659aa5,Willis,boys girls,2026-11-29T15:52:32+00:00
 3e4f3d68,Wills Point,boys girls,2026-11-29T15:52:32+00:00
 480a3ca5,Wilmer-Hutchins,boys,2026-11-29T21:53:46+00:00
 36c0cace,Wilson,boys girls,2026-11-29T15:52:32+00:00
@@ -1976,7 +1976,7 @@ f6b7b43f,Wisdom,girls,2026-11-29T23:26:18+00:00
 c45a8e96,Woden,girls,2026-11-29T23:19:15+00:00
 1aa55529,Wolfe City,boys girls,2026-11-29T15:52:32+00:00
 66a836d5,Woodsboro,girls boys,2026-11-29T21:59:11+00:00
-ead963ab,Woodson,girls,2026-11-29T21:59:11+00:00
+ead963ab,Woodson,girls boys,2026-11-29T21:59:11+00:00
 c3a36505,Woodville,boys girls,2026-11-29T15:52:32+00:00
 006a5c99,Word of God Academy,boys,2026-12-02T03:41:41+00:00
 430b5b93,Wortham,boys girls,2026-11-29T15:52:32+00:00
@@ -1985,7 +1985,7 @@ c3a36505,Woodville,boys girls,2026-11-29T15:52:32+00:00
 11973648,Wylie,boys,2026-11-29T15:52:32+00:00
 e4827d31,Wylie,boys girls,2026-11-29T15:52:32+00:00
 33e62773,Wylie East,boys,2026-11-29T21:55:15+00:00
-3fe3d3d0,Wylie Prep Academy,boys,2026-11-30T00:01:20+00:00
+3fe3d3d0,Wylie Prep Academy,boys girls,2026-11-30T00:01:20+00:00
 5437577b,XDOT Academy,girls boys,2026-11-29T21:59:11+00:00
 5e83544f,YES Prep Fifth Ward,boys,2026-11-30T00:01:20+00:00
 6fce2ed8,YES Prep Northside,boys,2026-11-29T23:30:21+00:00
