@@ -40,15 +40,19 @@ capturing right now and will publish itself).
    (it installs `window.__vype`). It returns `ready|STATE|<last_ack>|...`.
 3. **Plan.** `python3 capture/plan.py data/master_games.sqlite <last_ack>`
    - First line `SYNC|reset`: run `__vype.reset()` in the tab before anything else (the browser remembers
-     a batch the database never received). Then, instead of re-sending whole days, **seed** each job's date
-     before its extract, in this order (keys only ever come from `seed.py`, never typed by hand):
+     a batch the database never received).
+   - **Seed every job, every run** (whatever the first line says): the browser's memory of what it sent lives in
+     MaxPreps' site storage, which the built-in browser clears between sessions (12/02: found empty twice), and a
+     run must not depend on it. The database is the record. Before each job's extract, in this order (keys only
+     ever come from `seed.py`, never typed by hand):
      1. `python3 capture/seed.py data/master_games.sqlite <date> <gender>` → the database's fingerprint (b256).
      2. `await __vype.seed({date, gender, b256: '<that output>'})` → `SEED|date|gender|pageGames|matched|groups`.
      3. If `groups` is not empty: `python3 capture/seed.py data/master_games.sqlite <date> <gender> --keys <groups>`
         → a JSON list; pass it as `__vype.seedKeys({date, gender, keys: <list>})` → `SEEDKEYS|...`.
         (A long list can be joined into one string and split in the call with `.match(/.{12}/g)`.)
-     4. Then the job's `extract` (delta) as below, within 5 minutes so it reuses the day `seed` loaded.
-     Only the groups that differ from the database are sent, and games gone from MaxPreps come back as `R|`.
+     4. Then the job's `extract` as below, within 5 minutes so it reuses the day `seed` loaded.
+     Only the groups that differ from the database are sent, and games gone from MaxPreps come back as `R|`
+     (normal days only). On a busy day start `seed` with `__vype.start('seed', {...})` and read `__vype.result()`.
    - Each following line is a job: `<date> <gender> <delta|full> <reason>`, in the order to do them.
 4. **For each job, in order:**
    1. `await __vype.extract({date: '<date>', gender: '<gender>', full: <true if full>})` → a header line
