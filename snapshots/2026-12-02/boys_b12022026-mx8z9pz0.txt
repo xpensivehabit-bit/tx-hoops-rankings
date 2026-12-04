@@ -1,0 +1,11 @@
+H|b12022026-mx8z9pz0|12/02/2026|boys|19|19|8|0|1|delta|9327f9b0|slices=0
+G|11854044e9d3|28399bff|60|e3d5d500|26|F
+G|dae1d9f3236b|2080a19f|20|562da961|61|F
+G|613b6aa1fb8a|9aec9c81|73|b070e868|60|F
+G|e93690ac3dea|19f27531|65|229668b6|19|F
+G|f16b02ab382e|23bae8a4|53|4e277736|39|F
+G|7c4792fd9921|u:South Texas Christian Academy|24|u:Presbyterian Pan American|32|F
+U|7c4792fd9921|9f28ca8b,cef48044
+G|8b9c1056184e|05364ca0|72|3a0d0145|53|F
+G|c20ce96c9a10|23bae8a4|9|192d9b46|69|F
+C|0|9|443dff4a
