@@ -32,7 +32,7 @@ h1,h2,.num{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;lette
 .fld{display:grid;gap:3px}.fld span{font-size:13px;color:var(--mute);font-weight:600}
 input,select{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
 select{padding-right:32px}
-#q{width:min(240px,100%)}
+#q{width:240px;max-width:100%}
 .how{margin-left:auto;font:600 15px Inter,sans-serif;color:var(--ink);background:var(--card);border:0;border-radius:999px;padding:12px 18px;cursor:pointer;min-height:44px}
 .how[aria-pressed=true]{background:var(--red);color:#fff}
 select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
@@ -90,6 +90,7 @@ footer{color:var(--mute);font-size:13px}
  </select></label>
  <label class="fld" id="mf"><span>Metro</span><select id="sm"><option value="">All of Texas</option><option value="houston">Houston</option><option value="dfw">DFW</option><option value="austin">Austin</option><option value="sanantonio">San Antonio</option><optgroup label="Other metros"><option value="abilene">Abilene</option><option value="amarillo">Amarillo</option><option value="beaumont">Beaumont</option><option value="corpuschristi">Corpus Christi</option><option value="elpaso">El Paso</option><option value="harlingen">Harlingen</option><option value="laredo">Laredo</option><option value="lubbock">Lubbock</option><option value="odessa">Odessa</option><option value="sanangelo">San Angelo</option><option value="tyler">Tyler</option><option value="victoria">Victoria</option><option value="waco">Waco</option><option value="wichitafalls">Wichita Falls</option></optgroup></select></label>
  <label class="fld"><span>Search for a team</span><input id="q" type="search" placeholder="Team or city"></label>
+ <label class="fld" id="df" style="display:none"><span>District</span><select id="sd"></select></label>
  <button class="how" id="how" aria-pressed="false">How it works</button>
 </div></div>
 <main class="band"><div class="wrap" id="view"><p class="empty">Loading…</p></div></main>
@@ -176,6 +177,10 @@ function listFor(D){
 function setControls(all){
   $('sg').value=S.g;$('sv').value=S.v==='about'?S.last:S.v;$('sm').value=S.m;if($('q').value!==S.q)$('q').value=S.q;
   $('how').setAttribute('aria-pressed',String(S.v==='about'));
+  // District: only when a UIL class is picked; lists the districts among the teams shown (after the metro)
+  const showD=isUIL(S.v);$('df').style.display=showD?'':'none';
+  if(showD){const ds=[...new Set(all.map(t=>t.district).filter(Boolean))].sort((a,b)=>parseInt(a)-parseInt(b)||a.localeCompare(b));
+    $('sd').innerHTML=[['','All districts'],...ds.map(d=>[d,d])].map(([k,l])=>`<option value="${esc(k)}">${esc(l)}</option>`).join('');$('sd').value=ds.includes(S.f1)?S.f1:''}
   for(const id of ['q','mf'])$(id).closest('.fld').style.display=S.v==='about'?'none':'';
 }
 function applyF(rows){
@@ -280,6 +285,7 @@ $('bk').onclick=hide;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();const pd=e.target.closest&&e.target.closest('.pod[data-k]');if(pd&&(e.key==='Enter'||e.key===' ')&&!e.target.closest('a.mp')){e.preventDefault();openTeam(pd.dataset.k)}});
 $('sg').onchange=()=>go($('sg').value,S.v,S.m);
 $('sv').onchange=()=>go(S.g,$('sv').value,S.m);
+$('sd').onchange=()=>{S.f1=$('sd').value;S.n=50;render()};
 $('sm').onchange=()=>go(S.g,S.v==='about'?S.last:S.v,$('sm').value);
 $('q').oninput=()=>{S.q=$('q').value;S.n=50;render()};
 $('how').onclick=()=>go(S.g,S.v==='about'?S.last:'about',S.m);
