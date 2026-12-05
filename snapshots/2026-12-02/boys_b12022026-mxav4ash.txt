@@ -1,0 +1,3 @@
+H|b12022026-mxav4ash|12/02/2026|boys|19|19|1|0|1|delta|9327f9b0|slices=0
+G|be08d9a0b468|e117ce43|59|7ce78471|31|F
+C|0|1|d349e9ca

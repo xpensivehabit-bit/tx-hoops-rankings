@@ -1,0 +1,8 @@
+H|b11242026-mxavjeek|11/24/2026|boys|474|474|5|0|1|delta|32e3adee|slices=0
+G|deaa1666dce3|fea8d21f|73|110b97ab|47|F
+G|de117bfd99a5|629fea1d|54|d5f522b2|58|F
+G|ded5b81b9a22|b3d530ff|87|53e9b6fe|64|F
+G|de10bdfe6e5c|e8e31b3e|51|ecec0419|47|F
+G|debf4be69c68|63db2671|72|4b415aa7|39|F
+R|de2ce62a6db8
+C|0|6|88d07cea
