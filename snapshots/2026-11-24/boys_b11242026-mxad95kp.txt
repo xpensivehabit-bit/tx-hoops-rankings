@@ -1,0 +1,18 @@
+H|b11242026-mxad95kp|11/24/2026|boys|475|475|15|0|1|delta|94dff8de|slices=0
+G|deaa1666dce3|fea8d21f|73|110b97ab|47|F
+G|f1a8ff926f10|4fc9dcd1|26|9784664b|52|F
+G|de117bfd99a5|629fea1d|54|d5f522b2|58|F
+G|71bdf490bcb2|caa25f3b|46|b7b7af93|74|F
+G|f116d8e256d1|f8979a1a|57|df290f56|48|F
+G|baa2fc56a853|90b59be3|66|3a0687f6|48|F
+G|b898b400d18e|2f197e09|56|786208bd|42|F
+G|ba8fa79c0c5a|155dc05e|51|d978f4b8|55|F
+G|b8eb620abb59|a32ceff1|35|33e7d954|50|F
+G|71fdd8fe6420|u:Calvary Way Academy|66|u:Torchlight Prep Academy|60|F
+U|71fdd8fe6420|69ef0bea,73515a42
+G|de2ce62a6db8|672d137c|F|4cabb235|1|F
+G|ded5b81b9a22|b3d530ff|87|53e9b6fe|64|F
+G|de10bdfe6e5c|e8e31b3e|51|ecec0419|47|F
+G|710e7eb6a7f0|4eb51011|37|96fd1b05|92|F
+G|debf4be69c68|63db2671|72|4b415aa7|39|F
+C|0|16|bdd5bfd5
