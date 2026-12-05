@@ -18,7 +18,10 @@ import metros  # noqa: E402
 
 UIL = ['6A', '5A', '4A', '3A', '2A', '1A']
 TEAM_COLS = ['key', 'name', 'city', 'class', 'district', 'region', 'metro', 'county', 'rank_state', 'rank_class',
-             'rank_metro', 'rating', 'sos', 'wins', 'losses', 'avg_margin', 'last5', 'prev_state', 'week_state', 'mp']
+             'rank_metro', 'rating', 'sos', 'wins', 'losses', 'avg_margin', 'last5', 'prev_state', 'week_state', 'mp',
+             'drivers']
+# drivers: the team panel's "What's driving the rating", from data/drivers_<gender>.json (ratings/model.py):
+# up to 3 [row in games_<gender>.json, expected margin for this team, impact on its rating in points]
 HIST_DAYS = 21      # rank history kept per gender (data/rank_history_<gender>.csv)
 HIST_COLS = ['date', 'team_key', 'rank_state', 'rank_class', 'rank_metro']
 GAME_COLS = ['date', 'k1', 't1', 's1', 'k2', 't2', 's2', 'status']
@@ -46,16 +49,28 @@ def tabc_asof():
     return out, d[-1].name
 
 
-def games_for(gender):
+def games_for(gender, keys=None):
     rows = []
     p = ROOT / f'data/games_{gender}.csv'
     for r in csv.DictReader(open(p, encoding='utf-8')):
         if r.get('removed') == '1':
             continue
         rows.append([r['game_date'], r['team1_key'], r['team1'], num(r['team1_score'], int), r['team2_key'], r['team2'],
-                     num(r['team2_score'], int), r['status']])
+                     num(r['team2_score'], int), r['status'], r['game_key']])
     rows.sort(key=lambda g: (g[0], g[1]))
-    return rows
+    if keys is not None:   # game key -> row number in games_<gender>.json
+        keys.update({g[8]: i for i, g in enumerate(rows)})
+    return [g[:8] for g in rows]
+
+
+def drivers_for(gender, gidx):
+    """{team_key: [[game row, expected margin, impact], ...]} for the page; [] where there is nothing to show."""
+    p = ROOT / f'data/drivers_{gender}.json'
+    if not p.exists():
+        return {}
+    teams = json.loads(p.read_text(encoding='utf-8')).get('teams', {})
+    return {t: [[gidx[d['key']], round(d['expected']), round(d['impact'], 1)] for d in v if d['key'] in gidx]
+            for t, v in teams.items()}
 
 
 def last5(games):
@@ -123,7 +138,9 @@ def maxpreps_paths():
 
 
 def build(gender):
-    games = games_for(gender)
+    gidx = {}
+    games = games_for(gender, gidx)
+    drv = drivers_for(gender, gidx)
     mp = maxpreps_paths()
     l5 = last5(games)
     teams = []
@@ -142,7 +159,8 @@ def build(gender):
     wk = (datetime.date.fromisoformat(t) - datetime.timedelta(days=7)).isoformat()
     week_d = max((d for d in dates if d <= wk), default='')
     for x in teams:
-        x += [hist[prev_d].get(x[0]) if prev_d else None, hist[week_d].get(x[0]) if week_d else None, mp.get(x[0], '')]
+        x += [hist[prev_d].get(x[0]) if prev_d else None, hist[week_d].get(x[0]) if week_d else None, mp.get(x[0], ''),
+              drv.get(x[0], [])]
     decided = [g for g in games if g[7] == 'F' and g[3] is not None]
     info = {'gender': gender, 'teams_ranked': len(teams), 'games': len(decided),
             'games_no_score': sum(1 for g in games if g[7] != 'F'),

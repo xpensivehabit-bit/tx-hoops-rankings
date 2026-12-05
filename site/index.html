@@ -64,6 +64,11 @@ td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 .stats div{background:var(--card);border-radius:10px;padding:10px}.stats .num{font-size:28px;line-height:1;display:block}.stats small{color:var(--mute);font-size:13px}
 .res-w{color:var(--win);font-weight:600}.res-l{color:var(--loss);font-weight:600}
 .nc{color:var(--mute);font-size:12px;display:block}
+.why{margin-top:24px;background:var(--card);border-radius:14px;padding:16px 18px}.why h3{margin:0 0 10px;font-size:18px}
+.why ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}.fx{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;align-items:start}
+.fx b{font-weight:600;display:block;line-height:1.3}.fx small{display:block;color:var(--mute);font-size:13px;line-height:1.4;margin-top:2px}
+.imp{display:grid;justify-items:center;border-radius:10px;padding:6px 4px;background:var(--bg)}.imp .num{font-size:24px;line-height:1}.imp small{font-size:11px;margin:0}
+.imp.up .num{color:light-dark(#1A7A3C,#4cc47a)}.imp.dn .num{color:var(--red-ink)}.why .fine{margin:12px 0 0;font-size:12.5px;color:var(--mute)}
 a.op{color:inherit;text-decoration:underline;text-decoration-color:var(--line)}
 footer{color:var(--mute);font-size:13px}
 .show-s{display:none}
@@ -225,6 +230,7 @@ function aboutView(){
   <li>Every team starts near its class average, and that pull fades after about ${esc(m.prior_games??'')} games.</li>
   <li>Only games between two Texas schools count toward ratings. Games against out-of-state teams and non-varsity opponents are left out. Records still include every game.</li></ul>
   <p><b>SOS</b> is the average rating of a team's Texas opponents. <b>Margin</b> is its average scoring margin in those games. <b>Last 5</b> runs oldest to newest, with green for wins.</p>
+  <p><b>What's driving the rating</b>, at the bottom of a team's panel, lists the three games that move its rating the most, up or down. Each number is exactly how much the rating would change if that one game were taken out and everything recalculated, so a win that was much closer than expected can count against a team.</p>
   <h3>How well it predicts</h3>
   <p>Each day's games from ${esc(day(bt.boys?.from||''))} on were predicted using only the games played before that day.</p>
   <div class="scroll"><table><thead><tr><th></th><th class="r">Games</th><th class="r">Our ratings</th><th class="r">Class average only</th><th class="r">Home team wins</th></tr></thead><tbody>${btRow('boys')}${btRow('girls')}</tbody></table></div></div>`;
@@ -244,13 +250,30 @@ async function openTeam(k){
   p.innerHTML=`<button class="x" id="xb">Close</button><h2 id="dt">${nameH(t)}</h2><div style="color:var(--mute)">${esc(t.city)} · ${esc(t.class)}${t.district?' · District '+esc(t.district):''}${t.metro?' · '+esc(t.metro):''}</div>
   <div class="stats"><div><span class="num">${t.wins}-${t.losses}</span><small>Record</small></div><div><span class="num">${t.rating.toFixed(1)}</span><small>Rating</small></div><div><span class="num">${t.rank_cls}</span><small>In ${esc(t.cgrp)}</small></div><div><span class="num">${t.rank_state}</span><small>Statewide</small></div></div>
   <p>${t.rank_metro?`#${t.rank_metro} in ${esc((METRO_BY_KEY[t.metro]||[0,0,0,t.metro])[3])} · `:''}${t.rank_dist?`#${t.rank_dist} in District ${esc(t.district)} · `:''}SOS ${fmt1(t.sos)} · margin ${fmt1(t.avg_margin)}</p>
-  <h3 style="margin:22px 0 6px">Games</h3><div id="glog"><p class="empty">Loading games…</p></div>`;
+  <h3 style="margin:22px 0 6px">Games</h3><div id="glog"><p class="empty">Loading games…</p></div><div id="gwhy"></div>`;
   show();
-  const G=(await games(S.g)).filter(x=>x[1]===k||x[4]===k).sort((a,b)=>a[0]<b[0]?1:-1);
+  const GA=await games(S.g),G=GA.filter(x=>x[1]===k||x[4]===k).sort((a,b)=>a[0]<b[0]?1:-1);
   const rowH=x=>{const home=x[4]===k,[ok,on,ms,os]=home?[x[1],x[2],x[6],x[3]]:[x[4],x[5],x[3],x[6]],o=D.byKey[ok];
     const res=x[7]==='F'&&ms!=null&&os!=null?`<span class="${ms>os?'res-w':'res-l'}">${ms>os?'W':ms<os?'L':'T'} ${ms}-${os}</span>`:'<span style="color:var(--mute)">No score posted</span>';
     return `<tr><td>${esc(day(x[0]))}</td><td>${home?'vs':'at'} ${o?`<a class="op" href="#" data-k="${esc(ok)}">${esc(on)}</a> <small style="color:var(--mute)">#${o.rank_state}</small>`:`${esc(on||'Unknown opponent')}<span class="nc">Not counted in the rating</span>`}</td><td class="r">${res}</td></tr>`};
   $('glog').innerHTML=G.length?`<table><thead><tr><th>Date</th><th>Opponent</th><th class="r">Result</th></tr></thead><tbody>${G.map(rowH).join('')}</tbody></table><p style="color:var(--mute);font-size:13px">"vs" is the team MaxPreps lists as home; neutral sites aren't marked. # is the opponent's statewide rank.</p>`:'<p class="empty">No games found.</p>';
+  $('gwhy').innerHTML=whyH(t,D,GA);
+}
+// "What's driving the rating": the three games that move this team's rating most (ratings/model.py drivers()).
+// Each driver is [row in the games file, expected margin for this team, impact in rating points].
+function whyH(t,D,GA){
+  const dr=(t.drivers||[]).filter(d=>GA[d[0]]);if(!dr.length)return '';
+  const M=(S.meta&&S.meta.model)||{},cap=M.cap||30,hl=M.half_life||31,rd=D.info&&D.info.rank_date;
+  const li=dr.map(([gi,exp,imp])=>{
+    const x=GA[gi],home=x[4]===t.key,[ok,on,ms,os]=home?[x[1],x[2],x[6],x[3]]:[x[4],x[5],x[3],x[6]],o=D.byKey[ok],m=ms-os,wh=home?'vs':'at';
+    const opp=o?'#'+o.rank_state+' '+o.name:(on||'');
+    const head=m>0?(m<exp-3?`Won by only ${m} ${wh} ${opp}`:`Won by ${m} ${wh} ${opp}`):m<0?`Lost by ${-m} ${wh} ${opp}`:`Tied ${wh} ${opp}`;
+    const bits=[day(x[0]),exp>=1?`Expected to win by about ${exp}`:exp<=-1?`Expected to lose by about ${-exp}`:'Expected to be a toss-up'];
+    if(Math.abs(m)>cap)bits.push(`counts as ${cap} (the margin cap)`);
+    if(rd){const w=Math.pow(.5,Math.max(0,(Date.parse(rd)-Date.parse(x[0]))/864e5)/hl);if(w>=.9)bits.push('recent, so near full weight');else if(w<.7)bits.push('older, so it counts a bit less')}
+    return `<li class="fx"><span class="imp ${imp>=0?'up':'dn'}"><b class="num">${imp>=0?'+':'−'}${Math.abs(imp).toFixed(1)}</b><small>pts</small></span><div><b>${esc(head)}</b><small>${esc(bits.join(' · '))}</small></div></li>`;
+  }).join('');
+  return `<section class="why"><h3>What's driving the rating</h3><ol>${li}</ol><p class="fine">Each number is how much this one game moves the ${t.rating.toFixed(1)} rating: take the game out and the rating changes by that much. Ranked by size, up or down.</p></section>`;
 }
 function show(){const d=$('drawer');d.classList.add('open');d.setAttribute('aria-hidden','false');$('xb').onclick=hide;$('xb').focus()}
 function hide(){const d=$('drawer');d.classList.remove('open');d.setAttribute('aria-hidden','true')}

@@ -16,7 +16,7 @@ a true home edge). Ratings are in points against an average team.
 Usage:
   python3 ratings/model.py boys [--asof 2026-11-29]     -> data/ratings_boys.csv
 """
-import argparse, csv, datetime, math, pathlib, sqlite3, collections
+import argparse, csv, datetime, json, math, pathlib, sqlite3, collections
 import numpy as np
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -68,8 +68,9 @@ def group_of(key, schools, gender):
     return c
 
 
-def fit(games, schools, gender, asof, cap=25.0, half_life=60.0, prior_games=3.0, class_prior_games=15.0, **_):
-    """Weighted least squares with a class-mean prior. Returns (ratings dict, home edge, residual sd, class means)."""
+def fit(games, schools, gender, asof, cap=25.0, half_life=60.0, prior_games=3.0, class_prior_games=15.0, _system=None, **_):
+    """Weighted least squares with a class-mean prior. Returns (ratings dict, home edge, residual sd, class means).
+    Pass a dict as _system to get the fitted normal equations back (used by drivers())."""
     teams = sorted({g['t1'] for g in games} | {g['t2'] for g in games})
     idx = {t: i for i, t in enumerate(teams)}
     groups = sorted({group_of(t, schools, gender) for t in teams})
@@ -105,7 +106,40 @@ def fit(games, schools, gender, asof, cap=25.0, half_life=60.0, prior_games=3.0,
     gmeans = {g: float(gm[j] - shift) for g, j in gidx.items()}
     res = [max(-cap, min(cap, g['s2'] - g['s1'])) - (ratings[g['t2']] - ratings[g['t1']] + h) for g in games]
     sd = float(np.sqrt(np.mean(np.square(res)))) if res else 12.0
+    if _system is not None:
+        _system.update(A=A, sol=sol, idx=idx, tx=tx, P=P, asof=asof_d, cap=cap, half_life=half_life)
     return ratings, float(h), sd, gmeans
+
+
+def drivers(games, schools, gender, asof, top=3, **params):
+    """Each team's `top` games that move its rating most, up or down.
+
+    impact = the team's rating minus what it would be if that one game were left out and everything refitted.
+    Removing one game is a rank-one change to the normal equations, so every game's exact leave-one-out effect
+    comes from one matrix inverse (Sherman-Morrison) instead of a refit per game. Ratings are re-centred on
+    the Texas average after each fit, so the shift of that average is taken out too, as in fit().
+    Returns {team_key: [{key, date, opp, home, ms, os, expected, weight, impact}, ...]} sorted by |impact|."""
+    sysd = {}
+    ratings, h, _, _ = fit(games, schools, gender, asof, _system=sysd, **params)
+    A, sol, idx, tx, P = sysd['A'], sysd['sol'], sysd['idx'], sysd['tx'], sysd['P']
+    Ainv = np.linalg.inv(A)
+    mbar = Ainv[tx].mean(axis=0) if tx else np.zeros(P)   # mean over Texas teams of A^-1 rows: shift of the average
+    out = collections.defaultdict(list)
+    for g in games:
+        i1, i2 = idx[g['t1']], idx[g['t2']]
+        days = (sysd['asof'] - datetime.date.fromisoformat(g['date'])).days
+        w = 0.5 ** (max(days, 0) / sysd['half_life'])
+        y = max(-sysd['cap'], min(sysd['cap'], g['s2'] - g['s1']))
+        u = Ainv[:, i2] - Ainv[:, i1] + Ainv[:, P - 1]
+        c = u[i2] - u[i1] + u[P - 1]
+        k = w * (sol[i2] - sol[i1] + sol[P - 1] - y) / (1.0 - w * c)   # sol_without_game = sol + k * u
+        dshift = k * (mbar[i2] - mbar[i1] + mbar[P - 1])
+        for me, opp, i, home, ms, os in ((g['t1'], g['t2'], i1, False, g['s1'], g['s2']),
+                                         (g['t2'], g['t1'], i2, True, g['s2'], g['s1'])):
+            out[me].append({'key': g['key'], 'date': g['date'], 'opp': opp, 'home': home, 'ms': ms, 'os': os,
+                            'expected': round(ratings[me] - ratings[opp] + (h if home else -h), 1),
+                            'weight': round(w, 3), 'impact': round(-(k * u[i] - dshift), 2)})
+    return {t: sorted(v, key=lambda d: -abs(d['impact']))[:top] for t, v in out.items()}
 
 
 def predict(ratings, h, t1, t2, default=0.0):
@@ -174,6 +208,15 @@ def main():
             'rating', 'sos', 'wins', 'losses', 'games', 'avg_margin', 'team_key']
     with open(out, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore'); w.writeheader(); w.writerows(rows)
+    # the top 3 games moving each ranked team's rating, for the team panel's "What's driving the rating"
+    asof = meta.get('asof') or datetime.date.today().isoformat()
+    schools = load_schools()
+    tx_games = texas_only(load_games(a.gender, before=(datetime.date.fromisoformat(asof) + datetime.timedelta(days=1)).isoformat()), schools)
+    drv = drivers(tx_games, schools, a.gender, asof, **{**DEFAULTS, **params}) if tx_games else {}
+    ranked = {r['team_key'] for r in rows}
+    (ROOT / f'data/drivers_{a.gender}.json').write_text(
+        json.dumps({'asof': asof, 'teams': {t: v for t, v in sorted(drv.items()) if t in ranked}}, separators=(',', ':')),
+        encoding='utf-8')
     print({k: v for k, v in meta.items() if k != 'class_means'})
     print('class means:', meta.get('class_means'))
     for r in rows[:15]:
