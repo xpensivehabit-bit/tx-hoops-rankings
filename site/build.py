@@ -19,11 +19,16 @@ import metros  # noqa: E402
 UIL = ['6A', '5A', '4A', '3A', '2A', '1A']
 TEAM_COLS = ['key', 'name', 'city', 'class', 'district', 'region', 'metro', 'county', 'rank_state', 'rank_class',
              'rank_metro', 'rating', 'sos', 'wins', 'losses', 'avg_margin', 'last5', 'prev_state', 'week_state', 'mp',
-             'drivers']
+             'drivers', 'rank_cm', 'rank_dist', 'prev_class', 'prev_metro', 'prev_cm', 'prev_dist', 'h2h']
 # drivers: the team panel's "What's driving the rating", from data/drivers_<gender>.json (ratings/model.py):
 # up to 3 [row in games_<gender>.json, expected margin for this team, impact on its rating in points]
+# Ranks are list positions after the head-to-head rule (model.H2H, applied by h2h_order): rank_state statewide,
+# rank_class within the team's UIL class or among all private schools, rank_metro within its metro, rank_cm within
+# its class (or private schools) in its metro, rank_dist within its district. prev_* are those positions at the
+# last update (None until that day was built with them). h2h: the lists where the rule moved this team up, as
+# [list ('s','c','m','cm','d'), team it moved above, [teams it passed], game row, expected margin, impact].
 HIST_DAYS = 21      # rank history kept per gender (data/rank_history_<gender>.csv)
-HIST_COLS = ['date', 'team_key', 'rank_state', 'rank_class', 'rank_metro']
+HIST_COLS = ['date', 'team_key', 'rank_state', 'rank_class', 'rank_metro', 'pos_class', 'pos_metro', 'pos_cm', 'pos_dist']
 GAME_COLS = ['date', 'k1', 't1', 's1', 'k2', 't2', 's2', 'status']
 
 
@@ -63,6 +68,15 @@ def games_for(gender, keys=None):
     return [g[:8] for g in rows]
 
 
+def h2h_beats(gender):
+    """{team: {opponent: (game key, expected, impact)}}: close-rated teams each team holds a winning record over."""
+    p = ROOT / f'data/drivers_{gender}.json'
+    if not p.exists():
+        return {}
+    b = json.loads(p.read_text(encoding='utf-8')).get('beats', {})
+    return {t: {o: (k, e, i) for o, k, e, i in v} for t, v in b.items()}
+
+
 def drivers_for(gender, gidx):
     """{team_key: [[game row, expected margin, impact], ...]} for the page; [] where there is nothing to show."""
     p = ROOT / f'data/drivers_{gender}.json'
@@ -92,6 +106,31 @@ def today_ct():
         return (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=6)).date()
 
 
+def h2h_order(order, beats, points, spots):
+    """The head-to-head rule on one list (teams in rating order). Going down the list, a team moves above the team
+    1..`spots` places above it if it holds a winning record over that team, the two are within `points` rating
+    points, and no team in between beat it; the teams it passes each drop one place. A team moves up at most once.
+    Returns (new order, [(mover, team moved above, [teams passed]), ...])."""
+    o = list(order); moved = set(); moves = []
+    i = 0
+    while i < len(o):
+        a = o[i]
+        for d in range(1, spots + 1):
+            j = i + d
+            if j >= len(o):
+                break
+            b = o[j]
+            if b['key'] in moved or a['rating'] - b['rating'] > points:
+                continue
+            mids = o[i + 1:j]
+            if beats(b['key'], a['key']) and not any(beats(m['key'], b['key']) for m in mids):
+                o.pop(j); o.insert(i, b); moved.add(b['key'])
+                moves.append((b['key'], a['key'], [m['key'] for m in mids]))
+                break
+        i += 1
+    return o, moves
+
+
 def rank_history(gender, current):
     """Save today's ranks and return {date: {team_key: rank_state}} for the kept days.
 
@@ -109,16 +148,16 @@ def rank_history(gender, current):
             rows += [{'date': d, 'team_key': r['team_key'], 'rank_state': r['rank_state'], 'rank_class': r['rank_class'],
                       'rank_metro': r['rank_metro']} for r in snap]
     t = today.isoformat()
-    rows = [r for r in rows if r['date'] != t] + [{'date': t, 'team_key': k, 'rank_state': rs, 'rank_class': rc,
-                                                    'rank_metro': rm if rm is not None else ''} for k, rs, rc, rm in current]
+    rows = [r for r in rows if r['date'] != t] + [{'date': t, **{k: ('' if v is None else v) for k, v in c.items()}}
+                                                   for c in current]
     cut = (today - datetime.timedelta(days=HIST_DAYS)).isoformat()
     rows = sorted((r for r in rows if r['date'] >= cut), key=lambda r: (r['date'], int(r['rank_state'])))
     with open(p, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=HIST_COLS, extrasaction='ignore'); w.writeheader(); w.writerows(rows)
-    by = collections.defaultdict(dict)
+    by, full = collections.defaultdict(dict), collections.defaultdict(dict)
     for r in rows:
-        by[r['date']][r['team_key']] = int(r['rank_state'])
-    return by, t
+        by[r['date']][r['team_key']] = int(r['rank_state']); full[r['date']][r['team_key']] = r
+    return by, full, t
 
 
 def maxpreps_paths():
@@ -152,15 +191,43 @@ def build(gender):
                       num(r['avg_margin']), l5.get(k, '')])
     # movement: each team's statewide rank at the last update (the newest earlier snapshot) and 7 days ago.
     # The page turns these into class / metro / private positions by ordering the teams it shows.
-    hist, t = rank_history(gender, [(x[0], x[8], x[9], x[10]) for x in teams])
+    # head-to-head rule (model.H2H) on every list the page shows; ratings stay as they are
+    pts, spots = model.H2H['points'], model.H2H['spots']
+    beat = h2h_beats(gender)
+    beats = lambda a, b: b in beat.get(a, {})
+    T = [{'key': x[0], 'rating': x[11], 'cgrp': x[3] if x[3] in UIL else 'Private schools', 'metro': x[6],
+          'district': x[4]} for x in teams]
+    pos = collections.defaultdict(dict); moves = collections.defaultdict(list)
+    groups = collections.defaultdict(list)
+    for t_ in T:
+        groups[('s', '')].append(t_); groups[('c', t_['cgrp'])].append(t_)
+        if t_['metro']:
+            groups[('m', t_['metro'])].append(t_); groups[('cm', t_['cgrp'] + '|' + t_['metro'])].append(t_)
+        if t_['district']:
+            groups[('d', t_['district'])].append(t_)
+    for (code, _), members in groups.items():
+        order, mv = h2h_order(members, beats, pts, spots)
+        for i, t_ in enumerate(order, 1):
+            pos[code][t_['key']] = i
+        for b, a, mids in mv:
+            g = beat[b][a]
+            moves[b].append([code, a, mids, gidx.get(g[0]), round(g[1]), round(g[2], 1)])
+    for x in teams:
+        k = x[0]
+        x[8], x[9], x[10] = pos['s'][k], pos['c'][k], pos['m'].get(k)
+    hist, full, t = rank_history(gender, [{'team_key': x[0], 'rank_state': x[8], 'rank_class': x[9], 'rank_metro': x[10],
+                                           'pos_class': x[9], 'pos_metro': x[10], 'pos_cm': pos['cm'].get(x[0]),
+                                           'pos_dist': pos['d'].get(x[0])} for x in teams])
     dates = sorted(d for d in hist if d < t)
     # "last update" = the newest earlier day whose ranks differ from today's (a day with no new games changes nothing)
     prev_d = next((d for d in reversed(dates) if hist[d] != hist[t]), dates[-1] if dates else '')
     wk = (datetime.date.fromisoformat(t) - datetime.timedelta(days=7)).isoformat()
     week_d = max((d for d in dates if d <= wk), default='')
     for x in teams:
+        pr = full[prev_d].get(x[0], {}) if prev_d else {}
         x += [hist[prev_d].get(x[0]) if prev_d else None, hist[week_d].get(x[0]) if week_d else None, mp.get(x[0], ''),
-              drv.get(x[0], [])]
+              drv.get(x[0], []), pos['cm'].get(x[0]), pos['d'].get(x[0]),
+              *[num(pr.get(f), int) for f in ('pos_class', 'pos_metro', 'pos_cm', 'pos_dist')], moves.get(x[0], [])]
     decided = [g for g in games if g[7] == 'F' and g[3] is not None]
     info = {'gender': gender, 'teams_ranked': len(teams), 'games': len(decided),
             'games_no_score': sum(1 for g in games if g[7] != 'F'),
@@ -204,7 +271,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     infos = {g: build(g) for g in ('boys', 'girls')}
     meta = {'generated': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes'),
-            'model': {k: v for k, v in model.DEFAULTS.items()}, 'uil_classes': UIL, 'metros': ['Houston', 'DFW', 'Austin', 'San Antonio'] + sorted(set(metros.LABELS.values()) - {'Houston', 'DFW', 'Austin', 'San Antonio'}),
+            'model': {k: v for k, v in model.DEFAULTS.items()}, 'h2h': model.H2H, 'uil_classes': UIL, 'metros': ['Houston', 'DFW', 'Austin', 'San Antonio'] + sorted(set(metros.LABELS.values()) - {'Houston', 'DFW', 'Austin', 'San Antonio'}),
             **{g: infos[g] for g in infos}}
     bt = ROOT / 'ratings/backtest_latest.json'
     if bt.exists():

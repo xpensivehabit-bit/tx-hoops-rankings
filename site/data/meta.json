@@ -1,11 +1,15 @@
 {
- "generated": "2026-12-05T20:55+00:00",
+ "generated": "2026-12-05T22:04+00:00",
  "model": {
   "cap": 30.0,
   "half_life": 31.0,
   "prior_games": 1.5,
   "class_prior_games": 15.0,
   "min_games": 1
+ },
+ "h2h": {
+  "points": 3.0,
+  "spots": 2
  },
  "uil_classes": [
   "6A",

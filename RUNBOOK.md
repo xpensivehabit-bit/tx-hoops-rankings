@@ -99,6 +99,9 @@ capturing right now and will publish itself).
    python3 site/build.py
    ```
    If any of these fails, still commit and push the capture, skip step 6, and say so in the report.
+   The page's ranks are list positions after the head-to-head rule (`model.H2H`, applied by `site/build.py`); the
+   ratings and `data/ratings_<gender>.csv` stay pure computer order. `ratings/model.py` also writes
+   `data/drivers_<gender>.json` (the team panel's "What's driving the rating" and the head-to-head wins): commit it with `data/`.
    Team names on the rankings page link to each school's MaxPreps boys or girls page (the `mp` column
    `site/build.py` adds from `snapshots/directory/maxpreps_<season>.txt`). This is a permanent part of the page:
    `build.py` stops with `MaxPreps school links: only N found` rather than publish data without them. Treat that

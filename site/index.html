@@ -69,6 +69,7 @@ td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
 .fx b{font-weight:600;display:block;line-height:1.3}.fx small{display:block;color:var(--mute);font-size:13px;line-height:1.4;margin-top:2px}
 .imp{display:grid;justify-items:center;border-radius:10px;padding:6px 4px;background:var(--bg)}.imp .num{font-size:24px;line-height:1}.imp small{font-size:11px;margin:0}
 .imp.up .num{color:light-dark(#1A7A3C,#4cc47a)}.imp.dn .num{color:var(--red-ink)}.why .fine{margin:12px 0 0;font-size:12.5px;color:var(--mute)}
+em.hh{display:block;font-style:normal;font-weight:600;font-size:13px;color:var(--red-ink);margin-top:2px}
 a.op{color:inherit;text-decoration:underline;text-decoration-color:var(--line)}
 footer{color:var(--mute);font-size:13px}
 .show-s{display:none}
@@ -133,13 +134,15 @@ async function load(g){
   if(!S.data[g]){
     const d=await getJSON('data/'+g+'.json');
     const T=d.teams.map(a=>Object.fromEntries(d.cols.map((c,i)=>[c,a[i]])));
-    // district rank, and each team's metro and district position at the last update (from its statewide rank then)
+    // ranks come from the build: list positions after the head-to-head rule (rank_state, rank_class within the class
+    // group, rank_metro, rank_cm within the class group in the metro, rank_dist). Class groups: each UIL class on its
+    // own, every private school together. Positions at the last update come from the build too; where it has none yet,
+    // they are worked out from the statewide rank then.
+    for(const t of T){t.cgrp=UIL.includes(t.class)?t.class:'Private schools';t.cmk=t.metro?t.cgrp+'|'+t.metro:''}
     const groupRank=(by,f,out)=>{const G={};for(const t of T)if(t[by]&&t[f]!=null)(G[t[by]]||=[]).push(t);
       for(const a of Object.values(G))a.sort((x,y)=>x[f]-y[f]).forEach((t,i)=>t[out]=i+1)};
-    groupRank('district','rank_state','rank_dist');
-    // class rank follows the Rankings dropdown: each UIL class on its own, every private school ranked together
-    for(const t of T)t.cgrp=UIL.includes(t.class)?t.class:'Private schools';
-    groupRank('cgrp','rank_state','rank_cls');groupRank('cgrp','prev_state','prev_cls');groupRank('metro','prev_state','prev_metro');groupRank('district','prev_state','prev_dist');
+    groupRank('cgrp','prev_state','_pc');groupRank('metro','prev_state','_pm');groupRank('cmk','prev_state','_pcm');groupRank('district','prev_state','_pd');
+    for(const t of T){t.prev_cls=t.prev_class??t._pc;t.prev_metro=t.prev_metro??t._pm;t.prev_cm=t.prev_cm??t._pcm;t.prev_dist=t.prev_dist??t._pd;t.rank_cls=t.rank_class}
     S.data[g]={...d,T,byKey:Object.fromEntries(T.map(t=>[t.key,t]))};
   }
   return S.data[g];
@@ -161,17 +164,18 @@ function listFor(D){
   const v=S.v;let rows,rk,title,sub;
   if(v==='state'){rows=D.T;rk='rank_state';title='Statewide';sub='All classes'}
   else if(isUIL(v)){const c=v.toUpperCase();rows=D.T.filter(t=>t.class===c);rk='rank_class';title='Class '+c;sub='UIL '+c}
-  else{rows=D.T.filter(t=>!UIL.includes(t.class));rk=null;title='Private schools';sub='TAPPS, SPC and other leagues, ranked together'}
+  else{rows=D.T.filter(t=>!UIL.includes(t.class));rk='rank_class';title='Private schools';sub='TAPPS, SPC and other leagues, ranked together'}
   if(S.m){
     const [key,name,msub]=METROS[S.m];rows=rows.filter(t=>t.metro===key);
-    rk=v==='state'?'rank_metro':null;
+    rk=v==='state'?'rank_metro':'rank_cm';
     title=v==='state'?name:title+' · '+name;
     sub=msub+(v==='state'?', all classes':'')+'; ranked within the metro';
   }
-  // movement for the top-three cards: each team's position in this same view at the last update (from its statewide rank then)
-  const prevPos=f=>{if(rk==='rank_state')return t=>t[f];const m=new Map();rows.filter(t=>t[f]!=null).sort((a,b)=>a[f]-b[f]).forEach((t,i)=>m.set(t.key,i+1));return t=>m.get(t.key)};
-  const p1=prevPos('prev_state');
-  return {rows:rows.map((t,i)=>{const vr=rk?t[rk]:i+1,a=p1(t);return {...t,vr,mv:a==null?null:a-vr}}),title,sub};
+  // every view is ordered by its own list position (after the head-to-head rule); movement compares it with the
+  // position in the same list at the last update
+  const pf={rank_state:'prev_state',rank_class:'prev_cls',rank_metro:'prev_metro',rank_cm:'prev_cm'}[rk];
+  rows=rows.slice().sort((a,b)=>(a[rk]??1e9)-(b[rk]??1e9));
+  return {rows:rows.map(t=>{const vr=t[rk],a=t[pf];return {...t,vr,mv:a==null?null:a-vr}}),title,sub};
 }
 
 function setControls(all){
@@ -229,6 +233,7 @@ function aboutView(){
   <li>Only games between two Texas schools count toward ratings. Games against out-of-state teams and non-varsity opponents are left out. Records still include every game.</li></ul>
   <p><b>SOS</b> is the average rating of a team's Texas opponents. <b>Margin</b> is its average scoring margin in those games. <b>Last 5</b> runs oldest to newest, with green for wins.</p>
   <p><b>What's driving the rating</b>, at the bottom of a team's panel, lists the three games that move its rating the most, up or down. Each number is exactly how much the rating would change if that one game were taken out and everything recalculated, so a win that was much closer than expected can count against a team.</p>
+  <p><b>Head-to-head.</b> In every list, a team that beat a team ranked one or two spots above it, and is within ${esc(((S.meta||{}).h2h||{}).points??3)} rating points of it, is listed above that team, as long as no team it would pass has beaten it. The teams it passes each drop one spot. Ratings don't change; the team's panel says where head-to-head moved it.</p>
   <h3>How well it predicts</h3>
   <p>Each day's games from ${esc(day(bt.boys?.from||''))} on were predicted using only the games played before that day.</p>
   <div class="scroll"><table><thead><tr><th></th><th class="r">Games</th><th class="r">Our ratings</th><th class="r">Class average only</th><th class="r">Home team wins</th></tr></thead><tbody>${btRow('boys')}${btRow('girls')}</tbody></table></div></div>`;
@@ -259,19 +264,31 @@ async function openTeam(k){
 }
 // "What's driving the rating": the three games that move this team's rating most (ratings/model.py drivers()).
 // Each driver is [row in the games file, expected margin for this team, impact in rating points].
+// A head-to-head win that moved the team up a list (t.h2h: [list, team moved above, [teams passed], game row,
+// expected, impact]) goes first, with the lists it lifted the team in; the other drivers follow.
+const H2H_LIST={s:()=>'the statewide list',c:t=>t.cgrp==='Private schools'?'Private schools':'Class '+t.class,
+  m:t=>(METRO_BY_KEY[t.metro]||[0,t.metro])[1]+' (all classes)',cm:t=>t.cgrp+' · '+(METRO_BY_KEY[t.metro]||[0,t.metro])[1],d:t=>/^\d/.test(t.district)?'District '+t.district:t.district};
+const andList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
 function whyH(t,D,GA){
-  const dr=(t.drivers||[]).filter(d=>GA[d[0]]);if(!dr.length)return '';
+  const hg=[];
+  for(const [code,a,mids,gi,exp,imp] of (t.h2h||[])){if(gi==null||!GA[gi])continue;
+    let g=hg.find(x=>x.a===a);if(!g)hg.push(g={a,gi,exp,imp,lists:[],mids:new Set()});
+    g.lists.push(H2H_LIST[code]?H2H_LIST[code](t):code);mids.forEach(m=>g.mids.add(m))}
+  const lead=g=>{const nm=k=>(D.byKey[k]||{}).name||'a team',p=[...g.mids].map(nm);
+    return `Head-to-head: listed above ${nm(g.a)} in ${andList(g.lists)}${p.length?', moving past '+andList(p):''}`};
+  const dr=[...hg.map(g=>[g.gi,g.exp,g.imp,lead(g)]),...(t.drivers||[]).filter(d=>!hg.some(g=>g.gi===d[0]))].filter(d=>GA[d[0]]);
+  if(!dr.length)return '';
   const M=(S.meta&&S.meta.model)||{},cap=M.cap||30,hl=M.half_life||31,rd=D.info&&D.info.rank_date;
-  const li=dr.map(([gi,exp,imp])=>{
+  const li=dr.map(([gi,exp,imp,hh])=>{
     const x=GA[gi],home=x[4]===t.key,[ok,on,ms,os]=home?[x[1],x[2],x[6],x[3]]:[x[4],x[5],x[3],x[6]],o=D.byKey[ok],m=ms-os,wh=home?'vs':'at';
     const opp=o?'#'+o.rank_state+' '+o.name:(on||'');
     const head=m>0?(m<exp-3?`Won by only ${m} ${wh} ${opp}`:`Won by ${m} ${wh} ${opp}`):m<0?`Lost by ${-m} ${wh} ${opp}`:`Tied ${wh} ${opp}`;
     const bits=[day(x[0]),exp>=1?`Expected to win by about ${exp}`:exp<=-1?`Expected to lose by about ${-exp}`:'Expected to be a toss-up'];
     if(Math.abs(m)>cap)bits.push(`counts as ${cap} (the margin cap)`);
     if(rd){const w=Math.pow(.5,Math.max(0,(Date.parse(rd)-Date.parse(x[0]))/864e5)/hl);if(w>=.9)bits.push('recent, so near full weight');else if(w<.7)bits.push('older, so it counts a bit less')}
-    return `<li class="fx"><span class="imp ${imp>=0?'up':'dn'}"><b class="num">${imp>=0?'+':'−'}${Math.abs(imp).toFixed(1)}</b><small>pts</small></span><div><b>${esc(head)}</b><small>${esc(bits.join(' · '))}</small></div></li>`;
+    return `<li class="fx"><span class="imp ${imp>=0?'up':'dn'}"><b class="num">${imp>=0?'+':'−'}${Math.abs(imp).toFixed(1)}</b><small>pts</small></span><div><b>${esc(head)}</b>${hh?`<em class="hh">${esc(hh)}</em>`:''}<small>${esc(bits.join(' · '))}</small></div></li>`;
   }).join('');
-  return `<section class="why"><h3>What's driving the rating</h3><ol>${li}</ol><p class="fine">Each number is how much this one game moves the ${t.rating.toFixed(1)} rating: take the game out and the rating changes by that much. Ranked by size, up or down.</p></section>`;
+  return `<section class="why"><h3>What's driving the rating</h3><ol>${li}</ol><p class="fine">Each number is how much this one game moves the ${t.rating.toFixed(1)} rating: take the game out and the rating changes by that much. ${hg.length?'A head-to-head win that moved the team up a list comes first; the rating itself stays as computed.':'Ranked by size, up or down.'}</p></section>`;
 }
 function show(){const d=$('drawer');d.classList.add('open');d.setAttribute('aria-hidden','false');$('xb').onclick=hide;$('xb').focus()}
 function hide(){const d=$('drawer');d.classList.remove('open');d.setAttribute('aria-hidden','true')}

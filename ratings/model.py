@@ -24,6 +24,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # lowered girls' Brier score 0.1794 -> 0.1737 (accuracy 72.7% -> 74.4%) and left boys level (0.2023 -> 0.2023).
 # Half-life set to 31 days by VYPE (2026-11-29).
 DEFAULTS = dict(cap=30.0, half_life=31.0, prior_games=1.5, class_prior_games=15.0, min_games=1)
+# Head-to-head rule (VYPE, 2026-12-05): in any list, a team that beat a team listed up to `spots` places above it,
+# within `points` rating points, is listed above that team, unless a team it would pass beat it. Ratings are not
+# changed; site/build.py applies the rule to the list orders and the page explains it in the team panel.
+H2H = dict(points=3.0, spots=2)
 
 
 def is_texas(key, schools):
@@ -139,7 +143,26 @@ def drivers(games, schools, gender, asof, top=3, **params):
             out[me].append({'key': g['key'], 'date': g['date'], 'opp': opp, 'home': home, 'ms': ms, 'os': os,
                             'expected': round(ratings[me] - ratings[opp] + (h if home else -h), 1),
                             'weight': round(w, 3), 'impact': round(-(k * u[i] - dshift), 2)})
-    return {t: sorted(v, key=lambda d: -abs(d['impact']))[:top] for t, v in out.items()}
+    return {t: sorted(v, key=lambda d: -abs(d['impact']))[:top] for t, v in out.items()}   # top=None: every game
+
+
+def h2h_wins(games, ratings, drv, ranked, points):
+    """For the head-to-head rule: {team: [[opponent, game key, expected, impact], ...]} for every ranked opponent
+    rated within `points` of the team (either way) that the team has a winning record against (more wins than
+    losses in their meetings). The game is the latest win; expected and impact come from drivers() for that game."""
+    rec = collections.Counter(); latest = {}
+    for g in sorted(games, key=lambda g: g['date']):
+        if g['s1'] == g['s2']:
+            continue
+        w, l = (g['t2'], g['t1']) if g['s2'] > g['s1'] else (g['t1'], g['t2'])
+        rec[(w, l)] += 1; latest[(w, l)] = g['key']
+    by_game = {t: {d['key']: d for d in v} for t, v in drv.items()}
+    out = collections.defaultdict(list)
+    for (w, l), n in rec.items():
+        if n > rec[(l, w)] and w in ranked and l in ranked and abs(ratings[w] - ratings[l]) <= points:
+            d = by_game[w][latest[(w, l)]]
+            out[w].append([l, d['key'], d['expected'], d['impact']])
+    return {t: sorted(v) for t, v in out.items()}
 
 
 def predict(ratings, h, t1, t2, default=0.0):
@@ -212,10 +235,13 @@ def main():
     asof = meta.get('asof') or datetime.date.today().isoformat()
     schools = load_schools()
     tx_games = texas_only(load_games(a.gender, before=(datetime.date.fromisoformat(asof) + datetime.timedelta(days=1)).isoformat()), schools)
-    drv = drivers(tx_games, schools, a.gender, asof, **{**DEFAULTS, **params}) if tx_games else {}
+    drv = drivers(tx_games, schools, a.gender, asof, top=None, **{**DEFAULTS, **params}) if tx_games else {}
     ranked = {r['team_key'] for r in rows}
+    # and, for the head-to-head rule, the close-rated teams each team holds a winning record over
+    wins = h2h_wins(tx_games, {r['team_key']: r['rating'] for r in rows}, drv, ranked, H2H['points'])
     (ROOT / f'data/drivers_{a.gender}.json').write_text(
-        json.dumps({'asof': asof, 'teams': {t: v for t, v in sorted(drv.items()) if t in ranked}}, separators=(',', ':')),
+        json.dumps({'asof': asof, 'h2h': H2H, 'teams': {t: v[:3] for t, v in sorted(drv.items()) if t in ranked},
+                    'beats': wins}, separators=(',', ':')),
         encoding='utf-8')
     print({k: v for k, v in meta.items() if k != 'class_means'})
     print('class means:', meta.get('class_means'))
