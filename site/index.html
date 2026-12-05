@@ -83,13 +83,12 @@ footer{color:var(--mute);font-size:13px}
 </div></header>
 <div class="bar"><div class="wrap">
  <label class="fld"><span>Gender</span><select id="sg"><option value="boys">Boys</option><option value="girls">Girls</option></select></label>
- <label class="fld"><span>Rankings</span><select id="sv">
-  <option value="state">Statewide</option>
-  <optgroup label="UIL class"><option value="6a">6A</option><option value="5a">5A</option><option value="4a">4A</option><option value="3a">3A</option><option value="2a">2A</option><option value="1a">1A</option></optgroup>
+ <label class="fld"><span>Class</span><select id="sv">
+  <option value="state">All classes</option>
+  <option value="6a">6A</option><option value="5a">5A</option><option value="4a">4A</option><option value="3a">3A</option><option value="2a">2A</option><option value="1a">1A</option>
   <option value="private">Private schools</option>
  </select></label>
  <label class="fld" id="mf"><span>Metro</span><select id="sm"><option value="">All of Texas</option><option value="houston">Houston</option><option value="dfw">DFW</option><option value="austin">Austin</option><option value="sanantonio">San Antonio</option><optgroup label="Other metros"><option value="abilene">Abilene</option><option value="amarillo">Amarillo</option><option value="beaumont">Beaumont</option><option value="corpuschristi">Corpus Christi</option><option value="elpaso">El Paso</option><option value="harlingen">Harlingen</option><option value="laredo">Laredo</option><option value="lubbock">Lubbock</option><option value="odessa">Odessa</option><option value="sanangelo">San Angelo</option><option value="tyler">Tyler</option><option value="victoria">Victoria</option><option value="waco">Waco</option><option value="wichitafalls">Wichita Falls</option></optgroup></select></label>
- <label class="fld" id="ff"><span id="fl">Filter</span><select id="f1"></select></label>
  <label class="fld"><span>Search for a team</span><input id="q" type="search" placeholder="Team or city"></label>
  <button class="how" id="how" aria-pressed="false">How it works</button>
 </div></div>
@@ -177,13 +176,7 @@ function listFor(D){
 function setControls(all){
   $('sg').value=S.g;$('sv').value=S.v==='about'?S.last:S.v;$('sm').value=S.m;if($('q').value!==S.q)$('q').value=S.q;
   $('how').setAttribute('aria-pressed',String(S.v==='about'));
-  let label='Class',opts;
-  if(isUIL(S.v)){label='District';const ds=[...new Set(all.map(t=>t.district).filter(Boolean))].sort((a,b)=>parseInt(a)-parseInt(b));opts=[['','All districts'],...ds.map(d=>[d,d])]}
-  else if(S.v==='private'){label='League';opts=[['','All leagues'],...[...new Set(all.map(t=>t.class))].sort().map(c=>[c,c])]}
-  else opts=[['','All classes'],...UIL.map(c=>[c,c]),['private','Private']];
-  $('fl').textContent=label;
-  $('f1').innerHTML=opts.map(([k,l])=>`<option value="${esc(k)}">${esc(l)}</option>`).join('');$('f1').value=S.f1;
-  for(const id of ['ff','q','mf'])$(id).closest('.fld').style.display=S.v==='about'?'none':'';
+  for(const id of ['q','mf'])$(id).closest('.fld').style.display=S.v==='about'?'none':'';
 }
 function applyF(rows){
   const q=S.q.trim().toLowerCase();
@@ -288,7 +281,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();const pd=e.ta
 $('sg').onchange=()=>go($('sg').value,S.v,S.m);
 $('sv').onchange=()=>go(S.g,$('sv').value,S.m);
 $('sm').onchange=()=>go(S.g,S.v==='about'?S.last:S.v,$('sm').value);
-$('f1').onchange=()=>{S.f1=$('f1').value;S.n=50;render()};
 $('q').oninput=()=>{S.q=$('q').value;S.n=50;render()};
 $('how').onclick=()=>go(S.g,S.v==='about'?S.last:'about',S.m);
 window.addEventListener('hashchange',()=>{hide();render()});
