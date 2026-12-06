@@ -1,0 +1,26 @@
+H|g11292026-mxbsxsqc|11/29/2026|girls|23|23|23|0|1|delta|8f05a65f|slices=0
+G|7bc2e6f5ef0b|9ceca5c9||8b308d92||?pregame
+G|93641a1b0f1e|381e0e37||c33f108a||?pregame
+G|a08cb5e83a05|0797bfcd||c4703c75||?pregame
+G|1f880519fec2|025f38f7||565a907e||?pregame
+G|d905b74b9ffc|2ed1fb6f||1cc726a9||?pregame
+G|8b18292b6d12|343c815e||36d002d1||?pregame
+G|285379cc13eb|a9332364||c49e5671||?pregame
+G|0e2edb673bbd|cc926ee0||9aec9c81||?pregame
+G|6efef4bf7edb|u:East Austin College Prep||u:Texas Empowerment Academy||?pregame
+U|6efef4bf7edb|789565ee,cfae71cd
+G|6a900e32cce2|57033f1b||aea0faaf||?pregame
+G|dece7bbe3642|9db01e64||f522b4cb||?pregame
+G|b00158ab2361|cec12460||240688d4||?pregame
+G|d95c4a1b2a82|0cc2efc8||7ccfe446||?pregame
+G|fbeddae4052b|a200d015||17439ec8||?pregame
+G|64d416405128|e13b160e||bfcdb0f3||?pregame
+G|0c8fd010148f|c00b5b3d||626b31ef||?pregame
+G|4e0b72a49398|ae36250c||9f4807d3||?pregame
+G|f48d6a78d78d|05c4103a||a93077e8||?pregame
+G|8fcfcdd18a60|58064169||23bae8a4||?pregame
+G|9c6889655bd7|a26c500a||ccc417f2||?pregame
+G|1f791161e55f|197f14c5||27a69e2f||?pregame
+G|038b50e872d2|09f60ef6||7b29342d||?pregame
+G|fb7fbdd27240|13a06156||eb2ac5c9||?pregame
+C|0|24|6de1af91
