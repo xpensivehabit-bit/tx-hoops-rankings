@@ -1,0 +1,6 @@
+H|b12062026-mxdma7dz|12/06/2026|boys|4|4|4|0|1|delta|8f6701d6|slices=0
+G|f11f054028f7|09f60ef6||b88319a9||M
+G|7bd7ba499e4c|00000000||7ae4cfc2||M
+G|2ff62d93009f|d9aa8bcb|28|33e7d954|63|F
+G|0e2d230b54b2|23bae8a4|36|b1209c81|68|F
+C|0|4|e8fb9af0

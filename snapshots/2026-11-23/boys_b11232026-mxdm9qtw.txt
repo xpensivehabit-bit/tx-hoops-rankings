@@ -1,0 +1,10 @@
+H|b11232026-mxdm9qtw|11/23/2026|boys|440|440|7|0|1|delta|1bdd0f4b|slices=0
+G|1b446d4b13c6|51c69dbf|74|7d3955b7|11|F
+G|b9b258e4e6b9|8f5677e1|60|c697f5b4|50|F
+G|8370cdaae5a5|cc4e57f7|64|b8d7c027|61|F
+G|8311aef02786|0f51b0ba|37|de591d37|66|F
+G|b9bd5ab3f998|62485e59|0|0e0bd005|F|F
+G|1b1c85b5e0ec|7964636a|63|5accade2|44|F
+G|83d687f3995f|u:Callisburg|36|u:Leonard|113|F
+U|83d687f3995f|e8c4a24a,c8494ffc
+C|0|8|84fed74e
