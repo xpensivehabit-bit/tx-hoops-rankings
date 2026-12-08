@@ -1,0 +1,72 @@
+H|b12072026-mxeu31ax|12/07/2026|boys|57|57|57|5|1|delta|1b4322da|slices=0
+T|fbb19c9e|Franklin
+T|26f725a3|BVCHEA HomeSchool
+T|1ca34e47|IDEA Judson College Prep
+T|cef48044|South Texas Christian Academy
+T|6206706c|IDEA ELSA College Prep
+G|a806146d3560|789565ee||fbb19c9e||M
+G|50311103226c|113f4e42|50|4ab4b02b|57|F
+G|75285af275d5|26f725a3||96e860c0||M
+G|ad11e23707dd|d566da84||96e860c0||M
+G|58dc06c15ab3|13fff1e8||ff819d7d||M
+G|135e07b917e0|17439ec8|89|a32ceff1|39|F
+G|f7c170e0eab9|7bad2a6f|37|92239831|62|F
+G|441daaf323ef|f74ad552|32|62485e59|42|F
+G|873b931affcf|d8af3744|69|d674984e|66|F
+G|f9c85b97c126|b76a816e||23bae8a4||M
+G|988783ac7de7|c8e0c678|47|70eeef3f|58|F
+G|8bfcd8b88e30|u:East Austin College Prep||u:Texas Empowerment Academy||M
+U|8bfcd8b88e30|789565ee,cfae71cd
+G|472b9462c24e|23bae8a4|63|855950c6|62|F
+G|7d90bfe60038|48542933||841dd2cd||M
+G|0e9bb231f76d|d4f668a7||9e440b81||M
+G|bc493d140184|1e60baaa|58|83332060|46|F
+G|d5164f9a1b00|9b751eeb||229668b6||M
+G|2c817c27e4db|43e360ae|61|be2176cc|84|F
+G|7b941953d19f|2c5edbe3|58|cc4e57f7|41|F
+G|9598e1ab5694|e13b160e|23|bfcdb0f3|62|F
+G|33f54ebdf31b|ae36250c||9f4807d3||M
+G|0687008e4e76|d78b8334|79|ce1be5f2|46|F
+G|f918603b3b1d|19f27531||23bae8a4||M
+G|5e35fa25823e|1ca34e47|33|a374176c|66|F
+G|7f7167db3110|b3a9e303|15|ad8a237b|73|F
+G|0b2fcb88abb1|u:Varsity Opponent||u:IDEA Sports Park||M
+U|0b2fcb88abb1|5ba338bf,23bae8a4
+G|8bfd43b8a3f0|u:Idea Brownsville||u:IDEA Sports Park||M
+U|8bfd43b8a3f0|5ba338bf,0b27c013
+G|de7d501ef103|2501c4c5||b263cbe9||M
+G|688a5a25ed24|u:Park Meadows Academy||u:Varsity Opponent||M
+U|688a5a25ed24|23bae8a4,cc6352f1
+G|72dd1b261a85|d1ad237b|59|c8215255|48|F
+G|1876f5a10263|b2cec86d|47|90c11ac1|61|F
+G|cf52f9a9edd1|e8d3cf93|65|ac4d6a68|32|F
+G|58ffd913cc6e|58064169|97|23bae8a4|0|F
+G|9eee861d96a0|0cc2efc8|60|f5ee8b61|13|F
+G|828ca6972f11|cec12460|32|240688d4|72|F
+G|f541286a15b8|u:Varsity Opponent||u:Atlas Prep||M
+U|f541286a15b8|70ea3b7a,23bae8a4
+G|b4cf1786550e|4fc9dcd1||cc3f7c5d||M
+G|a1e00892bdeb|bb5eb106|58|bd271d7b|56|F
+G|7d0f85d15674|23bae8a4||000218c2||M
+G|cd7cd4521c47|c82a9edf|14|192d9b46|94|F
+G|67e8432f3c95|4d737300|57|8493540b|51|F
+G|7b506ef64a07|2ed1fb6f|68|1cc726a9|44|F
+G|be894a7e58b0|cc926ee0|57|9aec9c81|53|F
+G|f4287c3df799|497f2f87||bb57cf0a||M
+G|47df220c0ed3|2bcf80ae||6d07ee0f||M
+G|9eb9964c4a39|197f14c5|49|27a69e2f|58|F
+G|d09192b885da|05c4103a|61|a93077e8|75|F
+G|c688dea90883|603db62b||cef48044||M
+G|7075e1be62b8|c00b5b3d|39|626b31ef|29|F
+G|3aa8df28fc1f|9e128bdc|30|af192c07|54|F
+G|d84dad224f78|d9dc526b|30|d41c2bf4|59|F
+G|0f51b6c98f30|db6f8205|54|dfc29e3e|55|F
+G|c49d631e4390|u:Gateway Christian|57|u:McCauley Christian Academy|31|F
+U|c49d631e4390|7e9cfeac,646ebfaf
+G|90f5173a2649|u:Great Hearts Invictus||u:Varsity Opponent||M
+U|90f5173a2649|23bae8a4,48cf6a62
+G|2243a9301b4d|23bae8a4|22|925bbc22|58|F
+G|ed1ed38984c9|6206706c||4eb51011||M
+G|6308d8cf9131|u:Scenic Hills Christian Academy||u:Idea Ewing Halsell||M
+U|6308d8cf9131|5a24d50b,41c331ca
+C|0|70|0ada257d

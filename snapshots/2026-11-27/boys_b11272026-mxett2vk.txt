@@ -1,0 +1,5 @@
+H|b11272026-mxett2vk|11/27/2026|boys|101|101|3|0|1|delta|6327a08a|slices=0
+G|339a11e1af8a|25d7c03e|52|ec178cdb|56|F
+G|8bf91630f326|0f679352|50|69ef0bea|87|F
+G|744f6f7f9ec4|d03cbfe3|71|5e99d711|89|F
+C|0|3|0b4da1d7

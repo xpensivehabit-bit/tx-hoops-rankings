@@ -1,0 +1,7 @@
+H|b12022026-mxethccr|12/02/2026|boys|20|20|3|0|1|delta|3941cb51|slices=0
+G|84bd417c49c8|u:Harmony School of Advancement|50|u:Varsity Opponent|43|F
+U|84bd417c49c8|23bae8a4,8b516b4e
+G|848213c35bda|u:Atlas Prep|53|u:Uplift Heights|38|F
+U|848213c35bda|d92f772e,70ea3b7a
+G|139ddf942e08|58064169|73|23bae8a4|9|F
+C|0|5|11ced06d
