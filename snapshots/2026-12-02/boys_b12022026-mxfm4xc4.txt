@@ -1,0 +1,5 @@
+H|b12022026-mxfm4xc4|12/02/2026|boys|20|20|2|0|1|delta|3941cb51|slices=0
+G|8b9c1056184e|3a0d0145|53|05364ca0|72|F
+G|c752ba9c09ce|u:Varsity Opponent|43|u:FFANG|78|F
+U|c752ba9c09ce|902016bb,23bae8a4
+C|0|3|6d4050a8

@@ -1,0 +1,4 @@
+H|g12022026-mxfm4fmj|12/02/2026|girls|10|10|1|0|1|delta|2f27a329|slices=0
+G|cddc7ab806e0|1cc5cc49|32|32c5ee89|50|F
+R|8dddc58bd89a
+C|0|2|9a1bf870

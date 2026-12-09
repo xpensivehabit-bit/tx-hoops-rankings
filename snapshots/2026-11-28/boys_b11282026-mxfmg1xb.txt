@@ -1,0 +1,5 @@
+H|b11282026-mxfmg1xb|11/28/2026|boys|136|136|2|0|1|delta|b7c6efb3|slices=0
+G|5c6e5283fb00|u:Varsity Opponent|54|u:Jefferson Prep|68|F
+U|5c6e5283fb00|372d379f,23bae8a4
+G|0a50fe96ad7f|192d9b46|58|b58cfaab|31|F
+C|0|3|db0d933a

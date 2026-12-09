@@ -1,0 +1,18 @@
+H|b12072026-mxfl8vwk|12/07/2026|boys|57|57|13|0|1|delta|5578b4f1|slices=0
+G|ad11e23707dd|d566da84|35|96e860c0|48|F
+G|8bfcd8b88e30|u:East Austin College Prep||u:Texas Empowerment Academy||M
+U|8bfcd8b88e30|789565ee,cfae71cd
+G|472b9462c24e|23bae8a4|63|855950c6|62|F
+G|f9c85b97c126|b76a816e||23bae8a4||M
+G|33f54ebdf31b|ae36250c|29|9f4807d3|53|F
+G|f918603b3b1d|19f27531|62|23bae8a4|54|F
+G|8bfd43b8a3f0|u:Idea Brownsville|32|u:IDEA Sports Park|72|F
+U|8bfd43b8a3f0|5ba338bf,0b27c013
+G|de7d501ef103|2501c4c5|86|b263cbe9|17|F
+G|9eee861d96a0|0cc2efc8|60|f5ee8b61|13|F
+G|47df220c0ed3|2bcf80ae|69|6d07ee0f|43|F
+G|9eb9964c4a39|197f14c5|58|27a69e2f|67|F
+G|c688dea90883|603db62b|79|cef48044|42|F
+G|f64b669642b7|59e8abc8|57|b1209c81|40|F
+R|0b2fcb88abb1
+C|0|16|df930ae8
