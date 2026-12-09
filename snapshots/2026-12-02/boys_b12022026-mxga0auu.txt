@@ -1,0 +1,5 @@
+H|b12022026-mxga0auu|12/02/2026|boys|21|21|2|1|1|delta|555090b9|slices=0
+T|ba657f3a|KIPP Journey Collegiate
+G|f47723c8071b|ba657f3a|30|4583e3df|77|F
+G|1bf7c6dfed7c|0564af94|65|4eb51011|45|F
+C|0|3|fabfd545
