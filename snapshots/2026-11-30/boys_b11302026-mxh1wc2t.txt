@@ -1,0 +1,4 @@
+H|b11302026-mxh1wc2t|11/30/2026|boys|55|55|1|1|1|delta|cdff8907|slices=0
+T|d46a7abf|KIPP Connect
+G|dbe6b66a8f14|4583e3df|67|d46a7abf|17|F
+C|0|2|b2979be6

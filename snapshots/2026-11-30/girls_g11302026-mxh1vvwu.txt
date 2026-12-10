@@ -1,0 +1,5 @@
+H|g11302026-mxh1vvwu|11/30/2026|girls|34|34|2|1|1|delta|7ca444e0|slices=0
+T|5656a487|Houston Adventist Academy
+G|81c0737cae75|f51ac64e|12|1b0365b9|15|F
+G|134f452409f9|626b31ef|55|5656a487|25|F
+C|0|3|bfe310c4

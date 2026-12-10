@@ -1,0 +1,9 @@
+H|b12072026-mxh0s6a2|12/07/2026|boys|56|56|5|0|1|delta|d38b6800|slices=0
+G|f9c85b97c126|b76a816e|51|23bae8a4|62|F
+G|7d90bfe60038|48542933|49|841dd2cd|53|F
+G|f918603b3b1d|19f27531|62|23bae8a4|54|F
+G|688a5a25ed24|u:Park Meadows Academy|43|u:Varsity Opponent|39|F
+U|688a5a25ed24|23bae8a4,cc6352f1
+G|7d0f85d15674|23bae8a4|58|000218c2|70|F
+R|f64b669642b7
+C|0|7|203e6a61
