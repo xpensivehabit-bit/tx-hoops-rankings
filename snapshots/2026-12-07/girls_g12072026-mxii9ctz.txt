@@ -1,0 +1,4 @@
+H|g12072026-mxii9ctz|12/07/2026|girls|24|24|1|0|1|delta|418b333d|slices=0
+G|764c07f15aab|u:Varsity Opponent|29|u:South Texas Christian Academy|60|F
+U|764c07f15aab|cef48044,23bae8a4
+C|0|2|1b315c74

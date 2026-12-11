@@ -1,0 +1,7 @@
+H|b12062026-mxiia3th|12/06/2026|boys|6|6|2|2|1|delta|e58e64eb|slices=0
+T|c6938b35|FFANB
+T|47b461b3|Scarborough
+G|97f9dbc02886|u:Varsity Opponent|61|u:BigTyme Prep Academy|55|F
+U|97f9dbc02886|511ac99f,23bae8a4
+G|9dc20c3106c1|c6938b35|93|47b461b3|36|F
+C|0|5|b714fcef

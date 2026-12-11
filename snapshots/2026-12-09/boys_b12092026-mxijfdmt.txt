@@ -1,0 +1,21 @@
+H|b12092026-mxijfdmt|12/09/2026|boys|15|15|15|2|1|delta|76a9ec0e|slices=0
+T|fbd4c9d7|Abundant Life Christian
+T|55902d16|TECHS
+G|c78be7fe479d|fa8fbda2||07d6dbed||M
+G|590233774fb9|576ba5ab|73|1a1233a9|48|F
+G|6e7bf6a52a13|51e46c1d||fbd4c9d7||M
+G|d1dda645f109|u:Harmony School of Advancement|53|u:Varsity Opponent|46|F
+U|d1dda645f109|23bae8a4,8b516b4e
+G|bd9d25935ab9|511d8363||a221d051||M
+G|78eab98695f0|23bae8a4|80|f5e6ad07|68|F
+G|4998496c19ab|d1382e41|6|d1ad237b|67|F
+G|06f4edbdf35a|u:Great Hearts Irving||u:Varsity Opponent||M
+U|06f4edbdf35a|23bae8a4,7ccfe446
+G|d96c4b8f660d|55902d16||562da961||M
+G|459fff256da8|6b5a2228|15|cef48044|75|F
+G|5bd1cabecd35|746dda3f|30|dbd78f6f|72|F
+G|574e530597ef|7ce78471||f6b7b43f||M
+G|b6b8fc22e191|23bae8a4|68|59e8abc8|74|F
+G|d1dd67c963fe|23bae8a4||59e8abc8||M
+G|028dcb171f3f|23bae8a4||59e8abc8||M
+C|0|19|2167bfef
