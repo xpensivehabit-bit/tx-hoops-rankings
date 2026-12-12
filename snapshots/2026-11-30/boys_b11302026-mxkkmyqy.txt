@@ -1,0 +1,6 @@
+H|b11302026-mxkkmyqy|11/30/2026|boys|55|55|1|2|1|delta|ac3d1c42|slices=0
+T|e13f521f|Central Christian Academy
+T|d3069892|Victory Prep
+G|983760c7d9c7|e13f521f|13|d3069892|81|F
+R|a85d72b9312a
+C|0|4|0897616b

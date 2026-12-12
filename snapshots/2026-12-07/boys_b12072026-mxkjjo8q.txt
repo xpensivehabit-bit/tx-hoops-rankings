@@ -1,0 +1,9 @@
+H|b12072026-mxkjjo8q|12/07/2026|boys|56|56|6|0|1|delta|d38b6800|slices=0
+G|f429c4acece7|0f679352|56|372d379f|51|F
+G|d5164f9a1b00|9b751eeb|66|229668b6|38|F
+G|7d90bfe60038|48542933|40|841dd2cd|48|F
+G|7d0f85d15674|23bae8a4|58|000218c2|70|F
+G|f4287c3df799|497f2f87||bb57cf0a||M
+G|6308d8cf9131|u:Scenic Hills Christian Academy|67|u:Idea Ewing Halsell|27|F
+U|6308d8cf9131|5a24d50b,41c331ca
+C|0|7|a3a13a3a

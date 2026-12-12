@@ -1,0 +1,5 @@
+H|g12072026-mxkjjcc2|12/07/2026|girls|25|25|3|0|1|delta|d4d79c0f|slices=0
+G|d905b74b9ffc|2ed1fb6f|92|1cc726a9|3|F
+G|cb315d47d397|09f1753f|29|139a82b3|34|F
+G|d95c4a1b2a82|0cc2efc8|37|7ccfe446|17|F
+C|0|3|7143cddb
