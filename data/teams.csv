@@ -43,7 +43,7 @@ e006a77a,All Saints Episcopal School,boys girls,2026-11-29T23:23:51+00:00
 20ec10ab,Allen Academy,boys,2026-11-29T23:55:03+00:00
 afa276f8,Almeta Crawford,boys girls,2026-11-29T15:52:32+00:00
 6907e825,Alpha Omega Academy,girls boys,2026-11-30T00:03:15+00:00
-fe87bfbf,Alpine,girls,2026-11-29T23:22:41+00:00
+fe87bfbf,Alpine,girls boys,2026-11-29T23:22:41+00:00
 146a3269,Alto,girls boys,2026-11-29T21:59:11+00:00
 c645130f,Altus,girls,2026-12-04T13:13:33+00:00
 fa3c2f49,Alvarado,boys girls,2026-11-29T15:52:32+00:00
@@ -260,6 +260,7 @@ dabc955c,C.H. Yoe,boys girls,2026-11-29T21:54:32+00:00
 f0fde8bd,CCVM,boys girls,2026-11-29T15:52:32+00:00
 6712f4de,CHAAMP HomeSchool,boys girls,2026-11-29T22:00:58+00:00
 57033f1b,CHSA HomeSchool Maroon,boys girls,2026-11-29T21:53:46+00:00
+a2f1d4a3,CHSA HomeSchool White,boys,2026-12-13T03:50:59+00:00
 1884e1c3,CHSM,boys girls,2026-11-29T23:20:12+00:00
 31989ffb,CIA-Bella Vista (EYBL),boys,2026-12-05T12:20:57+00:00
 2af99662,Caddo,girls,2026-11-29T23:21:36+00:00
@@ -726,7 +727,7 @@ fdf9f6b0,Godley,boys girls,2026-11-29T15:52:32+00:00
 08ffebb8,Goldthwaite,girls boys,2026-11-29T21:57:07+00:00
 381e0e37,Goliad,boys girls,2026-11-29T15:52:32+00:00
 65b2b405,Gonzales,girls boys,2026-11-29T21:59:11+00:00
-2ed1fb6f,Good Samaritan HomeSchool,girls,2026-11-29T21:57:07+00:00
+2ed1fb6f,Good Samaritan HomeSchool,girls boys,2026-11-29T21:57:07+00:00
 aa72e10f,Goodrich,boys girls,2026-11-29T15:52:32+00:00
 faf79315,Goodwell,girls boys,2026-11-29T21:59:11+00:00
 a1dd48c4,Goose Creek Memorial,boys girls,2026-11-29T21:53:46+00:00
@@ -945,7 +946,7 @@ a9a16afa,Idabel,girls,2026-11-29T21:59:11+00:00
 cb1602f1,Idalou,boys girls,2026-11-29T15:52:32+00:00
 bee2fa8b,Idea Academy,girls boys,2026-11-29T23:21:36+00:00
 0b27c013,Idea Brownsville,boys,2026-11-30T00:05:12+00:00
-5a24d50b,Idea Ewing Halsell,girls,2026-11-30T11:44:30+00:00
+5a24d50b,Idea Ewing Halsell,girls boys,2026-11-30T11:44:30+00:00
 f61da986,Idea Pflugerville,boys,2026-11-29T23:19:03+00:00
 84eecf69,Immanuel Christian,boys girls,2026-11-29T23:55:03+00:00
 4b454b07,Incarnate Word,girls,2026-11-29T21:57:07+00:00
@@ -1243,6 +1244,7 @@ b2725a12,Marble Falls,boys girls,2026-11-29T15:52:32+00:00
 7c0e57a9,Marcus,girls boys,2026-11-29T21:57:07+00:00
 841e00cf,Marfa,girls boys,2026-11-29T21:59:11+00:00
 af4e4bc6,Marian,boys,2026-11-29T23:30:21+00:00
+29db89f7,Marietta,boys,2026-12-13T03:50:59+00:00
 b8ba8e6a,Marine Military Academy,boys,2026-11-29T23:23:05+00:00
 6747ad4a,Marion,girls boys,2026-11-29T21:57:07+00:00
 b88319a9,Marlin,boys,2026-11-29T21:54:32+00:00
@@ -1323,6 +1325,7 @@ f0d4041e,Millwood,girls,2026-12-05T12:13:58+00:00
 1ad6ac8a,Mineral Wells,boys girls,2026-11-29T15:52:32+00:00
 353d6d32,Mission,boys girls,2026-11-29T15:52:32+00:00
 c8567519,Mission Veterans Memorial,boys girls,2026-11-29T15:52:32+00:00
+47d27d3c,Miyamura,boys,2026-12-13T03:50:59+00:00
 41acd295,Molina,boys girls,2026-11-29T15:52:32+00:00
 7995b72f,Monahans,boys girls,2026-11-29T15:52:32+00:00
 805ea8bf,Monarch Academy,boys,2026-11-30T11:42:55+00:00
@@ -1678,7 +1681,7 @@ a147f368,SPAN,boys,2026-11-29T21:53:46+00:00
 073547c6,Sabine Pass,boys girls,2026-11-29T15:52:32+00:00
 aa80daaa,Sachse,boys,2026-11-29T15:52:32+00:00
 62d60a0e,Sacred Heart,boys,2026-11-29T23:55:03+00:00
-e73f31cb,Sacred Heart,girls,2026-11-29T21:57:07+00:00
+e73f31cb,Sacred Heart,girls boys,2026-11-29T21:57:07+00:00
 5546f43b,Saginaw,boys,2026-11-29T23:50:19+00:00
 fea8d21f,Saginaw,girls boys,2026-11-29T23:21:36+00:00
 19f276da,Saint Jo,boys girls,2026-11-29T15:52:32+00:00
@@ -1833,7 +1836,7 @@ c7eafb60,St. Mary's,girls,2026-12-01T13:18:29+00:00
 d6400093,St. Mary's,boys,2026-11-29T23:52:48+00:00
 d8909397,St. Michael's,boys girls,2026-11-29T21:53:46+00:00
 bbf663fa,St. Paul,boys girls,2026-11-29T15:52:32+00:00
-9f4807d3,St. Paul's Prep,girls,2026-11-29T23:25:54+00:00
+9f4807d3,St. Paul's Prep,girls boys,2026-11-29T23:25:54+00:00
 fa8fbda2,St. Pius X,boys girls,2026-11-29T21:53:46+00:00
 f73107bd,St. Stephen's Episcopal,boys,2026-11-29T15:52:32+00:00
 576ba5ab,St. Thomas Catholic,boys,2026-11-29T15:52:32+00:00
@@ -2025,7 +2028,7 @@ a1fbfa28,Vernon,girls,2026-11-29T21:53:01+00:00
 6a47b584,Victoria Gators HomeSchool,boys,2026-11-29T22:00:58+00:00
 c2500760,Victoria West,boys girls,2026-11-29T21:55:15+00:00
 b2fbb269,Victory Baptist Academy,boys,2026-11-29T23:19:44+00:00
-6c332af2,Victory Christian Academy,girls,2026-11-30T11:44:30+00:00
+6c332af2,Victory Christian Academy,girls boys,2026-11-30T11:44:30+00:00
 d3069892,Victory Prep,boys,2026-12-12T15:30:16+00:00
 6128279b,Vidor,boys girls,2026-11-29T15:52:32+00:00
 33e7d954,Village,boys girls,2026-11-29T15:52:32+00:00
