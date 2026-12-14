@@ -1,0 +1,7 @@
+H|b12072026-mxnaf5et|12/07/2026|boys|56|56|2|2|1|delta|f2031dc1|slices=0
+T|e04a3e56|Parkview Adventist Academy
+T|d3069892|Victory Prep
+G|50311103226c|113f4e42|50|4ab4b02b|57|F
+G|508a4437e63b|e04a3e56|8|d3069892|93|F
+R|90f5173a2649
+C|0|5|3f5161cd
