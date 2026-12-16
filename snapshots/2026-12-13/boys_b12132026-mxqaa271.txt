@@ -1,0 +1,8 @@
+H|b12132026-mxqaa271|12/13/2026|boys|3|3|2|4|1|delta|69c08c8f|slices=0
+T|3230ae01|Texas Institute
+T|d3069892|Victory Prep
+T|55a8e3f6|Caddo Mills
+T|fea8d21f|Saginaw
+G|f2c3ff2e4b0c|3230ae01|29|d3069892|81|F
+G|8a2c5c61b2ee|55a8e3f6|53|fea8d21f|59|F
+C|0|6|74f7fcb9

@@ -1,0 +1,6 @@
+H|b12072026-mxqb7hvd|12/07/2026|boys|57|57|3|0|1|delta|dc08a150|slices=0
+G|7d90bfe60038|48542933|47|841dd2cd|52|F
+G|7d0f85d15674|23bae8a4|58|000218c2|70|F
+G|90f5173a2649|u:Great Hearts Invictus|59|u:Varsity Opponent|33|F
+U|90f5173a2649|23bae8a4,48cf6a62
+C|0|4|299107ea

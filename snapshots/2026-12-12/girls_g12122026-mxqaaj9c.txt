@@ -1,0 +1,227 @@
+H|g12122026-mxqaaj9c|12/12/2026|girls|246|246|85|136|1|delta|800f9982|slices=0
+T|f4b8f7a6|Holy Cross Catholic Academy
+T|7957218b|Austwell-Tivoli
+T|405e39bb|Midway
+T|a21cddc5|North Hopkins
+T|ce7eb6a1|Darrouzett
+T|ba0cf114|River Road
+T|7995b72f|Monahans
+T|0be14d71|Llano
+T|86f48ce3|Trinidad
+T|3ef1ef4e|George West
+T|1c4264cd|Lyford
+T|7ae4cfc2|Grapeland
+T|f29f18b8|Mt. Enterprise
+T|51e46c1d|High Island
+T|f5396522|O'Connell
+T|9fe98972|Roosevelt
+T|21763f59|Floydada
+T|1e746272|Blum
+T|3948d4f8|Iredell
+T|e2722ccc|Ector
+T|2e6d7bd4|Sulphur Bluff
+T|9f85316d|Strawn
+T|6af25790|Avery
+T|a3d972a2|Cayuga
+T|987a8773|Giddings
+T|7bac5338|Luling
+T|5763edbd|Axtell
+T|82c030b7|Milby
+T|746dda3f|Sharpstown
+T|4b26f504|Cotulla
+T|ba9beba1|Natalia
+T|1b88ec6d|Diboll
+T|0266834d|Hitchcock
+T|0fe067e2|King
+T|27b6155e|Banquete
+T|aadc12d0|Ingram Moore
+T|08ffebb8|Goldthwaite
+T|f5a92668|(#20) Sotomayor
+T|51a52eb7|Brennan
+T|cbd3fab8|Medina
+T|5553b25f|Nueces Canyon
+T|54799b3d|Oakwood
+T|7d3955b7|Gholson
+T|1aa55529|Wolfe City
+T|8b5b23e8|Miller Grove
+T|fb1853cf|Harvest Christian
+T|19f276da|Saint Jo
+T|18d95aa7|Farmersville
+T|4a2ccf17|Cuero
+T|e57648f2|Bishop
+T|53db58cd|Santa Gertrudis Academy
+T|a7e4ffd1|Orange Grove
+T|511ac99f|BigTyme Prep Academy
+T|2de603e7|Milford
+T|5accade2|White Deer
+T|b99aa039|Texline
+T|b7b35422|Johnson
+T|4b454b07|Incarnate Word
+T|bfd4ea38|Taft
+T|934fa0e4|Stevens
+T|50c71f5d|Colorado
+T|40ca89fe|Wink
+T|e006a77a|All Saints Episcopal School
+T|c90b9ec1|Compass Academy
+T|402bccac|Gorman
+T|75f0b30d|Rochelle
+T|93aaa88f|Kingwood
+T|f574c035|(#7) King
+T|3c787125|Canadian
+T|87811f31|Bovina
+T|eb88bc23|Ballinger
+T|afd064a9|Santo
+T|ca5d2b51|Seagraves
+T|50339793|Roscoe
+T|0b560fad|Sunray
+T|f24e9c8c|Bishop Lynch
+T|e1cb56bf|Harts Bluff
+T|144b3d5f|Whitewright
+T|e83682d5|Water Valley
+T|1139dfe0|Roby
+T|aa387743|Falfurrias
+T|2d09ed32|Hebbronville
+T|1fb9606e|Central Texas Christian
+T|90501aa5|Founders Christian
+T|b23080a2|Brazosport Christian
+T|f0d9668a|Harper
+T|113f4e42|Excel Christian Academy
+T|aea8925c|Christian Home Educators
+T|f4ff66fb|Kerens
+T|0d10bc31|Troup
+T|3b2f6b6c|Hamlin
+T|9a96c998|Harrold
+T|2616be81|Fort Elliott
+T|e1eac7fb|Shamrock
+T|b681a560|Brownsboro
+T|5b6e216b|Veritas Academy
+T|836a0cd1|Brentwood Christian
+T|0c22c784|Vanguard College Prep
+T|ef2e3181|Savoy
+T|a4a20760|Gordon
+T|bd271d7b|Lubbock Christian
+T|4b846568|Fort Worth Christian
+T|28a16c58|DasCHE
+T|57033f1b|CHSA HomeSchool Maroon
+T|343c815e|Greenhill
+T|2aaba579|Chapel Hill
+T|0e7f914c|Pittsburg
+T|007aacc8|Frankston
+T|d935e76f|Tatum
+T|8d22d4e0|Fairfield
+T|f6b7b43f|Wisdom
+T|511d8363|Westbury
+T|6a07e112|Brownfield
+T|1884e1c3|CHSM
+T|b03b0e8c|Central Heights
+T|87e755bf|Weimar
+T|ed6ae34a|Aransas Pass
+T|3b201cd7|Connally
+T|fa3c2f49|Alvarado
+T|88045c1b|Meadow
+T|d370027f|Norman North
+T|667fec53|Brook Hill
+T|5ce3c70f|Van Horn
+T|76a5f286|First Baptist
+T|1e63bfb4|Lone Oak
+T|66af101a|Granger
+T|dabc955c|C.H. Yoe
+T|a91fc638|Northside
+T|1a8eeba1|Faith Lutheran
+T|b0a62eec|Dallas Lutheran
+T|7964636a|Vega
+T|91af814f|Olton
+T|62d60a0e|Sacred Heart
+T|2b6ee0d1|Lifegate Christian
+T|90bd5e11|Waxahachie Prep
+T|84eecf69|Immanuel Christian
+G|72e291315122|926cbc9b|42|f4b8f7a6|67|F
+G|0d112dacde4e|7957218b|49|5bc17844|44|F
+G|7a81103bb975|405e39bb|52|a21cddc5|47|F
+G|ecbf44b68d7c|ce7eb6a1|2|ba0cf114|45|F
+G|ef6fc446d5b6|7995b72f|45|0be14d71|48|F
+G|d9712450c9e8|86f48ce3|38|9d42916b|47|F
+G|49077eb79989|3ef1ef4e|40|1c4264cd|45|F
+G|c06a52ba2a45|7ae4cfc2|27|f29f18b8|21|F
+G|33410af45fdd|51e46c1d|37|f5396522|28|F
+G|7af427a402e5|9fe98972|42|21763f59|44|F
+G|e0b76e532da9|1e746272|20|3948d4f8|22|F
+G|f659a127c35d|e2722ccc|34|2e6d7bd4|22|F
+G|deedc872b379|9f85316d|45|6af25790|36|F
+G|2d96adcd851b|a3d972a2|29|d39669d9|47|F
+G|7a46bf3005e4|987a8773|54|7bac5338|37|F
+G|76a48a7e375e|60bd5c53|47|5763edbd|56|F
+G|3be13aa2104b|82c030b7|40|746dda3f|8|F
+G|225e4385ba5f|4b26f504|32|ba9beba1|35|F
+G|3b7c33ca1ec9|1b88ec6d|38|0266834d|52|F
+G|ae541dfbd12d|0fe067e2|42|27b6155e|26|F
+G|93b6e8708c9f|aadc12d0|28|08ffebb8|59|F
+G|c0252c59c147|f5a92668|59|51a52eb7|73|F
+G|9622a64a5c54|cbd3fab8|6|5553b25f|60|F
+G|d2cd97fd4e7a|54799b3d|25|7d3955b7|18|F
+G|c9979000be9c|1aa55529|49|8b5b23e8|28|F
+G|765ffafd3b57|fb1853cf|34|19f276da|59|F
+G|47efb8fba82d|71370ca8|54|18d95aa7|19|F
+G|0b0ed4817e45|4a2ccf17|38|e57648f2|43|F
+G|93d8789cad2f|53db58cd|30|a7e4ffd1|52|F
+G|82d24b564a5e|511ac99f|42|2de603e7|41|F
+G|2bdd227cb58e|5accade2|42|b99aa039|38|F
+G|826dc72b1c36|b7b35422|67|4b454b07|27|F
+G|4790a1697cf7|bfd4ea38|62|934fa0e4|12|F
+G|a31334d831e5|50c71f5d|32|40ca89fe|78|F
+G|ec7c9484d5fc|e006a77a|56|c90b9ec1|38|F
+G|6bab93336720|402bccac|40|75f0b30d|10|F
+G|034bdbeaf665|5ee9b8b8|34|5763edbd|50|F
+G|f69dc065ca89|93aaa88f|40|f574c035|67|F
+G|e0b289facdd7|3c787125|53|87811f31|47|F
+G|82091dea8005|eb88bc23|16|afd064a9|54|F
+G|2422c25a182a|ca5d2b51|41|50339793|71|F
+G|a69ed894f247|0b560fad|58|cc34bf04|10|F
+G|248d9d277b28|1e60baaa|34|f24e9c8c|39|F
+G|571ecdcc7947|e1cb56bf|41|144b3d5f|44|F
+G|3b3beffc2272|e83682d5|34|1139dfe0|28|F
+G|21645dbc5a69|aa387743|52|2d09ed32|28|F
+G|a663916d50e7|2de603e7|47|b1656961|57|F
+G|f0bf59d8eb2b|1fb9606e|29|aaf46c53|51|F
+G|21262dce84d4|90501aa5|35|b23080a2|31|F
+G|3b024eb6e2b0|f0d9668a|27|38302490|34|F
+G|0124755da66c|113f4e42|F|aea8925c|2|F
+G|2d31e5c8d901|f4ff66fb|32|0d10bc31|44|F
+G|08767739f391|c00b5b3d|48|9d3e5490|44|F
+G|f6787a21ffae|3b2f6b6c|21|9a96c998|33|F
+G|d9c4cbfe9929|2616be81|31|e1eac7fb|43|F
+G|0898130f6c4f|f24e9c8c|42|b681a560|39|F
+G|e3be9308c8c1|5b6e216b|49|9a1e401e|31|F
+G|2b53ac3f6f1a|836a0cd1||0c22c784||M
+G|4f8f4c04e476|001393ea|28|ef2e3181|40|F
+G|5f4f3967540d|a4a20760|54|bd271d7b|19|F
+G|c498d79adf54|4b846568|16|28a16c58|44|F
+G|7691ed8e3a24|57033f1b|57|343c815e|55|F
+G|e3372fa5743b|2aaba579|43|1b88ec6d|52|F
+G|f739434fffab|0e7f914c|34|007aacc8|51|F
+G|76b7615a70cf|d935e76f|54|8d22d4e0|80|F
+G|2336bc32c6ab|f6b7b43f|26|511d8363|44|F
+G|0f8cf6b3c54f|90352165||6a07e112||M
+G|2103645feda9|1884e1c3|46|b03b0e8c|42|F
+G|51aa143f3c47|87e755bf|35|ed6ae34a|58|F
+G|a4cc7a0f6a31|3b201cd7|F|fa3c2f49|2|F
+G|49e396551191|001393ea|35|88045c1b|37|F
+G|a35ed32237bf|d370027f|67|667fec53|53|F
+G|a29c256b900c|23bae8a4|46|5ce3c70f|30|F
+G|69e1bbb6cf55|76a5f286|32|1e63bfb4|51|F
+G|7a55216ffa76|3107a77e|34|b681a560|42|F
+G|8237382fbe3f|66af101a|30|dabc955c|32|F
+G|76bd590525f7|0e1ad0e3|45|a91fc638|65|F
+G|0b05776aa2d8|1a8eeba1|23|b0a62eec|18|F
+G|a27aba1a67e1|bfcdb0f3|31|28a16c58|41|F
+G|572771c4dda4|7964636a|38|91af814f|41|F
+G|5f9bd6072c84|b6e1f3f8|56|de80ccc0|29|F
+G|2226ed351bbd|62d60a0e||2b6ee0d1||M
+G|d80fa1c8f0c2|1a8eeba1|36|90bd5e11|42|F
+G|81a0dd067587|001393ea|36|84eecf69|30|F
+G|f7c40151d3da|u:Non Varsity Opponent|36|u:Concho Valley HomeSchool|21|F
+U|f7c40151d3da|1d84f298,4fc9dcd1
+R|04e5549f0660
+R|6930d4c006af
+R|c7229a6716d9
+C|0|225|9a6d64df
