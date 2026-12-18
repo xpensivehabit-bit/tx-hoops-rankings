@@ -1,0 +1,20 @@
+H|g12162026-mxt4c5vr|12/16/2026|girls|12|12|12|6|1|delta|62bbadea|slices=0
+T|18a6be09|Uplift Infinity Prep
+T|c40933e6|Jubilee
+T|d7ca1894|IDEA South Flores
+T|e3c0481b|Kipp Academy West
+T|1323839b|Woodlawn-Shreveport
+T|6d3faa0a|Miami Country Day
+G|2844b7ea7042|2fbcd826|54|877bb13a|32|F
+G|e0c62c0ee04b|9a075e03|49|fcaf3aa2|44|F
+G|e9b4d85a9614|36ce375e|40|18a6be09|7|F
+G|00d16335dda3|c40933e6||d7ca1894||M
+G|e1abb0c2dab4|f522b4cb|63|e3c0481b|18|F
+G|dcacb4d22ee3|511d8363|30|dbd78f6f|44|F
+G|3181e4f11723|cb5cf02e|1|47b461b3|F|F
+G|bb9d8031584c|0069ca67||73a478d3||M
+G|d5c536b250a3|61673d6e|28|1323839b|27|F
+G|e2ff151d8b2b|23bae8a4|57|58064169|27|F
+G|cf69a3979fb8|2ca3712c||d919ca8f||M
+G|f1d8ba9c4a8c|76f9f256|45|6d3faa0a|53|F
+C|0|18|6c4a16ed

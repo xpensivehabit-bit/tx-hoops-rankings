@@ -1,0 +1,5 @@
+H|b12092026-mxt3kdlt|12/09/2026|boys|14|14|1|0|1|delta|f4f79f1a|slices=0
+G|ca98704e895f|u:Harmony School of Advancement|53|u:Aristoi Classical Academy|46|F
+U|ca98704e895f|ed684694,8b516b4e
+R|d1dda645f109
+C|0|3|4d475730

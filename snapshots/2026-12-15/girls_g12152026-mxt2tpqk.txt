@@ -1,0 +1,841 @@
+H|g12152026-mxt2tpqk|12/15/2026|girls|618|500|281|553|3|delta|e0865141|slices=44
+T|dc0d95b1|(#12) Veribest
+T|e83682d5|(#15) Water Valley
+T|5bf81819|Ranger
+T|104c5dd8|Lazbuddie
+T|351e2427|O'Donnell
+T|823c9b40|Mason
+T|aed29181|Saltillo
+T|6f544e3b|Union Hill
+T|51bf7cea|Wellman-Union
+T|782a44f1|Klondike
+T|61e648c1|Knippa
+T|d59d5e4a|D'Hanis
+T|3b071670|Loop
+T|a44ec43e|San Jon
+T|e67288c5|Adrian
+T|2acc7bf3|Round Top-Carmine
+T|9d42916b|North Zulch
+T|66dd92f0|Smyer
+T|d9f9983d|Southland
+T|478063cd|Laneville
+T|5ee9b8b8|Martinsville
+T|83d5b723|Leggett
+T|027e58dc|Spurger
+T|21763f59|Floydada
+T|08a79b1f|Ralls
+T|e78a3153|Runge
+T|d8acd09b|Pawnee
+T|de9f918a|Centerville
+T|60bd5c53|Zavalla
+T|b6091301|Bryson
+T|c4e02e35|Perrin-Whitt
+T|913eecca|Panther Creek
+T|b967a52c|(#14) Menard
+T|8b5b23e8|Miller Grove
+T|ef2e3181|Savoy
+T|cc34bf04|Pringle-Morse
+T|f83d73a2|(#6) Accelerate Christian
+T|6b20c8a5|Valentine
+T|88c74f36|Fort Davis
+T|71de10da|Walnut Springs
+T|9d704db1|Abbott
+T|f4b8f7a6|Holy Cross Catholic Academy
+T|5accade2|White Deer
+T|7cf03708|Kress
+T|655660f8|Wilson
+T|76bd6c4d|Lingleville
+T|3948d4f8|Iredell
+T|de7c2e5c|Covington
+T|12a49711|Morgan
+T|04857524|Bluff Dale
+T|653aff15|Huckabay
+T|ead963ab|Woodson
+T|0361f969|Throckmorton
+T|ce7eb6a1|Darrouzett
+T|e1eac7fb|Shamrock
+T|3720bd45|Graford
+T|bb5d34b9|Garner
+T|7188d0d0|Balmorhea
+T|04e30319|Dell City
+T|51dfbd8a|Sierra Blanca
+T|841e00cf|Marfa
+T|b6a04fc0|Richland Springs
+T|637a439c|(#15) Zephyr
+T|50694b54|(#16) Ropes
+T|8948d7ec|Hermleigh
+T|75f0b30d|Rochelle
+T|3c297b83|Paint Rock
+T|540c26f9|Pecos
+T|b24e950f|(#19) Sanderson
+T|b99aa039|Texline
+T|3c787125|(#25) Canadian
+T|935bd1e1|Petersburg
+T|cba50d7c|Post
+T|88045c1b|Meadow
+T|e60c8651|(#9) Whiteface
+T|cb96270d|(#20) Abernathy
+T|be4e404c|Nazareth
+T|0523c679|(#4) Irion County
+T|09f1753f|Garden City
+T|4d4ff908|(#2) Moulton
+T|0fde41c8|Nordheim
+T|156381f1|Kelton
+T|b03dfd3a|Amarillo Collegiate Academy
+T|2a7a01ca|Iraan
+T|1fa8e929|(#20) Bronte
+T|f7cc388c|Happy
+T|2693b06c|(#11) Dalhart
+T|ca5d2b51|Seagraves
+T|eef9aacc|Springlake-Earth
+T|a48a5647|May
+T|9f85316d|Strawn
+T|e0cef0c4|Highland
+T|58a0f2cb|(#8) Westbrook
+T|9c043771|Rivercrest
+T|12b8c8e1|Bowie
+T|c12d56d0|Shelbyville
+T|54b389da|Joaquin
+T|372aa92e|Milano
+T|3ad5fd96|Hearne
+T|c65d657c|(#22) Somerville
+T|de80ccc0|Normangee
+T|be354c14|Flatonia
+T|bbb8b0d3|(#23) Bloomington
+T|f74ad552|Overton
+T|e69ee923|New Summerfield
+T|6fd0fee0|Big Sandy
+T|a3d972a2|Cayuga
+T|f2220563|West Hardin
+T|1970c8f2|Hemphill
+T|3275e086|Trenton
+T|20441c1b|Cooper
+T|afd064a9|Santo
+T|1ad6ac8a|Mineral Wells
+T|62485e59|Harleton
+T|6d1a9a0a|Elysian Fields
+T|fafabf5a|Corrigan-Camden
+T|c5bfd0a5|Centerville
+T|cf302cba|Como-Pickton
+T|849b94e0|Alba-Golden
+T|87e755bf|Weimar
+T|9caa33e5|Louise
+T|f1d55a57|(#18) Colmesneil
+T|8b308d92|Deweyville
+T|69247331|Era
+T|2487eec4|Muenster
+T|87fe7765|Haskell
+T|d5777627|Texas Leadership of Abilene
+T|926cbc9b|Spearman
+T|292e191e|Boys Ranch
+T|3b2f6b6c|Hamlin
+T|1cc8bdfd|Stamford
+T|eb88bc23|Ballinger
+T|1a9fd993|(#16) Sweetwater
+T|e179cae5|(#16) Shiner
+T|445c3420|Yorktown
+T|4b415aa7|Memphis
+T|73cb276b|Wheeler
+T|f4cac4ab|Cross Roads
+T|6caf1d5c|Dawson
+T|aadeac68|Charlotte
+T|247833f1|Pettus
+T|1eb7e579|Holland
+T|548d3823|Valley Mills
+T|1e606bbf|New Deal
+T|98e34ba4|Dimmitt
+T|a2620da2|Tatum
+T|41a01d6a|Sundown
+T|90d1ed2a|Stratford
+T|0b560fad|Sunray
+T|27b6155e|Banquete
+T|3770e40c|(#1) Refugio
+T|92abb0cd|Dilley
+T|affb3d4b|Three Rivers
+T|78ecb221|Cumby
+T|c697f5b4|Bland
+T|7964636a|(#24) Vega
+T|02a9b9d9|Sanford-Fritch
+T|93c98800|(#17) Union Grove
+T|f8979a1a|LaPoynor
+T|66a836d5|Woodsboro
+T|f6285e09|Agua Dulce
+T|b27ae76c|Falls City
+T|4a2ccf17|(#12) Cuero
+T|cc04b6ea|Collinsville
+T|c5798446|Tom Bean
+T|1aa55529|Wolfe City
+T|6dd0445b|Celeste
+T|471f1af1|Bosqueville
+T|af2e9277|Robinson
+T|7d335337|S & S Consolidated
+T|15e9f526|Slidell
+T|068507fc|(#9) Hawley
+T|a950501a|Munday
+T|4adb148f|Maud
+T|e1cb56bf|Harts Bluff
+T|1b2c0b15|(#2) KIPP Austin Collegiate
+T|e76c32b9|(#3) Meridian
+T|e37fd22c|(#11) Trinity Leadership
+T|6820437d|Gateway Charter Academy
+T|15b99622|Newton
+T|2cef3090|Huntington
+T|ad501f5e|Da Vinci
+T|10db1b87|Anthony
+T|eec31149|Tarkington
+T|4ac83942|Crockett
+T|e67a87db|Jacksboro
+T|a1fbfa28|(#20) Vernon
+T|b4c45643|Breckenridge
+T|edfe3e07|City View
+T|30b4fd76|Rice
+T|f93e2223|Palmer
+T|e66503ab|Sweeny
+T|b4489af2|Van Vleck
+T|ba356691|Coldspring-Oakhurst
+T|480b2118|New Waverly
+T|b58cfaab|PTAAM
+T|75c20a69|Inspired Vision
+T|75b83cd6|New Diana
+T|334f2bb7|(#7) Quitman
+T|8a8f0b57|Keene
+T|9e5b42bb|Grandview
+T|8ede5cf2|Kirbyville
+T|5aa06945|Hardin
+T|d1dbaa6b|East Chambers
+T|89db03bc|Warren
+T|5eed7c82|Vanguard Academy Beethoven
+T|e5680c9d|Vanguard Academy Mozart
+T|bfec43b0|Scurry-Rosser
+T|d39669d9|Eustace
+T|9f141ff5|Lytle
+T|ba9beba1|Natalia
+T|bee2fa8b|Idea Academy
+T|d8224a98|IDEA North Mission
+T|b57622bb|Groesbeck
+T|561df485|Mexia
+T|5cba51b5|(#16) Andrews
+T|fe87bfbf|(#21) Alpine
+T|853f8027|IDEA Edinburg College Prep
+T|2d1780d7|Vanguard Academy Rembrandt
+T|b5368a33|Millsap
+T|29547014|Tolar
+T|ecec0419|Wharton
+T|178ee878|(#18) Palacios
+T|227a6f6e|IDEA Pharr
+T|0728c660|IDEA Weslaco Pike
+T|5b5dd47f|Blue Ridge
+T|456d3eeb|Chisum
+T|17b9da73|Schulenburg
+T|92202ed7|East Bernard
+T|e3a797fa|(#13) Edna
+T|30ad5797|Tidehaven
+T|33698666|Calallen
+T|381e0e37|(#8) Goliad
+T|e7ad4d9c|Peaster
+T|721a35c2|Eastland
+T|d03e1aaf|Madison
+T|d815ea88|Life Oak Cliff
+T|d935e76f|Tatum
+T|b03b0e8c|(#14) Central Heights
+T|44a227c9|(#18) Muleshoe
+T|9fe98972|Roosevelt
+T|23df4593|Alice
+T|b5e8b58b|(#13) Sinton
+T|6e957d3d|Dublin
+T|fba131c9|Hamilton
+T|a4bd3575|Friona
+T|6103edb9|TSYWL
+T|ba7cc5c2|Lovington
+T|fe728cb4|Kermit
+T|8f5677e1|(#2) Pottsboro
+T|4b379f1c|(#8) Gunter
+T|4b37a09f|Great Hearts Northern Oaks
+T|7bac5338|Luling
+T|8c78f1c3|Columbus
+T|603b7bcc|Rice Consolidated
+T|aca6e0de|Commerce
+T|45893e0e|(#12) Grand Saline
+T|4af25aad|Blooming Grove
+T|465d5384|Maypearl
+T|df290f56|Edgewood
+T|1e63bfb4|Lone Oak
+T|dd190b7b|West Rusk
+T|2aaba579|Chapel Hill
+T|2f161f84|Westwood
+T|9c96e151|Teague
+T|6d22be78|Grape Creek
+T|139a82b3|(#12) SATLCA
+T|112e8e93|New Boston
+T|9f3a5219|Redwater
+T|8563cd02|Childress
+T|26b8598d|Elk City
+T|629fea1d|Crystal City
+T|4b26f504|Cotulla
+T|0be14d71|Llano
+T|c13df5f7|Bandera
+T|aaf46c53|Florence
+T|60f817c9|Travis
+T|38302490|Blanco
+T|2ac01e9f|Canyon Lake
+T|68bf4b0f|(#25) Santa Rosa
+T|3a0687f6|Rio Hondo
+T|27a69e2f|(#7) St. Anthony
+T|72474c5c|San Antonio Memorial
+T|08806caf|Tomball West
+T|1d79d3f6|Harmony School of Innovation
+T|4a1308a1|Martin
+T|d5f522b2|Pearsall
+T|e8aaefe8|La Feria
+T|bd32cf42|(#6) Jubilee Brownsville
+T|5bc33aef|(#13) Henderson
+T|e9327a8f|(#21) Pine Tree
+T|2c32385f|Burkburnett
+T|d77ce962|Iowa Park
+T|f245a6bc|(#8) Canyon
+T|fa11b3de|(#23) West Plains
+T|2beba330|Hugo
+T|71370ca8|North Lamar
+T|1beebb73|Pampa
+T|3f856a70|(#15) Randall
+T|7b42da43|(#15) Andress
+C|0|300|5a10e463
+T|9d522901|(#19) Parkland
+T|cad40472|Conrad
+T|ab5c531b|Roosevelt
+T|8c6b258e|(#8) Bullard
+T|53e9b6fe|(#15) Hudson
+T|b8d7c027|Lago Vista
+T|f73107bd|(#5) St. Stephen's Episcopal
+T|f423dd09|(#16) Corpus Christi Moody
+T|9f4e6bb4|(#23) King
+T|e91e9c95|Kemp
+T|b681a560|Brownsboro
+T|472e5d50|(#16) Nazarene Christian Academy
+T|5a7d7b93|Venus
+T|80384819|(#1) Decatur
+T|54b8cd69|Castleberry
+T|70639939|Snyder
+T|ac06785e|Big Spring
+T|36acc361|Plainview
+T|1bacfc47|(#19) Lake View
+T|094645c9|Kennedale
+T|cd50b7d5|Hillsboro
+T|abc76ec6|Burnet
+T|3b201cd7|Connally
+T|016461cc|Sulphur Springs
+T|18d95aa7|Farmersville
+T|2a4e4517|Jarrell
+T|bd4dd10c|(#19) Salado
+T|ccc79ced|Glen Rose
+T|b2725a12|Marble Falls
+T|924bd0f7|Columbia
+T|4857189a|Bay City
+T|025f38f7|(#17) Edcouch-Elsa
+T|4dc9e75d|Valley View
+T|0c39e7b7|(#24) Gilmer
+T|965a2449|(#25) Kilgore
+T|3ba24937|(#12) Medina Valley
+T|12da6da1|Pleasanton
+T|aebc1941|Austin
+T|9b3f9d35|(#25) San Elizario
+T|480a3ca5|Wilmer-Hutchins
+T|581b20ea|North Dallas
+T|63111a5a|Sterling
+T|0266834d|Hitchcock
+T|2ca3712c|Pinkston
+T|d919ca8f|Lincoln
+T|e74bd9fa|Ray
+T|8608a39c|Incarnate Word Academy
+T|3de0639a|Sam Houston
+T|243362e7|YWLA
+T|aa7866d1|Sherman
+T|20c6c691|Melissa
+T|97bf7f69|(#21) Friendswood
+T|d39fe5fa|Liberty
+T|8b20ab8e|Lubbock
+T|eb0a7251|Monterey
+T|4e1fe669|Denton
+T|e90c17da|(#14) Ryan
+T|f9ff48d2|South Houston
+T|8f96a6c0|Angleton
+T|e35373c7|Lebanon Trail
+T|8d12a56a|Frisco
+T|e30db99e|Heritage
+T|c280124c|Memorial
+T|b157e873|Richland
+T|cd55b9aa|Colleyville Heritage
+T|96a7ae1b|Galena Park
+T|f6b7b43f|Wisdom
+T|6666d86f|Greenville
+T|67a99499|Denison
+T|e4827d31|Wylie
+T|b6109570|(#6) San Angelo Central
+T|2f469700|Centennial
+T|a8d510cb|Liberty
+T|15f74e18|The Colony
+T|c9ab2215|Richland
+T|f0fde8bd|(#1) CCVM
+T|41061aea|(#2) Flour Bluff
+T|49cc3751|Lake Creek
+T|27d249f0|A&M Consolidated
+T|f634eab6|(#17) McKinney North
+T|0c9b88a5|Community
+T|d88cc713|Nacogdoches
+T|33cebbc7|Hallsville
+T|59289b15|Fox Tech
+T|c4f245fc|Lanier
+T|ccab0eca|White
+T|7cb7e6a9|South Oak Cliff
+T|49287265|Fort Bend Kempner
+T|ff4a0d6c|Lamar Consolidated
+T|9a075e03|DeSoto
+T|3d02f783|Corsicana
+T|912dd3ea|South San Antonio
+T|e41933ef|Alamo Heights
+T|be81d4a8|Fort Bend Dulles
+T|e8e31b3e|Terry
+T|8edeaac4|Randle
+T|36804062|Tomas
+T|4d5f8498|(#3) Nixon
+T|61345212|Palmview
+T|d001f84c|Adamson
+T|9b471dd2|Sunset
+T|042a4242|(#15) Victoria East
+T|2a824672|Gregory-Portland
+T|e8601a8f|Lufkin
+T|0040b9eb|Rudder
+T|a87504cc|Seguin
+T|5987f6d0|Veterans Memorial
+T|f57549e0|Beaumont United
+T|c4980880|Dayton
+T|38f364bc|Centennial
+T|ec178cdb|Seguin
+T|97f20acf|Lee
+T|96083d72|Port Arthur Memorial
+T|5416e04d|(#9) Glenn
+T|86d83ae5|Elgin
+T|f169e2e1|Legacy Ranch
+T|8ad78532|(#3) Liberty Hill
+T|855950c6|North Mesquite
+T|5dd60dfc|Poteet
+T|4a31a92c|Nederland
+T|63c0c7fd|Sterling
+T|abf217f7|Northbrook
+T|43e360ae|Spring Woods
+T|49748ca3|Mesquite
+T|f1d2cc0b|Naaman Forest
+T|387fc107|(#8) Weiss
+T|a1140fe0|Manor
+T|33b9aee3|Ellison
+T|24c7e91a|Belton
+T|6b86c6f0|(#10) Shoemaker
+T|d4f668a7|(#20) University
+T|a15a8e1f|Porter
+T|53835be8|West Fork
+T|fc4f1466|North Side
+T|4cabb235|Wyatt
+T|b53ed77b|(#12) Chapin
+T|fb103f2b|(#7) Americas
+T|dae28d52|Arlington Heights
+T|358dec34|Everman
+T|c60e5acd|(#19) Donna
+T|c8567519|(#16) Mission Veterans Memorial
+T|96fd1b05|Paschal
+T|59378fc2|Trimble Tech
+T|17a3ef93|(#13) McAllen
+T|90b59be3|Pioneer
+T|1a6caeca|(#25) Lancaster
+T|a1c9db21|Cedar Hill
+T|57adbc5a|South Hills
+T|a8084293|Polytechnic
+T|11c3dde9|Rivera
+T|5e4edbf6|(#23) San Benito
+T|74f40ac5|El Dorado
+T|43b369c4|Horizon
+T|79449fe6|Roma
+T|565a907e|Edinburg North
+T|b8f94f70|Azle
+T|d4bb483e|Brewer
+T|3d69ea74|Midlothian Heritage
+T|d4915b03|Midlothian
+T|3f5f5faf|Cypress Lakes
+T|9426bc41|Cypress Falls
+T|28f5568c|Jersey Village
+T|1fca1ef4|Cypress Ridge
+T|0e9106ab|(#1) Walnut Grove
+T|ac4846ed|Rock Hill
+T|e268a588|Princeton
+T|0bad373d|Allen
+T|2f197e09|Byron Nelson
+T|63481374|(#22) Keller
+T|cf3d4d2d|Northwest
+T|fbce2bd4|(#5) Southlake Carroll
+T|131cdbf1|Keller Central
+T|998e6edc|V.R. Eaton
+T|ce271035|Rowlett
+T|aa80daaa|Sachse
+T|8ba636bc|(#6) Eastwood
+T|49a06215|(#4) Pebble Hills
+T|f2548e90|North Crowley
+T|6edfa2e8|(#16) Red Oak
+T|841dd2cd|Cleveland
+T|d330a4be|Oak Ridge
+T|11973648|(#10) Wylie
+T|f4cb84a3|Lakeview Centennial
+T|aaf47641|Sam Houston
+T|110b97ab|Bowie
+T|2f443aaf|(#24) Conroe
+T|b5edbd10|(#10) Grand Oaks
+T|a9887370|(#20) The Woodlands
+T|19103445|Caney Creek
+T|2f9d779a|(#18) Rockwall
+T|1cc5cc49|North Forney
+T|2660bce4|Westfield
+T|000218c2|Spring
+T|67e3cacb|(#3) Tyler Legacy
+T|2a8fbc98|Horn
+T|4be0fbea|Coppell
+T|4b731f39|Lake Highlands
+T|0a108304|Klein Oak
+T|0d4009d3|Klein Cain
+T|2556953b|Atascocita
+T|0bcb98b4|North Shore
+T|fc546d62|East View
+T|ba7a97b9|(#16) Round Rock
+T|04bf0891|Chaparral
+T|fb4af2f0|Bryan
+T|eda24f7a|Crosby
+T|f574c035|(#2) King
+T|bfe64fc4|(#4) Vandegrift
+T|574323d2|Vista Ridge
+T|4c4cc036|Foster
+T|d674984e|Cypress Park
+T|d874e33f|(#14) Barbers Hill
+T|6c382b2d|(#25) Clear Creek
+T|0ce5b8dc|(#21) Judson
+T|174a0ac8|Canyon
+T|eda87dad|Brazoswood
+T|34cc3bac|(#17) Dawson
+T|08b14d91|San Marcos
+T|bb85ebc9|(#3) East Central
+T|0c82b6cb|(#3) Alexander
+T|fecd5716|(#1) United South
+T|658dab8d|(#22) Montwood
+T|2d3f85ce|(#17) Coronado
+T|46c93fbd|(#3) Pharr-San Juan-Alamo North
+T|c56f03d1|(#1) Weslaco
+T|31d78fa7|The Awty International
+T|0640407f|(#22) TWCA
+T|c1d56df6|FBCHA
+T|374962f8|DASH
+T|b23080a2|Brazosport Christian
+T|818cb585|SBUM
+T|cf2a3a28|IDEA Montopolis
+T|c7bd91eb|Hill Country Christian
+T|6c332af2|(#3) Victory Christian Academy
+T|eb2ac5c9|Yavneh Academy
+T|58c1d4da|Mercy Culture Prep
+T|28a16c58|DasCHE
+T|b2fbb269|(#5) Victory Baptist Academy
+T|8d9b43fa|(#18) Joshua Christian
+T|9b0575d8|(#8) Cornerstone Christian Academy
+T|9a1e401e|Faith Academy
+T|b83fcfeb|Coram Deo Academy
+T|98cd3931|Prince of Peace
+T|5b6e216b|Veritas Academy
+T|f7a32595|Valor North Austin
+T|4f26276c|Methodist Children's Home
+T|e13b160e|(#15) JCSA
+T|b4078ada|Memorial
+T|789565ee|Texas Empowerment Academy
+T|28399bff|Valor Kyle
+T|7dfe1006|Valor South Austin
+T|f61da986|Idea Pflugerville
+T|320de46f|IDEA Round Rock Tech
+G|8729272b4587|dc0d95b1|54|e83682d5|53|F
+G|1a3c019dafce|4fc9dcd1||5bf81819||M
+G|34f544899d26|1a9c8239||104c5dd8||M
+G|762c0bf6bdd2|351e2427|16|823c9b40|71|F
+G|edae91a7fe4c|aed29181||6f544e3b||M
+G|0fef90ab1338|51bf7cea|21|782a44f1|44|F
+G|34e191077a15|61e648c1||d59d5e4a||M
+G|ae230ed34f2f|u:Non Varsity Opponent||u:Newcastle||M
+U|ae230ed34f2f|1855ceb8,4fc9dcd1
+G|abd669999335|4fc9dcd1||3b071670||M
+G|447a86adc2f8|a44ec43e|61|e67288c5|15|F
+G|6a5034a06fcc|2acc7bf3|35|9d42916b|26|F
+G|a0ed1b4165cb|66dd92f0||d9f9983d||M
+G|011fea9ceef7|478063cd|30|5ee9b8b8|51|F
+G|d7ed9db357c3|83d5b723|41|027e58dc|31|F
+G|e2d9f29af37d|21763f59|68|08a79b1f|26|F
+G|2b04593f1bd8|e78a3153|25|d8acd09b|31|F
+G|9c48ba2aacf2|de9f918a|46|60bd5c53|59|F
+G|090b49851c89|b6091301|19|c4e02e35|43|F
+G|52ec0d60e369|913eecca|13|b967a52c|113|F
+G|e8c8284018c4|8b5b23e8|31|ef2e3181|34|F
+G|b7dfec090e5b|cc34bf04|16|f83d73a2|47|F
+G|90a3e2a2cf45|6b20c8a5||88c74f36||M
+G|b949f0fc3a5f|71de10da|34|9d704db1|70|F
+G|92a2681b527d|f4b8f7a6|44|5accade2|59|F
+G|871044155ac7|7cf03708|64|655660f8|23|F
+G|a4c9ca6d916c|76bd6c4d|15|3948d4f8|38|F
+G|1645b9465815|de7c2e5c|57|12a49711|28|F
+G|96e945cbde3f|04857524|7|653aff15|97|F
+G|5ba75b1c5a30|ead963ab|60|0361f969|25|F
+G|5cc8a9202678|ce7eb6a1|17|e1eac7fb|43|F
+G|07df1ce86f10|3720bd45|70|bb5d34b9|19|F
+G|d536d6e86729|7188d0d0|46|04e30319|12|F
+G|b6f1020a1196|51dfbd8a|37|841e00cf|29|F
+G|60faf7fe4c4c|b6a04fc0||637a439c||M
+G|efbcedb3e4c2|50694b54|52|8948d7ec|62|F
+G|642faa38a1f7|75f0b30d||3c297b83||M
+G|7413c0806f2f|540c26f9|21|b24e950f|53|F
+G|f01671ee505e|b99aa039|44|3c787125|62|F
+G|5f143768a14e|935bd1e1|59|cba50d7c|33|F
+G|abf0255a8bdc|88045c1b|13|e60c8651|55|F
+G|8e4c5754df1e|cb96270d|44|be4e404c|50|F
+G|69a44f67cb9b|0523c679|59|09f1753f|34|F
+G|1cb0e981063a|4d4ff908|89|0fde41c8|13|F
+G|751aa7af9925|156381f1|30|b03dfd3a|20|F
+G|3c443b5c5c2f|2a7a01ca||1fa8e929||M
+G|73a0c6dede52|f7cc388c||2693b06c||M
+C|1|300|138c5307
+G|f9c5cfda3008|ca5d2b51|36|eef9aacc|41|F
+G|09355355266b|a48a5647|42|9f85316d|49|F
+G|e41d1f2ceda3|e0cef0c4|34|58a0f2cb|50|F
+G|693e8923401e|9c043771|16|12b8c8e1|77|F
+G|d9b1edfbbf98|c12d56d0|58|54b389da|54|F
+G|00dceb7eca10|372aa92e|35|3ad5fd96|30|F
+G|bb591fbc5fd1|c65d657c|36|de80ccc0|42|F
+G|8b14bc0d21c7|be354c14|60|bbb8b0d3|3|F
+G|e2b096d5c8ad|f74ad552||e69ee923||M
+G|9479a4d7e985|6fd0fee0|33|a3d972a2|53|F
+G|0fddfa606327|f2220563|34|1970c8f2|32|F
+G|e00bbdfdffe2|3275e086|24|20441c1b|68|F
+G|9d383b4774b7|afd064a9|45|1ad6ac8a|50|F
+G|34fcc6402696|62485e59|27|6d1a9a0a|24|F
+G|cc8dca0a622d|fafabf5a|30|c5bfd0a5|27|F
+G|1d73a9e391d5|cf302cba|39|849b94e0|26|F
+G|bae2bab2ba2b|87e755bf|74|9caa33e5|21|F
+G|1c1b671a3fea|f1d55a57|33|8b308d92|12|F
+G|447a521b7c6b|69247331|28|2487eec4|59|F
+G|45f8910c1e4a|87fe7765|70|d5777627|17|F
+G|6522d87bc9cc|926cbc9b||292e191e||M
+G|aae31e43e465|3b2f6b6c|25|1cc8bdfd|61|F
+G|45a0885d862f|eb88bc23|23|1a9fd993|38|F
+G|0c828d3e1f77|e179cae5|44|445c3420|49|F
+G|d5b7709cb8df|4b415aa7||73cb276b||M
+G|d5a64a7a0044|f4cac4ab|24|6caf1d5c|54|F
+G|efd5f7b2ebde|aadeac68|52|247833f1|51|F
+G|d5cc39bdc879|1eb7e579|41|548d3823|40|F
+G|71a1c54760f5|1e606bbf||98e34ba4||M
+G|c05dde8b206a|a2620da2|43|41a01d6a|36|F
+G|33e12b3493e1|90d1ed2a|47|0b560fad|30|F
+G|1a8f499dca13|27b6155e|40|3770e40c|75|F
+G|573e9a6f2ae3|92abb0cd|63|affb3d4b|47|F
+G|44f1e9a6d76c|78ecb221||c697f5b4||M
+G|447a90a90b8c|7964636a|68|02a9b9d9|9|F
+G|ba313d9f8951|93c98800|42|f8979a1a|49|F
+G|975472de367a|66a836d5|48|f6285e09|43|F
+G|c0a6f9b6ae8f|b27ae76c|29|4a2ccf17|47|F
+G|aac4132481ed|cc04b6ea|50|c5798446|49|F
+G|ed3adae2acc1|1aa55529|54|6dd0445b|12|F
+G|cd970a5a0ebc|471f1af1||af2e9277||M
+G|bf1c71c5e29e|7d335337|47|15e9f526|29|F
+G|8aefa170d384|068507fc|54|a950501a|34|F
+G|96d0385d3855|4adb148f|31|e1cb56bf|36|F
+G|cdf0e59ac638|1b2c0b15|24|e76c32b9|25|F
+G|2fd35dfa2c52|e37fd22c|2|6820437d|F|F
+G|e8305feb76be|15b99622|32|2cef3090|69|F
+G|9441007a8935|ad501f5e|F|10db1b87|2|F
+G|50ce09d24c09|eec31149||4ac83942||M
+G|339973c9a689|e67a87db|36|a1fbfa28|31|F
+G|963319abcc28|b4c45643||edfe3e07||M
+G|227e5c51c45f|30b4fd76|24|f93e2223|57|F
+G|e218221a5fa8|e66503ab|17|b4489af2|63|F
+G|baae8e4bbc6d|ba356691|13|480b2118|58|F
+G|926a7672ed59|b58cfaab||75c20a69||M
+G|5257b0af96a2|75b83cd6|22|334f2bb7|61|F
+G|9c8f729dfc32|8a8f0b57|30|9e5b42bb|68|F
+G|a4e8a8d3603c|8ede5cf2|23|5aa06945|68|F
+G|129b72e5c7f8|d1dbaa6b|41|89db03bc|40|F
+G|c41045f21b88|5eed7c82|63|e5680c9d|24|F
+G|018c8a7d49a7|bfec43b0|44|d39669d9|50|F
+G|604e5fa34ed6|9f141ff5|30|ba9beba1|46|F
+G|9dee028d625c|bee2fa8b|31|d8224a98|35|F
+G|940cab4f8e8b|b57622bb|54|561df485|41|F
+G|4184be67d61a|5cba51b5|53|fe87bfbf|51|F
+G|eff16794962f|853f8027|6|2d1780d7|42|F
+G|5b9bf80de170|b5368a33|32|29547014|65|F
+G|b90486590990|ecec0419||178ee878||M
+G|8e68a0ad9306|227a6f6e||0728c660||M
+G|abb74474250e|5b5dd47f|42|456d3eeb|25|F
+G|edc29144b0bf|17b9da73|41|92202ed7|59|F
+G|3461f222d296|e3a797fa|22|30ad5797|59|F
+G|b749589f6222|33698666|44|381e0e37|36|F
+G|52b2023dd9f2|e7ad4d9c|51|721a35c2|21|F
+G|74ac427ce907|d03e1aaf|27|d815ea88|42|F
+G|f3fd18222707|d935e76f|52|b03b0e8c|72|F
+G|8b6e8c2b9b8a|44a227c9|55|9fe98972|28|F
+G|b6c4e26ecfc9|23df4593|35|b5e8b58b|48|F
+G|60cb714f9590|6e957d3d|28|fba131c9|61|F
+G|3c59805fb91f|a4bd3575|51|6103edb9|23|F
+G|aa2de6b90e63|ba7cc5c2|53|fe728cb4|21|F
+G|a07323e58dce|8f5677e1|50|4b379f1c|43|F
+G|ed018ee70c49|4b37a09f|52|7bac5338|45|F
+G|cc9d478b8222|8c78f1c3|41|603b7bcc|33|F
+G|e0ab7b0dc0ea|aca6e0de|35|45893e0e|60|F
+G|8a1d6aed1479|4af25aad|20|465d5384|62|F
+G|8ae4497d418a|df290f56|39|1e63bfb4|48|F
+G|ed464bb563dc|dd190b7b||2aaba579||M
+G|7543f07d0ff7|2f161f84|43|9c96e151|59|F
+G|7a01e2e53683|6d22be78|22|139a82b3|66|F
+G|33882c9aa874|112e8e93|52|9f3a5219|33|F
+G|6b6ac82b3ccc|8563cd02|38|26b8598d|49|F
+G|c166ac8f4607|629fea1d|62|4b26f504|29|F
+G|8b09e138b907|0be14d71|31|c13df5f7|45|F
+G|8bdd8de8bbca|aaf46c53|1|60f817c9|F|F
+G|fb8435711fe9|38302490|50|2ac01e9f|29|F
+G|a2ef588d6582|68bf4b0f|58|3a0687f6|66|F
+G|cc35974291af|27a69e2f|53|72474c5c|31|F
+G|9ce608399c59|08806caf|56|1d79d3f6|8|F
+G|981e130a5c25|4a1308a1|31|d5f522b2|37|F
+G|9259a781c08d|e8aaefe8||bd32cf42||M
+G|8b7378018d9d|5bc33aef|67|e9327a8f|72|F
+G|e290bf0f9e5f|2c32385f|51|d77ce962|54|F
+G|1accd5003c13|f245a6bc|46|fa11b3de|26|F
+G|5f0645a68b0f|2beba330||71370ca8||M
+G|5c306d0fcaa4|1beebb73|33|3f856a70|66|F
+G|3c51b35373d9|7b42da43|38|9d522901|29|F
+G|5077af6defc2|cad40472|35|ab5c531b|42|F
+G|658cb99b8740|8c6b258e|45|53e9b6fe|31|F
+G|a0aaffc19fa0|b8d7c027|17|f73107bd|70|F
+G|575196de837d|f423dd09|49|9f4e6bb4|53|F
+G|f0c52ed2b237|e91e9c95|14|b681a560|74|F
+G|97fe75fdc566|472e5d50|12|5a7d7b93|43|F
+G|fbf13ff45965|80384819|102|54b8cd69|12|F
+G|717b2a6077c5|70639939|48|ac06785e|39|F
+G|0f866f4c2fc5|36acc361|74|1bacfc47|20|F
+G|34c931f2889e|094645c9|37|cd50b7d5|55|F
+G|ef51057a67b2|abc76ec6|42|3b201cd7|29|F
+G|ef75caedde20|016461cc|61|18d95aa7|30|F
+G|76c75efb2471|2a4e4517|21|bd4dd10c|52|F
+G|6e2b4f4d78a1|ccc79ced|58|b2725a12|9|F
+G|695ecc4dcf81|924bd0f7|54|4857189a|36|F
+G|154f4906a7b4|025f38f7|59|4dc9e75d|35|F
+G|98872b9d97c5|0c39e7b7|48|965a2449|56|F
+G|bf834a63d2f1|3ba24937|71|12da6da1|19|F
+G|22772e85c082|aebc1941|26|9b3f9d35|61|F
+G|7108a6161c77|480a3ca5|37|581b20ea|39|F
+G|33dbc7e918bd|63111a5a|11|0266834d|76|F
+G|101f300ccd1d|2ca3712c||d919ca8f||M
+G|bf9055e119a1|e74bd9fa|31|8608a39c|43|F
+G|34b7f44c394c|3de0639a|87|243362e7|28|F
+G|69e6a02a9306|aa7866d1|30|20c6c691|39|F
+G|7a479a5169d6|97bf7f69|72|d39fe5fa|37|F
+G|1d99dfadc1b1|8b20ab8e|32|eb0a7251|55|F
+G|411d63120311|4e1fe669|27|e90c17da|79|F
+G|016691afe369|f9ff48d2|53|8f96a6c0|38|F
+G|347aa16b3741|e35373c7|33|8d12a56a|39|F
+G|16480f76b55f|e30db99e|43|c280124c|45|F
+G|0f60a7e47e96|b157e873|26|cd55b9aa|68|F
+G|963cd3737cd6|96a7ae1b|51|f6b7b43f|19|F
+G|8a9ff7e5779f|6666d86f|13|67a99499|71|F
+G|e43d1e0a0e68|e4827d31|47|b6109570|29|F
+G|f9d3ddb994a9|2f469700|44|a8d510cb|59|F
+G|73ca1dd506a3|15f74e18|16|c9ab2215|78|F
+G|d5ef099f2565|f0fde8bd|29|41061aea|30|F
+G|c1f26dcd6f77|49cc3751|26|27d249f0|77|F
+G|301497410eb2|f634eab6|57|0c9b88a5|33|F
+G|496d7c9f3141|d88cc713|39|33cebbc7|54|F
+G|f35b01fbf485|59289b15|21|c4f245fc|69|F
+G|90057530908c|ccab0eca|39|7cb7e6a9|37|F
+G|e4fcf8ae3f77|49287265|70|ff4a0d6c|20|F
+G|870fefaca458|9a075e03|73|3d02f783|18|F
+G|34526ab36d8d|912dd3ea|35|e41933ef|52|F
+G|9c83f8d1cca4|be81d4a8|46|e8e31b3e|37|F
+G|d9c4749a406c|8edeaac4|69|36804062|24|F
+G|1c51f74fe95a|4d5f8498|60|61345212|49|F
+G|aab926befcc1|d001f84c|5|9b471dd2|66|F
+G|3c7f89db2f3b|042a4242|43|2a824672|50|F
+G|ef197f51ec3e|e8601a8f|54|0040b9eb|55|F
+G|71724e56a8a3|a87504cc|54|5987f6d0|50|F
+G|168f28ae3d36|f57549e0|38|c4980880|49|F
+G|a48d824b708c|38f364bc|49|ec178cdb|45|F
+G|6a4ecf4eb8bc|97f20acf|12|96083d72|81|F
+G|0924f19d6a59|5416e04d|84|86d83ae5|22|F
+G|5c208d92bd53|f169e2e1|26|8ad78532|77|F
+G|ae10bf0c5809|855950c6|13|5dd60dfc|60|F
+G|cc2ae6668aa2|4a31a92c|55|63c0c7fd|40|F
+G|6414915f20b4|abf217f7|43|43e360ae|39|F
+G|c06e3e577ece|49748ca3||f1d2cc0b||M
+G|5b3224c1d60f|387fc107|74|a1140fe0|28|F
+G|7ff7970f6353|33b9aee3|28|24c7e91a|44|F
+G|1ca252326649|6b86c6f0|50|d4f668a7|32|F
+G|5b17686a7b52|a15a8e1f|48|53835be8|19|F
+G|568677e69f30|fc4f1466|25|4cabb235|34|F
+G|2f5699e3a459|b53ed77b|36|fb103f2b|43|F
+G|bb097440a819|dae28d52|21|358dec34|73|F
+G|e458d34d0ecb|c60e5acd||c8567519||M
+G|6b8471c3b951|96fd1b05|66|59378fc2|6|F
+G|2ba228923c4c|17a3ef93|38|90b59be3|26|F
+G|8bf9dff71283|1a6caeca|73|a1c9db21|64|F
+G|71200e7d75b3|57adbc5a|18|a8084293|46|F
+G|100c09771fa7|11c3dde9|22|5e4edbf6|47|F
+G|6ae39ba8ea58|74f40ac5|30|43b369c4|22|F
+G|1a9cdab03c03|79449fe6|25|565a907e|39|F
+G|0793ba99f8c8|b8f94f70|41|d4bb483e|40|F
+G|2265f0203be2|3d69ea74|56|d4915b03|39|F
+G|6b077b9b591f|3f5f5faf|43|9426bc41|54|F
+G|9cd39db2c339|28f5568c|56|1fca1ef4|23|F
+G|a28cdd177f5d|0e9106ab|51|ac4846ed|46|F
+G|00a5c62baf69|e268a588|36|0bad373d|55|F
+G|fb50914d0c6e|2f197e09|33|63481374|55|F
+G|64ff79144983|cf3d4d2d|32|fbce2bd4|72|F
+G|414a821f76f0|131cdbf1|38|998e6edc|65|F
+G|090fb63b1001|ce271035|58|aa80daaa|36|F
+G|87d50e212ff6|8ba636bc|71|49a06215|66|F
+G|f960c0404b58|f2548e90|44|6edfa2e8|46|F
+G|6556218e746f|841dd2cd|27|d330a4be|45|F
+G|a0d18ba998a8|11973648|88|f4cb84a3|35|F
+G|57192bc8245e|aaf47641|15|110b97ab|66|F
+G|01a2eae0b540|2f443aaf|51|b5edbd10|66|F
+G|92ee83d92980|a9887370|49|19103445|27|F
+G|411418f75e79|2f9d779a|40|1cc5cc49|37|F
+G|0f52b36c3c6e|2660bce4|40|000218c2|41|F
+G|7aaa6aa3bd46|67e3cacb|65|2a8fbc98|26|F
+G|a01657070dee|4be0fbea|37|4b731f39|38|F
+G|9c8ea52850e5|0a108304|52|0d4009d3|43|F
+G|45d569067c08|2556953b|44|0bcb98b4|45|F
+G|e472314e6fa9|fc546d62|29|ba7a97b9|50|F
+G|b6f6bfb1dacf|04bf0891|65|fb4af2f0|29|F
+G|30de6b23cb6f|eda24f7a|26|f574c035|68|F
+G|22adf0e50a21|bfe64fc4|72|574323d2|21|F
+G|6e89f33b7193|4c4cc036|49|d674984e|24|F
+G|33291a0e2cc6|d874e33f|56|6c382b2d|42|F
+G|50ffdb8b02da|0ce5b8dc|50|174a0ac8|41|F
+G|41a69e736d8f|eda87dad|24|34cc3bac|55|F
+G|97cf7c984c0d|08b14d91|47|bb85ebc9|55|F
+G|e06461be3918|0c82b6cb|55|fecd5716|69|F
+G|e2c771323da5|658dab8d|39|2d3f85ce|42|F
+G|6543788283fe|46c93fbd|38|c56f03d1|45|F
+G|7ffbcdfd7b97|31d78fa7|37|0640407f|51|F
+G|e2cefc65520c|c1d56df6|66|374962f8|26|F
+G|96edd9b0cb2d|b23080a2|32|818cb585|39|F
+G|41bb032925b8|u:(#19) ACPA|41|u:Varsity Opponent|61|F
+U|41bb032925b8|23bae8a4,f2e55ea5
+G|64add806840b|cf2a3a28|28|c7bd91eb|75|F
+G|07bdddcd2475|6c332af2|58|eb2ac5c9|20|F
+G|6e6bd899992a|u:(#9) Faith Christian|38|u:Briarwood|34|F
+U|6e6bd899992a|2665e7e9,ff819d7d
+G|f9f3fe9f4b12|58c1d4da|16|28a16c58|33|F
+G|123a14a7e311|b2fbb269|40|8d9b43fa|16|F
+G|07d46d848a4e|9b0575d8|32|9a1e401e|35|F
+G|86c0aaa4debf|b83fcfeb|44|98cd3931|30|F
+G|ae872a4cc59e|5b6e216b|27|f7a32595|40|F
+G|3cfa0c82d647|4f26276c|25|e13b160e|45|F
+G|c13ae0c46894|b4078ada||789565ee||M
+G|52d7193f9616|28399bff|20|7dfe1006|55|F
+G|5b312094dae1|f61da986|46|320de46f|21|F
+C|2|237|87461155

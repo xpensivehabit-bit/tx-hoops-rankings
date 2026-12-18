@@ -1,0 +1,27 @@
+H|b12162026-mxt4cec9|12/16/2026|boys|18|18|18|5|1|delta|5121b031|slices=0
+T|72d10eba|IDEA Burke College Prep
+T|8ea1819c|Gibsland-Coleman
+T|f3872a73|Compass Rose Legacy
+T|41c331ca|Scenic Hills Christian Academy
+T|2f119dd7|ILTA
+G|77812a594ef2|256b8260|62|f2491c7b|34|F
+G|2103ea7e5efb|8d1b6371|60|ab5c531b|52|F
+G|9d39b424bb52|b76a816e||72d10eba||M
+G|afa09bfc3e2a|c40933e6||d7ca1894||M
+G|aa71e0a58abc|2fbcd826|53|877bb13a|32|F
+G|9c3e8e7a2455|u:Varsity Opponent||u:Harmony School of Advancement||M
+U|9c3e8e7a2455|8b516b4e,23bae8a4
+G|ca627d0fa80b|581b20ea|23|eda0805e|96|F
+G|74f09f7fd7a1|7d617fa3|90|0a718d53|22|F
+G|5eff269c29a9|8ea1819c|63|61673d6e|70|F
+G|b2f3e6d6e758|f3872a73|12|41c331ca|74|F
+G|b5fcb4bd8dcc|511d8363|37|dbd78f6f|70|F
+G|039bc38d761c|cb5cf02e|85|47b461b3|35|F
+G|d66a9e034862|23bae8a4|9|58064169|100|F
+G|0073764451ef|u:Varsity Opponent|69|u:FFANB|72|F
+U|0073764451ef|c6938b35,23bae8a4
+G|6e97e48a1a9f|a374176c|59|23bae8a4|36|F
+G|da4f30565b0d|b6e1f3f8||9e64917a||M
+G|bac5f71d1880|2f119dd7||4583e3df||M
+G|5c69440c5d62|4eb51011||6206706c||M
+C|0|25|c6491ab6
