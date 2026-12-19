@@ -1,0 +1,70 @@
+H|b12152026-mxtwmk6m|12/15/2026|boys|568|500|53|13|1|delta|072116b7|slices=44
+T|1577c291|(#12) Victoria Cobra HomeSchool
+T|ff7b2f8f|Amherst
+T|6606a160|Cotton Center
+T|ce788490|Monte Alto
+T|cf398af9|Hughes Springs
+T|28b42f49|Northeast Early College
+T|f4d5b89b|Tuloso-Midway
+T|e9f25f2a|Harmony School of Excellence
+T|35ad9fb9|John Paul II
+T|e095cff2|Lake Travis
+T|b9a858f5|Christian Life Preparatory
+T|d314e2d4|(#5) Providence Classical
+T|d9aa8bcb|Legacy Prep Christian Academy
+G|e666802dca2e|86f48ce3|14|f4cac4ab|53|F
+G|a3567613bc90|9fe98972|72|782a44f1|22|F
+G|a34cc2f9236a|1577c291|71|4d4ff908|62|F
+G|ee4f34ae6bd5|d47f11ef|62|179a82b6|60|F
+G|6ce92d298140|aa72e10f|25|e7ec1db7|96|F
+G|d256d20be7fc|ff7b2f8f|38|6606a160|6|F
+G|9b793da6badc|8c096e8f|70|596dc8e2|48|F
+G|954849fbb97c|ce788490|34|3ecc271b|53|F
+G|4f59f4d8cea2|53a8e933|70|92abb0cd|43|F
+G|09f2ffffd805|99ecac44|70|dabc955c|57|F
+G|bb72abf76b0f|43b9ecdd||6caf1d5c||M
+G|e26c71bc80f7|6e4cd0e9|48|e006a77a|71|F
+G|bb5ca3979382|f2b27cb9|44|c9cc3acb|60|F
+G|a313aa95e733|fa7a6c61|60|cf398af9|30|F
+G|8616c0f41830|ba9beba1|31|d5f522b2|72|F
+G|ca91661b8379|8abfc59f|68|55e71a00|60|F
+G|9ba4c24f5bc6|7277b740|64|d4d706f4|59|F
+G|edacc2b856cb|28b42f49|71|b8f03fd1|27|F
+G|6c3b1b061183|9efb114d|63|93ba4964|42|F
+G|73a46508b02d|629fea1d||25291a3b||M
+G|5f56b69a4ef9|90352165|43|fc403b0b|39|F
+G|72bfed737b9d|25f464bb|51|3732ac29|65|F
+G|a32828b2cd62|b5368a33|31|29547014|79|F
+G|edbcefd49616|cd50b7d5|41|28a2a5f3|52|F
+G|86f928cf55d2|437befd3||f2f76b6d||M
+G|e2d08bab4614|53db58cd|40|f4d5b89b|58|F
+G|4fff59292d7b|025f38f7|82|e9f25f2a|54|F
+G|5f8d737a2af3|a4007d35|68|257d34de|57|F
+G|d2466a66ccfa|95c592de|54|e2461031|47|F
+G|865f594268e6|cad40472|44|d919ca8f|72|F
+G|7297fe616060|d0b50e14|42|304c9f0c|56|F
+G|099c7e259213|4dc9e75d|51|e8aaefe8|68|F
+G|9bfca18b5aaa|791701cc|56|6bc87bec|92|F
+G|86b018901c1c|85895d85|64|e91e9c95|54|F
+G|e25db4cc820b|66154ffe|29|672d137c|22|F
+G|efdf1511ecff|1cc5cc49|77|4308c707|28|F
+G|5f1f81b4e790|43e360ae|51|abf217f7|55|F
+G|e63132c5c581|ff4a0d6c|51|49287265|61|F
+G|bbbecf5dd3e3|aa7866d1|63|20c6c691|101|F
+G|7c51f20360e0|c6ccda89|57|e4827d31|91|F
+G|09695b2c825c|cf95a7b7|36|658dab8d|41|F
+G|5fafc5ed6786|8493540b|59|c291f9e5|39|F
+G|5ff266d90f65|3c8d3bbe|53|7d7af44a|56|F
+G|8f845540b2c3|35ad9fb9|F|e095cff2|0|F
+G|e693eb21d7a0|06029cb1|66|be659aa5|37|F
+G|8f32b24992a2|0d4009d3|56|0a108304|68|F
+G|95df0b9ac676|af3babf8|56|110b97ab|45|F
+G|eb8dfafc4444|fecd5716|42|0c82b6cb|33|F
+G|d26b94fff895|u:Mercy School Institute||u:Lakewood Christian||M
+U|d26b94fff895|4910806d,fc598487
+G|e63313e625a7|u:(#21) Angleton Christian|66|u:Beren Academy|46|F
+U|e63313e625a7|6ee713b7,3a3722bf
+G|73d15f17a320|b9a858f5|52|472e5d50|61|F
+G|ed610dcd4292|d314e2d4|68|d9aa8bcb|79|F
+G|4f5d59c524a5|23bae8a4||76f9f256||M
+C|0|68|17321cb6

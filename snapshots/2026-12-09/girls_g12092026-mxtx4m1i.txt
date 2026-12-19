@@ -1,0 +1,4 @@
+H|g12092026-mxtx4m1i|12/09/2026|girls|15|15|1|1|1|delta|b80eb537|slices=0
+T|65a6e9d7|KIPP Houston
+G|d7ccae20c230|65a6e9d7|F|f522b4cb|26|F
+C|0|2|0919f5d5

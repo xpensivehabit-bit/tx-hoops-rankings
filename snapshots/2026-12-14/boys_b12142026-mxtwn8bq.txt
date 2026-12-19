@@ -1,0 +1,6 @@
+H|b12142026-mxtwn8bq|12/14/2026|boys|66|66|2|2|1|delta|878f0dbc|slices=0
+T|e5197ebd|Community Christian
+T|2ed1fb6f|Good Samaritan HomeSchool
+G|4340c5d69bab|1ac86f83|66|1e746272|23|F
+G|9e8e00045432|e5197ebd|54|2ed1fb6f|59|F
+C|0|4|0ac76a35

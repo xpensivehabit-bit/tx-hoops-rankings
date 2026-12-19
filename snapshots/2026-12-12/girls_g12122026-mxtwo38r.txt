@@ -1,0 +1,12 @@
+H|g12122026-mxtwo38r|12/12/2026|girls|251|251|7|1|1|delta|69edf9ce|slices=0
+T|113f4e42|Excel Christian Academy
+G|b39a73ccb596|72474c5c|15|e179cae5|34|F
+G|c6257530ab10|6b8bbbce|35|e67a87db|38|F
+G|b3f4aa9763d1|cd9c0147|57|8948d7ec|66|F
+G|b3db6752d57d|4cdba2a9|45|d9aa8bcb|43|F
+G|0124755da66c|113f4e42|F|aea8925c|2|F
+G|a4cc7a0f6a31|3b201cd7|F|fa3c2f49|2|F
+G|5a46ef409152|cf9cf3c3|26|2693b06c|77|F
+R|5a42f5f131d2
+R|c681546842b8
+C|0|10|b3c64fd4

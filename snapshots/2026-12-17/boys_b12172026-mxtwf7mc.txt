@@ -1,0 +1,63 @@
+H|b12172026-mxtwf7mc|12/17/2026|boys|143|143|42|16|1|delta|0c3e59f6|slices=0
+T|4ce9cd12|Winona
+T|fe87bfbf|Alpine
+T|e21254c5|Buckholts
+T|4b55c9d4|Gold-Burg
+T|c45e2811|Wichita Christian
+T|6caf1d5c|Dawson
+T|cdb86ff0|Albany
+T|50339793|Roscoe
+T|b6e1f3f8|Tournament Opponent
+T|df290f56|Edgewood
+T|3b2f6b6c|Hamlin
+T|fde8af61|Valor Preparatory Academy
+T|9109ca8a|Alcuin
+T|d167fa5c|North Dallas Adventist Academy
+T|4977f5a1|Tribe Warriors
+T|96b60d93|Eldorado
+G|f2bf2a949075|34bb157e|38|d0b50e14|54|F
+G|b2cec1a41485|58a0f2cb|51|c3c29859|23|F
+G|d34210035866|8375d0e7|46|aebc1941|39|F
+G|1edf1b5e6106|0c39e7b7|68|4ce9cd12|50|F
+G|8acb992b435f|fe87bfbf|28|7d9493fa|49|F
+G|1e692016b8ba|348cf5eb|34|9b3f9d35|25|F
+G|12ab7f7fcd0c|b5e657b1|13|1e606bbf|54|F
+G|de48c72e70e2|e21254c5|14|4fc9dcd1|31|F
+G|721e87c4a2d3|4b55c9d4|63|c45e2811|27|F
+G|3e37766b202a|60438c1b|37|b53ed77b|67|F
+G|9a59333b89f2|edfaac0b|66|3760fb7b|60|F
+G|29327f281286|540b1cdb|44|cf95a7b7|75|F
+G|129169d2783c|304c9f0c|60|753b4cdb|70|F
+G|b5955ecce832|5763edbd|60|6caf1d5c|26|F
+G|362e5ba1f612|cdb86ff0|57|50339793|48|F
+G|4d6e1df5f87a|b6e1f3f8|21|1cc2d6e0|50|F
+G|36535ce03c2d|7b42da43|55|fb103f2b|47|F
+G|de2de7f587c4|96fd1b05|69|a8084293|33|F
+G|9ff34c03060a|57adbc5a|29|358dec34|82|F
+G|9af99afee158|6d8b1965|86|ffc537e8|13|F
+G|be5c7b4a7fed|7b408b05|48|65589a3d|66|F
+G|042e870bc669|7995b72f|36|9b3f9d35|64|F
+G|f0699b529dd2|df290f56|76|4ce9cd12|46|F
+G|f35ad0a3fa79|41a88e02|45|10db1b87|48|F
+G|be8233396365|1aa7d810|51|3b201cd7|44|F
+G|9aaad2881943|3b2f6b6c|60|21763f59|100|F
+G|3e9ff1b2fa97|ad2bc15b|58|4d1cfbc7|36|F
+G|9ac2e69b6754|fde8af61||9702c225||M
+G|5da83d95ba24|1aa7d810|41|85ffe074|47|F
+G|3621f56513b8|31d9790a|51|92abb0cd|57|F
+G|70e78430de14|u:Non Varsity Opponent|21|u:St. Mary's|30|F
+U|70e78430de14|d6400093,4fc9dcd1
+G|42b3a64146c1|9109ca8a|10|d167fa5c|59|F
+G|ea810040f86c|6531e480|64|4977f5a1|41|F
+G|5f1c0232e715|58064169|82|4a2faecd|54|F
+G|99cb3c04dae4|8d22d4e0|70|1b2384a5|42|F
+G|04f82f423a60|c9cc3acb|68|a4820d85|45|F
+G|642915f2f0d6|7bb85f5a|53|f2b27cb9|44|F
+G|12f6dc9fbc26|49a06215|45|232db70e|39|F
+G|769ac2fee45d|41a88e02|31|34bb157e|58|F
+G|19d870257a41|ad501f5e|42|96b60d93|40|F
+G|29114d1a91ab|df21220b|42|4fc9dcd1|22|F
+G|56102fd11027|u:Varsity Opponent|13|u:Great Hearts Invictus|66|F
+U|56102fd11027|48cf6a62,23bae8a4
+R|2a16d4bf0e1e
+C|0|61|2ee20a4e

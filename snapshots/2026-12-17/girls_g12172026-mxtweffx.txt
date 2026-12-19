@@ -1,0 +1,53 @@
+H|g12172026-mxtweffx|12/17/2026|girls|101|101|17|33|1|delta|3475cec0|slices=0
+T|451d5a5b|Leon
+T|fafabf5a|Corrigan-Camden
+T|0c62fe3a|Odessa
+T|7b408b05|New Way Christian Academy
+T|ac624610|Carter-Riverside
+T|bc9dedb6|Eastern Hills
+T|71de10da|Walnut Springs
+T|402bccac|Gorman
+T|c9cc3acb|Douglass
+T|a4820d85|Cushing
+T|6e4cd0e9|Plains
+T|502e62c9|Tahoka
+T|044a057b|Frost
+T|d09f92df|Itasca
+T|f574c035|(#7) King
+T|2556953b|Atascocita
+T|65589a3d|McCamey
+T|dae28d52|Arlington Heights
+T|fc4f1466|North Side
+T|6531e480|Cornerstone Christian Academy
+T|6907e825|Alpha Omega Academy
+T|9d3e5490|TCPS
+T|7a5dff60|Divine Savior Academy - Sienna
+T|9e128bdc|Regents
+T|f7a32595|Valor North Austin
+T|cec12460|First Baptist Academy
+T|68359232|Faith Academy
+T|8954684f|Franklin
+T|658dab8d|Montwood
+T|329f287d|Plainview Classical Academy
+T|0062fddc|Clovis Christian
+T|b03dfd3a|Amarillo Collegiate Academy
+T|cc34bf04|Pringle-Morse
+G|f521737a15c8|451d5a5b|56|fafabf5a|9|F
+G|01066228d756|0c62fe3a|68|7b408b05|44|F
+G|02d3c65546be|ac624610|F|bc9dedb6|2|F
+G|8e0249b3f1b2|71de10da|26|402bccac|47|F
+G|40f81ed750af|c9cc3acb|33|a4820d85|11|F
+G|453818da424b|6e4cd0e9|33|502e62c9|51|F
+G|069dd19a9a22|044a057b|27|d09f92df|40|F
+G|0298f2ed3b21|f574c035|63|2556953b|24|F
+G|faa820e0140d|0c62fe3a|60|65589a3d|30|F
+G|32164e1d46d1|dae28d52|56|fc4f1466|14|F
+G|01e7cefd0e17|6531e480||6907e825||M
+G|3aa064a14185|9d3e5490|44|7a5dff60|25|F
+G|18f81688f9b9|9e128bdc|56|f7a32595|60|F
+G|93a54e818623|cec12460||68359232||M
+G|2ecef8edd5c6|8954684f|38|658dab8d|19|F
+G|89f151297e43|329f287d|44|0062fddc|36|F
+G|18ec11ec4b6d|b03dfd3a|39|cc34bf04|32|F
+R|8c82963c6fe4
+C|0|51|abff1dbe

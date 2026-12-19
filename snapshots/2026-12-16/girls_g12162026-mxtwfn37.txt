@@ -1,0 +1,8 @@
+H|g12162026-mxtwfn37|12/16/2026|girls|12|12|2|4|1|delta|62bbadea|slices=0
+T|cb5cf02e|Kashmere
+T|47b461b3|Scarborough
+T|2ca3712c|Pinkston
+T|d919ca8f|Lincoln
+G|3181e4f11723|cb5cf02e|1|47b461b3|F|F
+G|cf69a3979fb8|2ca3712c|23|d919ca8f|53|F
+C|0|6|aa09f0ee

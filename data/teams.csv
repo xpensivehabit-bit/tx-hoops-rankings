@@ -244,7 +244,7 @@ bf3dcf75,Bruceville-Eddy,boys girls,2026-11-29T15:52:32+00:00
 fb4af2f0,Bryan,girls boys,2026-11-29T21:57:07+00:00
 9a36e9ec,Bryant,boys,2026-12-04T13:19:59+00:00
 b6091301,Bryson,girls,2026-11-29T21:59:11+00:00
-e21254c5,Buckholts,girls,2026-12-02T03:38:33+00:00
+e21254c5,Buckholts,girls boys,2026-12-02T03:38:33+00:00
 8835e5a5,Buena Vista,boys girls,2026-11-29T15:52:32+00:00
 f9d092ee,Buffalo,girls boys,2026-11-29T21:57:07+00:00
 8c6b258e,Bullard,boys girls,2026-11-29T15:52:32+00:00
@@ -436,7 +436,7 @@ b7eff426,Cornerstone Christian Academy,girls,2026-11-30T00:03:15+00:00
 f423dd09,Corpus Christi Moody,boys girls,2026-11-29T15:52:32+00:00
 fafabf5a,Corrigan-Camden,boys girls,2026-11-29T15:52:32+00:00
 3d02f783,Corsicana,girls boys,2026-11-29T21:57:07+00:00
-6606a160,Cotton Center,girls,2026-11-29T21:57:07+00:00
+6606a160,Cotton Center,girls boys,2026-11-29T21:57:07+00:00
 4b26f504,Cotulla,girls boys,2026-11-29T21:57:07+00:00
 255f4391,Coupland,boys girls,2026-11-29T23:30:21+00:00
 3aabfe7c,Covenant,boys girls,2026-11-29T15:52:32+00:00
@@ -502,7 +502,7 @@ ce7eb6a1,Darrouzett,boys girls,2026-11-30T00:08:46+00:00
 032ffe24,Davenport,girls boys,2026-11-29T21:59:11+00:00
 34cc3bac,Dawson,girls boys,2026-11-29T21:53:01+00:00
 4eedaac9,Dawson,boys,2026-11-29T15:52:32+00:00
-6caf1d5c,Dawson,girls,2026-11-29T21:57:07+00:00
+6caf1d5c,Dawson,girls boys,2026-11-29T21:57:07+00:00
 c4980880,Dayton,boys girls,2026-11-29T15:52:32+00:00
 3107a77e,De Kalb,girls,2026-11-29T21:57:07+00:00
 3a89cc21,De Leon,girls,2026-11-29T21:59:11+00:00
@@ -533,7 +533,7 @@ b510c55b,Dickinson,boys girls,2026-11-29T21:54:32+00:00
 92abb0cd,Dilley,boys girls,2026-11-29T21:53:46+00:00
 a2e46972,Dime Box,girls boys,2026-11-29T21:59:11+00:00
 98e34ba4,Dimmitt,boys girls,2026-11-29T15:52:32+00:00
-7a5dff60,Divine Savior Academy - Sienna,boys,2026-11-30T00:01:20+00:00
+7a5dff60,Divine Savior Academy - Sienna,boys girls,2026-11-30T00:01:20+00:00
 45821c48,Dixie,girls,2026-12-12T15:36:39+00:00
 4522bb97,Dobie,boys girls,2026-11-29T15:52:32+00:00
 d88fdea4,Dodd City,girls,2026-11-29T21:57:07+00:00
@@ -575,7 +575,7 @@ eae74343,Economedes,boys,2026-11-29T15:52:32+00:00
 e2722ccc,Ector,boys girls,2026-11-29T15:52:32+00:00
 025f38f7,Edcouch-Elsa,girls boys,2026-11-29T21:53:01+00:00
 b14f27b8,Eden,girls boys,2026-11-29T21:59:11+00:00
-df290f56,Edgewood,girls,2026-11-29T21:57:07+00:00
+df290f56,Edgewood,girls boys,2026-11-29T21:57:07+00:00
 4fe7d2d4,Edinburg,boys girls,2026-11-29T15:52:32+00:00
 565a907e,Edinburg North,girls boys,2026-11-29T21:53:01+00:00
 85ffe074,Edison,boys girls,2026-11-29T15:52:32+00:00
@@ -588,7 +588,7 @@ d111888b,Eisenhower,boys girls,2026-11-29T21:55:15+00:00
 304c9f0c,El Paso,boys girls,2026-11-29T22:00:58+00:00
 8a95a9a1,El Paso HomeSchool,girls boys,2026-11-29T21:59:11+00:00
 4364da37,Eldorado,girls boys,2026-11-29T21:59:11+00:00
-96b60d93,Eldorado,girls,2026-12-12T15:36:39+00:00
+96b60d93,Eldorado,girls boys,2026-12-12T15:36:39+00:00
 9e324432,Electra,boys girls,2026-11-29T15:52:32+00:00
 1686172d,Elgin,girls,2026-12-12T15:44:39+00:00
 86d83ae5,Elgin,boys girls,2026-11-29T15:52:32+00:00
@@ -623,7 +623,7 @@ d458481b,Fabens,girls boys,2026-11-29T21:59:11+00:00
 8d22d4e0,Fairfield,boys girls,2026-11-29T15:52:32+00:00
 d1382e41,Fairhill,boys,2026-12-02T03:41:41+00:00
 5aa1649f,Faith Academy,girls,2026-11-29T23:56:53+00:00
-68359232,Faith Academy,boys,2026-11-29T15:52:32+00:00
+68359232,Faith Academy,boys girls,2026-11-29T15:52:32+00:00
 9a1e401e,Faith Academy,boys girls,2026-11-29T15:52:32+00:00
 ff819d7d,Faith Christian,boys girls,2026-11-29T23:19:44+00:00
 1a8eeba1,Faith Lutheran,girls,2026-12-16T15:27:50+00:00
@@ -643,7 +643,7 @@ a6cd7cc2,Father Tolton,boys,2026-12-07T18:18:38+00:00
 83059ad9,Ferris,boys girls,2026-11-29T15:52:32+00:00
 6b5a2228,First Baptist,girls boys,2026-12-11T05:20:43+00:00
 76a5f286,First Baptist,boys girls,2026-11-29T15:52:32+00:00
-cec12460,First Baptist Academy,boys,2026-11-29T23:30:21+00:00
+cec12460,First Baptist Academy,boys girls,2026-11-29T23:30:21+00:00
 00038126,First Baptist Christian,girls boys,2026-11-29T23:25:54+00:00
 be354c14,Flatonia,boys girls,2026-11-29T22:00:58+00:00
 c34c4978,Flint Academy,boys,2026-12-12T15:43:08+00:00
@@ -1417,7 +1417,7 @@ cc925715,New Braunfels Thunder,boys,2026-11-29T22:07:32+00:00
 e0a43c4e,New Mexico Military Institute,boys,2026-12-04T13:19:59+00:00
 e69ee923,New Summerfield,girls boys,2026-11-29T23:56:53+00:00
 480b2118,New Waverly,girls,2026-11-29T21:59:11+00:00
-7b408b05,New Way Christian Academy,boys,2026-11-30T00:05:12+00:00
+7b408b05,New Way Christian Academy,boys girls,2026-11-30T00:05:12+00:00
 1855ceb8,Newcastle,girls boys,2026-11-29T21:57:07+00:00
 19f27531,Newman International Academy,boys girls,2026-11-29T23:20:12+00:00
 f5ee8b61,Newman International Academy,boys,2026-11-29T23:19:21+00:00
@@ -1435,6 +1435,7 @@ a32ceff1,Nolan Catholic,boys girls,2026-11-29T15:52:32+00:00
 32beea95,Norman,boys girls,2026-11-30T00:05:12+00:00
 d370027f,Norman North,girls,2026-12-14T13:38:45+00:00
 de80ccc0,Normangee,boys girls,2026-11-29T15:52:32+00:00
+284e5d47,North Caddo,boys,2026-12-19T04:35:41+00:00
 f2548e90,North Crowley,boys girls,2026-11-29T21:53:46+00:00
 581b20ea,North Dallas,boys girls,2026-11-29T15:52:32+00:00
 d167fa5c,North Dallas Adventist Academy,boys,2026-11-29T23:23:51+00:00
@@ -1637,7 +1638,7 @@ f6ec707a,Reagan,boys girls,2026-11-29T15:52:32+00:00
 5b95ec09,Reedy,boys girls,2026-11-29T15:52:32+00:00
 ebfda25c,Reeves,boys,2026-11-29T21:54:32+00:00
 3770e40c,Refugio,girls boys,2026-11-29T21:59:11+00:00
-9e128bdc,Regents,boys,2026-11-29T15:52:32+00:00
+9e128bdc,Regents,boys girls,2026-11-29T15:52:32+00:00
 6ee1d140,Regents Academy,boys girls,2026-11-29T23:23:51+00:00
 30b4fd76,Rice,boys girls,2026-11-29T15:52:32+00:00
 603b7bcc,Rice Consolidated,girls,2026-11-29T21:57:07+00:00
@@ -1682,7 +1683,7 @@ ac4846ed,Rock Hill,girls boys,2026-11-29T21:59:11+00:00
 9fe98972,Roosevelt,boys girls,2026-11-29T22:00:58+00:00
 ab5c531b,Roosevelt,boys girls,2026-11-29T15:52:32+00:00
 50694b54,Ropes,girls,2026-11-29T21:59:11+00:00
-50339793,Roscoe,girls,2026-11-29T21:59:11+00:00
+50339793,Roscoe,girls boys,2026-11-29T21:59:11+00:00
 6ddb6c01,Rose of Sharon,boys,2026-11-29T23:52:48+00:00
 74d0674a,Rosebud-Lott,girls,2026-11-29T21:57:07+00:00
 c49e5671,Rosehill Christian,boys,2026-11-29T23:19:44+00:00
