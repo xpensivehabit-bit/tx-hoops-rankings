@@ -1,0 +1,18 @@
+H|g12172026-mxuusvw5|12/17/2026|girls|102|102|6|10|1|delta|bd24a304|slices=0
+T|e8e31b3e|Terry
+T|afa276f8|Almeta Crawford
+T|ac624610|Carter-Riverside
+T|bc9dedb6|Eastern Hills
+T|f574c035|(#7) King
+T|2556953b|Atascocita
+T|8ba636bc|Eastwood
+T|314733b0|Clint
+T|a8084293|Polytechnic
+T|96fd1b05|Paschal
+G|4c5a782d6209|e8e31b3e|39|afa276f8|81|F
+G|02d3c65546be|ac624610|F|bc9dedb6|2|F
+G|0298f2ed3b21|f574c035|63|2556953b|24|F
+G|e040a821cedc|2d3f85ce|34|8ba636bc|43|F
+G|e041e699fa22|314733b0|32|aebc1941|13|F
+G|bed861ba1ac2|a8084293|16|96fd1b05|61|F
+C|0|16|2c8325e7

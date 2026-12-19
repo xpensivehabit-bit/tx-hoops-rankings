@@ -1,0 +1,5 @@
+H|g12162026-mxuuth2q|12/16/2026|girls|12|12|1|2|1|delta|62bbadea|slices=0
+T|cb5cf02e|Kashmere
+T|47b461b3|Scarborough
+G|3181e4f11723|cb5cf02e|1|47b461b3|F|F
+C|0|3|0ff23b5a
