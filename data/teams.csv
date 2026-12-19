@@ -104,7 +104,7 @@ ede96c7d,Austin Achieve Northeast,boys,2026-12-01T13:07:58+00:00
 b872c416,Austin Peace Academy,boys girls,2026-11-29T23:26:36+00:00
 59e8abc8,Austin Prep Academy,boys,2026-11-29T15:52:32+00:00
 caa25f3b,Austin Royals HomeSchool,boys,2026-11-29T15:52:32+00:00
-bb900916,Austin Waldorf,girls,2026-11-29T23:28:32+00:00
+bb900916,Austin Waldorf,girls boys,2026-11-29T23:28:32+00:00
 7957218b,Austwell-Tivoli,girls boys,2026-11-29T21:57:07+00:00
 51c69dbf,Avalon,boys,2026-11-29T15:52:32+00:00
 6af25790,Avery,boys girls,2026-11-29T15:52:32+00:00
@@ -130,6 +130,7 @@ d874e33f,Barbers Hill,boys girls,2026-11-29T21:55:15+00:00
 62c81f00,Bartlett,boys girls,2026-11-29T15:52:32+00:00
 790979ae,Bartlett,girls boys,2026-11-29T21:53:01+00:00
 ead184de,Bartow,boys,2026-11-29T21:53:46+00:00
+defeb224,Basic,boys,2026-12-19T09:05:48+00:00
 a03335a4,Bastrop,boys girls,2026-11-29T15:52:32+00:00
 a9332364,Bay Area Christian,boys girls,2026-11-29T15:52:32+00:00
 4857189a,Bay City,boys girls,2026-11-29T15:52:32+00:00
@@ -235,6 +236,7 @@ fae61457,British,boys,2026-11-29T23:50:19+00:00
 667fec53,Brook Hill,boys girls,2026-11-29T15:52:32+00:00
 e7ec1db7,Brookeland,boys girls,2026-11-29T21:54:32+00:00
 e21848cf,Brookesmith,boys,2026-11-29T22:00:58+00:00
+e7b8ecd0,Broomfield,boys,2026-12-19T09:05:48+00:00
 ce6cea24,Brophy College Prep,boys,2026-12-12T15:50:53+00:00
 6a07e112,Brownfield,boys girls,2026-11-29T15:52:32+00:00
 b681a560,Brownsboro,boys girls,2026-11-29T15:52:32+00:00
@@ -303,12 +305,14 @@ ac624610,Carter-Riverside,boys girls,2026-11-29T22:00:58+00:00
 e59c57a1,Carthage,girls,2026-11-29T21:57:07+00:00
 e340ab0a,Cascia Hall,boys,2026-12-06T12:28:40+00:00
 54b8cd69,Castleberry,boys girls,2026-11-29T15:52:32+00:00
+1220daa6,Cathedral,girls,2026-12-19T09:01:03+00:00
 d26f4d5b,Cathedral,boys,2026-11-29T22:00:58+00:00
 a3d972a2,Cayuga,boys girls,2026-11-29T15:52:32+00:00
 e45e582f,Cedar Creek,boys girls,2026-11-29T15:52:32+00:00
 a1c9db21,Cedar Hill,boys girls,2026-11-29T21:54:32+00:00
 874602c4,Cedar Park,boys girls,2026-11-29T15:52:32+00:00
 86255d97,Cedar Ridge,boys girls,2026-11-29T15:52:32+00:00
+eb53555a,Cedar Valley,boys,2026-12-19T09:05:48+00:00
 6dd0445b,Celeste,girls,2026-11-29T21:59:11+00:00
 a779a2c9,Celina,boys girls,2026-11-29T15:52:32+00:00
 ca5d6dc0,CenTex HomeSchool,boys,2026-12-02T03:41:41+00:00
@@ -530,6 +534,7 @@ b510c55b,Dickinson,boys girls,2026-11-29T21:54:32+00:00
 42558c8f,Dickson,boys,2026-12-12T15:50:53+00:00
 674e15ce,Dierks,boys,2026-12-12T15:43:08+00:00
 2608ea14,Digital Pioneers Academy,girls,2026-12-05T12:13:58+00:00
+f577ddab,Dillard,boys,2026-12-19T09:05:48+00:00
 92abb0cd,Dilley,boys girls,2026-11-29T21:53:46+00:00
 a2e46972,Dime Box,girls boys,2026-11-29T21:59:11+00:00
 98e34ba4,Dimmitt,boys girls,2026-11-29T15:52:32+00:00
@@ -562,6 +567,7 @@ cfae71cd,East Austin College Prep,girls boys,2026-12-06T12:22:49+00:00
 bb85ebc9,East Central,boys girls,2026-11-29T15:52:32+00:00
 d1dbaa6b,East Chambers,boys girls,2026-11-29T21:53:46+00:00
 e4a656d7,East Limestone,girls,2026-12-18T15:03:05+00:00
+5c39a582,East Side Community,girls,2026-12-19T09:01:03+00:00
 ebb81bec,East St. Louis,boys,2026-11-29T21:53:46+00:00
 9854dc4e,East Texas Christian Academy,boys,2026-12-12T15:43:08+00:00
 d41c2bf4,East Texas Homeschool Sports,boys,2026-11-29T22:04:53+00:00
@@ -864,6 +870,7 @@ a9ea4d9b,Hebron,boys girls,2026-11-29T15:52:32+00:00
 1970c8f2,Hemphill,boys girls,2026-11-29T15:52:32+00:00
 6e486efd,Hempstead,girls boys,2026-11-29T21:59:11+00:00
 5bc33aef,Henderson,girls boys,2026-11-29T21:57:07+00:00
+f3ee1f2b,Hendersonville,boys,2026-12-19T09:05:48+00:00
 251bc135,Hendrickson,boys girls,2026-11-29T15:52:32+00:00
 9c7e823e,Henrietta,boys girls,2026-11-29T15:52:32+00:00
 fc403b0b,Hereford,boys girls,2026-11-29T15:52:32+00:00
@@ -907,6 +914,7 @@ cc9663bb,Hondo,boys girls,2026-11-29T15:52:32+00:00
 c5a22c7b,Hoover,girls,2026-12-06T12:22:49+00:00
 ed15182e,Hope,boys,2026-12-04T13:19:59+00:00
 43b369c4,Horizon,girls boys,2026-11-29T21:59:11+00:00
+571b3543,Horizon,boys,2026-12-19T09:05:48+00:00
 2a8fbc98,Horn,girls boys,2026-11-29T21:57:07+00:00
 53c5de5d,Houston,girls,2026-11-29T21:53:01+00:00
 5656a487,Houston Adventist Academy,boys girls,2026-11-29T23:19:44+00:00
@@ -963,7 +971,7 @@ ce426fc0,IDEA Yukon,girls,2026-12-12T15:36:39+00:00
 4583e3df,ILTKW,boys,2026-11-29T23:23:05+00:00
 c7f86030,ILTWLO,boys,2026-11-29T23:23:51+00:00
 192d9b46,ILTexas Arlington,boys,2026-11-29T21:53:46+00:00
-7bdc339f,IMG Academy,girls,2026-11-29T21:53:01+00:00
+7bdc339f,IMG Academy,girls boys,2026-11-29T21:53:01+00:00
 333ab33d,INWHS,boys,2026-11-29T23:19:44+00:00
 a9a16afa,Idabel,girls,2026-11-29T21:59:11+00:00
 cb1602f1,Idalou,boys girls,2026-11-29T15:52:32+00:00
@@ -1435,6 +1443,7 @@ a32ceff1,Nolan Catholic,boys girls,2026-11-29T15:52:32+00:00
 32beea95,Norman,boys girls,2026-11-30T00:05:12+00:00
 d370027f,Norman North,girls,2026-12-14T13:38:45+00:00
 de80ccc0,Normangee,boys girls,2026-11-29T15:52:32+00:00
+5d705bf2,North Broward Prep,boys,2026-12-19T09:05:48+00:00
 284e5d47,North Caddo,boys,2026-12-19T04:35:41+00:00
 f2548e90,North Crowley,boys girls,2026-11-29T21:53:46+00:00
 581b20ea,North Dallas,boys girls,2026-11-29T15:52:32+00:00
@@ -1460,6 +1469,7 @@ a91fc638,Northside,girls,2026-12-14T13:38:45+00:00
 e472970f,Northside,girls,2026-12-02T03:38:33+00:00
 0f679352,Northside Christian Academy,boys,2026-12-08T14:42:28+00:00
 cf3d4d2d,Northwest,girls boys,2026-11-29T21:57:07+00:00
+7f79a046,Notre Dame (SO),boys,2026-12-19T09:05:48+00:00
 5553b25f,Nueces Canyon,girls boys,2026-11-29T21:59:11+00:00
 f5396522,O'Connell,boys girls,2026-11-29T15:52:32+00:00
 185b1317,O'Connor,boys girls,2026-11-29T15:52:32+00:00
@@ -1509,6 +1519,7 @@ b58cfaab,PTAAM,boys girls,2026-11-29T21:53:46+00:00
 f93e2223,Palmer,boys girls,2026-11-29T15:52:32+00:00
 61345212,Palmview,boys girls,2026-11-29T15:52:32+00:00
 7c4c5c93,Palo Duro,boys girls,2026-11-29T15:52:32+00:00
+8b9c9bd7,Palo Verde,boys,2026-12-19T09:05:48+00:00
 1beebb73,Pampa,girls boys,2026-11-29T21:57:07+00:00
 fb17b652,Panhandle,girls,2026-11-29T21:57:07+00:00
 13a06156,Pantego Christian,boys,2026-11-29T15:52:32+00:00
@@ -1634,6 +1645,7 @@ f6ec707a,Reagan,boys girls,2026-11-29T15:52:32+00:00
 20bd10d9,Reagan County,boys girls,2026-11-29T15:52:32+00:00
 6edfa2e8,Red Oak,boys girls,2026-11-29T15:52:32+00:00
 584d6af3,Red River,boys girls,2026-11-29T15:52:32+00:00
+64933a7c,Redondo Union,boys,2026-12-19T09:05:48+00:00
 9f3a5219,Redwater,boys girls,2026-11-29T15:52:32+00:00
 5b95ec09,Reedy,boys girls,2026-11-29T15:52:32+00:00
 ebfda25c,Reeves,boys,2026-11-29T21:54:32+00:00
@@ -1809,6 +1821,7 @@ aeed0f27,Silverton,boys girls,2026-11-29T15:52:32+00:00
 6c83c3aa,Singer,boys,2026-11-29T21:54:32+00:00
 b5e8b58b,Sinton,girls boys,2026-11-29T21:57:07+00:00
 fffe1bd3,Skidmore-Tynan,girls boys,2026-11-29T21:57:07+00:00
+22e57174,Skyline,boys,2026-12-19T09:05:48+00:00
 cc700fa7,Skyline,boys girls,2026-11-29T21:54:32+00:00
 a2302efc,Slaton,girls boys,2026-11-29T21:53:01+00:00
 15e9f526,Slidell,girls boys,2026-11-29T21:57:07+00:00
@@ -1821,6 +1834,7 @@ a2302efc,Slaton,girls boys,2026-11-29T21:53:01+00:00
 f5959dc8,SoCal Academy,boys,2026-12-18T14:27:59+00:00
 c342f063,Socorro,girls boys,2026-11-29T21:59:11+00:00
 aefa113f,Somerset,boys girls,2026-11-29T15:52:32+00:00
+c3ca9d34,Somerset Academy - Canyons,girls,2026-12-19T09:01:03+00:00
 c0580ae6,Somerset Academy Brooks,girls boys,2026-11-30T11:44:30+00:00
 44c297f9,Somerset Academy Collegiate,boys,2026-11-29T15:52:32+00:00
 c65d657c,Somerville,boys girls,2026-11-29T15:52:32+00:00
@@ -1879,6 +1893,7 @@ ed60837c,St. Mark's,boys,2026-11-29T23:30:21+00:00
 c7eafb60,St. Mary's,girls,2026-12-01T13:18:29+00:00
 d6400093,St. Mary's,boys,2026-11-29T23:52:48+00:00
 d8909397,St. Michael's,boys girls,2026-11-29T21:53:46+00:00
+05b90da1,St. Paul,boys,2026-12-19T09:05:48+00:00
 bbf663fa,St. Paul,boys girls,2026-11-29T15:52:32+00:00
 9f4807d3,St. Paul's Prep,girls boys,2026-11-29T23:25:54+00:00
 fa8fbda2,St. Pius X,boys girls,2026-11-29T21:53:46+00:00
@@ -2078,6 +2093,7 @@ a1fbfa28,Vernon,girls,2026-11-29T21:53:01+00:00
 6a47b584,Victoria Gators HomeSchool,boys,2026-11-29T22:00:58+00:00
 c2500760,Victoria West,boys girls,2026-11-29T21:55:15+00:00
 b2fbb269,Victory Baptist Academy,boys girls,2026-11-29T23:19:44+00:00
+398cc486,Victory Christian Academy,boys,2026-12-19T09:05:48+00:00
 6c332af2,Victory Christian Academy,girls boys,2026-11-30T11:44:30+00:00
 d3069892,Victory Prep,boys,2026-12-12T15:30:16+00:00
 6128279b,Vidor,boys girls,2026-11-29T15:52:32+00:00
@@ -2085,6 +2101,7 @@ d3069892,Victory Prep,boys,2026-12-12T15:30:16+00:00
 de413dd4,Village Tech,boys girls,2026-11-29T15:52:32+00:00
 d3b9aa68,Ville Platte,boys,2026-12-14T13:43:36+00:00
 574323d2,Vista Ridge,girls boys,2026-11-29T21:57:07+00:00
+dd9692f6,W.E.B. DuBois Academy,boys,2026-12-19T09:05:48+00:00
 68dce4da,WFFA,girls,2026-11-29T23:23:18+00:00
 dc99a26c,WINGS Homeschool Athletics,girls boys,2026-11-29T21:59:11+00:00
 447ed459,Waco,boys girls,2026-11-29T15:52:32+00:00
@@ -2156,6 +2173,7 @@ d311ad59,Whitesboro,boys girls,2026-11-29T15:52:32+00:00
 916905e5,Whitharral,boys girls,2026-11-29T22:00:58+00:00
 670c480b,Whitney,girls,2026-11-29T21:59:11+00:00
 c45e2811,Wichita Christian,boys girls,2026-11-29T23:19:44+00:00
+15dc575d,Wichita Falls,boys,2026-12-19T09:05:48+00:00
 b0f90f1b,Wildfire HSA,boys,2026-11-29T23:19:03+00:00
 c45dad56,Wildorado,boys girls,2026-11-29T15:52:32+00:00
 229668b6,Williams Prep,boys,2026-11-29T23:23:51+00:00
