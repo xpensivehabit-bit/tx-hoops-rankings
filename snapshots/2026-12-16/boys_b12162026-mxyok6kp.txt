@@ -1,0 +1,4 @@
+H|b12162026-mxyok6kp|12/16/2026|boys|18|18|1|0|1|delta|5121b031|slices=0
+G|9c3e8e7a2455|u:Varsity Opponent|15|u:Harmony School of Advancement|71|F
+U|9c3e8e7a2455|8b516b4e,23bae8a4
+C|0|2|a7b97f5e

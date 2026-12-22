@@ -1,0 +1,4 @@
+H|b12202026-mxypgpdz|12/20/2026|boys|1|1|1|1|1|delta|81e4f352|slices=0
+T|58d5abf3|Marshall County
+G|5960a0557d49|33ab004d|83|58d5abf3|55|F
+C|0|2|6a7f0d4b
