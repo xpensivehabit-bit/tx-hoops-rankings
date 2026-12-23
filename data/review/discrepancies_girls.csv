@@ -1,63 +1,66 @@
 class,team,tabc_rank,our_rank,tabc_record,our_record,our_rating,flags,team_key
-6A,Cypress Springs,5,21,14-3,14-3,30.42,tabc_higher,35d647be
-6A,Bell,11,38,24-0,24-0,26.33,tabc_higher,786208bd
-6A,Marcus,17,5,16-3,16-3,34.28,ours_higher,7c0e57a9
-6A,East Central,18,45,21-4,21-4,25.54,tabc_higher,bb85ebc9
-6A,Dawson,19,42,13-5,14-5,26.01,tabc_higher,34cc3bac
-6A,Keller,21,36,16-5,17-5,26.44,tabc_higher,63481374
-6A,Wylie East,22,34,13-4,12-4,26.94,tabc_higher,33e62773
-5A,Lancaster,2,16,9-6,8-6,24.51,tabc_higher,1a6caeca
-5A,Frenship,11,35,13-5,13-5,20.5,tabc_higher,021ae453
-5A,Glenn,12,31,9-5,9-4,21.48,tabc_higher,5416e04d
-5A,Corpus Christi Veterans Memorial,14,39,18-6,18-6,20.03,tabc_higher,f0fde8bd
-5A,Liberty Hill,19,3,14-5,15-5,30.99,ours_higher,8ad78532
-5A,Georgetown,22,41,17-3,17-3,19.26,tabc_higher,64b145cb
-5A,Sam Houston,24,44,16-7,16-7,18.96,tabc_higher,3de0639a
-5A,Wylie,unranked,6,,13-7,29.05,ours_higher,e4827d31
-4A,Lake Worth,6,73,21-1,21-1,6.5,tabc_higher,7ca50f74
-4A,Henderson,9,31,16-1,16-1,14.42,tabc_higher,5bc33aef
-4A,Bullard,13,37,17-4,17-4,13.59,tabc_higher,8c6b258e
-4A,Seminole,14,1,12-6,13-6,27.61,ours_higher,791701cc
-4A,Manor New Tech,15,49,17-6,17-6,10.88,tabc_higher,4908fe37
-4A,Gonzales,17,41,19-5,20-5,13.08,tabc_higher,65b2b405
-4A,Ponder,20,47,14-6,14-6,11.13,tabc_higher,df51212e
-4A,Navasota,21,61,17-4,18-4,8.95,tabc_higher,3e1efaed
-4A,Ford,24,89,16-4,16-4,3.7,tabc_higher,85895d85
-4A,Ranchview,25,53,15-3,15-3,9.85,tabc_higher,8d1b6371
-4A,Brock,unranked,6,,11-7,24.64,ours_higher,0e1ad0e3
-3A,Peaster,5,20,19-2,18-2,14.42,tabc_higher,e7ad4d9c
-3A,Rains,9,38,13-4,13-4,11.66,tabc_higher,63dd93c9
-3A,Muleshoe,11,28,13-2,14-2,13.55,tabc_higher,44a227c9
-3A,New Waverly,15,45,11-2,11-2,10.55,tabc_higher,480b2118
-3A,Anderson-Shiro,17,14,16-3,13-3,15.98,missing_games,0fc8c45f
-3A,Lamesa,19,41,16-4,16-4,11.56,tabc_higher,e9043805
-3A,Sinton,20,77,14-4,14-4,5.61,tabc_higher,b5e8b58b
-3A,Howe,25,72,13-3,11-3,5.87,tabc_higher,c37f2374
-3A,Idalou,unranked,5,,13-6,20.66,ours_higher,cb1602f1
-3A,Slaton,unranked,6,,14-4,20.56,ours_higher,a2302efc
-3A,Coahoma,unranked,9,,13-4,19.88,ours_higher,9c86a720
-3A,Lorena,unranked,10,,13-5,19.43,ours_higher,b7fc40a8
-2A,La Villa,13,48,15-0,15-0,7.0,tabc_higher,8e43bc11
-2A,Chico,14,32,16-1,16-1,9.39,tabc_higher,b12af79d
-2A,Somerville,18,53,17-1,17-1,6.22,tabc_higher,c65d657c
-2A,Christoval,23,7,16-4,16-4,21.6,ours_higher,c4a25a19
-2A,Ropes,24,43,10-4,10-4,7.51,tabc_higher,50694b54
-1A,Dodd City,7,27,7-2,7-2,3.04,tabc_higher,d88fdea4
-1A,Fannindel,9,41,11-2,11-2,-0.25,tabc_higher,6d3e7c5c
-1A,Paint Creek,15,66,11-2,10-2,-5.32,tabc_higher,6906837b
-1A,Austwell-Tivoli,16,36,19-3,15-3,0.85,tabc_higher missing_games,7957218b
-1A,Nueces Canyon,20,39,11-4,11-4,0.33,tabc_higher,5553b25f
-1A,Brookesmith,24,68,10-1,10-1,-5.66,tabc_higher,e21848cf
-1A,Miami,25,53,9-3,9-3,-3.28,tabc_higher,b3e1b1c5
-1A,Brookeland,unranked,10,,6-5,12.33,ours_higher,e7ec1db7
-TAPPS 5A/SPC 3A,St. Joseph Academy,8,4,14-6,14-6,23.6,order_gap,4d7f84d4
-TAPPS 4A,Trinity Christian,3,9,14-2,3-3,-3.81,order_gap,1a9c8239
+6A,Cypress Springs,5,23,14-3,14-3,30.5,tabc_higher,35d647be
+6A,Wakeland,8,21,17-3,17-4,30.8,tabc_higher,5e9a169e
+6A,Bell,11,50,24-0,24-1,24.87,tabc_higher,786208bd
+6A,Marcus,17,5,16-3,17-3,35.51,ours_higher,7c0e57a9
+6A,East Central,18,45,21-4,21-4,25.59,tabc_higher,bb85ebc9
+6A,Dawson,19,41,13-5,14-5,26.27,tabc_higher,34cc3bac
+6A,Keller,21,36,16-5,17-5,26.71,tabc_higher,63481374
+6A,Wylie East,22,34,13-4,13-4,27.6,tabc_higher,33e62773
+5A,Lancaster,2,18,9-6,8-6,24.56,tabc_higher,1a6caeca
+5A,Frenship,11,35,13-5,13-5,20.71,tabc_higher,021ae453
+5A,Glenn,12,31,9-5,9-4,21.34,tabc_higher,5416e04d
+5A,Corpus Christi Veterans Memorial,14,37,18-6,18-6,20.16,tabc_higher,f0fde8bd
+5A,Liberty Hill,19,4,14-5,15-5,30.87,ours_higher,8ad78532
+5A,Georgetown,22,40,17-3,17-3,19.29,tabc_higher,64b145cb
+5A,Sam Houston,24,46,16-7,16-7,18.98,tabc_higher,3de0639a
+5A,Wylie,unranked,6,,13-7,29.17,ours_higher,e4827d31
+4A,Lake Worth,6,76,21-1,22-1,5.67,tabc_higher,7ca50f74
+4A,Henderson,9,38,16-1,16-2,13.15,tabc_higher,5bc33aef
+4A,Bullard,13,42,17-4,17-5,12.89,tabc_higher,8c6b258e
+4A,Seminole,14,2,12-6,13-6,27.44,ours_higher,791701cc
+4A,Manor New Tech,15,49,17-6,17-6,10.82,tabc_higher,4908fe37
+4A,Gonzales,17,40,19-5,20-5,13.12,tabc_higher,65b2b405
+4A,Ponder,20,47,14-6,14-6,10.96,tabc_higher,df51212e
+4A,Navasota,21,61,17-4,18-4,8.97,tabc_higher,3e1efaed
+4A,Ford,24,89,16-4,16-4,3.48,tabc_higher,85895d85
+4A,Ranchview,25,55,15-3,15-3,9.65,tabc_higher,8d1b6371
+4A,Brock,unranked,5,,11-7,25.0,ours_higher,0e1ad0e3
+3A,Peaster,5,20,19-2,18-2,14.31,tabc_higher,e7ad4d9c
+3A,Rains,9,33,13-4,14-4,12.81,tabc_higher,63dd93c9
+3A,Muleshoe,11,27,13-2,14-2,13.62,tabc_higher,44a227c9
+3A,Grand Saline,13,31,19-3,19-4,12.86,tabc_higher,45893e0e
+3A,New Waverly,15,47,11-2,11-2,10.53,tabc_higher,480b2118
+3A,Anderson-Shiro,17,14,16-3,13-3,15.88,missing_games,0fc8c45f
+3A,Lamesa,19,40,16-4,16-4,11.49,tabc_higher,e9043805
+3A,Sinton,20,82,14-4,14-5,4.73,tabc_higher,b5e8b58b
+3A,Hondo,23,35,12-3,12-3,12.21,tabc_higher,cc9663bb
+3A,Howe,25,83,13-3,11-4,4.72,tabc_higher,c37f2374
+3A,Idalou,unranked,5,,13-6,20.78,ours_higher,cb1602f1
+3A,Slaton,unranked,6,,14-4,20.58,ours_higher,a2302efc
+3A,Coahoma,unranked,9,,13-4,19.8,ours_higher,9c86a720
+3A,Lorena,unranked,10,,13-5,19.2,ours_higher,b7fc40a8
+2A,La Villa,13,46,15-0,15-0,7.05,tabc_higher,8e43bc11
+2A,Chico,14,33,16-1,16-1,9.22,tabc_higher,b12af79d
+2A,Somerville,18,51,17-1,18-1,6.14,tabc_higher,c65d657c
+2A,Christoval,23,7,16-4,16-4,21.61,ours_higher,c4a25a19
+2A,Ropes,24,43,10-4,10-4,7.5,tabc_higher,50694b54
+1A,Dodd City,7,29,7-2,7-2,2.73,tabc_higher,d88fdea4
+1A,Fannindel,9,41,11-2,12-2,-0.1,tabc_higher,6d3e7c5c
+1A,Paint Creek,15,66,11-2,10-2,-5.39,tabc_higher,6906837b
+1A,Austwell-Tivoli,16,34,19-3,16-3,0.97,tabc_higher missing_games,7957218b
+1A,Nueces Canyon,20,38,11-4,11-4,0.58,tabc_higher,5553b25f
+1A,Brookesmith,24,67,10-1,10-1,-5.66,tabc_higher,e21848cf
+1A,Miami,25,52,9-3,9-3,-3.18,tabc_higher,b3e1b1c5
+1A,Brookeland,unranked,10,,6-5,12.22,ours_higher,e7ec1db7
+TAPPS 5A/SPC 3A,St. Joseph Academy,8,4,14-6,14-6,23.48,order_gap,4d7f84d4
+TAPPS 4A,Trinity Christian,3,9,14-2,3-3,-3.84,order_gap,1a9c8239
 TAPPS 4A,Valor North Austin,9,5,10-2,14-7,4.61,order_gap,f7a32595
 TAPPS 4A,ILTexas Arlington,10,,9-4,,,not_rated_yet,192d9b46
-TAPPS 3A,Abilene Christian,2,7,4-3,2-3,-3.63,order_gap,99559398
-TAPPS 3A,Lutheran,4,9,12-6,2-4,-8.38,order_gap,5096bfd1
-TAPPS 3A,Alpha Omega Academy,9,4,3-1,2-0,1.14,order_gap,6907e825
-TAPPS 3A,Cornerstone Christian,10,1,6-3,15-8,18.5,order_gap,0d4488fa
-TAPPS 2A,St. Joseph Catholic,2,11,17-2,5-11,-7.22,order_gap,9702c225
-TAPPS 2A,Bethesda Christian,5,9,9-2,4-4,-4.32,order_gap,bfcdb0f3
-TAPPS 2A,Second Baptist,10,1,5-2,15-4,22.87,order_gap,7a5b2cce
+TAPPS 3A,Abilene Christian,2,7,4-3,2-3,-3.7,order_gap,99559398
+TAPPS 3A,Lutheran,4,9,12-6,2-5,-9.45,order_gap,5096bfd1
+TAPPS 3A,Alpha Omega Academy,9,4,3-1,2-0,1.04,order_gap,6907e825
+TAPPS 3A,Cornerstone Christian,10,1,6-3,15-8,18.56,order_gap,0d4488fa
+TAPPS 2A,St. Joseph Catholic,2,11,17-2,5-11,-7.23,order_gap,9702c225
+TAPPS 2A,Bethesda Christian,5,9,9-2,4-4,-4.39,order_gap,bfcdb0f3
+TAPPS 2A,Second Baptist,10,1,5-2,15-5,22.86,order_gap,7a5b2cce

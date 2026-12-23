@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:55+00:00",
+ "generated": "2026-12-23T15:48+00:00",
  "model": {
   "cap": 30.0,
   "half_life": 31.0,
@@ -41,25 +41,25 @@
  ],
  "boys": {
   "gender": "boys",
-  "teams_ranked": 1768,
-  "games": 12648,
-  "games_no_score": 845,
+  "teams_ranked": 1770,
+  "games": 12941,
+  "games_no_score": 829,
   "first_game": "2026-10-12",
-  "last_game": "2026-12-21",
-  "rank_date": "2026-12-22",
-  "prev_date": "2026-12-19",
-  "week_date": "2026-12-14"
+  "last_game": "2026-12-22",
+  "rank_date": "2026-12-23",
+  "prev_date": "2026-12-22",
+  "week_date": "2026-12-16"
  },
  "girls": {
   "gender": "girls",
   "teams_ranked": 1676,
-  "games": 12468,
-  "games_no_score": 959,
+  "games": 12671,
+  "games_no_score": 977,
   "first_game": "2026-10-02",
-  "last_game": "2026-12-21",
-  "rank_date": "2026-12-22",
-  "prev_date": "2026-12-19",
-  "week_date": "2026-12-14"
+  "last_game": "2026-12-22",
+  "rank_date": "2026-12-23",
+  "prev_date": "2026-12-22",
+  "week_date": "2026-12-16"
  },
  "backtest": {
   "girls": {
