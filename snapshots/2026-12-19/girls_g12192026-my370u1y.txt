@@ -1,0 +1,6 @@
+H|g12192026-my370u1y|12/19/2026|girls|39|39|4|0|1|delta|72884cf9|slices=0
+G|ea4d3e76ca83|195e7693|40|1bf59c8f|44|F
+G|8a9d05394812|4f1b40ba||babcad38||M
+G|729bbc0c9b22|86e9f7c8|54|76a5f286|35|F
+G|68c466b9ebd7|a0623466||babcad38||M
+C|0|4|2c9ad80f

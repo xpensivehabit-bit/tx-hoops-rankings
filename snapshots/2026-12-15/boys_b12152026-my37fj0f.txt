@@ -1,0 +1,58 @@
+H|b12152026-my37fj0f|12/15/2026|boys|566|500|51|0|1|delta|e1706ee3|slices=44
+G|a3567613bc90|9fe98972|72|782a44f1|22|F
+G|be07db4b8dce|7d3955b7|11|7d617fa3|74|F
+G|a34cc2f9236a|1577c291|71|4d4ff908|62|F
+G|ee4f34ae6bd5|d47f11ef|62|179a82b6|60|F
+G|6ce92d298140|aa72e10f|25|e7ec1db7|96|F
+G|7146f0e25734|f88dd2c5|56|925fa8e8|48|F
+G|0311acf90af3|794b6dca|56|7964636a|45|F
+G|bb72abf76b0f|43b9ecdd||6caf1d5c||M
+G|d3614543bb67|0c2c1fc4|93|9c043771|47|F
+G|50ee4094f80e|1970c8f2|41|c12d56d0|71|F
+G|cead1bfd4873|09f60ef6|63|e45e582f|44|F
+G|be2b346f3d44|u:Non Varsity Opponent|49|u:(#21) Bosqueville|68|F
+U|be2b346f3d44|471f1af1,4fc9dcd1
+G|e26c71bc80f7|6e4cd0e9|48|e006a77a|71|F
+G|ce2f064bd6f2|a2620da2|45|41a01d6a|77|F
+G|bb5ca3979382|f2b27cb9|44|c9cc3acb|60|F
+G|1a3059f2df44|7ae4cfc2|83|b3d530ff|117|F
+G|bed40b44f7c9|849b94e0|56|6dd0445b|65|F
+G|71a56147ce86|aadeac68|34|4b26f504|61|F
+G|a313aa95e733|fa7a6c61|60|cf398af9|30|F
+G|ce18cd1d00f4|d88cc713|35|b03b0e8c|56|F
+G|edacc2b856cb|28b42f49|71|b8f03fd1|27|F
+G|6c3b1b061183|9efb114d|63|93ba4964|42|F
+G|73a46508b02d|629fea1d||25291a3b||M
+G|edbcefd49616|cd50b7d5|41|28a2a5f3|52|F
+G|a32828b2cd62|b5368a33|31|29547014|79|F
+G|e2d08bab4614|53db58cd|40|f4d5b89b|58|F
+G|72bfed737b9d|25f464bb|51|3732ac29|65|F
+G|71c7a1846131|0266834d|57|63111a5a|44|F
+G|7297fe616060|d0b50e14|42|304c9f0c|56|F
+G|efdf1511ecff|1cc5cc49|77|4308c707|28|F
+G|1a757eb8e693|f88147c7|49|2bcf80ae|46|F
+G|509e2e641147|9f4e6bb4|31|0fe067e2|30|F
+G|36f8dbdef7ff|314733b0|59|753b4cdb|71|F
+G|e25db4cc820b|66154ffe|29|672d137c|22|F
+G|d3f12e32f3c3|1acb5a0e|64|70eeef3f|73|F
+G|bbbecf5dd3e3|aa7866d1|63|20c6c691|101|F
+G|7c51f20360e0|c6ccda89|57|e4827d31|91|F
+G|be3390cec23a|2f469700|37|a8d510cb|49|F
+G|1a53b45538bd|41acd295|46|36c0cace|73|F
+G|03d49ea35973|35ad9fb9|F|e095cff2|0|F
+G|8f32b24992a2|0d4009d3|56|0a108304|68|F
+G|a6de7b1986d3|56bb1a96|58|e148873a|70|F
+G|eb8dfafc4444|fecd5716|42|0c82b6cb|33|F
+G|d3831bf7838b|4c3acd9e|63|6d2d144e|59|F
+G|50acae112e80|u:Gateway Christian|77|u:(#20) Salem Sayers Baptist Academy|80|F
+U|50acae112e80|fedf831b,646ebfaf
+G|36d9aaa0b777|u:(#23) Faith Christian|45|u:Briarwood|49|F
+U|36d9aaa0b777|2665e7e9,ff819d7d
+G|73d15f17a320|b9a858f5|52|472e5d50|61|F
+G|ed610dcd4292|d314e2d4|68|d9aa8bcb|79|F
+G|ce75b86712f1|u:Methodist Children's Home|60|u:Non Varsity Opponent|30|F
+U|ce75b86712f1|4fc9dcd1,4f26276c
+G|be01d082ff3e|761d7b72|56|9d756e68|71|F
+G|1ac941c98d09|u:(#4) Calvary Way Academy|116|u:Heritage Baptist Christian|44|F
+U|1ac941c98d09|f02780ad,73515a42
+C|0|56|d5d21d74

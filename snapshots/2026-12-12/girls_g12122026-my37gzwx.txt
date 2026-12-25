@@ -1,0 +1,10 @@
+H|g12122026-my37gzwx|12/12/2026|girls|254|254|8|0|1|delta|0e83b203|slices=0
+G|c5e29c4918a8|a4820d85|31|26f87451|57|F
+G|2bdd227cb58e|5accade2|42|b99aa039|38|F
+G|c5aece3ceaf5|bf2ee8d1|20|cd796baa|32|F
+G|0124755da66c|113f4e42|F|aea8925c|2|F
+G|cc215e966c13|55a8e3f6|46|caa25f3b|25|F
+G|c5c3b18cf957|6e4d8c1c|51|bf457af0|47|F
+G|2b53ac3f6f1a|836a0cd1|29|0c22c784|32|F
+G|a4cc7a0f6a31|3b201cd7|F|fa3c2f49|2|F
+C|0|8|f905e8a2

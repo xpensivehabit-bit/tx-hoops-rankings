@@ -1,0 +1,4 @@
+H|b12132026-my37goiy|12/13/2026|boys|4|4|1|0|1|delta|2401757a|slices=0
+G|df81dc58f859|u:Paris Christian|61|u:Calvary Way Academy|79|F
+U|df81dc58f859|73515a42,a26c500a
+C|0|2|f3c6e87d

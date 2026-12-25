@@ -1,0 +1,5 @@
+H|b12232026-my37rjzt|12/23/2026|boys|2|2|2|1|1|delta|3a8d3e27|slices=0
+T|3796b07e|Calvary Christian Academy
+G|405fc1a1fd62|3796b07e|79|eda0805e|66|F
+G|c7e41dbd0fc0|a147f368|74|2a0563b4|50|F
+C|0|3|040caa19

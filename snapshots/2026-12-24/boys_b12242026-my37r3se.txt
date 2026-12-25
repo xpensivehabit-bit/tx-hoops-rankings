@@ -1,0 +1,5 @@
+H|b12242026-my37r3se|12/24/2026|boys|2|2|2|1|1|delta|6993fdec|slices=0
+T|2a98cbcb|Colorado Christian
+G|7cc65650861c|2a98cbcb||d3069892||M
+G|03dd99b8bf5d|35af8211||fa03ec47||M
+C|0|3|d4924455
